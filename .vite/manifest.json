@@ -1,6 +1,6 @@
 {
-  "_LegalShell-B6N2ep_x.js": {
-    "file": "assets/LegalShell-B6N2ep_x.js",
+  "_LegalShell-Cc7hgpIR.js": {
+    "file": "assets/LegalShell-Cc7hgpIR.js",
     "name": "LegalShell",
     "imports": [
       "_react-BFDfz19Z.js",
@@ -24,7 +24,7 @@
     "name": "react"
   },
   "index.html": {
-    "file": "assets/index-zQ0sacEa.js",
+    "file": "assets/index-BCfesnI5.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -37,6 +37,7 @@
       "src/content/insights/01005-vs-0201.md?raw",
       "src/content/insights/1u-rectifier-thermal-joint.md?raw",
       "src/content/insights/amr-connector-is-the-failure-point.md?raw",
+      "src/content/insights/bess-bms-pcba-manufacturing-risks.md?raw",
       "src/content/insights/bom-substitution-checklist.md?raw",
       "src/content/insights/car-amplifier-voids-not-watts.md?raw",
       "src/content/insights/consigned-vs-turnkey-pcba.md?raw",
@@ -64,6 +65,7 @@
       "src/content/insights/off-highway-coating-in-a-casting.md?raw",
       "src/content/insights/parking-sensor-potting-before-test.md?raw",
       "src/content/insights/payment-terminal-tamper-mesh.md?raw",
+      "src/content/insights/pcba-cost-breakdown-open-book.md?raw",
       "src/content/insights/pcba-cost-per-board.md?raw",
       "src/content/insights/pcba-quote-what-it-should-contain.md?raw",
       "src/content/insights/pcba-since-2008.md?raw",
@@ -164,6 +166,12 @@
     "file": "assets/amr-connector-is-the-failure-point-BNbCRLJj.js",
     "name": "amr-connector-is-the-failure-point",
     "src": "src/content/insights/amr-connector-is-the-failure-point.md?raw",
+    "isDynamicEntry": true
+  },
+  "src/content/insights/bess-bms-pcba-manufacturing-risks.md?raw": {
+    "file": "assets/bess-bms-pcba-manufacturing-risks-NmPIOOgy.js",
+    "name": "bess-bms-pcba-manufacturing-risks",
+    "src": "src/content/insights/bess-bms-pcba-manufacturing-risks.md?raw",
     "isDynamicEntry": true
   },
   "src/content/insights/bom-substitution-checklist.md?raw": {
@@ -326,6 +334,12 @@
     "file": "assets/payment-terminal-tamper-mesh-IwvnEbAr.js",
     "name": "payment-terminal-tamper-mesh",
     "src": "src/content/insights/payment-terminal-tamper-mesh.md?raw",
+    "isDynamicEntry": true
+  },
+  "src/content/insights/pcba-cost-breakdown-open-book.md?raw": {
+    "file": "assets/pcba-cost-breakdown-open-book-BYmZxTwO.js",
+    "name": "pcba-cost-breakdown-open-book",
+    "src": "src/content/insights/pcba-cost-breakdown-open-book.md?raw",
     "isDynamicEntry": true
   },
   "src/content/insights/pcba-cost-per-board.md?raw": {
@@ -689,7 +703,7 @@
     "isDynamicEntry": true
   },
   "src/pages/ApplicationFamilyPage.jsx": {
-    "file": "assets/ApplicationFamilyPage-D6aaRPON.js",
+    "file": "assets/ApplicationFamilyPage-B3pT1lJL.js",
     "name": "ApplicationFamilyPage",
     "src": "src/pages/ApplicationFamilyPage.jsx",
     "isDynamicEntry": true,
@@ -700,7 +714,7 @@
     ]
   },
   "src/pages/ApplicationsPage.jsx": {
-    "file": "assets/ApplicationsPage-DxoVW1tC.js",
+    "file": "assets/ApplicationsPage-D5qLCTSS.js",
     "name": "ApplicationsPage",
     "src": "src/pages/ApplicationsPage.jsx",
     "isDynamicEntry": true,
@@ -712,7 +726,7 @@
     ]
   },
   "src/pages/ArticlePage.jsx": {
-    "file": "assets/ArticlePage-BGu0eYY9.js",
+    "file": "assets/ArticlePage-BXw2Bb8f.js",
     "name": "ArticlePage",
     "src": "src/pages/ArticlePage.jsx",
     "isDynamicEntry": true,
@@ -723,7 +737,7 @@
     ]
   },
   "src/pages/AssemblyPage.jsx": {
-    "file": "assets/AssemblyPage-BC7spFi0.js",
+    "file": "assets/AssemblyPage-BKexaMlw.js",
     "name": "AssemblyPage",
     "src": "src/pages/AssemblyPage.jsx",
     "isDynamicEntry": true,
@@ -734,7 +748,7 @@
     ]
   },
   "src/pages/CapabilitiesPage.jsx": {
-    "file": "assets/CapabilitiesPage-DjxxpGlv.js",
+    "file": "assets/CapabilitiesPage-BUy2xmvQ.js",
     "name": "CapabilitiesPage",
     "src": "src/pages/CapabilitiesPage.jsx",
     "isDynamicEntry": true,
@@ -745,7 +759,7 @@
     ]
   },
   "src/pages/CompanyPage.jsx": {
-    "file": "assets/CompanyPage-ziyFgMl1.js",
+    "file": "assets/CompanyPage-CMC6r38z.js",
     "name": "CompanyPage",
     "src": "src/pages/CompanyPage.jsx",
     "isDynamicEntry": true,
@@ -756,19 +770,19 @@
     ]
   },
   "src/pages/CookiePage.jsx": {
-    "file": "assets/CookiePage-gCeLXucK.js",
+    "file": "assets/CookiePage-BvOaSJMY.js",
     "name": "CookiePage",
     "src": "src/pages/CookiePage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-B6N2ep_x.js",
+      "_LegalShell-Cc7hgpIR.js",
       "_icons-qwWa3WTO.js",
       "index.html"
     ]
   },
   "src/pages/DefenceRoboticsPage.jsx": {
-    "file": "assets/DefenceRoboticsPage-BzPWnbpo.js",
+    "file": "assets/DefenceRoboticsPage-B4Ijyxhl.js",
     "name": "DefenceRoboticsPage",
     "src": "src/pages/DefenceRoboticsPage.jsx",
     "isDynamicEntry": true,
@@ -780,7 +794,7 @@
     ]
   },
   "src/pages/InsightsPage.jsx": {
-    "file": "assets/InsightsPage-ySqv-MD-.js",
+    "file": "assets/InsightsPage-CCR9JOb7.js",
     "name": "InsightsPage",
     "src": "src/pages/InsightsPage.jsx",
     "isDynamicEntry": true,
@@ -791,19 +805,19 @@
     ]
   },
   "src/pages/PrivacyPage.jsx": {
-    "file": "assets/PrivacyPage-D1T2_LsK.js",
+    "file": "assets/PrivacyPage-BUn7WZrE.js",
     "name": "PrivacyPage",
     "src": "src/pages/PrivacyPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-B6N2ep_x.js",
+      "_LegalShell-Cc7hgpIR.js",
       "index.html",
       "_icons-qwWa3WTO.js"
     ]
   },
   "src/pages/RfqPage.jsx": {
-    "file": "assets/RfqPage-Bw8UQL2v.js",
+    "file": "assets/RfqPage--EEamLtR.js",
     "name": "RfqPage",
     "src": "src/pages/RfqPage.jsx",
     "isDynamicEntry": true,
@@ -814,19 +828,19 @@
     ]
   },
   "src/pages/TermsPage.jsx": {
-    "file": "assets/TermsPage-BYjHTBh3.js",
+    "file": "assets/TermsPage-D2Z0Hegq.js",
     "name": "TermsPage",
     "src": "src/pages/TermsPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-B6N2ep_x.js",
+      "_LegalShell-Cc7hgpIR.js",
       "index.html",
       "_icons-qwWa3WTO.js"
     ]
   },
   "src/pages/TopicPage.jsx": {
-    "file": "assets/TopicPage-CQGQ0_wJ.js",
+    "file": "assets/TopicPage-92oXQMJb.js",
     "name": "TopicPage",
     "src": "src/pages/TopicPage.jsx",
     "isDynamicEntry": true,

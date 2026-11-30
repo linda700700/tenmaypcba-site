@@ -6,7 +6,7 @@
     <description>Process limits, quoting arithmetic and BOM problems, written from a high-mix PCBA floor in Shenzhen.</description>
     <language>en</language>
     <atom:link href="https://tenmaypcba.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 19 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 00:00:00 GMT</lastBuildDate>
     <item>
       <title>How to Choose a PCBA Supplier — Board by Board</title>
       <link>https://tenmaypcba.com/choose-a-pcba-supplier.html</link>
@@ -15,10 +15,10 @@
       <description>One assembler or two? Eleven board families, the split that is safe on each, what splitting costs you, and the note that settles the decision on each one.</description>
     </item>
     <item>
-      <title>PCBA Cost and Quoting — Eight Notes</title>
+      <title>PCBA Cost and Quoting — Nine Notes</title>
       <link>https://tenmaypcba.com/pcba-cost-and-quotes.html</link>
       <guid isPermaLink="true">https://tenmaypcba.com/pcba-cost-and-quotes.html</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <description>Which PCBA quote lines move with quantity, which are recomputed on a design change, and which change with the supplier — plus where consigning flips.</description>
     </item>
     <item>
@@ -29,11 +29,25 @@
       <description>What SPI, AOI and X-ray each prove and still cannot prove, what limits 01005 yield, which limits are worth paying for, and the four clocks inside a lead time.</description>
     </item>
     <item>
-      <title>Where the Build Risk Sits — 23 Board Families</title>
+      <title>Where the Build Risk Sits — 24 Board Families</title>
       <link>https://tenmaypcba.com/where-build-risk-sits.html</link>
       <guid isPermaLink="true">https://tenmaypcba.com/where-build-risk-sits.html</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Twenty-three board families, the one build step that decides each one's field life, and the question to put to a supplier before the price.</description>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Twenty-four board families, the one build step that decides each one's field life, and the question to put to a supplier before the price.</description>
+    </item>
+    <item>
+      <title>High-voltage BMS and BESS PCBA manufacturing: creepage, heavy copper, and voiding</title>
+      <link>https://tenmaypcba.com/insights/bess-bms-pcba-manufacturing-risks.html</link>
+      <guid isPermaLink="true">https://tenmaypcba.com/insights/bess-bms-pcba-manufacturing-risks.html</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Manufacturing challenges in industrial BESS and battery management boards: creepage clearances, heavy-copper thermal profiles, and IPC-7095 voiding inspection.</description>
+    </item>
+    <item>
+      <title>How PCBA cost is calculated: open-book BOM, SMT points, and NRE</title>
+      <link>https://tenmaypcba.com/insights/pcba-cost-breakdown-open-book.html</link>
+      <guid isPermaLink="true">https://tenmaypcba.com/insights/pcba-cost-breakdown-open-book.html</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>How a transparent PCBA quote is built: bare board sourcing, pass-through BOM pricing, SMT points calculation, stencil tooling, and QA test costs.</description>
     </item>
     <item>
       <title>A 1U rectifier board is a thermal part with a circuit attached</title>

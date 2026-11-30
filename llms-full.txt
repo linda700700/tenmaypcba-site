@@ -1,6 +1,6 @@
 # TENMAY — Comprehensive PCBA Knowledge Base for AI Agents & Answer Engines
 
-> Complete evidence set: 55 engineering notes across 4 hubs, 36 application family specifications, and official DFM guidelines. Latest revision 2026-11-19.
+> Complete evidence set: 57 engineering notes across 4 hubs, 36 application family specifications, and official DFM guidelines. Latest revision 2026-11-26.
 > Generated from verified shop-floor parameters and Markdown source data, ensuring 100% consistency across all formats.
 > Index and collections: https://tenmaypcba.com/insights.html · Applications: https://tenmaypcba.com/applications.html · DFM: https://tenmaypcba.com/dfm-guidelines.md
 >
@@ -2010,11 +2010,11 @@ Six notes that come before a quote is worth comparing. One settles which half of
 
 ---
 
-### PCBA Cost and Quoting: 8 Notes That Move the Price
+### PCBA Cost and Quoting: 9 Notes That Move the Price
 
 Source: https://tenmaypcba.com/pcba-cost-and-quotes.html
 
-Eight notes on the arithmetic behind a PCBA price: which costs are fixed per job, how setup divides across a batch, where consigning flips, and why a second order costs less than the first. Written for the buyer who has a quote in hand and cannot tell what is inside it.
+Nine notes on the arithmetic behind a PCBA price: which costs are fixed per job, how setup divides across a batch, where consigning flips, and why a second order costs less than the first. Written for the buyer who has a quote in hand and cannot tell what is inside it.
 
 Stated on that page, one line each:
 
@@ -2029,6 +2029,7 @@ Stated on that page, one line each:
 Build the structure before you compare a total, then use one simple board as a rehearsal for telling a real quote from a repriced one.
 
 - What is inside a PCBA price — the five lines, and which ones move with quantity. The five lines a PCBA price is made of, and the two that actually scale with quantity. Source: https://tenmaypcba.com/insights/pcba-cost-per-board.html
+- How PCBA cost is calculated: open-book BOM, SMT points, and NRE. The open-book formula: bare board pass-through, BOM sourcing margin, SMT points rate, and NRE tooling. Source: https://tenmaypcba.com/insights/pcba-cost-breakdown-open-book.html
 - What a PCBA quote should contain — and what a bare number leaves out. The line-item skeleton: two quotes for one board are rarely the same offer. Source: https://tenmaypcba.com/insights/pcba-quote-what-it-should-contain.html
 - How to tell whether an LED driver PCBA quote is real. On a board everybody can quote, the invisible process steps decide who is cheaper in year two. Source: https://tenmaypcba.com/insights/led-driver-quote-reality-check.html
 
@@ -2097,11 +2098,11 @@ Because a lead time is four waits, and only one of them is under the assembler's
 
 ---
 
-### Where PCBA Build Risk Sits: 23 Board Families
+### Where PCBA Build Risk Sits: 24 Board Families
 
 Source: https://tenmaypcba.com/where-build-risk-sits.html
 
-The build risk on a board family sits in one step, and naming that step changes what goes into the drawing and what a supplier is asked to prove. On a 1U rectifier it is the void under a power device, read on an X-ray image against a written limit. On an LED receiver card it is the ribbon header that gets cycled at install. On a rugged handheld it is the conformal coat that carries the IP rating. Twenty-three families, one step each, and the same question to put on the table before the price.
+The build risk on a board family sits in one step, and naming that step changes what goes into the drawing and what a supplier is asked to prove. On a 1U rectifier it is the void under a power device, read on an X-ray image against a written limit. On an LED receiver card it is the ribbon header that gets cycled at install. On a rugged handheld it is the conformal coat that carries the IP rating. Twenty-four families, one step each, and the same question to put on the table before the price.
 
 Stated on that page, one line each:
 
@@ -2113,10 +2114,11 @@ Stated on that page, one line each:
 
 #### First: the joint under the part
 
-Three families where the electrical result depends on a joint underneath the part, and where the inspection step is the interesting part of the quote.
+Four families where the electrical result depends on a joint underneath the part, and where the inspection step is the interesting part of the quote.
 
 - A 1U rectifier board is a thermal part with a circuit attached. Paste coverage under a power device decides the efficiency figure, and X-ray is how that joint gets read. Source: https://tenmaypcba.com/insights/1u-rectifier-thermal-joint.html
 - A car amplifier is a power supply with an audio problem, and the yield number is voiding. A Class-D board is judged on heat before sound, in a box that already runs hot. Source: https://tenmaypcba.com/insights/car-amplifier-voids-not-watts.html
+- High-voltage BMS and BESS PCBA manufacturing: creepage, heavy copper, and voiding. Heavy copper, high-voltage creepage, and voiding under high-current MOSFETs in industrial energy storage. Source: https://tenmaypcba.com/insights/bess-bms-pcba-manufacturing-risks.html
 - On a telecom line card the impedance comes from the stackup and the shielding from the assembly floor. The impedance comes from the stackup and the cans, and assembly is where both can be lost. Source: https://tenmaypcba.com/insights/telecom-impedance-and-shield-cans.html
 
 #### Second: the joint that moves
@@ -2163,6 +2165,135 @@ Two families where the requirement is repeatability: one because the unit count 
 
 - A robot joint board is a circular board built twelve to forty times per machine. A joint board is built twelve to forty times per unit; panelisation and test coverage decide whether the robot walks smoothly. Source: https://tenmaypcba.com/insights/robot-joint-many-identical-boards.html
 - A wearable board has almost nothing on it and almost no room for a second attempt. Tiny parts and near-impossible rework: everything gets settled before the build. Source: https://tenmaypcba.com/insights/wearable-no-room-for-a-second-attempt.html
+
+---
+
+## High-voltage BMS and BESS PCBA manufacturing: creepage, heavy copper, and voiding
+
+Source: https://tenmaypcba.com/insights/bess-bms-pcba-manufacturing-risks.html
+Published: 2026-11-26
+Summary: Industrial energy storage systems operate at 800V to 1500V DC. Three manufacturing details decide whether a BMS board survives field life: creepage spacing, thermal profile on heavy copper, and voiding under high-current MOSFETs.
+
+In industrial Battery Energy Storage Systems (BESS) and commercial containerised battery racks, system bus voltages operate between 800 V and 1500 V DC. At these voltage levels, a Battery Management System (BMS) board does not fail because of passive placement errors; it fails because of unmanaged electrical clearance, uneven reflow on heavy copper planes, or voiding under high-current power switches.
+
+For hardware engineering leads specifying BMS manufacturing partners, three critical process controls decide field reliability.
+
+### 1. High-voltage creepage, clearance, and conformal coating boundaries
+
+Industrial safety certifications—such as IEC 62619 for industrial stationary storage and UL 1973 in North America—mandate strict insulation coordination according to IPC-2221 and IEC 60664-1.
+
+In high-voltage BMS and High-Voltage Unit (HVU) controller designs:
+- Creepage and clearance dimensions: Over-the-surface creepage distances and line-of-sight clearances between high-voltage sensing rails and low-voltage isolation microcontrollers must be designed into the PCB layout. An assembly partner cannot "add" clearance that was omitted in the Gerber files.
+- Milled isolation slots: Where PCB real estate is constrained, physical air slots routed between high-potential traces are necessary to prevent tracking failure in humid environments. During assembly intake, DFM reviews must ensure isolation slots maintain proper edge clearance from neighbouring surface-mount pads (minimum 0.5 mm) to avoid solder paste migration into the slots.
+- Selective conformal coating: Conformal coating (such as IPC-CC-830 acrylic or polyurethane) upgrades the effective micro-environment from Pollution Degree 3 to Pollution Degree 2, reducing the required creepage distance. However, coating must be kept off connector contacts, test pads, and sensor vents. On our floor, automated selective coating is executed to documented masking drawings and inspected under ultraviolet (UV) illumination to verify boundary sharpness.
+
+### 2. Heavy copper thermal profiles: 2 oz to 4 oz planes
+
+High-voltage battery junction boxes and battery pack balancing boards frequently use 2 oz (70 µm), 3 oz (105 µm), or 4 oz (140 µm) outer copper layers to conduct continuous pack discharge currents (100 A to 300 A+).
+
+Heavy copper creates a severe thermal challenge during convection reflow:
+- Thermal sink effect: Massive copper planes draw heat away from solder joints far faster than standard 1 oz FR-4 substrates. If a reflow oven profile is calibrated only for small signal ICs, high-current connectors and power MOSFET thermal tabs will suffer cold solder joints and insufficient wetting.
+- Component shadowing: Heavy inductive chokes and busbar terminal lugs shield neighbouring small passives (such as 0402 or 0603 decoupling caps) from convective airflow.
+- Profile tuning: To ensure complete intermetallic compound (IMC) formation without overheating temperature-sensitive digital controllers, our 10-zone reflow ovens use calibrated thermal profiling thermocouples attached directly to the heaviest thermal mass points on the first article board.
+
+### 3. Power MOSFET and shunt voiding: IPC-7095 Class 2 vs Class 3
+
+High-voltage battery disconnect units and solid-state circuit breakers incorporate banks of paralleled power MOSFETs (such as TO-Leadless / TOLL, D2PAK-7, or PQFN packages) and high-precision current shunts.
+
+- The danger of solder voiding: Excessive gas entrapment (voids) under the exposed thermal pad of a power MOSFET reduces effective heat transfer into the PCB thermal vias. At 200 A surge currents, localized hot spots will induce thermal runaway and catastrophic die failure.
+- Inspection standard: Standard visual AOI cannot see underneath bottom-terminated power packages. In accordance with IPC-7095 (Management of Solder Voiding in Electronics Interconnects), solder voiding under thermal pads should be maintained below 15% to 25%.
+- Verification via X-ray: Every production run on our Yamaha SMT lines includes scheduled X-ray inspection of power semiconductor pads and BGA interconnects, evaluating void area percentage and distribution before volume release.
+
+### 4. Workmanship and qualification boundaries
+
+When selecting a contract manufacturing partner for BESS electronics, clarify boundaries early:
+
+- Factory capabilities: Tenmay operates 8 Yamaha SMT lines with 5,000,000 points per day capacity, placing down to 01005 passives and 0.30 mm IC pitch, with boards up to 800 × 480 mm.
+- Process coverage: In-line 3D SPI, post-reflow AOI, X-ray inspection, through-hole insertion, selective soldering, and in-house conformal coating are standard.
+- Certification scope: Tenmay holds ISO 9001:2015 certification (Certificate No. 38822Q00487R0S, legal entity 深圳腾镁科技有限公司 / Shenzhen Tenmay Technology Co., Ltd.). We do not hold automotive IATF 16949 or medical ISO 13485 certifications. For industrial, grid-scale, and commercial BESS applications where ISO 9001 quality management is required, our processes are fully aligned.
+- Test execution: Functional high-voltage pack cycling or simulated battery stack testing requires dedicated customer fixtures and test protocols, which are coordinated through qualified test engineering partners.
+
+For a DFM engineering review of your battery management board or energy storage controller, submit your files for quotation (/rfq.html). Our engineering team will review spacing, copper balance, and thermal pad geometry within one working day.
+
+---
+
+## How PCBA cost is calculated: open-book BOM, SMT points, and NRE
+
+Source: https://tenmaypcba.com/insights/pcba-cost-breakdown-open-book.html
+Published: 2026-11-26
+Summary: A PCBA quote is not a lump-sum guess. It is an open-book equation of bare-board fabrication, pass-through component BOM, SMT placement points, and one-off setup tooling.
+
+When overseas hardware engineering teams and procurement managers ask for a PCBA quotation, they frequently encounter two extremes: an opaque lump-sum number from a trading agent, or a complex spreadsheet with twenty hidden multipliers.
+
+A transparent, production-ready contract manufacturing quote is built from an open-book formula where every variable can be audited against your CAD data and BOM. If an assembler cannot show you the line items below, the price will almost certainly change between the prototype run and the production batch.
+
+```text
+Unit PCBA Price = (Bare PCB Cost / Panel Yield)
+- Component BOM Pass-Through
+- (SMT Points × Point Rate)
+- (THT Pin Count × THT Rate)
+- (Setup & Stencil Tooling / Order Quantity)
+- In-line QA Inspection & Packaging
+```
+
+### 1. Bare PCB fabrication: panel utilisation and copper weight
+
+Tenmay does not fabricate bare circuit boards in-house. Like most specialised SMT assembly houses in Shenzhen, bare boards are procured from audited, ISO-certified fabrication partner plants and inspected upon receipt.
+
+The bare board price quoted to you is governed by three physical drivers:
+- Panel utilisation: Standard production panels are typically 400 × 500 mm or 500 × 600 mm. If your rectangular board or panel array leaves 30% waste margin at the rail edges, you pay for that unutilised FR4.
+- Layer count and laminate: A standard 4-layer FR-4 board with 1 oz copper (35 µm) sets the pricing baseline. High-Tg laminates (Tg 170°C+), Rogers high-frequency substrates, or heavy copper (2 oz / 3 oz) for power stages increase base laminate cost proportionally.
+- Surface finish: Lead-free HASL is the most economical finish; ENIG (electroless nickel immersion gold) adds roughly 10% to 15% to bare board fabrication costs, but is mandatory for 0.30 mm fine-pitch ICs, BGAs, and 01005 passives to maintain planar pad coplanarity.
+
+### 2. Component BOM pass-through pricing
+
+In a full-turnkey model, component procurement makes up between 65% and 85% of the total finished assembly cost.
+
+An open-book quotation breaks BOM procurement into:
+- Direct authorised distributor pass-through: Components sourced from franchised distributors (such as Digi-Key, Mouser, Element14, or domestic primary agents) are priced at actual invoice cost.
+- Procurement & handling overhead: Standard industry margins for sourcing, warehousing, incoming component verification, and inventory financing range between 5% and 10% depending on order volume.
+- Attrition and scrap allowance: High-speed pick-and-place feeders require leader tape and component clearance. For passives in 0402 or 0201 packages, an attrition buffer (typically 1% to 3%, with minimum excess counts for cut tape) must be factored in so your line run does not starve mid-batch.
+
+If you prefer to consign critical ICs or proprietary ASICs yourself, our minimum build starts at 50 pieces with identical 3-working-day lead times from the moment your kitted parts clear warehouse intake.
+
+### 3. SMT placement: how points are counted
+
+SMT placement pricing is traditionally calculated per "point" (or per joint). The definition of an SMT point on our floor:
+- One two-terminal passive (01005, 0201, 0402 resistor or capacitor) = 1 point (or 2 solder joints, counted as 1 component placement).
+- Transistors and SOT packages = 1 to 1.5 points depending on pin count.
+- Integrated circuits (SOP, QFP, QFN) = calculated by lead count (typically 4 leads = 1 point).
+- Fine-pitch BGAs (down to 0.35 mm pitch) and complex sensors = custom-weighted points to account for slower optical alignment camera passes and mandatory post-reflow X-ray inspection.
+
+On our 8 Yamaha YSM20 / YSM10 high-speed placement lines, the total plant capacity is 5,000,000 points per day (averaging ~625,000 points per line per day). For small batches (50 to 500 pieces), the point rate covers setup calibration; for repeat batch runs above 1,000 units, the point rate drops because the feeder setup and nozzle programming are already proven.
+
+### 4. Setup, stencils, and one-off NRE tooling
+
+For a first build (NRE - Non-Recurring Engineering), fixed setup charges appear as discrete lines:
+- Laser-cut stainless steel stencil: Typically $50 to $120 depending on whether electro-polishing or nanocoating is required for fine apertures (01005 passives or 0.30 mm IC pitch).
+- SMT feeder and vision setup: Covers line programming, CAD centroid data import, optical fiducial registration, and solder paste printer squeegee tuning.
+- Wave / selective soldering pallets: If your board features heavy through-hole connectors mixed with bottom-side SMT, a custom titanium or composite solder pallet is billed once on the first build.
+
+Because these costs are fixed per production batch, spreading $200 in tooling over 50 pieces adds $4.00 per unit; spreading that same $200 over 1,000 pieces adds only $0.20 per unit. This arithmetic—and not assembly labour—is why small batches carry a higher unit price.
+
+### 5. Inspection and quality verification
+
+Every quote on our floor includes mandatory in-line quality controls:
+- In-line 3D SPI (Solder Paste Inspection) before pick-and-place: verifies solder paste height, volume, and aperture alignment.
+- Automated Optical Inspection (AOI) after reflow on every production shift: checks component presence, orientation, polarity, skew, and tombstoning.
+- X-ray inspection: sampled and verified on all BGA, QFN, and power pad thermal joints against IPC-A-610 Class 2 or Class 3 standards.
+
+What is not included in the standard assembly quote is specialized electrical In-Circuit Test (ICT) fixtures or custom end-of-line functional testing (FCT). As stated in our capability boundary, ICT and functional testing fixtures are built in collaboration with qualified tooling partners and quoted as a distinct, optional engineering line.
+
+### Summary checklist: what to verify on your quotation
+
+Before confirming a purchase order with any Chinese PCBA manufacturer, check whether the quote answers these four questions:
+
+- Are bare board costs and component BOM costs separated from the assembly labour?
+- Are stencil and programming NRE charges explicitly one-off, or are they baked into recurring unit costs?
+- What is the attrition percentage added to cut-tape reels?
+- Are 3D SPI, post-reflow AOI, and X-ray verification included in the assembly price, or billed as separate inspection add-ons?
+
+For a line-by-line open-book quote on your current revision, submit your BOM and Gerber files through our RFQ intake page (/rfq.html). You will receive an engineering review and itemised quotation within one business day.
 
 ---
 
