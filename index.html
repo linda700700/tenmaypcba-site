@@ -165,6 +165,26 @@
           started = true;
           window.tmTrack('form_start', { form: 'rfq' });
         }, true);
+
+        /* AI search and referral attribution tracking */
+        try {
+          var ref = document.referrer || '';
+          var params = new URLSearchParams(window.location.search);
+          var src = params.get('src') || params.get('utm_source');
+          var aiEngine = '';
+          if (/chatgpt\.com|chat\.openai\.com/i.test(ref)) aiEngine = 'chatgpt';
+          else if (/perplexity\.ai/i.test(ref)) aiEngine = 'perplexity';
+          else if (/claude\.ai/i.test(ref)) aiEngine = 'claude';
+          else if (/copilot\.microsoft\.com/i.test(ref)) aiEngine = 'copilot';
+          else if (/google\./i.test(ref)) aiEngine = 'google';
+          else if (/bing\./i.test(ref)) aiEngine = 'bing';
+
+          var channel = src || aiEngine || (ref ? (function(u){ try { return new URL(u).hostname; } catch(err) { return ''; } })(ref) : 'direct');
+          if (channel) {
+            sessionStorage.setItem('tm_inbound_channel', channel);
+            if (aiEngine) window.tmTrack('ai_search_visit', { engine: aiEngine, landing: window.location.pathname });
+          }
+        } catch (e) {}
       })();
     </script>
     <!-- First-party collection. Nothing to configure here on purpose: this head

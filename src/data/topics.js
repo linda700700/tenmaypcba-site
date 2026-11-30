@@ -265,11 +265,11 @@ export const TOPICS = [
     blurb: "what actually sits inside a PCBA price",
     h1: "What PCBA costs, and how to read a quote that holds",
     lede:
-      "Eight notes on the arithmetic behind a PCBA price: which costs are fixed per job, how setup divides across a batch, where consigning flips, and why a second order costs less than the first. Written for the buyer who has a quote in hand and cannot tell what is inside it.",
-    title: "PCBA Cost and Quoting: 8 Notes That Move the Price",
+      "Nine notes on the arithmetic behind a PCBA price: which costs are fixed per job, how setup divides across a batch, where consigning flips, and why a second order costs less than the first. Written for the buyer who has a quote in hand and cannot tell what is inside it.",
+    title: "PCBA Cost and Quoting: 9 Notes That Move the Price",
     description:
       "Which PCBA quote lines move with quantity, which are recomputed on a design change, and which change with the supplier — plus where consigning flips.",
-    ogTitle: "PCBA Cost and Quoting — Eight Notes",
+    ogTitle: "PCBA Cost and Quoting — Nine Notes",
     ogDescription:
       "A quote is not a number, it is eight line items with different behaviour. Read the behaviour before comparing the total.",
     quick: [
@@ -399,6 +399,10 @@ export const TOPICS = [
           {
             slug: "pcba-cost-per-board",
             why: "The five lines a PCBA price is made of, and the two that actually scale with quantity.",
+          },
+          {
+            slug: "pcba-cost-breakdown-open-book",
+            why: "The open-book formula: bare board pass-through, BOM sourcing margin, SMT points rate, and NRE tooling.",
           },
           {
             slug: "pcba-quote-what-it-should-contain",
@@ -642,11 +646,11 @@ export const TOPICS = [
     blurb: "which step of the build decides whether the board survives",
     h1: "Where the build risk sits, board by board",
     lede:
-      "The build risk on a board family sits in one step, and naming that step changes what goes into the drawing and what a supplier is asked to prove. On a 1U rectifier it is the void under a power device, read on an X-ray image against a written limit. On an LED receiver card it is the ribbon header that gets cycled at install. On a rugged handheld it is the conformal coat that carries the IP rating. Twenty-three families, one step each, and the same question to put on the table before the price.",
-    title: "Where PCBA Build Risk Sits: 23 Board Families",
+      "The build risk on a board family sits in one step, and naming that step changes what goes into the drawing and what a supplier is asked to prove. On a 1U rectifier it is the void under a power device, read on an X-ray image against a written limit. On an LED receiver card it is the ribbon header that gets cycled at install. On a rugged handheld it is the conformal coat that carries the IP rating. Twenty-four families, one step each, and the same question to put on the table before the price.",
+    title: "Where PCBA Build Risk Sits: 24 Board Families",
     description:
-      "Twenty-three board families, the one build step that decides each one's field life, and the question to put to a supplier before the price.",
-    ogTitle: "Where the Build Risk Sits — 23 Board Families",
+      "Twenty-four board families, the one build step that decides each one's field life, and the question to put to a supplier before the price.",
+    ogTitle: "Where the Build Risk Sits — 24 Board Families",
     ogDescription:
       "A void under a power device, a header cycled at install, a coat that carries the IP rating. One step per family decides field life.",
     quick: [
@@ -664,7 +668,7 @@ export const TOPICS = [
     tables: [
       {
         caption:
-          "Twenty-three families in the order the risk appears. The middle column is this site's own reading of the linked note. Rows are grouped by question.",
+          "Twenty-four families in the order the risk appears. The middle column is this site's own reading of the linked note. Rows are grouped by question.",
         columns: ["Board family", "Where the risk sits", "The note"],
         linkColumn: 2,
         rows: [
@@ -681,6 +685,13 @@ export const TOPICS = [
               "Voiding under the power devices first, then a board-to-case path that is half mechanical, measured at your end of line",
             ],
             slug: "car-amplifier-voids-not-watts",
+          },
+          {
+            cells: [
+              "BESS & high-voltage BMS",
+              "Heavy copper heat-sinking, creepage clearances under conformal coating, and X-ray voiding under power switches",
+            ],
+            slug: "bess-bms-pcba-manufacturing-risks",
           },
           {
             cells: [
@@ -836,7 +847,7 @@ export const TOPICS = [
       {
         heading: "First: the joint under the part",
         intro:
-          "Three families where the electrical result depends on a joint underneath the part, and where the inspection step is the interesting part of the quote.",
+          "Four families where the electrical result depends on a joint underneath the part, and where the inspection step is the interesting part of the quote.",
         items: [
           {
             slug: "1u-rectifier-thermal-joint",
@@ -845,6 +856,10 @@ export const TOPICS = [
           {
             slug: "car-amplifier-voids-not-watts",
             why: "A Class-D board is judged on heat before sound, in a box that already runs hot.",
+          },
+          {
+            slug: "bess-bms-pcba-manufacturing-risks",
+            why: "Heavy copper, high-voltage creepage, and voiding under high-current MOSFETs in industrial energy storage.",
           },
           {
             slug: "telecom-impedance-and-shield-cans",

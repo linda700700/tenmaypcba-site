@@ -165,7 +165,7 @@ export default function Seo({ path = '/' }) {
      * lighting profiles filed under the same name: those read as a lighting
      * manufacturer that stopped, which makes the PCBA business look like a
      * later reinvention rather than the thing it has always done. */
-    description: `PCBA contract manufacturer in Shenzhen, China, assembling boards since ${COMPANY.founded}. Surface-mount and through-hole assembly, post-solder, conformal coating, device programming and in-line SPI/AOI/X-ray inspection across eight production lines.`,
+    description: `PCBA contract manufacturer in Shenzhen, China, assembling boards since ${COMPANY.founded}. Eight Yamaha YSM20/YSM10 lines with 5,000,000 placement points daily capacity. Surface-mount from 01005 passives and 0.30 mm IC pitch, through-hole assembly, post-solder, conformal coating, device programming and in-line SPI/AOI/X-ray inspection. Three-day build from 50 pieces.`,
     address: {
       '@type': 'PostalAddress',
       streetAddress: COMPANY.streetAddress,
@@ -187,6 +187,10 @@ export default function Seo({ path = '/' }) {
       'SMT assembly',
       'Through-hole assembly',
       'PCBA contract manufacturing',
+      'Yamaha YSM20 / YSM10 high-speed placement lines',
+      '5,000,000 points per day SMT capacity',
+      'Fast-turn PCBA (3-day build from kitted parts)',
+      'Open-book PCBA BOM quotation',
       'DFM engineering guidelines',
       '01005 passive placement',
       '0.3 mm IC pitch SMT assembly',
@@ -230,7 +234,7 @@ export default function Seo({ path = '/' }) {
     provider: { '@id': `${SITE_URL}/#organization` },
     areaServed: { '@type': 'Place', name: 'Worldwide' },
     description:
-      'Turnkey and consignment PCBA: SMT from 01005, 0.3 mm IC pitch, boards up to 800 × 480 mm, double-sided placement, through-hole and hand soldering, conformal coating, programming and inspection. Bare boards are sourced from qualified partner fabs. Standard lead time three days.',
+      'Turnkey and consignment PCBA: 8 Yamaha lines delivering 5,000,000 placement points per day throughput. SMT from 01005 passives, 0.30 mm IC pitch, boards up to 800 × 480 mm, double-sided placement, through-hole and hand soldering, conformal coating, programming and in-line SPI/AOI/X-ray inspection. Bare boards are sourced from qualified partner fabs. Standard lead time three working days from kitted parts.',
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
       name: 'Assembly processes',
