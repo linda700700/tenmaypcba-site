@@ -23,6 +23,7 @@ import Footer from './components/Footer';
 import ScrollProgress from './components/ScrollProgress';
 import CookieConsent from './components/CookieConsent';
 import MobileQuoteBar from './components/MobileQuoteBar';
+import FloatingWhatsApp from './components/FloatingWhatsApp';
 import { resolvePage, normalizePath } from './lib/routePage';
 function HomePage() {
   return (
@@ -126,6 +127,7 @@ export default function App({ path: pathProp, page = null, family = null }) {
       </main>
       <Footer />
       <MobileQuoteBar path={path} />
+      <FloatingWhatsApp />
       <CookieConsent />
     </div>
   );
