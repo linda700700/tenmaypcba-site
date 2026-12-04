@@ -1,6 +1,6 @@
 {
-  "_LegalShell-BWurDoMV.js": {
-    "file": "assets/LegalShell-BWurDoMV.js",
+  "_LegalShell-NNqLg2-3.js": {
+    "file": "assets/LegalShell-NNqLg2-3.js",
     "name": "LegalShell",
     "imports": [
       "_react-BFDfz19Z.js",
@@ -24,7 +24,7 @@
     "name": "react"
   },
   "index.html": {
-    "file": "assets/index-DMqqF6K6.js",
+    "file": "assets/index-SDza1Lcv.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -703,7 +703,7 @@
     "isDynamicEntry": true
   },
   "src/pages/ApplicationFamilyPage.jsx": {
-    "file": "assets/ApplicationFamilyPage-BBjmLr4b.js",
+    "file": "assets/ApplicationFamilyPage-OUllHg-1.js",
     "name": "ApplicationFamilyPage",
     "src": "src/pages/ApplicationFamilyPage.jsx",
     "isDynamicEntry": true,
@@ -714,7 +714,7 @@
     ]
   },
   "src/pages/ApplicationsPage.jsx": {
-    "file": "assets/ApplicationsPage-CM9Q3HMA.js",
+    "file": "assets/ApplicationsPage--36lmmBz.js",
     "name": "ApplicationsPage",
     "src": "src/pages/ApplicationsPage.jsx",
     "isDynamicEntry": true,
@@ -726,7 +726,7 @@
     ]
   },
   "src/pages/ArticlePage.jsx": {
-    "file": "assets/ArticlePage-DXAaCox4.js",
+    "file": "assets/ArticlePage-CvDg6UQJ.js",
     "name": "ArticlePage",
     "src": "src/pages/ArticlePage.jsx",
     "isDynamicEntry": true,
@@ -737,7 +737,7 @@
     ]
   },
   "src/pages/AssemblyPage.jsx": {
-    "file": "assets/AssemblyPage-Cpt32eMJ.js",
+    "file": "assets/AssemblyPage-I15OSCzS.js",
     "name": "AssemblyPage",
     "src": "src/pages/AssemblyPage.jsx",
     "isDynamicEntry": true,
@@ -748,7 +748,7 @@
     ]
   },
   "src/pages/CapabilitiesPage.jsx": {
-    "file": "assets/CapabilitiesPage-C4W410Nc.js",
+    "file": "assets/CapabilitiesPage-BfzWOk5P.js",
     "name": "CapabilitiesPage",
     "src": "src/pages/CapabilitiesPage.jsx",
     "isDynamicEntry": true,
@@ -759,7 +759,7 @@
     ]
   },
   "src/pages/CompanyPage.jsx": {
-    "file": "assets/CompanyPage-D3GhbdoO.js",
+    "file": "assets/CompanyPage-PV06D8i2.js",
     "name": "CompanyPage",
     "src": "src/pages/CompanyPage.jsx",
     "isDynamicEntry": true,
@@ -770,19 +770,19 @@
     ]
   },
   "src/pages/CookiePage.jsx": {
-    "file": "assets/CookiePage-DafsvxZq.js",
+    "file": "assets/CookiePage-Tr4rLa_7.js",
     "name": "CookiePage",
     "src": "src/pages/CookiePage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-BWurDoMV.js",
+      "_LegalShell-NNqLg2-3.js",
       "_icons-qwWa3WTO.js",
       "index.html"
     ]
   },
   "src/pages/DefenceRoboticsPage.jsx": {
-    "file": "assets/DefenceRoboticsPage-CfmLGGCd.js",
+    "file": "assets/DefenceRoboticsPage-BypJWmGd.js",
     "name": "DefenceRoboticsPage",
     "src": "src/pages/DefenceRoboticsPage.jsx",
     "isDynamicEntry": true,
@@ -794,7 +794,7 @@
     ]
   },
   "src/pages/InsightsPage.jsx": {
-    "file": "assets/InsightsPage-DTkfx1GS.js",
+    "file": "assets/InsightsPage-4Dcy6qB1.js",
     "name": "InsightsPage",
     "src": "src/pages/InsightsPage.jsx",
     "isDynamicEntry": true,
@@ -805,19 +805,19 @@
     ]
   },
   "src/pages/PrivacyPage.jsx": {
-    "file": "assets/PrivacyPage-D0fCFE5P.js",
+    "file": "assets/PrivacyPage-D3XAVr-H.js",
     "name": "PrivacyPage",
     "src": "src/pages/PrivacyPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-BWurDoMV.js",
+      "_LegalShell-NNqLg2-3.js",
       "index.html",
       "_icons-qwWa3WTO.js"
     ]
   },
   "src/pages/RfqPage.jsx": {
-    "file": "assets/RfqPage-DD-bcHe3.js",
+    "file": "assets/RfqPage-CS7qwOZl.js",
     "name": "RfqPage",
     "src": "src/pages/RfqPage.jsx",
     "isDynamicEntry": true,
@@ -828,19 +828,19 @@
     ]
   },
   "src/pages/TermsPage.jsx": {
-    "file": "assets/TermsPage-DQYJFDCU.js",
+    "file": "assets/TermsPage-CPxPcN6E.js",
     "name": "TermsPage",
     "src": "src/pages/TermsPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-BWurDoMV.js",
+      "_LegalShell-NNqLg2-3.js",
       "index.html",
       "_icons-qwWa3WTO.js"
     ]
   },
   "src/pages/TopicPage.jsx": {
-    "file": "assets/TopicPage-CUjXItMt.js",
+    "file": "assets/TopicPage-CDdK2EZg.js",
     "name": "TopicPage",
     "src": "src/pages/TopicPage.jsx",
     "isDynamicEntry": true,
