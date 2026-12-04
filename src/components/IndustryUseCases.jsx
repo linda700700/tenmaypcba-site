@@ -86,7 +86,12 @@ export default function IndustryUseCases() {
             </div>
             <div className="p-5 sm:p-6">
               <div className="flex flex-wrap items-start justify-between gap-3">
-                <h3 className="text-[18px] font-bold leading-snug text-slate-900">{featured.name}</h3>
+                <a
+                  href={`/applications/${featured.id}.html`}
+                  className="text-[18px] font-bold leading-snug text-slate-900 transition-colors hover:text-brand-700"
+                >
+                  {featured.name}
+                </a>
                 <span className="shrink-0 rounded border border-brand-200/70 bg-brand-50 px-2 py-1 text-[10px] font-bold uppercase tracking-wider text-brand-700">
                   {featured.batch}
                 </span>
@@ -105,12 +110,20 @@ export default function IndustryUseCases() {
                 ))}
               </div>
 
-              <div className="mt-4 flex items-start gap-2 border-t border-slate-100 pt-3">
-                <Gauge className="mt-[2px] h-3.5 w-3.5 shrink-0 text-brand-600" />
-                <p className="text-[12.5px] leading-relaxed text-slate-500">
-                  <span className="font-semibold text-slate-700">{featured.heat}. </span>
-                  {featured.basis}
-                </p>
+              <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-3">
+                <div className="flex items-start gap-2">
+                  <Gauge className="mt-[2px] h-3.5 w-3.5 shrink-0 text-brand-600" />
+                  <p className="text-[12.5px] leading-relaxed text-slate-500">
+                    <span className="font-semibold text-slate-700">{featured.heat}. </span>
+                    {featured.basis}
+                  </p>
+                </div>
+                <a
+                  href={`/applications/${featured.id}.html`}
+                  className="inline-flex shrink-0 items-center gap-1 text-[12.5px] font-bold text-brand-700 hover:underline"
+                >
+                  Read dossier <ArrowRight className="h-3.5 w-3.5" />
+                </a>
               </div>
             </div>
           </article>
@@ -120,7 +133,7 @@ export default function IndustryUseCases() {
             <ul className="mt-3 divide-y divide-slate-100 border-y border-slate-100">
               {others.map((c) => (
                 <li key={c.id}>
-                  <a href={`/applications.html#${c.id}`} className="group flex items-start gap-3 py-3.5">
+                  <a href={`/applications/${c.id}.html`} className="group flex items-start gap-3 py-3.5">
                     <span className="zoom-parent mt-0.5 h-14 w-[68px] shrink-0 overflow-hidden rounded-md border border-brand-200/50 bg-slate-50">
                       <img src={c.image}
                       {...imgAttrs(c.image, "68px")} alt={c.name} loading="lazy" className="h-full w-full object-cover" />
@@ -142,7 +155,7 @@ export default function IndustryUseCases() {
             </ul>
 
             <a
-              href="/#rfq"
+              href="/rfq.html"
               className="mt-4 inline-flex items-center gap-2 rounded bg-brand-600 px-4 py-2.5 text-[13.5px] font-semibold text-white transition-colors hover:bg-brand-700"
             >
               Quote a board in this family

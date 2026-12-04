@@ -334,7 +334,9 @@ export default function Seo({ path = '/' }) {
         ? family.faq
         : articleFaq && articleFaq.length
           ? articleFaq
-          : null;
+          : path === '/applications'
+            ? USE_CASE_FAQ
+            : null;
   const faq = faqSource
     ? {
         '@context': 'https://schema.org',

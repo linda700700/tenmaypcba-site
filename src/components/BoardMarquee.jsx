@@ -15,7 +15,7 @@ const BOARDS = SECTORS.flatMap((s) =>
 function Tile({ b }) {
   return (
     <a
-      href={`/applications.html#${b.id}`}
+      href={`/applications/${b.id}.html`}
       className="group mx-2 block w-[196px] shrink-0 sm:w-[232px]"
     >
       <div className="zoom-parent overflow-hidden rounded-lg border border-brand-200/50 bg-white">

@@ -3,7 +3,7 @@ import {
   ArrowRight, ChevronRight, MessageCircle, Layers, Gauge, PackageCheck,
   AlertTriangle, Quote, CheckCircle2, ShieldCheck,
 } from 'lucide-react';
-import { SECTORS } from '../data/useCases';
+import { SECTORS, USE_CASE_FAQ } from '../data/useCases';
 import { FAMILIES, FAMILY_COUNT } from '../data/applicationFamilyIndex';
 import { familyFacts } from '../data/familyCards';
 import { waLink, DEFAULT_WA_TEXT } from '../data/company';
@@ -436,6 +436,36 @@ export default function ApplicationsPage({ initialHash = '' }) {
                 <div className="mt-3 text-[16px] font-bold text-slate-900">{title}</div>
                 <p className="mt-2 text-[14.5px] leading-[1.65] text-slate-600">{body}</p>
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* visible FAQ — feeds the FAQPage markup on /applications */}
+      <section className="border-b border-brand-200/50 bg-slate-50/70 py-12">
+        <div className="mx-auto max-w-[900px] px-4 sm:px-6 lg:px-8">
+          <div className="text-[12px] font-bold uppercase tracking-[0.18em] text-brand-700">
+            Sourcing &amp; Manufacturing
+          </div>
+          <h2 className="mt-2 text-[24px] font-bold tracking-tight text-slate-900 sm:text-[28px]">
+            Application PCBA: Questions that decide fit
+          </h2>
+          <p className="mt-2 text-[14.5px] text-slate-600">
+            Direct engineering answers on SMT limits, batch sizes, test boundaries, and sector capabilities.
+          </p>
+          <div className="mt-6 space-y-3">
+            {USE_CASE_FAQ.map((f) => (
+              <details
+                key={f.q}
+                className="group rounded-lg border border-brand-200/60 bg-white px-5 py-4"
+                open={false}
+              >
+                <summary className="flex cursor-pointer list-none items-start justify-between gap-4 text-[15.5px] font-bold text-slate-900">
+                  {f.q}
+                  <ChevronRight className="mt-0.5 h-4 w-4 shrink-0 text-brand-600 transition-transform group-open:rotate-90" />
+                </summary>
+                <p className="mt-3 text-[15px] leading-[1.7] text-slate-700">{f.a}</p>
+              </details>
             ))}
           </div>
         </div>

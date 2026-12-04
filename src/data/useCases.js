@@ -549,6 +549,18 @@ export const USE_CASE_FAQ = [
     q: 'Which products are the best fit for a shop without in-house ICT or FCT?',
     a: 'Products where the brand owner performs final test themselves: industrial drives, fitness equipment, power stations and aftermarket accessories. Consumer boards bought in tens of thousands usually specify in-circuit test at the assembler, so those enquiries tend to be a poor match.',
   },
+  {
+    q: 'What are Tenmay’s technical SMT limits across different application families?',
+    a: 'Eight Yamaha SMT lines (YSM20 and YSM10) place down to 01005 passives and 0.30 mm fine-pitch ICs/BGAs, handling panels up to 800 × 480 mm. For high-power boards (VFDs, power tools, EVSE chargers, power modules), we support heavy copper boards and through-hole power components with in-house conformal coating.',
+  },
+  {
+    q: 'What batch sizes and delivery lead times apply to industrial and energy storage PCBA?',
+    a: 'Production sweet spot is High-Mix, Low-to-Medium Volume (HMLV) from 50 to 5,000+ sets per order. Standard assembly turnaround is three working days from kitted components. A formal DFM engineering review is returned within one working day of Gerber and BOM submission.',
+  },
+  {
+    q: 'How does Tenmay ensure quality and verify components across all application builds?',
+    a: 'Manufacturing operates under ISO 9001:2015 certification (Certificate No. 38822Q00487R0S). Process verification includes in-line solder paste inspection (SPI), automated optical inspection (3D AOI), and X-ray inspection for QFN/BGA voiding. Electronic components are sourced exclusively through authorized franchised distributors with full batch traceability.',
+  },
 ];
 
 /* Fit bands rendered on the homepage.
