@@ -532,8 +532,46 @@ export const SECTORS = [
       },
     ],
   },
-
 ];
+
+/* Engineering profile, batch sweet spots, and inspection gates per sector. */
+export const SECTOR_SPECS = {
+  consumer: {
+    sweetSpot: '200 – 3,000 sets',
+    typicalLayers: '2 – 6 layers (FR-4 / Aluminum / Rigid-Flex)',
+    dominantProcess: 'High-density SMT (01005, 0.3 mm IC pitch), selective THT connectors, conformal coating',
+    qcProtocol: '100% SPI, 100% 3D AOI, X-ray on dense QFNs and sensor ICs',
+    dfmFocus: 'Connector mechanical shear strain, battery charging thermal dissipation, conformal coating keep-out zones',
+  },
+  industrial: {
+    sweetSpot: '50 – 1,000 sets',
+    typicalLayers: '4 – 10 layers (Heavy copper 2 oz – 4 oz, TG170+ FR-4)',
+    dominantProcess: 'Power stages, IGBT/MOSFET mounting, through-hole terminal blocks & relays, automated conformal coating',
+    qcProtocol: '100% SPI, 3D AOI, X-ray voiding inspection under power packages (<15% voiding standard)',
+    dfmFocus: 'Thermal relief on ground planes, creepage/clearance under high DC bus voltage (up to 800 V), heatsink flatness',
+  },
+  aftermarket: {
+    sweetSpot: '500 – 5,000 sets',
+    typicalLayers: '2 – 6 layers (Heavy copper power traces, high thermal conductivity)',
+    dominantProcess: 'High-current battery contact tabs, dual-sided SMT, through-hole inductors and air compressor drivers',
+    qcProtocol: 'In-line solder paste inspection, AOI on all passive arrays, X-ray on high-surge MOSFET bridges',
+    dfmFocus: 'Reverse polarity diode thermal dissipation, high vibration solder joint fillets, potting compound compatibility',
+  },
+  defence: {
+    sweetSpot: '50 – 500 sets',
+    typicalLayers: '6 – 12 layers (Controlled impedance, high-frequency Rogers/FR-4 hybrid, rigid-flex)',
+    dominantProcess: '01005 passives, fine-pitch BGA/QFN, RF shield cans, aerospace-grade conformal coating (acrylic/polyurethane)',
+    qcProtocol: '100% 3D AOI, X-ray BGA ball inspection (voiding & bridging), high-magnification optical inspection',
+    dfmFocus: 'IMU / gyro zero-mechanical-strain mounting, RF trace coplanar waveguide ground stitching, conformal coating masking on test points',
+  },
+  'medical-tech': {
+    sweetSpot: '50 – 500 sets',
+    typicalLayers: '4 – 10 layers (Precision analog / digital split ground, high reliability FR-4)',
+    dominantProcess: 'Precision analog front-end SMT, low-noise op-amp placement, gold-finger connectors, isolated DC-DC modules',
+    qcProtocol: '100% SPI, 3D AOI, complete component batch and serial number traceability records under ISO 9001:2015',
+    dfmFocus: 'Analog guard ring integrity, micro-amp leakage prevention, clean flux residue removal under fine-pitch BGA',
+  },
+};
 
 /* Question / answer pairs used for FAQ structured data and GEO answer blocks. */
 export const USE_CASE_FAQ = [

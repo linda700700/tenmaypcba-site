@@ -3,7 +3,7 @@ import {
   ArrowRight, ChevronRight, MessageCircle, Layers, Gauge, PackageCheck,
   AlertTriangle, Quote, CheckCircle2, ShieldCheck,
 } from 'lucide-react';
-import { SECTORS, USE_CASE_FAQ } from '../data/useCases';
+import { SECTORS, USE_CASE_FAQ, SECTOR_SPECS } from '../data/useCases';
 import { FAMILIES, FAMILY_COUNT } from '../data/applicationFamilyIndex';
 import { familyFacts } from '../data/familyCards';
 import { waLink, DEFAULT_WA_TEXT } from '../data/company';
@@ -377,6 +377,55 @@ export default function ApplicationsPage({ initialHash = '' }) {
                   Same floor, same inspection, every family
                 </div>
               </div>
+
+              {/* Sector Manufacturing Profile */}
+              {SECTORS.map((s) => {
+                const spec = SECTOR_SPECS[s.id];
+                if (!spec) return null;
+                return (
+                  <div
+                    key={s.id}
+                    className={`rounded-xl border border-brand-200/70 bg-white p-6 ${s.id === active ? 'space-y-4' : 'hidden'}`}
+                  >
+                    <div className="text-[11.5px] font-bold uppercase tracking-[0.16em] text-brand-700">
+                      {`${s.label} — Process Profile`}
+                    </div>
+
+                    <div className="space-y-3 text-[13px]">
+                      <div>
+                        <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
+                          Batch Sweet Spot
+                        </div>
+                        <div className="mt-0.5 font-bold text-slate-900">{spec.sweetSpot}</div>
+                      </div>
+                      <div>
+                        <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
+                          Board Architecture
+                        </div>
+                        <div className="mt-0.5 text-slate-700">{spec.typicalLayers}</div>
+                      </div>
+                      <div>
+                        <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
+                          Dominant SMT Process
+                        </div>
+                        <div className="mt-0.5 text-slate-700">{spec.dominantProcess}</div>
+                      </div>
+                      <div>
+                        <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
+                          Inspection Protocol
+                        </div>
+                        <div className="mt-0.5 text-slate-700">{spec.qcProtocol}</div>
+                      </div>
+                      <div>
+                        <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
+                          DFM Review Focus
+                        </div>
+                        <div className="mt-0.5 text-slate-700">{spec.dfmFocus}</div>
+                      </div>
+                    </div>
+                  </div>
+                );
+              })}
 
               <div className="rounded-xl bg-brand-900 p-6 text-white">
                 <div className="text-[11.5px] font-bold uppercase tracking-[0.16em] text-brand-300">
