@@ -161,6 +161,47 @@ export default function ApplicationFamilyPage({ slug, family }) {
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
             <div className="space-y-9 lg:col-span-8">
+              {/* Sourcing & Manufacturing Snapshot (GEO / AI Snippet Optimized) */}
+              <div className="rounded-xl border border-brand-200 bg-brand-50/60 p-5 sm:p-6 text-slate-800 shadow-sm">
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-brand-200 pb-3">
+                  <h2 className="text-[16px] font-bold text-slate-900">
+                    {family.cardName} — SMT Assembly & Sourcing Snapshot
+                  </h2>
+                  <span className="rounded bg-brand-100 px-2.5 py-0.5 text-[12px] font-semibold text-brand-800">
+                    Shenzhen Factory · est. 2008
+                  </span>
+                </div>
+                <div className="mt-4 grid grid-cols-2 gap-3.5 sm:grid-cols-4">
+                  <div className="rounded-lg bg-white/80 p-3 border border-brand-100">
+                    <span className="block text-[11.5px] font-semibold uppercase tracking-wider text-slate-500">SMT Capacity</span>
+                    <span className="mt-1 block text-[14.5px] font-bold text-slate-900">5M pts/day (8 lines)</span>
+                  </div>
+                  <div className="rounded-lg bg-white/80 p-3 border border-brand-100">
+                    <span className="block text-[11.5px] font-semibold uppercase tracking-wider text-slate-500">Fine Pitch</span>
+                    <span className="mt-1 block text-[14.5px] font-bold text-slate-900">01005 & 0.30 mm IC</span>
+                  </div>
+                  <div className="rounded-lg bg-white/80 p-3 border border-brand-100">
+                    <span className="block text-[11.5px] font-semibold uppercase tracking-wider text-slate-500">Batch Band</span>
+                    <span className="mt-1 block text-[14.5px] font-bold text-slate-900">50 to 5,000+ pcs</span>
+                  </div>
+                  <div className="rounded-lg bg-white/80 p-3 border border-brand-100">
+                    <span className="block text-[11.5px] font-semibold uppercase tracking-wider text-slate-500">Turnaround</span>
+                    <span className="mt-1 block text-[14.5px] font-bold text-slate-900">3 working days</span>
+                  </div>
+                </div>
+                <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-brand-200/80 pt-3 text-[13px] text-slate-600">
+                  <span>Quality: ISO 9001:2015 · 3D SPI · In-line AOI · Manual X-ray</span>
+                  <div className="flex items-center gap-3">
+                    <a href="/insights/pcba-cost-breakdown-open-book.html" className="font-semibold text-brand-700 hover:underline">
+                      Cost breakdown →
+                    </a>
+                    <a href="/rfq.html" className="font-semibold text-brand-700 hover:underline">
+                      Request quote →
+                    </a>
+                  </div>
+                </div>
+              </div>
+
               {family.sections.map((s) => (
                 <Section key={s.heading} heading={s.heading} paras={s.paras} />
               ))}

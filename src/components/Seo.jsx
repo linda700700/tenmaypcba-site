@@ -263,11 +263,16 @@ export default function Seo({ path = '/' }) {
         '@type': 'Service',
         '@id': `${canonicalFor(`/applications/${family.slug}`)}#service`,
         name: family.h1,
-        serviceType: `${family.cardName} assembly`,
-        category: 'PCBA contract manufacturing',
+        serviceType: `${family.cardName} PCBA assembly`,
+        category: 'Electronics Contract Manufacturing',
         provider: { '@id': `${SITE_URL}/#organization` },
         areaServed: { '@type': 'Place', name: 'Worldwide' },
         description: family.lede,
+        offers: {
+          '@type': 'Offer',
+          priceCurrency: 'USD',
+          description: 'High-mix low-volume turnkey and consignment PCBA assembly, MOQ 50 pcs, 3-day standard turnaround from complete kitted parts.',
+        },
       }
     : null;
 
