@@ -18,7 +18,7 @@
  * /assets/images/*.webp — those names carry no hash, so the version is what
  * guarantees a replaced photo reaches the buyer.
  */
-const CACHE = 'tm-assets-index-BQ8xw0WS.js';
+const CACHE = 'tm-assets-index-DMqqF6K6.js';
 
 self.addEventListener('install', () => {
   self.skipWaiting();
