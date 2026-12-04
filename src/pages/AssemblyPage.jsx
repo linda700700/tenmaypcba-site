@@ -129,7 +129,7 @@ export default function AssemblyPage() {
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <a
-              href="/#rfq"
+              href="/rfq.html"
               className="inline-flex items-center gap-2 rounded bg-brand-500 px-5 py-3 text-[13.5px] font-bold text-white transition-colors hover:bg-brand-400"
             >
               Send Gerber &amp; BOM
@@ -144,6 +144,26 @@ export default function AssemblyPage() {
               <MessageCircle className="h-4 w-4" />
               Ask on WhatsApp
             </a>
+          </div>
+
+          {/* Assembly Quick Spec Snapshot (GEO / AI & Buyer Friendly) */}
+          <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4 max-w-[960px]">
+            <div className="rounded-lg bg-white/10 p-3.5 backdrop-blur-sm border border-white/15">
+              <span className="block text-[11px] font-semibold uppercase tracking-wider text-brand-300">SMT Capacity</span>
+              <span className="mt-1 block text-[14.5px] font-bold text-white">5M pts/day · 8 Lines</span>
+            </div>
+            <div className="rounded-lg bg-white/10 p-3.5 backdrop-blur-sm border border-white/15">
+              <span className="block text-[11px] font-semibold uppercase tracking-wider text-brand-300">Fine Pitch Placement</span>
+              <span className="mt-1 block text-[14.5px] font-bold text-white">01005 & 0.30 mm IC</span>
+            </div>
+            <div className="rounded-lg bg-white/10 p-3.5 backdrop-blur-sm border border-white/15">
+              <span className="block text-[11px] font-semibold uppercase tracking-wider text-brand-300">Production Batches</span>
+              <span className="mt-1 block text-[14.5px] font-bold text-white">MOQ 50 to 5,000+ pcs</span>
+            </div>
+            <div className="rounded-lg bg-white/10 p-3.5 backdrop-blur-sm border border-white/15">
+              <span className="block text-[11px] font-semibold uppercase tracking-wider text-brand-300">Standard Lead Time</span>
+              <span className="mt-1 block text-[14.5px] font-bold text-white">3 Working Days</span>
+            </div>
           </div>
         </div>
       </section>
@@ -242,7 +262,7 @@ export default function AssemblyPage() {
                   </div>
 
                   <a
-                    href="/#rfq"
+                    href="/rfq.html"
                     className="mt-4 flex w-full items-center justify-center gap-2 rounded-lg bg-brand-600 px-4 py-3 text-[14px] font-bold text-white transition-colors hover:bg-brand-700"
                   >
                     Get an itemised quote

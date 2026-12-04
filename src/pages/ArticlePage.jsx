@@ -195,7 +195,7 @@ export default function ArticlePage({ article }) {
               </p>
             </div>
             <a
-              href="/#rfq"
+              href="/rfq.html"
               className="inline-flex shrink-0 items-center gap-2 bg-[#126B3F] px-5 py-2.5 text-[14px] font-semibold text-white transition-colors hover:bg-[#0A2A1C]"
             >
               Send your files

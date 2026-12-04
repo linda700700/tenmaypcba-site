@@ -191,7 +191,7 @@ export default function CapabilitiesPage() {
             requesting a quote.
           </p>
           <div className="flex flex-wrap items-center gap-3 mt-6">
-            <a href="/#rfq" className="inline-flex items-center gap-2 bg-[#126B3F] hover:bg-[#0B5A34] text-white px-6 py-3 rounded text-sm font-semibold shadow-sm transition-colors">
+            <a href="/rfq.html" className="inline-flex items-center gap-2 bg-[#126B3F] hover:bg-[#0B5A34] text-white px-6 py-3 rounded text-sm font-semibold shadow-sm transition-colors">
               <span>Request an Itemized PCBA Quote</span>
               <ArrowRight className="w-4 h-4" />
             </a>
@@ -260,7 +260,7 @@ export default function CapabilitiesPage() {
               <p className="text-[13px] text-slate-600 mt-1.5 leading-relaxed">
                 Send the Gerber, BOM and stackup. We will confirm feasibility in writing before you commit to tooling.
               </p>
-              <a href="/#rfq" className="inline-flex items-center gap-1 text-[13px] font-bold text-[#126B3F] mt-2.5 hover:underline">
+              <a href="/rfq.html" className="inline-flex items-center gap-1 text-[13px] font-bold text-[#126B3F] mt-2.5 hover:underline">
                 Ask an assembly engineer <ArrowRight className="w-3 h-3" />
               </a>
             </div>
@@ -459,7 +459,7 @@ export default function CapabilitiesPage() {
                   itemized quote — including stencil, fixture and test cost — inside one working day.
                 </p>
               </div>
-              <a href="/#rfq" className="shrink-0 inline-flex items-center gap-2 bg-white hover:bg-slate-100 text-[#0B1E36] px-6 py-3 rounded text-sm font-bold transition-colors">
+              <a href="/rfq.html" className="shrink-0 inline-flex items-center gap-2 bg-white hover:bg-slate-100 text-[#0B1E36] px-6 py-3 rounded text-sm font-bold transition-colors">
                 <span>Start Your Quote</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
