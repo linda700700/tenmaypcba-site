@@ -10,7 +10,7 @@ coverThumb: "/assets/images/feeder-kitting-thumb.webp"
 coverAlt: "Operator loading component reels onto a feeder cart before a production run"
 ---
 
-A PCBA price has five parts: bare-board fabrication, component pass-through, placement points × rate, tooling and NRE, and testing. Only two of the five genuinely scale with quantity, and one of them is not the assembly. That is why a 50-piece run costs more per board than a 5,000-piece run without anyone overcharging you.
+A PCBA price has five parts: bare-board fabrication, component pass-through, placement points × rate, tooling and NRE, and testing. Only two of the five genuinely scale with quantity, and one of them is not the assembly. A 50-piece run therefore costs more per board than a 5,000-piece run, and nobody has to be overcharging you for that to be true.
 
 ## The five lines
 

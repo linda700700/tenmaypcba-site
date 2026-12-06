@@ -4466,7 +4466,7 @@ Source: https://tenmaypcba.com/insights/pcba-cost-per-board.html
 Published: 2026-11-17
 Summary: Bare board, component pass-through, placement points, tooling and testing. Four of the five behave completely differently when you negotiate, which is why a collapsed total cannot be audited.
 
-A PCBA price has five parts: bare-board fabrication, component pass-through, placement points × rate, tooling and NRE, and testing. Only two of the five genuinely scale with quantity, and one of them is not the assembly. That is why a 50-piece run costs more per board than a 5,000-piece run without anyone overcharging you.
+A PCBA price has five parts: bare-board fabrication, component pass-through, placement points × rate, tooling and NRE, and testing. Only two of the five genuinely scale with quantity, and one of them is not the assembly. A 50-piece run therefore costs more per board than a 5,000-piece run, and nobody has to be overcharging you for that to be true.
 
 ### The five lines
 
