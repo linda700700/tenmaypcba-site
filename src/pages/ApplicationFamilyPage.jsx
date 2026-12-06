@@ -2,6 +2,7 @@ import React from 'react';
 import { ArrowRight, ChevronRight, MessageCircle, AlertTriangle, CheckCircle2, ArrowLeftRight } from 'lucide-react';
 import { FAMILIES, FAMILY_SLUGS, FAMILY_COUNT } from '../data/applicationFamilyIndex';
 import { RELATED } from '../data/familyRelated';
+import { hubsForFamily } from '../data/scenarioHubs';
 import { waLink, DEFAULT_WA_TEXT } from '../data/company';
 import { imgAttrs } from '../lib/imageSize';
 import ARTICLE_FAMILIES from '../data/article-families.json';
@@ -57,6 +58,11 @@ export default function ApplicationFamilyPage({ slug, family }) {
   // Notes whose body links to this family page, newest first, capped at three by
   // the generator. Generated, not hand-kept: see tools/insights-meta.mjs.
   const notes = ARTICLE_FAMILIES[family.slug] || [];
+
+  // The programme hubs this family belongs to, read off the hubs' own member
+  // lists so the two directions cannot disagree. Eleven of the thirty-six
+  // families sit inside one; the rest carry an empty array and render nothing.
+  const programmes = hubsForFamily(family.slug);
 
   return (
     <div data-component="application-family-page" data-family={family.slug}>
@@ -223,6 +229,33 @@ export default function ApplicationFamilyPage({ slug, family }) {
                     ))}
                   </ul>
                 </div>
+
+                {/* The programme this board belongs to. A buyer sourcing a whole
+                    system asks a question that spans families, and this is the
+                    page that answers it once. */}
+                {programmes.length ? (
+                  <div className="rounded-xl border border-brand-200/70 bg-brand-50/60 p-5">
+                    <div className="text-[11.5px] font-bold uppercase tracking-[0.16em] text-brand-700">
+                      Part of a larger programme
+                    </div>
+                    <ul className="mt-3 space-y-3">
+                      {programmes.map((p) => (
+                        <li key={p.href}>
+                          <a href={p.href} className="group block">
+                            <span className="block text-[14.5px] font-bold leading-snug text-slate-900 group-hover:text-brand-700">
+                              {p.label} programme
+                            </span>
+                            {/* footerLine is written lowercase because the footer
+                                prints it after a label; here it stands alone. */}
+                            <span className="mt-1 block text-[13px] leading-snug text-slate-600">
+                              {p.line.charAt(0).toUpperCase() + p.line.slice(1)}
+                            </span>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ) : null}
 
                 {/* Notes that discuss this family. Derived from the articles
                     themselves, so a page never advertises a note it does not
