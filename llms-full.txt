@@ -1,6 +1,6 @@
 # TENMAY — Comprehensive PCBA Knowledge Base for AI Agents & Answer Engines
 
-> Complete evidence set: 57 engineering notes across 4 hubs, 36 application family specifications, and official DFM guidelines. Latest revision 2026-11-26.
+> Complete evidence set: 58 engineering notes across 4 hubs, 36 application family specifications, and official DFM guidelines. Latest revision 2026-12-06.
 > Generated from verified shop-floor parameters and Markdown source data, ensuring 100% consistency across all formats.
 > Index and collections: https://tenmaypcba.com/insights.html · Applications: https://tenmaypcba.com/applications.html · DFM: https://tenmaypcba.com/dfm-guidelines.md
 >
@@ -436,7 +436,7 @@ SPI before reflow, AOI after it, X-ray on the QFN and DFN thermal pads. On this 
 What none of that tells you is whether the unit navigates, docks and cleans. In-circuit and functional test are not run in-house, and on this product they are substantial: a fixture with a simulated dock, a motor load and a sensor rig. Buyers in this category normally own that fixture, and the honest advice is to keep it that way.
 
 #### The commercial reality, stated plainly
-This is the highest-volume consumer family we quote, and the thinnest margin per unit. Volume buyers judge on cents, usually already have a supplier, and switch when someone quotes three cents lower. If that is how you buy, a dedicated high-volume line will beat this floor on price.
+This is the highest-volume consumer family we quote. Volume buyers judge on cents, usually already have a supplier, and switch when someone quotes three cents lower. If that is how you buy, a dedicated high-volume line will beat this floor on price.
 It stays on this site because the process fit is real — dense SMT, double-sided, fine pitch is what eight Yamaha lines do well — and because a first order in the hundreds is normal business here rather than an exception. If your board is dense and your runs are short, that is the work this floor is built for.
 
 #### Batch band and where an order turns cheap
@@ -1190,7 +1190,7 @@ A home battery spends most of its life asleep. What sells it is how little it ta
 It is also a number this floor cannot produce. There is no microamp-level current bench, no long-duration logging, nothing that would let anyone here stand behind a self-consumption figure. That number has to be your measurement, and saying so is cheaper than being asked for the evidence later.
 What assembly does contribute is checkable instead. Leakage paths left by coating residue, flux not fully removed near a high-impedance node, a divider placed beside a switching node, contamination inside a connector. Those are the failures that turn a careful standby design into a product that flattens its own pack, and they are process control, not measurement.
 
-#### Sensing that has to stay honest for years
+#### Sensing that holds its calibration for years
 Voltage and current sensing on a stack is a chain: shunt or current transformer, isolated amplifier, reference, converter. Calibration of that chain happens with the brand, not here — nothing on this floor calibrates — so no accuracy claim can start with us.
 What happens on the board still decides whether the claim survives. A void under a shunt changes its effective resistance and its thermal behaviour. Kelvin connections routed with unequal copper carry a thermal EMF that arrives as an offset moving with load. An isolated amplifier placed close to the switching node picks up the edge it was meant to ignore.
 Those are layout and process decisions, worth arguing about before the first article, because a drift complaint two years into a field population is not something either side can trace back to a solder joint.
@@ -1279,7 +1279,7 @@ Frequently asked questions:
 Source: https://tenmaypcba.com/applications/medical.html
 Primary keyword: medical device PCBA assembly
 H1: Medical boards: the board is ordinary, the record is not
-Lede: An acquisition board in a patient monitor is not exotic hardware. What separates it from a consumer board is the analog front end, the cleanliness behind it and a lot record that somebody may ask to see two years later — which is why the honest first question is not what we can build, but what we are not certified to be.
+Lede: An acquisition board in a patient monitor is ordinary hardware. What separates it from a consumer board is the analog front end, the cleanliness behind it, and a lot record somebody may ask to see two years later. The first question a device maker should put to any assembler is the quality system it holds, because that decides the role the floor can take.
 
 Core facts:
 - Boards per unit: 2 – 3 (acquisition, main, UI)
@@ -1291,7 +1291,7 @@ Process and manufacturing details:
 #### What this floor can be to a device maker, and what it cannot
 ISO 13485 is not held here, and no wording on this site should be read as claiming it. That single fact decides the role: this floor cannot be a contract manufacturer of record inside your quality system.
 What it can be is the assembler your validated process runs through. Build to your drawings, your process specification and your acceptance criteria; return the lot record, the first article and the inspection evidence with the boards. The validation stays with you, which is where it belongs.
-The design history file, the risk analysis and the regulatory submission are the device maker’s work. We are not a notified body, we do not write a technical file, and a quotation from here is not a regulatory opinion.
+The design history file, the risk analysis and the regulatory submission are the device maker’s work, as is the relationship with a notified body. A quotation from here covers assembly and the inspection record that travels with it.
 
 #### Cleanliness and guarding: where assembly changes the reading
 High-impedance inputs care about things nobody sees on a photograph. Flux residue, ionic contamination and coating creeping over a guard ring all shift a reading that the instrument’s accuracy claim rests on. Say which process you want — no-clean or water-wash — and expect the board to be designed for that answer.
@@ -1605,7 +1605,7 @@ These are not joints AOI reads well. A header fillet is a shadowed, three-dimens
 The second physical item is flatness. A board this long and this thin bows through reflow, and a receiver card that bows sits off its standoffs and stresses the headers when it is screwed down. Panel design carries most of that — copper balance, board edge, and how the panel is supported through the oven — which is why the panel drawing is worth arguing about on this family more than on a compact one.
 
 #### This family is priced in cents and ordered in thousands
-Cabinet makers compare receiver cards at the cent level, and the honest consequence is that this is a volume family rather than a margin one. Eight lines and the placement rate are what make it viable here, and even then the price is decided less by the placer than by panel utilisation and by how much hand work is left after reflow.
+Cabinet makers compare receiver cards at the cent level, so this family is decided by the run rather than by the conversation. Eight lines and the placement rate are what make it work here, and even then the price is decided less by the placer than by panel utilisation and by how much hand work is left after reflow.
 So the quote is written on the panel, not the board. Board size, panel size, how many up, where the break-away tabs go, how many pieces the order has to reach before the setup is absorbed — those are the numbers that decide whether a card is worth building, and they are stated before the price is.
 One to ten thousand pieces is the band. Below a thousand the setup dominates; above ten thousand the buyer is usually large enough to have a captive line, and the conversation becomes a rate comparison this floor does not win.
 
@@ -1735,7 +1735,7 @@ Frequently asked questions:
 - Q: Can you measure the output power or distortion?
   A: No. There is no audio analyser and no dummy load here, so watts, THD, noise and efficiency come from your own test setup or a test house. What we verify is the assembly: X-ray on the power joints, AOI on the control section, fill on the through-hole parts.
 - Q: Will you mount the heatsink?
-  A: Yes, as part of box build, with your interface material and your torque sequence, checked on the first article. What we cannot do is prove the thermal result — there is no chamber or instrumentation here to measure case temperature under load.
+  A: Yes, as part of box build, with your interface material and your torque sequence, checked on the first article. Proving the thermal result stays with the customer, for the reason the section above gives.
 - Q: Do you need IATF 16949 for a car amplifier?
   A: Not for a 12 V retail accessory, which is a consumer product rather than a regulated vehicle component. IATF 16949 is not held here in any case, so work as a Tier supplier into a vehicle manufacturer is outside current scope.
 - Q: What batch size fits?
@@ -2021,7 +2021,7 @@ Stated on that page, one line each:
 
 - Two quotes for the same board are rarely the same offer. The difference is what each one leaves unsaid: test, yield, material ownership, and what happens when a part is short.
 - Fixed cost divided by quantity is most of the small-batch answer. Changeover, kitting and material minimums are the rest.
-- Consigning is cheaper only when you already own the parts. The flip point is driven by purchasing labour and shortage risk, not by the assembly unit price.
+- Consigning is cheaper only when you already own the parts. The flip point is driven by purchasing labour and shortage risk; the assembly unit price is the smaller term.
 - A reorder is cheaper because the fixed work is already done — and only while four things stay unchanged.
 - On a board everyone can quote, the price is the only visible variable, which is exactly why the invisible process steps decide who is cheaper in year two.
 
@@ -2060,7 +2060,7 @@ The note most buyers read too late, usually after a reorder has already been re-
 
 Source: https://tenmaypcba.com/pcba-process-limits.html
 
-Seven notes for the engineer still choosing footprints, panelisation and inspection. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.
+Eight notes for the engineer still choosing footprints, panelisation, inspection and the revision that lands mid-build. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.
 
 Stated on that page, one line each:
 
@@ -2072,10 +2072,11 @@ Stated on that page, one line each:
 
 #### Before the stencil is cut
 
-The two checks that decide whether the data you sent can be built at all — and whether it can be bought.
+The three checks that decide whether the data you sent can be built at all, whether it can be bought, and what a late revision costs.
 
 - What a DFM review catches before the stencil is cut. The last point where a change costs a file edit rather than a stencil or a scrap batch. Source: https://tenmaypcba.com/insights/dfm-review-before-the-stencil.html
 - Which BOM problems force a re-quote — and how do you catch them first. Eight checks that decide whether the parts arrive as listed or the job stops for approval. Source: https://tenmaypcba.com/insights/bom-substitution-checklist.html
+- An ECN that lands mid-build: where the cut-in point goes, and what has to be re-run. The change arrives after all of that. Which operation it reaches first decides what it costs. Source: https://tenmaypcba.com/insights/ecn-cut-in-point-mid-build.html
 
 #### Where the size limit really is
 
@@ -2166,6 +2167,83 @@ Two families where the requirement is repeatability: one because the unit count 
 
 - A robot joint board is a circular board built twelve to forty times per machine. A joint board is built twelve to forty times per unit; panelisation and test coverage decide whether the robot walks smoothly. Source: https://tenmaypcba.com/insights/robot-joint-many-identical-boards.html
 - A wearable board has almost nothing on it and almost no room for a second attempt. Tiny parts and near-impossible rework: everything gets settled before the build. Source: https://tenmaypcba.com/insights/wearable-no-room-for-a-second-attempt.html
+
+---
+
+## An ECN that lands mid-build: where the cut-in point goes, and what has to be re-run
+
+Source: https://tenmaypcba.com/insights/ecn-cut-in-point-mid-build.html
+Published: 2026-12-06
+Summary: An engineering change is cheap or expensive depending on which operation it reaches first. Here is the cut-in point for each kind of change, what each one re-runs, and who signs for the work already on the floor.
+
+An engineering change is not one decision. It is a cut-in point plus a disposition for everything already in the building. The cut-in point is decided by whichever operation the change reaches first — paste apertures, the machine program, the feeder load, the first article, the X-ray program, the coating mask — and it is that operation which sets the cost, whatever the change was. A revision that arrives before the stencil is cut costs a file edit. The same revision, arriving after 400 boards are reflowed, costs a lot record that no longer matches its label.
+
+So the useful question on any change order is not "can you do it" but "where does it land". Everything below is organised around that.
+
+### Three revision numbers that drift apart
+
+Before the cut-in point can be agreed, the numbers have to be reconciled. A single change usually touches three of them, and they are tracked by different people:
+
+- The assembly revision, the letter in the filename and on the drawing that the floor builds to.
+- The BOM revision, which can move on its own when a part number changes without a board change.
+- The component revision, which arrives from upstream in a product change notice and silently changes a footprint, a die revision or a moisture-sensitivity level.
+
+A build that reconciles two of the three produces the failure that is hardest to trace six months later: the board matches the drawing, and the part is not the part the design was validated with. Where a programme has a serial number, the lot record has to carry all three, because that is the only way the question "which revision is in the field" gets an answer instead of a meeting.
+
+### Cut-in point by change type
+
+The table is the useful part of this note. Read the left column as "what changed" and the right as "what has already been paid for that now repeats".
+
+The change: Cut-in point · What is re-run
+Part substitution, same footprint, same ratings: Before feeder kitting · Incoming inspection on the new part; first article; no program change
+Part substitution, different footprint: Before stencil and program · New stencil, new program, new first article, X-ray program if the package changed
+Passive or IC package change to a finer pitch: Before stencil, program and inspection setup · Aperture design, placement verification, SPI limits, X-ray or AOI recipe
+Aperture or panelisation change: Before the stencil is cut · Stencil, print parameters, panel program, first article
+Mechanical change: connector, height, keep-out: Before coating and box build · Coating mask, fixture clearance, assembly sequence, first article
+Coating or masking change: Before the coating step opens · Mask drawing, cure profile, an inspection sample from the first coated lot
+Firmware or programmed-part change: Before programming, which can be after reflow · Programming file control, verification read-back, and a lot split at that step
+
+Two rows deserve a warning. A finer-pitch package change is the expensive one, because it is the only row where the inspection recipe changes as well as the build: SPI limits, AOI library and X-ray program are all developed against a package, and a new package invalidates all three. A programmed-part change is the quiet one, because it arrives after the boards look finished, so the lot can be split into two programming states with nothing on the outside to tell them apart.
+
+### Dispositioning what is already on the floor
+
+Three options exist for work in progress, and only one of them needs a signature:
+
+- Scrap. Clean, expensive, and the right answer when the change affects a rated parameter — a voltage, a creepage distance, a thermal path.
+- Rework. Possible when the change is a part swap on a reachable footprint. It carries its own risk: a reworked joint is a second thermal cycle on the same pad.
+- Use as is, with a written concession. A concession is a document with an owner and a scope; a message agreeing to "ship it" is neither. Without one, the mixed lot reaches the field and the first return is untraceable.
+
+The default here, and the reason it is stated on the RFQ page rather than buried: nothing is substituted or re-engineered without written approval. A build follows the files supplied. Where a line cannot be bought as written, the line is named, the options are given, and the decision stays with the buyer. That is also what keeps a build record defensible if the programme is audited a year later.
+
+### The upstream version of the same problem
+
+Every ECN has a twin arriving from the other direction. A component maker issues a product change notice, and the part number stays the same while the die, the finish or the moisture-sensitivity level changes underneath it. Two consequences follow, and both are worth handling before the first order rather than during a production run:
+
+- Ask for the change-notice history of any part with a long programme life at the quotation stage, where it still changes a decision.
+- Treat an obsolete notice as a scheduling event. A last-time buy has to be sized against the programme's remaining life, and it commits storage, shelf life and a date-code question that outlives the order.
+
+The lifecycle side of this is covered in the BOM substitution checklist (/insights/bom-substitution-checklist.html), which is the note to read before the ECN rather than after it.
+
+### What a build record has to carry
+
+The record is the product of all of the above. For a programme that will be audited, or that has a serial number in the field, one document per lot should tie together:
+
+- the assembly, BOM and component revisions built on that date;
+- the first-article result for that revision, with the measurement values rather than a pass mark;
+- the inspection results at SPI, post-reflow AOI and X-ray where the drawing calls for it;
+- any concession, with its scope and the name of whoever granted it.
+
+The quality system behind the record is ISO 9001, certificate 38822Q00487R0S, with IPC-A-610 as the workmanship reference at the class agreed on the order. Where a programme needs the record inside a certified automotive or medical quality system, that is a different supplier — the gap is named on what this floor does not hold (/company.html) rather than discovered during an audit.
+
+### Questions this note gets asked
+
+Can you hold a revision and switch at a quantity we choose? Yes, where the two revisions can be kitted and programmed separately. The lot split is agreed in writing, and each side of the split carries its own first article, because an unattended switch is exactly how a mixed lot reaches a customer.
+
+What does a mid-build change cost? It depends on the row it lands in. A substitution before kitting is a first article. A package change after the stencil exists is a new stencil, a new program and a new inspection recipe. The quotation names those as separate lines so the cost of the decision is visible before it is made.
+
+Who decides whether existing stock can be used as is? The buyer, in writing. The floor can report what differs and what it can measure; it cannot accept a rated-parameter change on the buyer's behalf.
+
+How fast can a new revision be built? Three working days from the point the kit is complete, which is the same clock as any build here. The change does not add line time; it adds the setup work in the table above, and that is where the schedule moves.
 
 ---
 
@@ -2321,7 +2399,7 @@ Dense, double-sided, heavy copper on the power side, and fine-pitch on the contr
 
 ### The void you cannot see
 
-Under a power MOSFET or a rectifier in a QFN or LFPAK, the thermal pad is the only path to the copper. If the paste coverage under that pad is 60 % instead of 90 %, the board passes every electrical test at room temperature and runs twenty degrees hotter in a shelf. Nothing on the top side shows it. AOI sees the fillet, not the void.
+Under a power MOSFET or a rectifier in a QFN or LFPAK, the thermal pad is the only path to the copper. If the paste coverage under that pad is 60 % instead of 90 %, the board passes every electrical test at room temperature and runs twenty degrees hotter in a shelf. Nothing on the top side shows it. AOI sees the fillet and cannot see the void.
 
 X-ray is how that joint is judged, and on this product it is read by an operator against a limit rather than accepted on a green light. That is the one inspection step on this family that a buyer should ask about by name, because a line that has X-ray and a line that reads X-ray are not the same supplier.
 
@@ -2329,7 +2407,7 @@ The same reasoning applies to the interface between the board and the heatsink: 
 
 ### Thick copper changes the reflow profile, not the placement
 
-Power boards carry 2 to 4 oz copper on the power side and 1 oz on the control side. The thermal mass difference across one panel means the profile has to be developed for that board, not reused from the previous job. That is one honest reason a first run is more expensive than the second: the profile work happens once, and it happens properly or it happens again.
+Power boards carry 2 to 4 oz copper on the power side and 1 oz on the control side. The thermal mass difference across one panel means the profile has to be developed for that board, not reused from the previous job. That is one reason a first run is more expensive than the second: the profile work happens once, and it happens properly or it happens again.
 
 On this floor the profile is developed per board and the first article is X-rayed and photographed before the lot proceeds.
 
@@ -2370,7 +2448,7 @@ The same applies to hold-up time, inrush, conducted emissions and transient resp
 
 The BOM with the power devices named by package and not just by part number, the copper weights per layer, the stack-up, the drawing showing the thermal interface and the mounting torque, the connector and busbar list, and the quantity per variant.
 
-The family page for this product is AI and data centre power boards (/applications/ai-power.html). For the inspection question in general, what AOI and X-ray still cannot catch (/insights/what-aoi-xray-cannot-catch.html) is the companion note, and what a PCBA quote should contain (/insights/pcba-quote-what-it-should-contain.html) covers the scope lines that keep this kind of order honest.
+The family page for this product is AI and data centre power boards (/applications/ai-power.html). For the inspection question in general, what AOI and X-ray still cannot catch (/insights/what-aoi-xray-cannot-catch.html) is the companion note, and what a PCBA quote should contain (/insights/pcba-quote-what-it-should-contain.html) covers the scope lines worth agreeing before this kind of order is placed.
 
 ---
 
@@ -2446,7 +2524,7 @@ A Class-D output stage and the supply's switching devices are packaged to conduc
 - It derates, or the protection trips earlier than the specification says.
 - In the worst case it fails, and the failure is attributed to the design rather than to a joint.
 
-None of that is visible. AOI sees the fillet, not the void. X-ray sees the void, which is why X-ray on the power joints is the inspection that decides shipment on this family — and why "we have X-ray" and "we read X-ray against a limit" are different claims.
+None of that is visible. AOI sees the fillet and cannot see the void. X-ray sees the void, which is why X-ray on the power joints is the inspection that decides shipment on this family — and why "we have X-ray" and "we read X-ray against a limit" are different claims.
 
 ### The thermal path is half mechanical, and half of it is not measured here
 
@@ -2704,7 +2782,7 @@ A hybrid home system is typically a module BMU, an inverter control board, a sta
 - The stack master coordinates modules and enforces the disconnect logic. It is the board that has to be right when something else is wrong.
 - The communication board is the cheapest and the one most likely to be replaced mid-life, which is an argument for connectors that survive being unplugged ten times.
 
-### Sensing that has to stay honest for years
+### Sensing that holds its calibration for years
 
 The voltage and current sense chain is a low-drift analogue problem, and the assembly contribution is not glamorous:
 
@@ -3006,7 +3084,7 @@ A record that exists is worth a great deal in a complaint. A record that was sum
 
 Medical instruments stay in service far longer than the parts inside them stay in production. The substitution question therefore arrives on every programme sooner or later, and it needs a written process rather than a phone call: who may propose an alternate, what evidence comes with it, who signs, and whether the change requires re-verification on your side.
 
-That process is worth more than a lower unit price, and it is the point where a supplier who is honest about lifecycle becomes cheaper than one who is simply cheap.
+That process is worth more than a lower unit price, and it is the point where a supplier who costs the lifecycle properly ends up cheaper than one who only costs the board.
 
 ### Where this floor stops
 
@@ -3212,7 +3290,7 @@ Source: https://tenmaypcba.com/insights/rack-bms-high-voltage-build-risk.html
 Published: 2026-11-19
 Summary: The boards in a battery cabinet are judged years after they are built, by something nobody on the assembly floor can run. What that changes about spacing, connectors, contactors and records.
 
-A battery cabinet is the one product family where the board is expected to do nothing for years and then work exactly once, under fault conditions, with somebody's insurance looking at the result. That changes what a buyer should be checking at the assembly stage, and it changes what an assembler can honestly claim. The energy storage family page (/applications/bess.html) carries the process side of that argument; this note is about where the build risk sits.
+A battery cabinet is the one product family where the board is expected to do nothing for years and then work exactly once, under fault conditions, with somebody's insurance looking at the result. That changes what a buyer should be checking at the assembly stage, and it changes what an assembler is in a position to claim. The energy storage family page (/applications/bess.html) carries the process side of that argument; this note is about where the build risk sits.
 
 The three boards in the cabinet are the BMU on each pack, the rack BMS that aggregates them, and the cluster controller that talks to the PCS and the site. The contactor driver and the sensing head that decide whether the cabinet isolates sit on one of those three or on a fourth board of their own.
 
@@ -3706,7 +3784,7 @@ At one point the company developed its own LED lighting product line and sold it
 
 The sequence is assembly, then an LED product line, then assembly only. It is not a move from lighting into electronics.
 
-This matters practically, because the misreading is easy to arrive at honestly. An old profile of ours on a B2B directory still lists the main category as lighting and still says the company has five years of experience — a sentence written more than a decade ago and never updated. A buyer who finds that page first, and reads it as the company's origin, will conclude the PCBA business is a reinvention. It is not. But you should not resolve that by taking our word for it, which is the whole point of the previous section: name a year and ask for a record from it.
+This matters practically, because the misreading is easy to arrive at without bad faith. An old profile of ours on a B2B directory still lists the main category as lighting and still says the company has five years of experience — a sentence written more than a decade ago and never updated. A buyer who finds that page first, and reads it as the company's origin, will conclude the PCBA business is a reinvention. It is not. But you should not resolve that by taking our word for it, which is the whole point of the previous section: name a year and ask for a record from it.
 
 What is still true today: LED driver boards are assembled here, as boards, for customers who build lighting products. Building a fixture and building the board inside it are different jobs, and we do the second one.
 
@@ -3934,7 +4012,7 @@ Below 50, setup work dominates: stencil, machine program, feeder kitting, first-
 
 Above a few thousand, the arithmetic flips the other way: a larger plant with cheaper hourly rates and longer runs starts to win on unit price.
 
-Fifty to a few thousand is the band where a small-batch specialist makes sense. That is why our minimum is 50 and not 5 — and also why we do not pretend to be cheapest at 20,000.
+Fifty to a few thousand is the band where a small-batch specialist makes sense, so the minimum here is 50. At 20,000 pieces the same board is cheaper at a volume plant, and we will say that before you ask.
 
 ### Three order models, one minimum
 
@@ -3969,13 +4047,13 @@ Send in this order — it gets you a faster, more accurate answer:
 
 A DFM answer and an itemised price should come back within one working day. If it does not, that is information about how the programme will run.
 
-### What a 50-piece order does not get you
+### The trade at 50 pieces
 
-Be clear with yourself about the trade:
+Three terms come with the band, and they are worth reading before you send files:
 
-- Not the lowest unit price. A volume plant will quote lower per board. At 50 pieces you are buying setup attention, not rate.
-- Not full in-house electrical test. We do not run ICT or FCT in the building; fixtures go through a qualified partner and are quoted separately. If your product needs same-day electrical feedback, choose a plant that owns a tester.
-- Not automotive or medical certification. No IATF 16949, no ISO 13485, no third-party IPC Class 3. Workmanship follows IPC-A-610 at the class agreed on the order.
+- Unit price. A volume plant quotes lower per board. What 50 pieces buys is setup attention: stencil, machine program, kitting and first article, each done once and inspected once.
+- Electrical test. Assembly happens on this floor. ICT and FCT fixtures are built and run by a qualified partner and quoted as their own line, so same-day electrical feedback needs a plant that owns a tester.
+- Certificate scope. Workmanship follows IPC-A-610 at the class agreed on the order. Where a programme requires IATF 16949, ISO 13485 or a third-party Class 3 certificate, that supplier has to be found elsewhere.
 
 Saying this before you send files costs us enquiries. It saves the ones where 50 pieces, three days and no ICT is exactly right.
 
@@ -4203,7 +4281,7 @@ Isolation test at first article: Optical inspection only · The creepage the lay
 
 None of these are exotic. They are simply the steps a supplier removes to reach a number, and they are exactly the steps that decide whether a driver survives five years in a streetlight.
 
-### The through-hole problem is the honest one
+### The through-hole problem is the expensive one
 
 Transformers, inductors and the input fuse are through-hole parts with real mass. A transformer pin carries current and mechanical load at the same time. Selective or wave soldering handles most of it; hand work fills in where a nozzle cannot reach.
 
@@ -4245,7 +4323,7 @@ Source: https://tenmaypcba.com/insights/no-iatf-16949.html
 Published: 2026-11-17
 Summary: A 12 V retail accessory is a consumer product and does not need IATF 16949. A replacement part sold into the vehicle service chain increasingly does. The difference decides whether the certificate is a requirement or paperwork.
 
-IATF 16949 applies to sites that manufacture production, service or accessory parts for vehicle manufacturers. A 12 V accessory sold at retail — a jump starter, a dashcam, a parking sensor — is a consumer product and does not require it. We do not hold IATF 16949, and for aftermarket 12 V work that is not a gap. It becomes a gap the moment your board carries a PPAP obligation inside a vehicle programme.
+IATF 16949 applies to sites that manufacture production, service or accessory parts for vehicle manufacturers. A 12 V accessory sold at retail — a jump starter, a dashcam, a parking sensor — is a consumer product and does not require it. For aftermarket 12 V work that absence costs nothing. It becomes a gap the moment your board carries a PPAP obligation inside a vehicle programme.
 
 ### What IATF 16949 actually covers
 
@@ -5123,7 +5201,7 @@ The step-by-step version of the process is on assembly.html (/assembly.html). If
 
 Source: https://tenmaypcba.com/insights/consigned-vs-turnkey-pcba.html
 Published: 2026-11-16
-Summary: Consigning is cheaper only when you already own the parts. The flip point is driven by purchasing labour and shortage risk, not by the assembly unit price.
+Summary: Consigning is cheaper only when you already own the parts. The flip point is driven by purchasing labour and shortage risk; the assembly unit price is the smaller term.
 
 The short answer: consigning is cheaper when you already own the parts or can buy them at a genuine contract price; turnkey is cheaper when your own purchasing time costs more than the margin the factory adds. The flip point usually sits somewhere between 500 and a few thousand pieces, and it is driven by three costs, not by the unit price of the assembly.
 
@@ -5481,13 +5559,13 @@ Machine programming and feeder setup: Once per assembly · No
 First-article inspection and sign-off: Once per assembly · No
 Component kitting and verification: Once per order · Partly
 
-Add changeover — unloading the previous product's feeders and loading the next — and you have the whole difference. Solder, components and placement time per board are close to identical between a fifty-piece run and a fifty-thousand-piece run.
+Add changeover, meaning unloading the previous product's feeders and loading the next, and you have the whole difference. Solder, components and placement time per board are close to identical between a fifty-piece run and a fifty-thousand-piece run.
 
 ### So how much more does a small batch cost per board?
 
 The arithmetic is simple once the fixed part is known. Suppose a setup consumes 4 hours of line time before the first board is placed. Spread over 50 pcs, that is 4.8 minutes of setup per board. Over 5,000 pcs, it is 2.9 seconds.
 
-That is the entire mechanic. The percentage uplift depends on how much assembly time each board needs — a dense board with two hundred placements dilutes setup faster than a simple one — which is why a per-board price quoted without knowing the batch size is guesswork.
+That is the entire mechanic. The percentage uplift depends on how much assembly time each board needs: a dense board with two hundred placements dilutes setup faster than a simple one. Which is why a per-board price quoted without knowing the batch size is guesswork.
 
 ### When does HMLV not cost more?
 
@@ -5507,7 +5585,7 @@ That last question separates a genuine HMLV operation from one that simply toler
 
 ### What this looks like on a real line
 
-At the Shenzhen facility of Shenzhen Tenmay Technology, high-mix work is the normal case: eight Yamaha YSM20/YSM10 lines, batches from 50 pcs, and feeder carts loaded per order. The visible cost of HMLV is the kitting bench — the reels being loaded in the photograph above — because that is where changeover becomes labour.
+At the Shenzhen facility of Shenzhen Tenmay Technology, high-mix work is the normal case: eight Yamaha YSM20/YSM10 lines, batches from 50 pcs, and feeder carts loaded per order. The visible cost of HMLV is the kitting bench, where the reels in the photograph above get loaded, because that is where changeover becomes labour.
 
 If you want the process side of this rather than the commercial side, the assembly (/assembly.html) page covers what runs in line, and capabilities (/capabilities.html) lists the placement limits that decide whether your design fits a small-batch line at all.
 

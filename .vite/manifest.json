@@ -1,6 +1,6 @@
 {
-  "_LegalShell-7VGCVZ3e.js": {
-    "file": "assets/LegalShell-7VGCVZ3e.js",
+  "_LegalShell-Chh5WHsB.js": {
+    "file": "assets/LegalShell-Chh5WHsB.js",
     "name": "LegalShell",
     "imports": [
       "_react-BFDfz19Z.js",
@@ -24,7 +24,7 @@
     "name": "react"
   },
   "index.html": {
-    "file": "assets/index-BU8Q-NQ2.js",
+    "file": "assets/index-CovuL20x.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -45,6 +45,7 @@
       "src/content/insights/dc-charger-built-vs-bought.md?raw",
       "src/content/insights/dfm-review-before-the-stencil.md?raw",
       "src/content/insights/ebike-controller-display-split-sourcing.md?raw",
+      "src/content/insights/ecn-cut-in-point-mid-build.md?raw",
       "src/content/insights/evse-audit-record-set.md?raw",
       "src/content/insights/fifty-piece-pcba-order.md?raw",
       "src/content/insights/fifty-piece-run-cost.md?raw",
@@ -158,7 +159,7 @@
     "isDynamicEntry": true
   },
   "src/content/insights/1u-rectifier-thermal-joint.md?raw": {
-    "file": "assets/1u-rectifier-thermal-joint-CVUSNbxP.js",
+    "file": "assets/1u-rectifier-thermal-joint-mfXXrEk8.js",
     "name": "1u-rectifier-thermal-joint",
     "src": "src/content/insights/1u-rectifier-thermal-joint.md?raw",
     "isDynamicEntry": true
@@ -182,13 +183,13 @@
     "isDynamicEntry": true
   },
   "src/content/insights/car-amplifier-voids-not-watts.md?raw": {
-    "file": "assets/car-amplifier-voids-not-watts-DSUgsZDr.js",
+    "file": "assets/car-amplifier-voids-not-watts-BLVnEWS2.js",
     "name": "car-amplifier-voids-not-watts",
     "src": "src/content/insights/car-amplifier-voids-not-watts.md?raw",
     "isDynamicEntry": true
   },
   "src/content/insights/consigned-vs-turnkey-pcba.md?raw": {
-    "file": "assets/consigned-vs-turnkey-pcba-4f1f2peu.js",
+    "file": "assets/consigned-vs-turnkey-pcba-h6jy0Goo.js",
     "name": "consigned-vs-turnkey-pcba",
     "src": "src/content/insights/consigned-vs-turnkey-pcba.md?raw",
     "isDynamicEntry": true
@@ -217,6 +218,12 @@
     "src": "src/content/insights/ebike-controller-display-split-sourcing.md?raw",
     "isDynamicEntry": true
   },
+  "src/content/insights/ecn-cut-in-point-mid-build.md?raw": {
+    "file": "assets/ecn-cut-in-point-mid-build-gMuZmvq9.js",
+    "name": "ecn-cut-in-point-mid-build",
+    "src": "src/content/insights/ecn-cut-in-point-mid-build.md?raw",
+    "isDynamicEntry": true
+  },
   "src/content/insights/evse-audit-record-set.md?raw": {
     "file": "assets/evse-audit-record-set-D9j1moGz.js",
     "name": "evse-audit-record-set",
@@ -224,7 +231,7 @@
     "isDynamicEntry": true
   },
   "src/content/insights/fifty-piece-pcba-order.md?raw": {
-    "file": "assets/fifty-piece-pcba-order-B3dclbJU.js",
+    "file": "assets/fifty-piece-pcba-order-D-84mz7r.js",
     "name": "fifty-piece-pcba-order",
     "src": "src/content/insights/fifty-piece-pcba-order.md?raw",
     "isDynamicEntry": true
@@ -260,7 +267,7 @@
     "isDynamicEntry": true
   },
   "src/content/insights/home-battery-microamp-standby.md?raw": {
-    "file": "assets/home-battery-microamp-standby-C-DxrMzA.js",
+    "file": "assets/home-battery-microamp-standby-D_dUtMAI.js",
     "name": "home-battery-microamp-standby",
     "src": "src/content/insights/home-battery-microamp-standby.md?raw",
     "isDynamicEntry": true
@@ -296,7 +303,7 @@
     "isDynamicEntry": true
   },
   "src/content/insights/led-driver-quote-reality-check.md?raw": {
-    "file": "assets/led-driver-quote-reality-check-Q-0-U_yR.js",
+    "file": "assets/led-driver-quote-reality-check-C50OSW4s.js",
     "name": "led-driver-quote-reality-check",
     "src": "src/content/insights/led-driver-quote-reality-check.md?raw",
     "isDynamicEntry": true
@@ -308,13 +315,13 @@
     "isDynamicEntry": true
   },
   "src/content/insights/medical-board-ordinary-record-is-not.md?raw": {
-    "file": "assets/medical-board-ordinary-record-is-not-DqEmcCiD.js",
+    "file": "assets/medical-board-ordinary-record-is-not-Ck4HHpeO.js",
     "name": "medical-board-ordinary-record-is-not",
     "src": "src/content/insights/medical-board-ordinary-record-is-not.md?raw",
     "isDynamicEntry": true
   },
   "src/content/insights/no-iatf-16949.md?raw": {
-    "file": "assets/no-iatf-16949-bq97314T.js",
+    "file": "assets/no-iatf-16949-CaYT4xkb.js",
     "name": "no-iatf-16949",
     "src": "src/content/insights/no-iatf-16949.md?raw",
     "isDynamicEntry": true
@@ -356,7 +363,7 @@
     "isDynamicEntry": true
   },
   "src/content/insights/pcba-since-2008.md?raw": {
-    "file": "assets/pcba-since-2008-cwPQ73fK.js",
+    "file": "assets/pcba-since-2008-BZwi-BKw.js",
     "name": "pcba-since-2008",
     "src": "src/content/insights/pcba-since-2008.md?raw",
     "isDynamicEntry": true
@@ -380,7 +387,7 @@
     "isDynamicEntry": true
   },
   "src/content/insights/rack-bms-high-voltage-build-risk.md?raw": {
-    "file": "assets/rack-bms-high-voltage-build-risk-DGkzmooW.js",
+    "file": "assets/rack-bms-high-voltage-build-risk-BFBZpiwZ.js",
     "name": "rack-bms-high-voltage-build-risk",
     "src": "src/content/insights/rack-bms-high-voltage-build-risk.md?raw",
     "isDynamicEntry": true
@@ -470,7 +477,7 @@
     "isDynamicEntry": true
   },
   "src/content/insights/what-is-hmlv-pcba.md?raw": {
-    "file": "assets/what-is-hmlv-pcba-Bw-RDhOK.js",
+    "file": "assets/what-is-hmlv-pcba-BfP9b5bJ.js",
     "name": "what-is-hmlv-pcba",
     "src": "src/content/insights/what-is-hmlv-pcba.md?raw",
     "isDynamicEntry": true
@@ -506,7 +513,7 @@
     "isDynamicEntry": true
   },
   "src/data/families/car-audio.json": {
-    "file": "assets/car-audio-buxCR7vt.js",
+    "file": "assets/car-audio-DFgSiexu.js",
     "name": "car-audio",
     "src": "src/data/families/car-audio.json",
     "isDynamicEntry": true
@@ -578,7 +585,7 @@
     "isDynamicEntry": true
   },
   "src/data/families/led-display.json": {
-    "file": "assets/led-display-BeCKZZw3.js",
+    "file": "assets/led-display-BWjEMzWd.js",
     "name": "led-display",
     "src": "src/data/families/led-display.json",
     "isDynamicEntry": true
@@ -590,7 +597,7 @@
     "isDynamicEntry": true
   },
   "src/data/families/medical.json": {
-    "file": "assets/medical-D1zSqmsi.js",
+    "file": "assets/medical-CCMTxKhK.js",
     "name": "medical",
     "src": "src/data/families/medical.json",
     "isDynamicEntry": true
@@ -626,13 +633,13 @@
     "isDynamicEntry": true
   },
   "src/data/families/residential-storage.json": {
-    "file": "assets/residential-storage-4dm4JuA2.js",
+    "file": "assets/residential-storage-BN-7SUGp.js",
     "name": "residential-storage",
     "src": "src/data/families/residential-storage.json",
     "isDynamicEntry": true
   },
   "src/data/families/robot-vacuum.json": {
-    "file": "assets/robot-vacuum-DRnb5Sqw.js",
+    "file": "assets/robot-vacuum-CuT58xiW.js",
     "name": "robot-vacuum",
     "src": "src/data/families/robot-vacuum.json",
     "isDynamicEntry": true
@@ -704,7 +711,7 @@
     "isDynamicEntry": true
   },
   "src/pages/ApplicationFamilyPage.jsx": {
-    "file": "assets/ApplicationFamilyPage-DvOm2BcD.js",
+    "file": "assets/ApplicationFamilyPage-COymVuqX.js",
     "name": "ApplicationFamilyPage",
     "src": "src/pages/ApplicationFamilyPage.jsx",
     "isDynamicEntry": true,
@@ -715,7 +722,7 @@
     ]
   },
   "src/pages/ApplicationsPage.jsx": {
-    "file": "assets/ApplicationsPage-0g7-ZSaL.js",
+    "file": "assets/ApplicationsPage-BX9E8-MM.js",
     "name": "ApplicationsPage",
     "src": "src/pages/ApplicationsPage.jsx",
     "isDynamicEntry": true,
@@ -727,7 +734,7 @@
     ]
   },
   "src/pages/ArticlePage.jsx": {
-    "file": "assets/ArticlePage-CBP_2Qtf.js",
+    "file": "assets/ArticlePage-NPvMBHvG.js",
     "name": "ArticlePage",
     "src": "src/pages/ArticlePage.jsx",
     "isDynamicEntry": true,
@@ -738,7 +745,7 @@
     ]
   },
   "src/pages/AssemblyPage.jsx": {
-    "file": "assets/AssemblyPage-BXSUdlBI.js",
+    "file": "assets/AssemblyPage-DeYmjNQD.js",
     "name": "AssemblyPage",
     "src": "src/pages/AssemblyPage.jsx",
     "isDynamicEntry": true,
@@ -749,7 +756,7 @@
     ]
   },
   "src/pages/CapabilitiesPage.jsx": {
-    "file": "assets/CapabilitiesPage-CQJShTZl.js",
+    "file": "assets/CapabilitiesPage-CKsNb_Tx.js",
     "name": "CapabilitiesPage",
     "src": "src/pages/CapabilitiesPage.jsx",
     "isDynamicEntry": true,
@@ -760,7 +767,7 @@
     ]
   },
   "src/pages/CompanyPage.jsx": {
-    "file": "assets/CompanyPage-mPwrbvGM.js",
+    "file": "assets/CompanyPage-BjGPGrfn.js",
     "name": "CompanyPage",
     "src": "src/pages/CompanyPage.jsx",
     "isDynamicEntry": true,
@@ -771,19 +778,19 @@
     ]
   },
   "src/pages/CookiePage.jsx": {
-    "file": "assets/CookiePage-DsP2sye-.js",
+    "file": "assets/CookiePage-DC2YPxZH.js",
     "name": "CookiePage",
     "src": "src/pages/CookiePage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-7VGCVZ3e.js",
+      "_LegalShell-Chh5WHsB.js",
       "_icons-DPm0nMD3.js",
       "index.html"
     ]
   },
   "src/pages/DefenceRoboticsPage.jsx": {
-    "file": "assets/DefenceRoboticsPage-D722NGHi.js",
+    "file": "assets/DefenceRoboticsPage-BH9Ib8J5.js",
     "name": "DefenceRoboticsPage",
     "src": "src/pages/DefenceRoboticsPage.jsx",
     "isDynamicEntry": true,
@@ -795,7 +802,7 @@
     ]
   },
   "src/pages/InsightsPage.jsx": {
-    "file": "assets/InsightsPage-B5XrEq33.js",
+    "file": "assets/InsightsPage-DKf2y0VT.js",
     "name": "InsightsPage",
     "src": "src/pages/InsightsPage.jsx",
     "isDynamicEntry": true,
@@ -806,19 +813,19 @@
     ]
   },
   "src/pages/PrivacyPage.jsx": {
-    "file": "assets/PrivacyPage-DrVEjZ8Q.js",
+    "file": "assets/PrivacyPage-CGN6PQOG.js",
     "name": "PrivacyPage",
     "src": "src/pages/PrivacyPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-7VGCVZ3e.js",
+      "_LegalShell-Chh5WHsB.js",
       "index.html",
       "_icons-DPm0nMD3.js"
     ]
   },
   "src/pages/RfqPage.jsx": {
-    "file": "assets/RfqPage-DkIwrYhM.js",
+    "file": "assets/RfqPage-COuXVpBM.js",
     "name": "RfqPage",
     "src": "src/pages/RfqPage.jsx",
     "isDynamicEntry": true,
@@ -829,7 +836,7 @@
     ]
   },
   "src/pages/ScenarioHubPage.jsx": {
-    "file": "assets/ScenarioHubPage-BtzRV1M9.js",
+    "file": "assets/ScenarioHubPage-BgYuPeFg.js",
     "name": "ScenarioHubPage",
     "src": "src/pages/ScenarioHubPage.jsx",
     "isDynamicEntry": true,
@@ -841,19 +848,19 @@
     ]
   },
   "src/pages/TermsPage.jsx": {
-    "file": "assets/TermsPage-BeBZH1j5.js",
+    "file": "assets/TermsPage-CjMWjVyC.js",
     "name": "TermsPage",
     "src": "src/pages/TermsPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-7VGCVZ3e.js",
+      "_LegalShell-Chh5WHsB.js",
       "index.html",
       "_icons-DPm0nMD3.js"
     ]
   },
   "src/pages/TopicPage.jsx": {
-    "file": "assets/TopicPage-3Xj94zsa.js",
+    "file": "assets/TopicPage-Dbco3v_k.js",
     "name": "TopicPage",
     "src": "src/pages/TopicPage.jsx",
     "isDynamicEntry": true,

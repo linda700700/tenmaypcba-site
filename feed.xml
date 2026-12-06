@@ -6,7 +6,7 @@
     <description>Process limits, quoting arithmetic and BOM problems, written from a high-mix PCBA floor in Shenzhen.</description>
     <language>en</language>
     <atom:link href="https://tenmaypcba.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 26 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
       <title>How to Choose a PCBA Supplier — Board by Board</title>
       <link>https://tenmaypcba.com/choose-a-pcba-supplier.html</link>
@@ -25,7 +25,7 @@
       <title>PCBA Process Limits — Inspection, Yield, DFM</title>
       <link>https://tenmaypcba.com/pcba-process-limits.html</link>
       <guid isPermaLink="true">https://tenmaypcba.com/pcba-process-limits.html</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>What SPI, AOI and X-ray each prove and still cannot prove, what limits 01005 yield, which limits are worth paying for, and the four clocks inside a lead time.</description>
     </item>
     <item>
@@ -34,6 +34,13 @@
       <guid isPermaLink="true">https://tenmaypcba.com/where-build-risk-sits.html</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <description>Twenty-four board families, the one build step that decides each one's field life, and the question to put to a supplier before the price.</description>
+    </item>
+    <item>
+      <title>An ECN that lands mid-build: where the cut-in point goes, and what has to be re-run</title>
+      <link>https://tenmaypcba.com/insights/ecn-cut-in-point-mid-build.html</link>
+      <guid isPermaLink="true">https://tenmaypcba.com/insights/ecn-cut-in-point-mid-build.html</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A change order has one useful question: which operation it reaches first. Cut-in point by change type, what each re-runs, and who signs for work in progress.</description>
     </item>
     <item>
       <title>High-voltage BMS and BESS PCBA manufacturing: creepage, heavy copper, and voiding</title>
