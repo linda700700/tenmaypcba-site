@@ -102,6 +102,20 @@ function factOf(slug, pattern) {
   return row ? row[1] : '';
 }
 
+/* The last column is the process character of a family, and families name that
+ * row differently — Characteristic, Largest board, Power stage, Coating. Taking
+ * the first label that matches leaves a silently blank cell on any family whose
+ * wording is not the one assumed, so the candidates are tried in order. */
+const CHARACTER_LABELS = [/characteristic/i, /largest board/i, /power stage/i, /coating/i];
+
+function characterOf(slug) {
+  for (const pattern of CHARACTER_LABELS) {
+    const value = factOf(slug, pattern);
+    if (value) return value;
+  }
+  return '';
+}
+
 function Cell({ children, className = '' }) {
   return <td className={`py-3 pr-4 align-top text-slate-700 ${className}`}>{children}</td>;
 }
@@ -365,7 +379,7 @@ export default function ScenarioHubPage({ hub }) {
                             </td>
                             <Cell>{factOf(slug, /boards per unit/i)}</Cell>
                             <Cell>{factOf(slug, /batch/i)}</Cell>
-                            <Cell className="!pr-0">{factOf(slug, /characteristic|largest board/i)}</Cell>
+                            <Cell className="!pr-0">{characterOf(slug)}</Cell>
                           </tr>
                         );
                       })}

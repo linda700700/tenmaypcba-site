@@ -40,6 +40,7 @@ export const FAMILIES = {
     facts: [
       ['Boards per unit', '3 (control, power, keypad)'],
       ['Typical batch', '50 – 500 sets'],
+      ['Characteristic', 'Reflow profile, heavy copper, THT terminals'],
       ['Standard build', '3 working days from kitted parts'],
       ['Coating', 'Conformal, in-house'],
     ],
