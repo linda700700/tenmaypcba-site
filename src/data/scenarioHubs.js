@@ -450,6 +450,208 @@ export const SCENARIO_HUBS = {
       { label: 'Company record and licence', href: '/company.html' },
     ],
   },
+
+  /* ------------------------------------------------------------------------
+   * Instruments, medical and telecom. Third vertical, third direction: not
+   * "what certificate do you hold" and not "which test never happens", but
+   * "who produces the number that goes on the certificate". On all three the
+   * answer is somebody else: a metrology lab, a test house, a notified body.
+   * They are also the three families on this site whose order shape is set by
+   * revision churn rather than by volume, which is why they share a hub. */
+  '/medical-instruments': {
+    slug: 'medical-instruments',
+    members: ['instruments', 'medical', 'telecom'],
+
+    kicker: 'Instruments, medical & telecom · three board families',
+    h1: 'Instrument, medical and telecom boards: the number on the certificate is not produced here',
+    lede:
+      'A front end that sets a noise floor, an acquisition board that becomes a lot record, a line card that has to hold an impedance — three different boards, one shared boundary. On all three, the figure that ends up on a calibration certificate, a validation report or an operator approval is produced somewhere else. This page names that boundary first, then states what is built and inspected here.',
+    tagline:
+      'Three families whose certificate number is produced elsewhere: a front end, a lot record and a controlled stackup.',
+    faqHeading: 'The questions an instrument or device programme asks first',
+    footerLine: 'three families, and who produces the number on the certificate',
+    sidebarHeading: 'What to settle before a sample is built',
+    wrongShopCaption:
+      'Conditions that put an instrument, device or line-card programme outside this floor',
+    sendList: [
+      'Gerber or ODB++ with the drill file',
+      'BOM with manufacturer part numbers',
+      'Stackup and impedance targets, if the board is controlled-impedance',
+      'Masking drawing for connectors and sensor faces, if the board is coated',
+    ],
+    questions: [
+      'Which figure on the certificate is produced here, and which one is metrology at your end or a lab’s?',
+      'Is the contract asking for ISO 13485, NEBS, or an EMC and safety approval — and is that a board requirement or a product requirement?',
+      'Who runs the functional test of the finished instrument or line card, and where does a failing board go back to?',
+      'Is the guard ring, the keep-out and the masking drawn, or is it still in a message thread?',
+      'How often does the revision change, and is the batch sized to the revision or to the forecast?',
+    ],
+
+    standards: [
+      {
+        standard: 'ISO 9001:2015',
+        held: true,
+        detail:
+          'Held, and it is what the lot record rests on: paste-print and reflow data kept with the batch, inspection results traceable to a serial, non-conforming material that cannot re-enter a kit.',
+      },
+      {
+        standard: 'ISO 13485',
+        held: false,
+        detail:
+          'Not held. This floor holds ISO 9001 with a scope of processing and assembly of digital electronics, so a device programme that requires a certified medical QMS is outside what the certificate supports.',
+      },
+      {
+        standard: 'Calibration with an uncertainty statement',
+        held: false,
+        detail:
+          'Not produced here on any of the three families. Calibration and any accuracy or uncertainty statement are metrology, not assembly, and no calibration certificate is issued from this floor.',
+      },
+      {
+        standard: 'NEBS / carrier qualification',
+        held: false,
+        detail:
+          'Not performed. Operator approval testing and NEBS qualification belong to the equipment maker and the operator, not to the board supplier.',
+      },
+      {
+        standard: 'EMC or safety qualification of the finished unit',
+        held: false,
+        detail:
+          'Not tested. There is no chamber and no safety test here, so an EMC or safety file on an instrument or a device is the brand owner’s, with a test house.',
+      },
+    ],
+
+    intro: {
+      heading: 'Which figure is produced here, and which one is not',
+      paras: [
+        'On these three families the question that decides a programme is not placement capability. It is who signs the number. A front end has a noise floor, an acquisition chain has an accuracy, a line card has an impedance and a return loss — and every one of those figures is measured after the board leaves this building, on equipment this floor does not own.',
+        'That is not a limitation to be talked around, because the two halves of the job are separable. Assembly decides whether the measurement will be repeatable: whether the guard ring is intact, whether the keep-out survived coating, whether the connector face stayed clean, whether the stackup was respected in reflow and handling rather than only in the fabrication order. Metrology decides what the number is. A programme that assigns both to one supplier is buying a promise; a programme that splits them correctly gets a board it can calibrate once and trust for a decade.',
+        'What is held here is the first half, with a record attached: ISO 9001:2015, per-lot inspection data traceable to a serial, cleanliness treated as a process step rather than a habit, and masking defined as a drawing before the first board is coated. None of that produces a certificate. All of it is what a certificate is later built on.',
+      ],
+    },
+
+    deciding: [
+      {
+        slug: 'instruments',
+        deciding: 'The front end is where assembly sets the noise floor',
+        here:
+          'Guarded analog front end placed and cleaned to a defined process, relays and BNCs hand-soldered, coating applied with connector faces and test points masked',
+        yours:
+          'Calibration and the uncertainty statement, functional test of the finished instrument, EMC and safety qualification',
+      },
+      {
+        slug: 'medical',
+        deciding: 'The board is ordinary; the lot record is the product',
+        here:
+          'Per-lot inspection data kept with the batch and traceable to a serial, cleanliness controlled as a step, sensor faces and connectors masked before any coating',
+        yours:
+          'ISO 13485 system and its audit trail, sterilisation and biocompatibility, packaging validation, the regulatory submission, any test that touches patient safety',
+      },
+      {
+        slug: 'telecom',
+        deciding: 'Impedance is decided in the stackup, and assembly can still spoil it',
+        here:
+          'Controlled-impedance boards handled to the stackup, shield cans and coax fitted in a fixed order, coating applied with the shielding and test coupons masked',
+        yours:
+          'Carrier qualification and NEBS, RF alignment and calibration, in-circuit or functional test of the line card',
+      },
+    ],
+
+    wrongShop: [
+      {
+        condition: 'The contract names ISO 13485',
+        needs: 'A certified medical QMS and the audit trail that runs under it',
+        here: 'Not held. ISO 9001 only; the panel above says so before the price does.',
+      },
+      {
+        condition: 'A calibration certificate with an uncertainty statement has to ship with the boards',
+        needs: 'A metrology lab, calibrated references and an accredited calibration route',
+        here: 'Not here. Calibration and any accuracy statement are metrology, not assembly, and nothing of that kind is issued from this floor.',
+      },
+      {
+        condition: 'The line card needs RF alignment or a functional test before it ships',
+        needs: 'RF test equipment, a golden unit and somebody to sign the result',
+        here: 'No in-circuit or functional test on any of the three families, and no RF alignment. Inspection evidence is what travels with the boards.',
+      },
+      {
+        condition: 'EMC, safety or NEBS approval is on the critical path before the first batch',
+        needs: 'A chamber, a test house, or an operator qualification programme',
+        here: 'None of it is performed here. The declaration or the approval belongs to the brand owner.',
+      },
+      {
+        condition: 'Sterilisation, biocompatibility or packaging validation is part of the order',
+        needs: 'A validated sterilisation process and a packaging validation file',
+        here: 'Not held, and outside what this floor can sign. It sits with the device maker and their notified body.',
+      },
+    ],
+
+    quantity: {
+      heading: 'Board count per unit, and why these three are revision-led',
+      lede:
+        'Two or three boards per unit, a few hundred sets, and a revision that moves faster than the forecast. On these families the batch is sized to the revision rather than to the year, which is why the band sits where it does and why a three-day repeat build matters more than a lower price at ten times the volume.',
+      columns: ['Board family', 'Boards per unit', 'Typical batch', 'What the process leans on'],
+    },
+
+    closing: {
+      heading: 'What these three ask for that other sectors do not',
+      paras: [
+        'The first is a record that outlives the people who built the lot. A device file or an instrument accuracy claim is examined years later, by somebody who was not on the floor, and the only defence is per-lot data traceable to a serial rather than a summary written afterwards. That is a real, checkable difference between two quotes that otherwise look alike.',
+        'The second is that the measurements these boards exist for are made by somebody else, on purpose. Buyers who have run this before do not ask an assembler for a calibration certificate; they ask for the cleanliness, the masking and the handling that make their own calibration hold. A supplier that offers the certificate instead is usually describing a service it subcontracts and cannot control.',
+        'The third is revision churn. Fifty boards at revision C followed by a hundred at revision D is normal here, and it changes what a good quote looks like: stencil and programme reuse, a stated first-article step per revision, and a build time measured from kitted parts. Every one of those can be checked on a first article rather than accepted on a promise.',
+      ],
+    },
+
+    faq: [
+      {
+        q: 'Do you hold ISO 13485?',
+        a: 'No. This floor holds ISO 9001:2015 with a scope of processing and assembly of digital electronics, and a device programme that requires a certified medical QMS is outside what that supports. What a device maker can still use here is the part that is assembly: a per-lot record traceable to a serial, cleanliness controlled as a process step, masking held as a drawing, and non-conforming material that cannot re-enter a kit. The regulatory submission, the validation and anything touching patient safety stay with you.',
+      },
+      {
+        q: 'Can a calibration certificate ship with the boards?',
+        a: 'No. Calibration and any accuracy or uncertainty statement are metrology, not assembly, and no calibration certificate is issued from this floor. What ships instead is the evidence calibration rests on: SPI before reflow, AOI after it, X-ray on hidden joints, the reflow profile used for that lot, material lot traceability, and inspection results tied to the serial. A buyer who needs an accredited figure needs a metrology lab, and the useful question for an assembler is whether the board will still measure the same after a year in the field.',
+      },
+      {
+        q: 'Which of the three is the hardest to keep quiet?',
+        a: 'The instrument front end, because the noise floor is set by things assembly controls and drawings often leave implicit: a guard ring interrupted by a via, flux residue across a high-impedance node, a connector face wetted by coating, a cleaning chemistry chosen for speed rather than for what it leaves behind. The medical acquisition chain raises the same problem with a lower bar. The line card is a different problem — its figure is impedance and return loss, which is a stackup question that assembly can still spoil in reflow and handling.',
+      },
+      {
+        q: 'What can assembly do to a controlled-impedance board?',
+        a: 'Spoil a stackup that was ordered correctly. The impedance is designed in by the fabricator, then disturbed by reflow that shifts the dielectric, by handling that damages test coupons before they can be measured, by coating applied over a coupon that was supposed to stay bare, and by reworking a shielded section without recording it. The countermeasures are unglamorous: coupons kept maskable, one profile per stackup, a fixed order for shield cans and coax so nothing is reflowed twice, and any rework written into the record rather than done quietly.',
+      },
+      {
+        q: 'Can you run a functional test on the finished instrument or line card?',
+        a: 'No. There is no in-circuit or functional test on any of the three families, and no RF alignment. The board is proven by inspection and by process data, and the finished unit is tested by you or by a test house. That boundary is worth pricing explicitly: a programme that assumes the assembler finds a dead channel before shipment is buying a test step it has not ordered.',
+      },
+      {
+        q: 'What batch sizes are honest for these three families?',
+        a: 'Fifty to five hundred sets for instruments, and one hundred to one thousand sets for medical and telecom boards. The floor minimum on any family is fifty pieces and a standard build is three working days from kitted parts. Above a few thousand sets a month a dedicated line wins on unit price, and on all three of these families the more common pattern is a smaller batch per revision, more often.',
+      },
+    ],
+
+    notes: [
+      [
+        'instrument-front-end-noise-floor',
+        'Why a guard ring, a residue and a masked connector face decide an instrument’s noise floor long before calibration does.',
+      ],
+      [
+        'medical-board-ordinary-record-is-not',
+        'The board is an ordinary board. What a device programme is actually buying here is the lot record behind it.',
+      ],
+      [
+        'telecom-impedance-and-shield-cans',
+        'Impedance is a stackup decision and shielding is an assembly one — what assembly can still spoil, and in which order to do it.',
+      ],
+      [
+        'in-circuit-test-outsourcing',
+        'Where the test step sits when it is not in this building, and how to price a programme that assumes it is.',
+      ],
+    ],
+
+    up: [
+      { label: 'All board families by application', href: '/applications.html' },
+      { label: 'Line capabilities and equipment', href: '/capabilities.html' },
+      { label: 'Company record and licence', href: '/company.html' },
+    ],
+  },
 };
 
 export const SCENARIO_PATHS = Object.keys(SCENARIO_HUBS);

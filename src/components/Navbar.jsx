@@ -159,6 +159,7 @@ const NAV = [
           { label: 'Telecom & 5G edge boards', href: '/applications/telecom.html', kw: 'telecom 5g line card edge impedance shielding coax' },
           { label: 'Test & measurement boards', href: '/applications/instruments.html', kw: 'instrument oscilloscope analyser bnc relay front end' },
           { label: 'Quality records & traceability', href: '/#quality', kw: 'device history record lot traceability coc fai' },
+          { label: 'Who signs the calibration number', href: '/medical-instruments.html', kw: 'iso 13485 calibration uncertainty nebs controlled impedance instrument front end' },
         ],
       },
     ],

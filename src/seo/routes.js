@@ -405,6 +405,14 @@ export const ROUTE_HEADS = {
     ogDescription:
       'Four drive families, one shared gap: the motor, the chassis and the pan are the test bench. What is built here, and what stays with the machine builder.',
   },
+  '/medical-instruments': {
+    title: 'Instrument, Medical & Telecom PCBA: Calibration Boundary | TENMAY',
+    description:
+      'Instrument front ends, medical acquisition and line cards: who produces the calibration figure, what ISO 9001 covers here, and why ISO 13485 and NEBS are not held.',
+    ogTitle: 'Instruments, Medical and Telecom PCBA — Who Signs the Number',
+    ogDescription:
+      'Three families whose certificate number is produced elsewhere: a front end, a lot record and a controlled stackup. What is built and inspected here, and what is metrology.',
+  },
   '/capabilities': {
     title: 'PCBA Manufacturing Capabilities & Equipment | TENMAY',
     description:
