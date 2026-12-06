@@ -1,6 +1,6 @@
 {
-  "_LegalShell-ltwmiq71.js": {
-    "file": "assets/LegalShell-ltwmiq71.js",
+  "_LegalShell-D2Cpmz0e.js": {
+    "file": "assets/LegalShell-D2Cpmz0e.js",
     "name": "LegalShell",
     "imports": [
       "_react-BFDfz19Z.js",
@@ -24,7 +24,7 @@
     "name": "react"
   },
   "index.html": {
-    "file": "assets/index-DAPTgKHy.js",
+    "file": "assets/index-4krUdzDZ.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -142,7 +142,7 @@
       "src/data/families/wearables.json"
     ],
     "css": [
-      "assets/index-B2cXkg18.css"
+      "assets/index-CunbYK0l.css"
     ]
   },
   "src/content/insights/01005-placement-what-limits-yield.md?raw": {
@@ -704,7 +704,7 @@
     "isDynamicEntry": true
   },
   "src/pages/ApplicationFamilyPage.jsx": {
-    "file": "assets/ApplicationFamilyPage-M-MMVsrf.js",
+    "file": "assets/ApplicationFamilyPage-DKBoRsbL.js",
     "name": "ApplicationFamilyPage",
     "src": "src/pages/ApplicationFamilyPage.jsx",
     "isDynamicEntry": true,
@@ -715,7 +715,7 @@
     ]
   },
   "src/pages/ApplicationsPage.jsx": {
-    "file": "assets/ApplicationsPage-BphkAGjG.js",
+    "file": "assets/ApplicationsPage-DurA9NJe.js",
     "name": "ApplicationsPage",
     "src": "src/pages/ApplicationsPage.jsx",
     "isDynamicEntry": true,
@@ -727,7 +727,7 @@
     ]
   },
   "src/pages/ArticlePage.jsx": {
-    "file": "assets/ArticlePage-_8ooEcTB.js",
+    "file": "assets/ArticlePage-DwbDAxjd.js",
     "name": "ArticlePage",
     "src": "src/pages/ArticlePage.jsx",
     "isDynamicEntry": true,
@@ -738,7 +738,7 @@
     ]
   },
   "src/pages/AssemblyPage.jsx": {
-    "file": "assets/AssemblyPage-D9ukIEJO.js",
+    "file": "assets/AssemblyPage-CWLD-czB.js",
     "name": "AssemblyPage",
     "src": "src/pages/AssemblyPage.jsx",
     "isDynamicEntry": true,
@@ -749,7 +749,7 @@
     ]
   },
   "src/pages/CapabilitiesPage.jsx": {
-    "file": "assets/CapabilitiesPage-BwkL5P5e.js",
+    "file": "assets/CapabilitiesPage-BsPOR_Ia.js",
     "name": "CapabilitiesPage",
     "src": "src/pages/CapabilitiesPage.jsx",
     "isDynamicEntry": true,
@@ -760,7 +760,7 @@
     ]
   },
   "src/pages/CompanyPage.jsx": {
-    "file": "assets/CompanyPage-BcQu5xUy.js",
+    "file": "assets/CompanyPage-B70ZghdW.js",
     "name": "CompanyPage",
     "src": "src/pages/CompanyPage.jsx",
     "isDynamicEntry": true,
@@ -771,19 +771,19 @@
     ]
   },
   "src/pages/CookiePage.jsx": {
-    "file": "assets/CookiePage-S5g7IOtI.js",
+    "file": "assets/CookiePage-CvkL808T.js",
     "name": "CookiePage",
     "src": "src/pages/CookiePage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-ltwmiq71.js",
+      "_LegalShell-D2Cpmz0e.js",
       "_icons-DPm0nMD3.js",
       "index.html"
     ]
   },
   "src/pages/DefenceRoboticsPage.jsx": {
-    "file": "assets/DefenceRoboticsPage-Cd7S4r05.js",
+    "file": "assets/DefenceRoboticsPage-CLBU7AbZ.js",
     "name": "DefenceRoboticsPage",
     "src": "src/pages/DefenceRoboticsPage.jsx",
     "isDynamicEntry": true,
@@ -795,7 +795,7 @@
     ]
   },
   "src/pages/InsightsPage.jsx": {
-    "file": "assets/InsightsPage-DUX8wHmf.js",
+    "file": "assets/InsightsPage-DekHgj9P.js",
     "name": "InsightsPage",
     "src": "src/pages/InsightsPage.jsx",
     "isDynamicEntry": true,
@@ -806,19 +806,19 @@
     ]
   },
   "src/pages/PrivacyPage.jsx": {
-    "file": "assets/PrivacyPage-CbvpIxH0.js",
+    "file": "assets/PrivacyPage-ClXJRyw9.js",
     "name": "PrivacyPage",
     "src": "src/pages/PrivacyPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-ltwmiq71.js",
+      "_LegalShell-D2Cpmz0e.js",
       "index.html",
       "_icons-DPm0nMD3.js"
     ]
   },
   "src/pages/RfqPage.jsx": {
-    "file": "assets/RfqPage-BnAjJCqN.js",
+    "file": "assets/RfqPage-t7UXPsQ1.js",
     "name": "RfqPage",
     "src": "src/pages/RfqPage.jsx",
     "isDynamicEntry": true,
@@ -829,7 +829,7 @@
     ]
   },
   "src/pages/ScenarioHubPage.jsx": {
-    "file": "assets/ScenarioHubPage-6cU3QNxQ.js",
+    "file": "assets/ScenarioHubPage-oVNsHb64.js",
     "name": "ScenarioHubPage",
     "src": "src/pages/ScenarioHubPage.jsx",
     "isDynamicEntry": true,
@@ -841,19 +841,19 @@
     ]
   },
   "src/pages/TermsPage.jsx": {
-    "file": "assets/TermsPage-CNqkelOI.js",
+    "file": "assets/TermsPage-CUvqVj2g.js",
     "name": "TermsPage",
     "src": "src/pages/TermsPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-ltwmiq71.js",
+      "_LegalShell-D2Cpmz0e.js",
       "index.html",
       "_icons-DPm0nMD3.js"
     ]
   },
   "src/pages/TopicPage.jsx": {
-    "file": "assets/TopicPage-AIba-vtu.js",
+    "file": "assets/TopicPage-BVL01KLJ.js",
     "name": "TopicPage",
     "src": "src/pages/TopicPage.jsx",
     "isDynamicEntry": true,
