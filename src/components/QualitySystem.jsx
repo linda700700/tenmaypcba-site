@@ -25,7 +25,7 @@ const STAGES = [
     step: '03',
     where: 'After reflow',
     name: 'AOI and X-ray',
-    body: 'Every board passes AOI. BGA, QFN and through-hole fill are looked at on X-ray by an operator, not only by the machine, and the image is filed with the lot so a question a year later still has an answer.',
+    body: 'Every board passes AOI. BGA, QFN and through-hole fill are looked at on X-ray by an operator as well as the machine, and the image is filed with the lot so a question a year later still has an answer.',
   },
   {
     step: '04',

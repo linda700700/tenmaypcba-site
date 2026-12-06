@@ -332,8 +332,8 @@ export default function SolutionsSection() {
             ))}
 
             <p className="text-[11.5px] text-slate-400 mt-3 leading-relaxed px-1">
-              Figures are production limits held on the shop floor, not catalogue targets. Anything outside them is
-              reviewed by an assembly engineer before quotation.
+              Each figure is a production limit held on the shop floor. Catalogue targets sit higher and mean
+              less. Anything outside these limits is reviewed by an assembly engineer before quotation.
             </p>
           </div>
         </div>

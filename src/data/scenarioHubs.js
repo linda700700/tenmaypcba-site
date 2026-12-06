@@ -385,7 +385,7 @@ export const SCENARIO_HUBS = {
     quantity: {
       heading: 'Board count per unit, and the two order shapes underneath it',
       lede:
-        'This group is not one purchasing problem. A drive cabinet takes three boards at a few hundred sets and is dominated by setup and first-article work; an appliance board takes one to three boards at a thousand and up, where a high-mix floor stops being the cheapest option. Both are honest lines on the same page.',
+        'This group is not one purchasing problem. A drive cabinet takes three boards at a few hundred sets and is dominated by setup and first-article work; an appliance board takes one to three boards at a thousand and up, where a high-mix floor stops being the cheapest option. Both are stated as their own line on this page.',
       columns: ['Board family', 'Boards per unit', 'Typical batch', 'What the process leans on'],
     },
 
@@ -440,7 +440,7 @@ export const SCENARIO_HUBS = {
       ],
       [
         'what-aoi-xray-cannot-catch',
-        'What each inspection station proves, and what it still cannot — the honest substitute for a load test.',
+        'What each inspection station proves, and what it still cannot — the substitute for a load test.',
       ],
     ],
 

@@ -100,7 +100,7 @@ const sections = [
       <>
         <p>
           The site links to WhatsApp and uses Google Analytics. Following an external link takes you to a
-          service with its own terms and privacy policy, which we do not control. Our use of analytics is
+          service that publishes its own terms and privacy policy. Our use of analytics is
           described on the{' '}
           <a href="/cookies.html" className="font-medium text-brand-700 underline underline-offset-2">
             cookie page
@@ -116,7 +116,7 @@ const sections = [
     body: (
       <>
         <p>
-          We try to state capability as it is, including what we cannot do in-house. Even so, the site is
+          We try to state capability as it stands, including the work that goes to a partner. Even so, the site is
           general information, not a specification for your design: minimum component size, board limits and
           inspection coverage are confirmed at DFM for each job, and the confirmed figures on your quote
           prevail.

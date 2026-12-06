@@ -328,7 +328,7 @@ export default function ScenarioHubPage({ hub }) {
                   </table>
                 </div>
                 <figcaption className="mt-3 text-[13px] leading-relaxed text-slate-500">
-                  Read this as a self-check, not as a refusal list. If none of the rows applies, the
+                  Read this as a self-check: if none of the rows applies, keep reading. If none of the rows applies, the
                   question that decides the quote is process fit — and that is a conversation this
                   floor can have immediately.
                 </figcaption>

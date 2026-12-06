@@ -275,7 +275,7 @@ export const TOPICS = [
     quick: [
       "Two quotes for the same board are rarely the same offer. The difference is what each one leaves unsaid: test, yield, material ownership, and what happens when a part is short.",
       "Fixed cost divided by quantity is most of the small-batch answer. Changeover, kitting and material minimums are the rest.",
-      "Consigning is cheaper only when you already own the parts. The flip point is driven by purchasing labour and shortage risk, not by the assembly unit price.",
+      "Consigning is cheaper only when you already own the parts. The flip point is driven by purchasing labour and shortage risk; the assembly unit price is the smaller term.",
       "A reorder is cheaper because the fixed work is already done — and only while four things stay unchanged.",
       "On a board everyone can quote, the price is the only visible variable, which is exactly why the invisible process steps decide who is cheaper in year two.",
     ],
@@ -470,7 +470,7 @@ export const TOPICS = [
     blurb: "what the process proves and what it only appears to prove",
     h1: "What the process can do, and what it only appears to do",
     lede:
-      "Seven notes for the engineer still choosing footprints, panelisation and inspection. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.",
+      "Eight notes for the engineer still choosing footprints, panelisation, inspection and the revision that lands mid-build. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.",
     title: "PCBA Process Limits: Yield, Inspection, DFM, Lead Time",
     description:
       "What SPI, AOI and X-ray each prove and still cannot prove, what limits 01005 yield, which limits are worth paying for, and the four clocks inside a lead time.",
@@ -579,7 +579,7 @@ export const TOPICS = [
       {
         heading: "Before the stencil is cut",
         intro:
-          "The two checks that decide whether the data you sent can be built at all — and whether it can be bought.",
+          "The three checks that decide whether the data you sent can be built at all, whether it can be bought, and what a late revision costs.",
         items: [
           {
             slug: "dfm-review-before-the-stencil",
@@ -588,6 +588,10 @@ export const TOPICS = [
           {
             slug: "bom-substitution-checklist",
             why: "Eight checks that decide whether the parts arrive as listed or the job stops for approval.",
+          },
+          {
+            slug: "ecn-cut-in-point-mid-build",
+            why: "The change arrives after all of that. Which operation it reaches first decides what it costs.",
           },
         ],
       },

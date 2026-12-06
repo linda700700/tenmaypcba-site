@@ -54,7 +54,7 @@ const sections = [
         </p>
         <LegalList
           items={[
-            'What we receive: the files you choose, their original filenames, their size, and the time they arrived. A manufacturing file often carries your name or your company in its title block or metadata; we do not strip that out, and we do not use it for anything except the quote.',
+            'What we receive: the files you choose, their original filenames, their size, and the time they arrived. A manufacturing file often carries your name or your company in its title block or metadata. That metadata stays in the file as received and is read for one purpose only, which is to prepare the quote.',
             'Why: to review the design for manufacturability, to price the assembly, and to build it if you order. Nothing else \u2014 not marketing, not a product catalogue, not a case study.',
             'Who can open it: our engineering team and the one sales contact handling your request. Not other customers. Not a subcontractor unless you agree in writing. Not any analytics or advertising service \u2014 the scripts on our site never see these files.',
             'Where it sits: on our own server, outside the public web root, reachable only through the link token we gave you or by a signed-in member of staff. The folder is not indexed by search engines and no page links to it.',
@@ -126,7 +126,7 @@ const sections = [
     title: '5. Who we share it with',
     body: (
       <>
-        <p>We do not sell personal information. It reaches the following recipients, and no others:</p>
+        <p>Personal information is never sold. It reaches the following recipients, and no others:</p>
         <LegalList
           items={[
             'Google Ireland Limited / Google LLC — Google Analytics 4, for site measurement only.',
@@ -198,7 +198,8 @@ const sections = [
           intake endpoint, reachable only by staff who answer them. Design files you send are held on
           access-controlled storage and are not published, indexed or reused for another customer. We sign
           an NDA on request, before you send anything. An upload link is a 32-character random token:
-          it expires seven days after it is issued, and it cannot be guessed or enumerated.
+          it expires seven days after it is issued. The token is long enough that guessing or
+          enumerating it is impractical.
         </p>
         <p>
           No system is perfect. If a breach ever affects your data, we will tell you and the relevant

@@ -4,7 +4,7 @@ seoTitle: "Consigned vs Turnkey PCBA: Which Costs Less at 500 Pcs?"
 description: "Where the three real costs sit when you consign components instead of buying turnkey, what changes at 50, 500 and 5,000 pieces, and which model wins."
 date: 2026-11-16
 tags: Sourcing, Costing, BOM
-summary: "Consigning is cheaper only when you already own the parts. The flip point is driven by purchasing labour and shortage risk, not by the assembly unit price."
+summary: "Consigning is cheaper only when you already own the parts. The flip point is driven by purchasing labour and shortage risk; the assembly unit price is the smaller term."
 cover: "/assets/images/feeder-kitting.webp"
 coverThumb: "/assets/images/feeder-kitting-thumb.webp"
 coverAlt: "Component reels loaded on an SMT feeder cart, the form a consigned kit arrives in"

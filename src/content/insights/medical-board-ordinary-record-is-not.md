@@ -46,7 +46,7 @@ A record that exists is worth a great deal in a complaint. A record that was sum
 
 Medical instruments stay in service far longer than the parts inside them stay in production. The substitution question therefore arrives on every programme sooner or later, and it needs a written process rather than a phone call: who may propose an alternate, what evidence comes with it, who signs, and whether the change requires re-verification on your side.
 
-That process is worth more than a lower unit price, and it is the point where a supplier who is honest about lifecycle becomes cheaper than one who is simply cheap.
+That process is worth more than a lower unit price, and it is the point where a supplier who costs the lifecycle properly ends up cheaper than one who only costs the board.
 
 ## Where this floor stops
 

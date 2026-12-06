@@ -18,7 +18,7 @@ Below 50, setup work dominates: stencil, machine program, feeder kitting, first-
 
 Above a few thousand, the arithmetic flips the other way: a larger plant with cheaper hourly rates and longer runs starts to win on unit price.
 
-Fifty to a few thousand is the band where a small-batch specialist makes sense. That is why our minimum is 50 and not 5 — and also why we do not pretend to be cheapest at 20,000.
+Fifty to a few thousand is the band where a small-batch specialist makes sense, so the minimum here is 50. At 20,000 pieces the same board is cheaper at a volume plant, and we will say that before you ask.
 
 ## Three order models, one minimum
 
@@ -54,13 +54,13 @@ Send in this order — it gets you a faster, more accurate answer:
 
 A DFM answer and an itemised price should come back within one working day. If it does not, that is information about how the programme will run.
 
-## What a 50-piece order does not get you
+## The trade at 50 pieces
 
-Be clear with yourself about the trade:
+Three terms come with the band, and they are worth reading before you send files:
 
-- **Not the lowest unit price.** A volume plant will quote lower per board. At 50 pieces you are buying setup attention, not rate.
-- **Not full in-house electrical test.** We do not run ICT or FCT in the building; fixtures go through a qualified partner and are quoted separately. If your product needs same-day electrical feedback, choose a plant that owns a tester.
-- **Not automotive or medical certification.** No IATF 16949, no ISO 13485, no third-party IPC Class 3. Workmanship follows IPC-A-610 at the class agreed on the order.
+- **Unit price.** A volume plant quotes lower per board. What 50 pieces buys is setup attention: stencil, machine program, kitting and first article, each done once and inspected once.
+- **Electrical test.** Assembly happens on this floor. ICT and FCT fixtures are built and run by a qualified partner and quoted as their own line, so same-day electrical feedback needs a plant that owns a tester.
+- **Certificate scope.** Workmanship follows IPC-A-610 at the class agreed on the order. Where a programme requires IATF 16949, ISO 13485 or a third-party Class 3 certificate, that supplier has to be found elsewhere.
 
 Saying this before you send files costs us enquiries. It saves the ones where 50 pieces, three days and no ICT is exactly right.
 

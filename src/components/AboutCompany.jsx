@@ -14,7 +14,7 @@ const VALUES = [
   {
     icon: MessageSquare,
     title: 'Straight answers',
-    text: 'If a file will not run inside our process window, we say it before you pay for tooling — even when the honest answer costs us the order.',
+    text: 'If a file will not run inside our process window, we say it before you pay for tooling — even when the answer costs us the order.',
   },
   {
     icon: Clock3,
@@ -95,10 +95,10 @@ export default function AboutCompany() {
                 which is where most of our price advantage comes from.
               </p>
               <p>
-                Quality is held at the line, not at the invoice: in-line SPI, AOI and X-ray on every
-                shift, with first-article and per-lot records kept on file. High-mix work is the
-                format we are built around, so a fifty-piece run is normal business here, not a
-                favour.
+                Quality is held at the line: in-line SPI, AOI and X-ray on every shift, with
+                first-article and per-lot records kept on file. High-mix work is the format we are
+                built around, so a fifty-piece run is ordinary business here rather than a favour
+                we grant.
               </p>
             </div>
 

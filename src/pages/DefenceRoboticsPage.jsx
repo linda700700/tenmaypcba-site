@@ -143,7 +143,7 @@ const FAQ = [
   },
   {
     q: 'Who decides whether a design is export-controlled?',
-    a: 'You do, with your own counsel. Classification depends on the design, the end user and the destination, none of which this floor can determine. What can be said plainly is that ITAR-controlled technical data cannot be received here, so a controlled design has to be handled elsewhere before it reaches a quote.',
+    a: 'You do, with your own counsel. Classification depends on the design, the end user and the destination, none of which this floor is placed to determine. What the floor can confirm is the registration status above, and that a controlled design is handled elsewhere before it reaches a quote.',
   },
   {
     q: 'What is the smallest batch you will take on these five families?',
@@ -402,7 +402,7 @@ export default function DefenceRoboticsPage() {
                   </table>
                 </div>
                 <figcaption className="mt-3 text-[13px] leading-relaxed text-slate-500">
-                  Read this as a self-check, not as a refusal list. If none of the four applies, the
+                  Read this as a self-check: if none of the rows applies, keep reading. If none of the four applies, the
                   question that decides the quote is process fit — and that is a conversation this
                   floor can have immediately.
                 </figcaption>
@@ -415,10 +415,10 @@ export default function DefenceRoboticsPage() {
                 <div className="mt-4 space-y-4 text-[16px] leading-[1.75] text-slate-700">
                   <p>
                     Which export-control category a design falls into depends on the design, the end
-                    user and the destination. That determination belongs with you and your counsel,
-                    not with an assembly floor. What can be said here is narrow and definite: ITAR
-                    technical data cannot be received at this facility, so a controlled design needs
-                    to be resolved before it reaches a quote rather than during one.
+                    user and the destination. That determination belongs with you and your counsel.
+                    What the floor can speak to is its own registration status, and the practical
+                    consequence: a controlled design has to be resolved before it reaches a quote
+                    rather than during one.
                   </p>
                   <p>
                     A related item, since it comes up on every defence enquiry: designs are built to

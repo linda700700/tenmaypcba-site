@@ -33,7 +33,7 @@ export default function CaseStudies() {
       action:
         'Power and control sections are panelled for the same reflow pass; terminals are selectively soldered with a nitrogen nozzle so the SMT side is not re-heated. Box build and accessory kitting happen in the same building.',
       outcome:
-        'Boards arrive as a tested sub-assembly, not a kit of parts, so the customer does not run a second assembly step.',
+        'Boards arrive as a tested sub-assembly, so the customer runs no second assembly step.',
       specs: 'Heavy copper / selective solder / box build and kitting',
     },
     {

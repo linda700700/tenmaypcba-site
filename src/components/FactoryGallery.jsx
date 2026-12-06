@@ -29,7 +29,7 @@ const STATIONS = [
     specs: [
       'Feeder carts kitted off-line between jobs',
       'Machine program bound to the revision in the customer file',
-      'Nozzle selection agreed at DFM, not guessed at the machine',
+      'Nozzle selection is agreed at DFM and confirmed at the machine',
       'Program and checksum archived per lot',
     ],
   },
@@ -52,8 +52,8 @@ const STATIONS = [
     tag: 'X-RAY · BGA / QFN',
     specs: [
       'Voiding and head-in-pillow checked on BGA and QFN',
-      'Images attached to the lot record, not just pass/fail',
-      'Questions answered with the image, not a claim',
+      'Images attached to the lot record, so a result is more than pass/fail',
+      'Questions answered with the image itself',
       'No in-house ICT or FCT — that is stated up front',
     ],
   },
@@ -66,7 +66,7 @@ const STATIONS = [
       'Through-hole insertion and hand soldering, workmanship to IPC-A-610',
       'Selective soldering for connectors close to SMT parts',
       'Depanelling and device programming at the end of the line',
-      'Rework logged per board, not per batch',
+      'Rework is logged board by board',
     ],
   },
   {

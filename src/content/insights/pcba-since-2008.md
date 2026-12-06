@@ -65,7 +65,7 @@ At one point the company developed its own LED lighting product line and sold it
 
 **The sequence is assembly, then an LED product line, then assembly only. It is not a move from lighting into electronics.**
 
-This matters practically, because the misreading is easy to arrive at honestly. An old profile of ours on a B2B directory still lists the main category as lighting and still says the company has five years of experience — a sentence written more than a decade ago and never updated. A buyer who finds that page first, and reads it as the company's origin, will conclude the PCBA business is a reinvention. It is not. But you should not resolve that by taking our word for it, which is the whole point of the previous section: name a year and ask for a record from it.
+This matters practically, because the misreading is easy to arrive at without bad faith. An old profile of ours on a B2B directory still lists the main category as lighting and still says the company has five years of experience — a sentence written more than a decade ago and never updated. A buyer who finds that page first, and reads it as the company's origin, will conclude the PCBA business is a reinvention. It is not. But you should not resolve that by taking our word for it, which is the whole point of the previous section: name a year and ask for a record from it.
 
 What is still true today: LED *driver boards* are assembled here, as boards, for customers who build lighting products. Building a fixture and building the board inside it are different jobs, and we do the second one.
 

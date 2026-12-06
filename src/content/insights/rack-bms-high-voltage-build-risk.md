@@ -10,7 +10,7 @@ coverThumb: "/assets/images/tht-selective-solder-thumb.webp"
 coverAlt: "Selective solder nozzle working on through-hole terminals on a power board"
 ---
 
-A battery cabinet is the one product family where the board is expected to do nothing for years and then work exactly once, under fault conditions, with somebody's insurance looking at the result. That changes what a buyer should be checking at the assembly stage, and it changes what an assembler can honestly claim. The [energy storage family page](/applications/bess.html) carries the process side of that argument; this note is about where the build risk sits.
+A battery cabinet is the one product family where the board is expected to do nothing for years and then work exactly once, under fault conditions, with somebody's insurance looking at the result. That changes what a buyer should be checking at the assembly stage, and it changes what an assembler is in a position to claim. The [energy storage family page](/applications/bess.html) carries the process side of that argument; this note is about where the build risk sits.
 
 The three boards in the cabinet are the BMU on each pack, the rack BMS that aggregates them, and the cluster controller that talks to the PCS and the site. The contactor driver and the sensing head that decide whether the cabinet isolates sit on one of those three or on a fourth board of their own.
 

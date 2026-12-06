@@ -23,7 +23,7 @@ A hybrid home system is typically a module BMU, an inverter control board, a sta
 - **The stack master** coordinates modules and enforces the disconnect logic. It is the board that has to be right when something else is wrong.
 - **The communication board** is the cheapest and the one most likely to be replaced mid-life, which is an argument for connectors that survive being unplugged ten times.
 
-## Sensing that has to stay honest for years
+## Sensing that holds its calibration for years
 
 The voltage and current sense chain is a low-drift analogue problem, and the assembly contribution is not glamorous:
 

@@ -29,7 +29,7 @@ export const SECTORS = [
           'Motor-drive power stage plus console and keypad board — usually two PCBs joined by a ribbon or harness.',
         fit: ['800 × 480 mm boards', 'THT power stage', 'Relays & connectors', 'Conformal coating'],
         batch: '200 – 2,000 sets',
-        heat: 'Steady, not spiking',
+        heat: 'Steady through the run',
         basis:
           'Judged on process fit rather than market data: large boards, through-hole power stages and low layer counts are work a pure placement house can win outright.',
       },
@@ -42,7 +42,7 @@ export const SECTORS = [
           'A six- or nine-MOSFET bridge under a heatsink, gate drive, current sense and a hall interface, with three motor tabs and a battery contact set on the same board.',
         fit: ['Heavy copper', 'THT motor tabs', 'X-ray on the bridge', 'Conformal coating'],
         batch: '1,000 – 5,000',
-        heat: 'Identical pieces, not variants',
+        heat: 'Built as identical pieces',
         basis:
           'No market figure used. The fit rests on the board shape — heavy copper, through-hole tabs and thousands of identical pieces are work this floor can hold — while the tool test itself stays with the brand.',
       },
@@ -223,7 +223,7 @@ export const SECTORS = [
         batch: '1,000 – 10,000',
         heat: 'Price war',
         basis:
-          'Enormous volume, thin margin, and buyers switch suppliers over fractions of a cent. Useful as filler capacity, not as a traffic bet.',
+          'Enormous volume, thin margins across the segment, and buyers who switch suppliers over fractions of a cent. The work goes to whichever line takes labour out of the run.',
       },
       {
         id: 'ai-power',
@@ -351,7 +351,7 @@ export const SECTORS = [
         batch: '100 – 1,000',
         heat: 'Format has become standard',
         basis:
-          'In 2026 retail rankings the 2-in-1 format is the default rather than a novelty: NOCO Boost+Air AX65, GOOLOO A3 (3000 A / 150 PSI auto-shutoff), KOLTGOO 4500 A and Sozun 7000 A all ship with a compressor. Existence of the products, not a market-size figure.',
+          'In 2026 retail rankings the 2-in-1 format is the default rather than a novelty: NOCO Boost+Air AX65, GOOLOO A3 (3000 A / 150 PSI auto-shutoff), KOLTGOO 4500 A and Sozun 7000 A all ship with a compressor. The list records that these products exist; market size is a separate question.',
       },
       {
         id: 'dashcam',

@@ -456,7 +456,7 @@ export const FAMILIES = {
       {
         heading: 'The commercial reality, stated plainly',
         paras: [
-          'This is the highest-volume consumer family we quote, and the thinnest margin per unit. Volume buyers judge on cents, usually already have a supplier, and switch when someone quotes three cents lower. If that is how you buy, a dedicated high-volume line will beat this floor on price.',
+          'This is the highest-volume consumer family we quote. Volume buyers judge on cents, usually already have a supplier, and switch when someone quotes three cents lower. If that is how you buy, a dedicated high-volume line will beat this floor on price.',
           'It stays on this site because the process fit is real — dense SMT, double-sided, fine pitch is what eight Yamaha lines do well — and because a first order in the hundreds is normal business here rather than an exception. If your board is dense and your runs are short, that is the work this floor is built for.',
         ],
       },
@@ -1735,7 +1735,7 @@ export const FAMILIES = {
         ],
       },
       {
-        heading: 'Sensing that has to stay honest for years',
+        heading: 'Sensing that holds its calibration for years',
         paras: [
           'Voltage and current sensing on a stack is a chain: shunt or current transformer, isolated amplifier, reference, converter. Calibration of that chain happens with the brand, not here — nothing on this floor calibrates — so no accuracy claim can start with us.',
           'What happens on the board still decides whether the claim survives. A void under a shunt changes its effective resistance and its thermal behaviour. Kelvin connections routed with unequal copper carry a thermal EMF that arrives as an offset moving with load. An isolated amplifier placed close to the switching node picks up the edge it was meant to ignore.',
@@ -1886,7 +1886,7 @@ export const FAMILIES = {
     },
     h1: 'Medical boards: the board is ordinary, the record is not',
     lede:
-      'An acquisition board in a patient monitor is not exotic hardware. What separates it from a consumer board is the analog front end, the cleanliness behind it and a lot record that somebody may ask to see two years later — which is why the honest first question is not what we can build, but what we are not certified to be.',
+      'An acquisition board in a patient monitor is ordinary hardware. What separates it from a consumer board is the analog front end, the cleanliness behind it, and a lot record somebody may ask to see two years later. The first question a device maker should put to any assembler is the quality system it holds, because that decides the role the floor can take.',
     facts: [
       ['Boards per unit', '2 – 3 (acquisition, main, UI)'],
       ['Typical batch', '100 – 1,000 sets'],
@@ -1899,7 +1899,7 @@ export const FAMILIES = {
         paras: [
           'ISO 13485 is not held here, and no wording on this site should be read as claiming it. That single fact decides the role: this floor cannot be a contract manufacturer of record inside your quality system.',
           'What it can be is the assembler your validated process runs through. Build to your drawings, your process specification and your acceptance criteria; return the lot record, the first article and the inspection evidence with the boards. The validation stays with you, which is where it belongs.',
-          'The design history file, the risk analysis and the regulatory submission are the device maker’s work. We are not a notified body, we do not write a technical file, and a quotation from here is not a regulatory opinion.',
+          'The design history file, the risk analysis and the regulatory submission are the device maker’s work, as is the relationship with a notified body. A quotation from here covers assembly and the inspection record that travels with it.',
         ],
       },
       {
@@ -2421,7 +2421,7 @@ export const FAMILIES = {
       {
         heading: 'This family is priced in cents and ordered in thousands',
         paras: [
-          'Cabinet makers compare receiver cards at the cent level, and the honest consequence is that this is a volume family rather than a margin one. Eight lines and the placement rate are what make it viable here, and even then the price is decided less by the placer than by panel utilisation and by how much hand work is left after reflow.',
+          'Cabinet makers compare receiver cards at the cent level, so this family is decided by the run rather than by the conversation. Eight lines and the placement rate are what make it work here, and even then the price is decided less by the placer than by panel utilisation and by how much hand work is left after reflow.',
           'So the quote is written on the panel, not the board. Board size, panel size, how many up, where the break-away tabs go, how many pieces the order has to reach before the setup is absorbed — those are the numbers that decide whether a card is worth building, and they are stated before the price is.',
           'One to ten thousand pieces is the band. Below a thousand the setup dominates; above ten thousand the buyer is usually large enough to have a captive line, and the conversation becomes a rate comparison this floor does not win.',
         ],
@@ -2635,7 +2635,7 @@ export const FAMILIES = {
       },
       {
         q: 'Will you mount the heatsink?',
-        a: 'Yes, as part of box build, with your interface material and your torque sequence, checked on the first article. What we cannot do is prove the thermal result — there is no chamber or instrumentation here to measure case temperature under load.',
+        a: 'Yes, as part of box build, with your interface material and your torque sequence, checked on the first article. Proving the thermal result stays with the customer, for the reason the section above gives.',
       },
       {
         q: 'Do you need IATF 16949 for a car amplifier?',

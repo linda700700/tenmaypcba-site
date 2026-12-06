@@ -27,7 +27,7 @@ Dense, double-sided, heavy copper on the power side, and fine-pitch on the contr
 
 ## The void you cannot see
 
-Under a power MOSFET or a rectifier in a QFN or LFPAK, the thermal pad is the only path to the copper. If the paste coverage under that pad is 60 % instead of 90 %, the board passes every electrical test at room temperature and runs twenty degrees hotter in a shelf. Nothing on the top side shows it. AOI sees the fillet, not the void.
+Under a power MOSFET or a rectifier in a QFN or LFPAK, the thermal pad is the only path to the copper. If the paste coverage under that pad is 60 % instead of 90 %, the board passes every electrical test at room temperature and runs twenty degrees hotter in a shelf. Nothing on the top side shows it. AOI sees the fillet and cannot see the void.
 
 X-ray is how that joint is judged, and on this product it is read by an operator against a limit rather than accepted on a green light. That is the one inspection step on this family that a buyer should ask about by name, because a line that has X-ray and a line that reads X-ray are not the same supplier.
 
@@ -35,7 +35,7 @@ The same reasoning applies to the interface between the board and the heatsink: 
 
 ## Thick copper changes the reflow profile, not the placement
 
-Power boards carry 2 to 4 oz copper on the power side and 1 oz on the control side. The thermal mass difference across one panel means the profile has to be developed for that board, not reused from the previous job. That is one honest reason a first run is more expensive than the second: the profile work happens once, and it happens properly or it happens again.
+Power boards carry 2 to 4 oz copper on the power side and 1 oz on the control side. The thermal mass difference across one panel means the profile has to be developed for that board, not reused from the previous job. That is one reason a first run is more expensive than the second: the profile work happens once, and it happens properly or it happens again.
 
 On this floor the profile is developed per board and the first article is X-rayed and photographed before the lot proceeds.
 
@@ -76,4 +76,4 @@ The same applies to hold-up time, inrush, conducted emissions and transient resp
 
 The BOM with the power devices named by package and not just by part number, the copper weights per layer, the stack-up, the drawing showing the thermal interface and the mounting torque, the connector and busbar list, and the quantity per variant.
 
-The family page for this product is [AI and data centre power boards](/applications/ai-power.html). For the inspection question in general, [what AOI and X-ray still cannot catch](/insights/what-aoi-xray-cannot-catch.html) is the companion note, and [what a PCBA quote should contain](/insights/pcba-quote-what-it-should-contain.html) covers the scope lines that keep this kind of order honest.
+The family page for this product is [AI and data centre power boards](/applications/ai-power.html). For the inspection question in general, [what AOI and X-ray still cannot catch](/insights/what-aoi-xray-cannot-catch.html) is the companion note, and [what a PCBA quote should contain](/insights/pcba-quote-what-it-should-contain.html) covers the scope lines worth agreeing before this kind of order is placed.

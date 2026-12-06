@@ -28,7 +28,7 @@ Five items account for most of the gap:
 
 None of these are exotic. They are simply the steps a supplier removes to reach a number, and they are exactly the steps that decide whether a driver survives five years in a streetlight.
 
-## The through-hole problem is the honest one
+## The through-hole problem is the expensive one
 
 Transformers, inductors and the input fuse are through-hole parts with real mass. A transformer pin carries current and mechanical load at the same time. Selective or wave soldering handles most of it; hand work fills in where a nozzle cannot reach.
 

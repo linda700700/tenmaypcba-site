@@ -10,7 +10,7 @@ coverThumb: "/assets/images/hero-line-aisle-thumb.webp"
 coverAlt: "Aisle between SMT lines at the Shenzhen plant, with feeder carts parked alongside"
 ---
 
-IATF 16949 applies to sites that manufacture production, service or accessory parts for vehicle manufacturers. A 12 V accessory sold at retail — a jump starter, a dashcam, a parking sensor — is a consumer product and does not require it. We do not hold IATF 16949, and for aftermarket 12 V work that is not a gap. It becomes a gap the moment your board carries a PPAP obligation inside a vehicle programme.
+IATF 16949 applies to sites that manufacture production, service or accessory parts for vehicle manufacturers. A 12 V accessory sold at retail — a jump starter, a dashcam, a parking sensor — is a consumer product and does not require it. For aftermarket 12 V work that absence costs nothing. It becomes a gap the moment your board carries a PPAP obligation inside a vehicle programme.
 
 ## What IATF 16949 actually covers
 

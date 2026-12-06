@@ -71,7 +71,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'Where does the consigned-versus-turnkey flip point sit?',
-      a: 'Usually between 500 and a few thousand pieces. It is driven by purchasing labour, shortage risk and the carrying cost of stock — not by the assembly unit price.',
+      a: 'Usually between 500 and a few thousand pieces. It is driven by purchasing labour, shortage risk and the carrying cost of stock; the assembly unit price is the smaller term.',
     },
     {
       q: 'What is the most expensive mistake in this comparison?',
@@ -224,12 +224,30 @@ export const ARTICLE_FAQ = {
       a: 'Because capability is not the differentiator — anyone can place the board. What differs is what happens around the placement: through-hole work, potting and test, and that is where the cheap quote leaves things out.',
     },
     {
-      q: 'What is the honest difficulty on an LED driver board?',
+      q: 'What is the real difficulty on an LED driver board?',
       a: 'The through-hole content. Transformers, inductors and the input fuse are parts with real mass, and a transformer pin carries current and mechanical load at the same time.',
     },
     {
       q: 'When does an LED driver family stop being a good fit?',
       a: 'Above roughly ten thousand pieces a month, where a dedicated high-volume plant wins on rate. At that volume the work is capacity filler for a high-mix floor, not a route to a durable relationship.',
+    },
+  ],
+  'ecn-cut-in-point-mid-build': [
+    {
+      q: 'What is a cut-in point on a PCBA build?',
+      a: 'The operation a change reaches first. A revision that lands before the stencil is cut costs a file edit; the same revision after reflow costs a lot record that no longer matches its label, so the cut-in point sets the cost rather than the change itself.',
+    },
+    {
+      q: 'What does a mid-build engineering change cost?',
+      a: 'It depends on which row of the change table it lands in. A substitution before feeder kitting is a first article. A package change after the stencil exists is a new stencil, a new machine program and a new inspection recipe, because SPI limits, the AOI library and the X-ray program are all developed against a package.',
+    },
+    {
+      q: 'Who decides whether boards already built can be used as is?',
+      a: 'The buyer, in writing. The floor can report what differs and what it can measure, and it cannot accept a rated-parameter change on the buyer\'s behalf. Without a written concession the mixed lot reaches the field and the first return is untraceable.',
+    },
+    {
+      q: 'Can a supplier hold one revision and switch to the next at a chosen quantity?',
+      a: 'Yes, where both revisions can be kitted and programmed separately. The lot split is agreed in writing and each side of the split carries its own first article, since an unattended switch is how a mixed lot reaches a customer.',
     },
   ],
   'no-iatf-16949': [
@@ -501,7 +519,7 @@ export const ARTICLE_FAQ = {
   '1u-rectifier-thermal-joint': [
     {
       q: 'Why does a void under a power device matter more than a visible solder defect?',
-      a: 'The thermal pad under a QFN or LFPAK is the only path to the copper. If paste coverage there is short, the board passes every electrical test at room temperature and runs much hotter inside a power shelf. AOI sees the fillet, not the void — X-ray does.',
+      a: 'The thermal pad under a QFN or LFPAK is the only path to the copper. If paste coverage there is short, the board passes every electrical test at room temperature and runs much hotter inside a power shelf. AOI sees the fillet and cannot see the void — X-ray does.',
     },
     {
       q: 'Should a 1U rectifier board be conformal coated?',

@@ -211,7 +211,7 @@ export default function TopicPage({ topic }) {
               The notes, in the order they help
             </h2>
             <p className="mt-2 max-w-[720px] text-[14.5px] leading-relaxed text-slate-600">
-              Ordered by decision, not by publication date. Read to the end of a group before
+              Ordered the way the decisions arrive, rather than by publication date. Read to the end of a group before
               jumping to the next one.
             </p>
             {topic.steps.map((group) => (

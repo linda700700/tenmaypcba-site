@@ -30,7 +30,7 @@ const SERVICES = [
   {
     icon: ScanEye,
     title: 'Inspection & test',
-    line: 'Caught in line, not after the batch.',
+    line: 'Caught at the line as it runs.',
     image: '/assets/images/xray-inspection.webp',
     alt: 'X-ray image of BGA solder joints on screen',
     href: '/capabilities.html#test',

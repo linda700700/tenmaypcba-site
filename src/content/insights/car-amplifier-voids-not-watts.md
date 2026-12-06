@@ -22,7 +22,7 @@ A Class-D output stage and the supply's switching devices are packaged to conduc
 2. It derates, or the protection trips earlier than the specification says.
 3. In the worst case it fails, and the failure is attributed to the design rather than to a joint.
 
-None of that is visible. AOI sees the fillet, not the void. X-ray sees the void, which is why X-ray on the power joints is the inspection that decides shipment on this family — and why "we have X-ray" and "we read X-ray against a limit" are different claims.
+None of that is visible. AOI sees the fillet and cannot see the void. X-ray sees the void, which is why X-ray on the power joints is the inspection that decides shipment on this family — and why "we have X-ray" and "we read X-ray against a limit" are different claims.
 
 ## The thermal path is half mechanical, and half of it is not measured here
 

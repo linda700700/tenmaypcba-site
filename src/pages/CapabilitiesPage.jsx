@@ -82,7 +82,7 @@ const sourcingTable = [
 ];
 
 const bareBoardTable = [
-  ['Layer count', '1 – 14 layers', '16 – 32 layers (HDI)', 'Purchased from qualified partner fabs — we do not fabricate boards'],
+  ['Layer count', '1 – 14 layers', '16 – 32 layers (HDI)', 'Purchased from qualified partner fabs and inspected on arrival'],
   ['Base material', 'FR-4, TG 150', 'High-Tg FR-4, Rogers, Isola, aluminium', 'Controlled per stackup drawing'],
   ['Surface finish', 'HASL, lead-free HASL, ENIG 1–3 µin', 'ENIG 4–8 µin, immersion silver / tin, hard gold', 'Finish matched to assembly process'],
   ['Minimum trace / space', '4 / 4 mil', '3 / 3 mil', 'Below 3 mil reviewed with the fab'],
@@ -116,8 +116,8 @@ const processSteps = [
 ];
 
 const customers = [
-  { icon: Activity, title: 'Medical & life sciences', tag: 'No ISO 13485', text: 'Patient monitoring, diagnostic instruments and laboratory equipment where device history records and serial traceability are mandatory. Built to your drawings and records; we do not hold ISO 13485, so the device file stays with you.' },
-  { icon: Cpu, title: 'Industrial automation', tag: 'IPC-A-610 per order', text: 'PLC modules, motion controllers and edge gateways built for continuous duty, vibration and wide temperature ranges. The workmanship class is quoted per order; we do not hold a certified Class 3 process.' },
+  { icon: Activity, title: 'Medical & life sciences', tag: 'No ISO 13485', text: 'Patient monitoring, diagnostic instruments and laboratory equipment where device history records and serial traceability are mandatory. Built to your drawings and records; the device file and its certification path stay with you.' },
+  { icon: Cpu, title: 'Industrial automation', tag: 'IPC-A-610 per order', text: 'PLC modules, motion controllers and edge gateways built for continuous duty, vibration and wide temperature ranges. The workmanship class is quoted per order against IPC-A-610.' },
   { icon: Zap, title: 'Automotive & EV', tag: 'No IATF 16949', text: 'Battery management sensing, charging control and telematics boards for the aftermarket — 12 V accessories sold as consumer products. Programme work requiring PPAP inside a vehicle supply chain is outside our scope.' },
   { icon: Radio, title: 'IoT & consumer devices', tag: 'Mixed volume', text: 'Connected sensors, metering nodes and smart hardware moving from pilot batch into repeat production.' },
 ];
