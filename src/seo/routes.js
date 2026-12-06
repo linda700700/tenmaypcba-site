@@ -200,7 +200,7 @@ export const ROUTE_HEADS = {
       'A home battery is judged on the days it does nothing. Microamp standby, sensing that has to stay honest, and the grid-code file that belongs to the brand.',
   },
   '/applications/storage-safety': {
-    title: 'Storage Safety and Suppression Control Board Assembly | TENMAY',
+    title: 'Storage Safety & Suppression Board Assembly | TENMAY',
     description:
       'Pack-level detection heads, latching controllers and one-shot trigger drivers for storage safety. 300-3,000 pcs. No live-actuator firing, no EN 54 or UL 9540A.',
     ogTitle: 'Storage Safety and Suppression Control Boards — TENMAY',
@@ -381,7 +381,7 @@ export const ROUTE_HEADS = {
   '/defence-robotics': {
     title: 'Defence & Robotics PCBA — Standards, In Writing | TENMAY',
     description:
-      'Flight controllers, rugged radios, thermal cores, robot joint boards and GNSS modules. ISO 9001 held; AS9100, NADCAP and ITAR registration are not, and each is named.',
+      'Flight controllers, rugged radios, thermal cores, robot joint and GNSS boards. ISO 9001 held; AS9100, NADCAP and ITAR registration are not, and each is named.',
     ogTitle: 'Defence, Aerospace and Robotics PCBA',
     ogDescription:
       'What this floor holds, what it does not, and the four conditions that put a programme outside it — stated before the price.',
@@ -390,7 +390,7 @@ export const ROUTE_HEADS = {
    * notes, so the copy lives in data/scenarioHubs.js and only the head is here.
    * Further hubs of the same shape get one block each, not a new page. */
   '/energy-storage': {
-    title: 'Energy Storage PCBA: BESS, Home Battery & Safety | TENMAY',
+    title: 'Energy Storage PCBA: BESS, Home Battery, Safety | TENMAY',
     description:
       'BESS BMU, rack master, home storage and detection boards: what a storage build record needs, and the UL, grid-code and EN 54 approvals this floor does not hold.',
     ogTitle: 'Energy Storage PCBA — Where the Safety Chain Is Decided',
@@ -406,7 +406,7 @@ export const ROUTE_HEADS = {
       'Four drive families, one shared gap: the motor, the chassis and the pan are the test bench. What is built here, and what stays with the machine builder.',
   },
   '/medical-instruments': {
-    title: 'Instrument, Medical & Telecom PCBA: Calibration Boundary | TENMAY',
+    title: 'Instrument, Medical & Telecom PCBA: Who Calibrates | TENMAY',
     description:
       'Instrument front ends, medical acquisition and line cards: who produces the calibration figure, what ISO 9001 covers here, and why ISO 13485 and NEBS are not held.',
     ogTitle: 'Instruments, Medical and Telecom PCBA — Who Signs the Number',
