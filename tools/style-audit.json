@@ -8,8 +8,10 @@
   "dash_all": 57,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.4,
-  "dash_per_300": 0.2
+  "dash_per_300": 0.2,
+  "tic_per_500": 0.0
  },
  {
   "page": "/assembly.html",
@@ -20,8 +22,10 @@
   "dash_all": 3,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/capabilities.html",
@@ -32,8 +36,10 @@
   "dash_all": 8,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 2.3,
-  "dash_per_300": 0.1
+  "dash_per_300": 0.1,
+  "tic_per_500": 0.0
  },
  {
   "page": "/choose-a-pcba-supplier.html",
@@ -44,8 +50,10 @@
   "dash_all": 15,
   "honest": 1,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.4
+  "dash_per_300": 0.4,
+  "tic_per_500": 0.0
  },
  {
   "page": "/company.html",
@@ -56,8 +64,10 @@
   "dash_all": 9,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 1.8,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/cookies.html",
@@ -68,8 +78,10 @@
   "dash_all": 7,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 1.0
+  "dash_per_300": 1.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/defence-robotics.html",
@@ -80,8 +92,10 @@
   "dash_all": 7,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 2.1,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/energy-storage.html",
@@ -92,8 +106,10 @@
   "dash_all": 7,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.4,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.2
  },
  {
   "page": "/index.html",
@@ -104,8 +120,10 @@
   "dash_all": 39,
   "honest": 1,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 1.3,
-  "dash_per_300": 0.1
+  "dash_per_300": 0.1,
+  "tic_per_500": 0.07
  },
  {
   "page": "/industrial-drives.html",
@@ -116,8 +134,10 @@
   "dash_all": 15,
   "honest": 1,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.4,
-  "dash_per_300": 0.2
+  "dash_per_300": 0.2,
+  "tic_per_500": 0.2
  },
  {
   "page": "/insights.html",
@@ -128,8 +148,10 @@
   "dash_all": 15,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.6,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.16
  },
  {
   "page": "/medical-instruments.html",
@@ -140,8 +162,10 @@
   "dash_all": 6,
   "honest": 1,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.8,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.2
  },
  {
   "page": "/pcba-cost-and-quotes.html",
@@ -152,8 +176,10 @@
   "dash_all": 31,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/pcba-process-limits.html",
@@ -164,8 +190,10 @@
   "dash_all": 12,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.8,
-  "dash_per_300": 0.3
+  "dash_per_300": 0.3,
+  "tic_per_500": 0.0
  },
  {
   "page": "/privacy.html",
@@ -176,8 +204,10 @@
   "dash_all": 13,
   "honest": 1,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.7,
-  "dash_per_300": 0.2
+  "dash_per_300": 0.2,
+  "tic_per_500": 0.0
  },
  {
   "page": "/rfq.html",
@@ -188,8 +218,10 @@
   "dash_all": 5,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 1.8,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/terms.html",
@@ -200,8 +232,10 @@
   "dash_all": 3,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 1.1,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/where-build-risk-sits.html",
@@ -212,8 +246,10 @@
   "dash_all": 5,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.1
+  "dash_per_300": 0.1,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/01005-placement-what-limits-yield.html",
@@ -224,8 +260,10 @@
   "dash_all": 7,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.4
+  "dash_per_300": 0.4,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/01005-vs-0201.html",
@@ -236,8 +274,10 @@
   "dash_all": 8,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/1u-rectifier-thermal-joint.html",
@@ -248,8 +288,10 @@
   "dash_all": 4,
   "honest": 1,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/amr-connector-is-the-failure-point.html",
@@ -260,8 +302,10 @@
   "dash_all": 3,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/bess-bms-pcba-manufacturing-risks.html",
@@ -272,8 +316,10 @@
   "dash_all": 2,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 1.0,
-  "dash_per_300": 0.3
+  "dash_per_300": 0.3,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/bom-substitution-checklist.html",
@@ -284,8 +330,10 @@
   "dash_all": 10,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 1.2,
-  "dash_per_300": 0.4
+  "dash_per_300": 0.4,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/car-amplifier-voids-not-watts.html",
@@ -296,8 +344,10 @@
   "dash_all": 5,
   "honest": 0,
   "tic": 1,
+  "head_neg": 1,
   "neg_per_k": 1.8,
-  "dash_per_300": 0.3
+  "dash_per_300": 0.3,
+  "tic_per_500": 0.45
  },
  {
   "page": "/insights/consigned-vs-turnkey-pcba.html",
@@ -308,8 +358,10 @@
   "dash_all": 9,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.7,
-  "dash_per_300": 0.2
+  "dash_per_300": 0.2,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/dashcam-optics-not-an-assembly-step.html",
@@ -320,8 +372,10 @@
   "dash_all": 13,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.8,
-  "dash_per_300": 0.7
+  "dash_per_300": 0.7,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/dc-charger-built-vs-bought.html",
@@ -332,8 +386,10 @@
   "dash_all": 4,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.4
+  "dash_per_300": 0.4,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/dfm-review-before-the-stencil.html",
@@ -344,8 +400,10 @@
   "dash_all": 4,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.3
+  "dash_per_300": 0.3,
+  "tic_per_500": 0.46
  },
  {
   "page": "/insights/ebike-controller-display-split-sourcing.html",
@@ -356,8 +414,10 @@
   "dash_all": 11,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.5
+  "dash_per_300": 0.5,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/ecn-cut-in-point-mid-build.html",
@@ -368,8 +428,10 @@
   "dash_all": 5,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.6,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/evse-audit-record-set.html",
@@ -380,8 +442,10 @@
   "dash_all": 2,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.8,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/fifty-piece-pcba-order.html",
@@ -392,8 +456,10 @@
   "dash_all": 8,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/fifty-piece-run-cost.html",
@@ -404,8 +470,10 @@
   "dash_all": 12,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.6
+  "dash_per_300": 0.6,
+  "tic_per_500": 0.33
  },
  {
   "page": "/insights/flight-controller-imu-calibration-boundary.html",
@@ -416,8 +484,10 @@
   "dash_all": 3,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.9,
-  "dash_per_300": 0.3
+  "dash_per_300": 0.3,
+  "tic_per_500": 0.43
  },
  {
   "page": "/insights/four-clocks-in-a-pcba-lead-time.html",
@@ -428,8 +498,10 @@
   "dash_all": 7,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.3
+  "dash_per_300": 0.3,
+  "tic_per_500": 0.51
  },
  {
   "page": "/insights/gnss-rf-section-keep-out.html",
@@ -440,8 +512,10 @@
   "dash_all": 5,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.9,
-  "dash_per_300": 0.3
+  "dash_per_300": 0.3,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/hmi-module-or-bare-board.html",
@@ -452,8 +526,10 @@
   "dash_all": 7,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.8,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.39
  },
  {
   "page": "/insights/home-battery-microamp-standby.html",
@@ -464,8 +540,10 @@
   "dash_all": 2,
   "honest": 1,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 1.9,
-  "dash_per_300": 0.3
+  "dash_per_300": 0.3,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/in-circuit-test-outsourcing.html",
@@ -476,8 +554,10 @@
   "dash_all": 4,
   "honest": 1,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/induction-tank-never-connected.html",
@@ -488,8 +568,10 @@
   "dash_all": 8,
   "honest": 1,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.9,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.43
  },
  {
   "page": "/insights/instrument-front-end-noise-floor.html",
@@ -500,8 +582,10 @@
   "dash_all": 4,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.3
+  "dash_per_300": 0.3,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/ip-camera-proof-is-an-image.html",
@@ -512,8 +596,10 @@
   "dash_all": 4,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/jump-starter-safety-liability.html",
@@ -524,8 +610,10 @@
   "dash_all": 5,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.41
  },
  {
   "page": "/insights/led-driver-quote-reality-check.html",
@@ -536,8 +624,10 @@
   "dash_all": 5,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/led-receiver-card-ribbon-headers.html",
@@ -548,8 +638,10 @@
   "dash_all": 2,
   "honest": 1,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.48
  },
  {
   "page": "/insights/medical-board-ordinary-record-is-not.html",
@@ -560,8 +652,10 @@
   "dash_all": 0,
   "honest": 1,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.9,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/no-iatf-16949.html",
@@ -572,8 +666,10 @@
   "dash_all": 10,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 1.4,
-  "dash_per_300": 0.4
+  "dash_per_300": 0.4,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/off-highway-coating-in-a-casting.html",
@@ -584,8 +680,10 @@
   "dash_all": 4,
   "honest": 1,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.9,
-  "dash_per_300": 0.3
+  "dash_per_300": 0.3,
+  "tic_per_500": 0.45
  },
  {
   "page": "/insights/parking-sensor-potting-before-test.html",
@@ -596,8 +694,10 @@
   "dash_all": 9,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.8,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/payment-terminal-tamper-mesh.html",
@@ -608,8 +708,10 @@
   "dash_all": 6,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.8,
-  "dash_per_300": 0.3
+  "dash_per_300": 0.3,
+  "tic_per_500": 0.42
  },
  {
   "page": "/insights/pcba-cost-breakdown-open-book.html",
@@ -620,20 +722,24 @@
   "dash_all": 4,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.2
+  "dash_per_300": 0.2,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/pcba-cost-per-board.html",
-  "words": 1200,
+  "words": 1206,
   "neg": 0,
   "xnoty": 5,
   "dash": 0,
   "dash_all": 16,
   "honest": 1,
-  "tic": 3,
+  "tic": 2,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.83
  },
  {
   "page": "/insights/pcba-quote-what-it-should-contain.html",
@@ -644,8 +750,10 @@
   "dash_all": 5,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/pcba-since-2008.html",
@@ -656,8 +764,10 @@
   "dash_all": 12,
   "honest": 1,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.6,
-  "dash_per_300": 0.4
+  "dash_per_300": 0.4,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/pcba-supplier-audit-checklist.html",
@@ -668,8 +778,10 @@
   "dash_all": 16,
   "honest": 1,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 1.7,
-  "dash_per_300": 0.5
+  "dash_per_300": 0.5,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/power-station-three-board-supplier.html",
@@ -680,8 +792,10 @@
   "dash_all": 8,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.2
+  "dash_per_300": 0.2,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/power-tool-motor-tabs-soldered.html",
@@ -692,8 +806,10 @@
   "dash_all": 3,
   "honest": 1,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/rack-bms-high-voltage-build-risk.html",
@@ -704,8 +820,10 @@
   "dash_all": 6,
   "honest": 1,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 1.3,
-  "dash_per_300": 0.2
+  "dash_per_300": 0.2,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/robot-joint-many-identical-boards.html",
@@ -716,8 +834,10 @@
   "dash_all": 3,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.3
+  "dash_per_300": 0.3,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/robot-vacuum-ict-decision.html",
@@ -728,8 +848,10 @@
   "dash_all": 10,
   "honest": 1,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.8,
-  "dash_per_300": 0.5
+  "dash_per_300": 0.5,
+  "tic_per_500": 0.38
  },
  {
   "page": "/insights/rugged-radio-coating-is-the-product.html",
@@ -740,8 +862,10 @@
   "dash_all": 4,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.3
+  "dash_per_300": 0.3,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/servo-drive-shared-stack-with-vfd.html",
@@ -752,8 +876,10 @@
   "dash_all": 6,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.2
+  "dash_per_300": 0.2,
+  "tic_per_500": 0.38
  },
  {
   "page": "/insights/shenzhen-pcba-factory-guide.html",
@@ -764,8 +890,10 @@
   "dash_all": 6,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/smart-glasses-hinge-yield.html",
@@ -776,8 +904,10 @@
   "dash_all": 2,
   "honest": 1,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/telecom-impedance-and-shield-cans.html",
@@ -788,8 +918,10 @@
   "dash_all": 1,
   "honest": 1,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.9,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/thermal-core-cleaning-and-masking.html",
@@ -800,8 +932,10 @@
   "dash_all": 4,
   "honest": 1,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.3
+  "dash_per_300": 0.3,
+  "tic_per_500": 0.5
  },
  {
   "page": "/insights/transmitter-board-seal-not-opamp.html",
@@ -812,8 +946,10 @@
   "dash_all": 4,
   "honest": 1,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.6
+  "dash_per_300": 0.6,
+  "tic_per_500": 0.47
  },
  {
   "page": "/insights/treadmill-large-board-mechanics.html",
@@ -824,8 +960,10 @@
   "dash_all": 12,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.5
+  "dash_per_300": 0.5,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/vfd-three-boards-one-quote.html",
@@ -836,8 +974,10 @@
   "dash_all": 2,
   "honest": 1,
   "tic": 2,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.8
  },
  {
   "page": "/insights/virtual-factory-audit.html",
@@ -848,8 +988,10 @@
   "dash_all": 8,
   "honest": 1,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.7,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/wearable-no-room-for-a-second-attempt.html",
@@ -860,8 +1002,10 @@
   "dash_all": 3,
   "honest": 1,
   "tic": 2,
+  "head_neg": 0,
   "neg_per_k": 1.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.97
  },
  {
   "page": "/insights/what-aoi-xray-cannot-catch.html",
@@ -872,8 +1016,10 @@
   "dash_all": 13,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.3
+  "dash_per_300": 0.3,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/what-is-hmlv-pcba.html",
@@ -884,8 +1030,10 @@
   "dash_all": 2,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.3
+  "dash_per_300": 0.3,
+  "tic_per_500": 0.49
  },
  {
   "page": "/insights/what-is-pcba.html",
@@ -896,8 +1044,10 @@
   "dash_all": 6,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.9,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/insights/why-the-second-run-costs-less.html",
@@ -908,8 +1058,10 @@
   "dash_all": 4,
   "honest": 1,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.52
  },
  {
   "page": "/applications/ai-power.html",
@@ -920,8 +1072,10 @@
   "dash_all": 4,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.8,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/applications/amr-agv.html",
@@ -932,8 +1086,10 @@
   "dash_all": 9,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.7,
-  "dash_per_300": 0.2
+  "dash_per_300": 0.2,
+  "tic_per_500": 0.35
  },
  {
   "page": "/applications/bess.html",
@@ -944,8 +1100,10 @@
   "dash_all": 4,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.8,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/applications/car-audio.html",
@@ -956,8 +1114,10 @@
   "dash_all": 9,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 1.9,
-  "dash_per_300": 0.4
+  "dash_per_300": 0.4,
+  "tic_per_500": 0.31
  },
  {
   "page": "/applications/dashcam.html",
@@ -968,8 +1128,10 @@
   "dash_all": 5,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/applications/dc-charger.html",
@@ -980,8 +1142,10 @@
   "dash_all": 12,
   "honest": 1,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.6,
-  "dash_per_300": 0.4
+  "dash_per_300": 0.4,
+  "tic_per_500": 0.0
  },
  {
   "page": "/applications/ebike.html",
@@ -992,8 +1156,10 @@
   "dash_all": 12,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.4
+  "dash_per_300": 0.4,
+  "tic_per_500": 0.37
  },
  {
   "page": "/applications/evse.html",
@@ -1004,8 +1170,10 @@
   "dash_all": 8,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.8,
-  "dash_per_300": 0.2
+  "dash_per_300": 0.2,
+  "tic_per_500": 0.0
  },
  {
   "page": "/applications/gnss.html",
@@ -1016,8 +1184,10 @@
   "dash_all": 6,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.2
+  "dash_per_300": 0.2,
+  "tic_per_500": 0.0
  },
  {
   "page": "/applications/hmi.html",
@@ -1028,8 +1198,10 @@
   "dash_all": 7,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.2
+  "dash_per_300": 0.2,
+  "tic_per_500": 0.41
  },
  {
   "page": "/applications/humanoid.html",
@@ -1040,8 +1212,10 @@
   "dash_all": 5,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.38
  },
  {
   "page": "/applications/induction-drive.html",
@@ -1052,8 +1226,10 @@
   "dash_all": 7,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/applications/instruments.html",
@@ -1064,8 +1240,10 @@
   "dash_all": 4,
   "honest": 1,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.7,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/applications/ip-camera.html",
@@ -1076,8 +1254,10 @@
   "dash_all": 5,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/applications/jump-starter.html",
@@ -1088,8 +1268,10 @@
   "dash_all": 9,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.8,
-  "dash_per_300": 0.2
+  "dash_per_300": 0.2,
+  "tic_per_500": 0.38
  },
  {
   "page": "/applications/led-display.html",
@@ -1100,8 +1282,10 @@
   "dash_all": 11,
   "honest": 0,
   "tic": 2,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.4
+  "dash_per_300": 0.4,
+  "tic_per_500": 0.63
  },
  {
   "page": "/applications/led-driver.html",
@@ -1112,8 +1296,10 @@
   "dash_all": 5,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.2
+  "dash_per_300": 0.2,
+  "tic_per_500": 0.0
  },
  {
   "page": "/applications/medical.html",
@@ -1124,8 +1310,10 @@
   "dash_all": 8,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 2.1,
-  "dash_per_300": 0.4
+  "dash_per_300": 0.4,
+  "tic_per_500": 0.35
  },
  {
   "page": "/applications/off-highway.html",
@@ -1136,8 +1324,10 @@
   "dash_all": 12,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.6,
-  "dash_per_300": 0.5
+  "dash_per_300": 0.5,
+  "tic_per_500": 0.3
  },
  {
   "page": "/applications/parking-sensor.html",
@@ -1148,8 +1338,10 @@
   "dash_all": 3,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/applications/pos-terminal.html",
@@ -1160,8 +1352,10 @@
   "dash_all": 10,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 1.1,
-  "dash_per_300": 0.2
+  "dash_per_300": 0.2,
+  "tic_per_500": 0.27
  },
  {
   "page": "/applications/power-station.html",
@@ -1172,8 +1366,10 @@
   "dash_all": 6,
   "honest": 1,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.8,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.38
  },
  {
   "page": "/applications/power-tool.html",
@@ -1184,8 +1380,10 @@
   "dash_all": 9,
   "honest": 1,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.2
+  "dash_per_300": 0.2,
+  "tic_per_500": 0.0
  },
  {
   "page": "/applications/residential-storage.html",
@@ -1196,8 +1394,10 @@
   "dash_all": 6,
   "honest": 1,
   "tic": 0,
+  "head_neg": 1,
   "neg_per_k": 1.2,
-  "dash_per_300": 0.4
+  "dash_per_300": 0.4,
+  "tic_per_500": 0.0
  },
  {
   "page": "/applications/robot-vacuum.html",
@@ -1208,8 +1408,10 @@
   "dash_all": 11,
   "honest": 1,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.8,
-  "dash_per_300": 0.5
+  "dash_per_300": 0.5,
+  "tic_per_500": 0.0
  },
  {
   "page": "/applications/rugged-radio.html",
@@ -1220,8 +1422,10 @@
   "dash_all": 5,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.36
  },
  {
   "page": "/applications/sensors.html",
@@ -1232,8 +1436,10 @@
   "dash_all": 10,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.2
+  "dash_per_300": 0.2,
+  "tic_per_500": 0.0
  },
  {
   "page": "/applications/servo.html",
@@ -1244,8 +1450,10 @@
   "dash_all": 8,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/applications/smart-glasses.html",
@@ -1256,8 +1464,10 @@
   "dash_all": 3,
   "honest": 1,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/applications/storage-safety.html",
@@ -1268,8 +1478,10 @@
   "dash_all": 9,
   "honest": 1,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.4
+  "dash_per_300": 0.4,
+  "tic_per_500": 0.0
  },
  {
   "page": "/applications/telecom.html",
@@ -1280,8 +1492,10 @@
   "dash_all": 8,
   "honest": 1,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.2
+  "dash_per_300": 0.2,
+  "tic_per_500": 0.37
  },
  {
   "page": "/applications/thermal-imaging.html",
@@ -1292,8 +1506,10 @@
   "dash_all": 4,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  },
  {
   "page": "/applications/treadmill.html",
@@ -1304,8 +1520,10 @@
   "dash_all": 8,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.2
+  "dash_per_300": 0.2,
+  "tic_per_500": 0.0
  },
  {
   "page": "/applications/uav.html",
@@ -1316,8 +1534,10 @@
   "dash_all": 7,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 2.1,
-  "dash_per_300": 0.2
+  "dash_per_300": 0.2,
+  "tic_per_500": 0.0
  },
  {
   "page": "/applications/vfd.html",
@@ -1328,8 +1548,10 @@
   "dash_all": 12,
   "honest": 0,
   "tic": 1,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.2
+  "dash_per_300": 0.2,
+  "tic_per_500": 0.35
  },
  {
   "page": "/applications/wearables.html",
@@ -1340,7 +1562,9 @@
   "dash_all": 6,
   "honest": 0,
   "tic": 0,
+  "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
  }
 ]

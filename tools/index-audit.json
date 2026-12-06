@@ -561,7 +561,7 @@
  },
  {
   "page": "/choose-a-pcba-supplier.html",
-  "words": 1834,
+  "words": 1838,
   "kb": 78.5,
   "depth": 1,
   "indeg": 112,
@@ -603,7 +603,7 @@
  },
  {
   "page": "/defence-robotics.html",
-  "words": 2082,
+  "words": 2085,
   "kb": 86.8,
   "depth": 1,
   "indeg": 111,
@@ -617,7 +617,7 @@
  },
  {
   "page": "/energy-storage.html",
-  "words": 2621,
+  "words": 2624,
   "kb": 93.0,
   "depth": 1,
   "indeg": 111,
@@ -645,7 +645,7 @@
  },
  {
   "page": "/industrial-drives.html",
-  "words": 2743,
+  "words": 2746,
   "kb": 93.3,
   "depth": 1,
   "indeg": 111,
@@ -659,7 +659,7 @@
  },
  {
   "page": "/insights.html",
-  "words": 3383,
+  "words": 3385,
   "kb": 173.5,
   "depth": 1,
   "indeg": 112,
@@ -701,7 +701,7 @@
  },
  {
   "page": "/insights/1u-rectifier-thermal-joint.html",
-  "words": 1754,
+  "words": 1758,
   "kb": 63.4,
   "depth": 2,
   "indeg": 6,
@@ -757,7 +757,7 @@
  },
  {
   "page": "/insights/car-amplifier-voids-not-watts.html",
-  "words": 1407,
+  "words": 1409,
   "kb": 61.5,
   "depth": 2,
   "indeg": 5,
@@ -771,7 +771,7 @@
  },
  {
   "page": "/insights/consigned-vs-turnkey-pcba.html",
-  "words": 1686,
+  "words": 1689,
   "kb": 65.4,
   "depth": 2,
   "indeg": 4,
@@ -841,17 +841,17 @@
  },
  {
   "page": "/insights/ecn-cut-in-point-mid-build.html",
-  "words": 1776,
-  "kb": 63.4,
+  "words": 2013,
+  "kb": 67.2,
   "depth": 2,
   "indeg": 6,
   "in_sitemap": true,
   "robots": "index, follow, max-image-preview:large",
   "title": "ECN Mid-Build: Cut-In Point and What Gets Re-Run",
-  "desc": "A change order has one useful question: which operation it reaches first. Cut-in point by change type, what each one re-runs, and how work in progress is dispositioned.",
+  "desc": "A change order has one useful question: which operation it reaches first. Cut-in point by change type, what each re-runs, and who signs for work in progress.",
   "canonical": "https://tenmaypcba.com/insights/ecn-cut-in-point-mid-build.html",
   "h1": "An ECN that lands mid-build: where the cut-in point goes, and what has to be re-run",
-  "ld": 6
+  "ld": 7
  },
  {
   "page": "/insights/evse-audit-record-set.html",
@@ -1485,7 +1485,7 @@
  },
  {
   "page": "/medical-instruments.html",
-  "words": 2684,
+  "words": 2687,
   "kb": 91.1,
   "depth": 1,
   "indeg": 111,
@@ -1499,7 +1499,7 @@
  },
  {
   "page": "/pcba-cost-and-quotes.html",
-  "words": 1438,
+  "words": 1444,
   "kb": 69.2,
   "depth": 1,
   "indeg": 112,
@@ -1513,8 +1513,8 @@
  },
  {
   "page": "/pcba-process-limits.html",
-  "words": 1387,
-  "kb": 67.9,
+  "words": 1391,
+  "kb": 68.0,
   "depth": 1,
   "indeg": 112,
   "in_sitemap": true,
@@ -1569,8 +1569,8 @@
  },
  {
   "page": "/where-build-risk-sits.html",
-  "words": 2641,
-  "kb": 93.8,
+  "words": 2645,
+  "kb": 93.9,
   "depth": 1,
   "indeg": 112,
   "in_sitemap": true,

@@ -6,6 +6,7 @@ Rules measured here (the rest of that standard is judgement, not a counter):
   - "X, not Y" <= 1 per page
   - em dash insertion (— ... —) <= 1 per 300 words
   - honest / straight answers <= 1 per page
+  - negative statement in the first 100 words <= 1
   - closing tics ("That is why", "That is the whole point") <= 1 per 500 words
 Main content only: nav, header, footer and scripts are stripped first, because
 the chrome repeats on every page and would swamp the counts.
@@ -79,11 +80,13 @@ for dp, _, fs in os.walk(ROOT):
             dash_all=len(DASH_ALL.findall(t)),
             honest=len(HONEST.findall(t)),
             tic=len(TIC.findall(t)),
+            head_neg=boundaries(' '.join(t.split()[:100])),
         ))
 
 for r in rows:
     r['neg_per_k'] = round(r['neg'] / r['words'] * 1000, 1)
     r['dash_per_300'] = round(r['dash'] / r['words'] * 300, 1)
+    r['tic_per_500'] = round(r['tic'] / r['words'] * 500, 2)
 
 json.dump(rows, open('tools/style-audit.json', 'w'), ensure_ascii=False, indent=1)
 
@@ -92,6 +95,8 @@ fails = {
     '", not" > 1': [r for r in rows if r['xnoty'] > 1],
     'em dash > 1/300w': [r for r in rows if r['dash_per_300'] > 1],
     'honest > 1': [r for r in rows if r['honest'] > 1],
+    'first 100w neg > 1': [r for r in rows if r['head_neg'] > 1],
+    'closing tic >1/500w': [r for r in rows if r['tic_per_500'] > 1],
 }
 print(f'pages checked {len(rows)}')
 for k, v in fails.items():
@@ -105,3 +110,8 @@ for r in sorted(rows, key=lambda r: -r['xnoty'])[:8]:
 print('\nworst em dash per 300 words:')
 for r in sorted(rows, key=lambda r: -r['dash_per_300'])[:8]:
     print(f"  {r['dash_per_300']:5.1f}  pair {r['dash']:3} all {r['dash_all']:3}  {r['page']}")
+
+print('\nworst closing tic per 500 words:')
+for r in sorted(rows, key=lambda r: -r['tic_per_500'])[:5]:
+    print(f"  {r['tic_per_500']:5.2f}  tic {r['tic']:2}  {r['page']}")
+
