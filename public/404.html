@@ -56,6 +56,25 @@
       .links a { color: #2f6b4f; text-decoration: none; font-size: 14px; }
       .links a:hover { text-decoration: underline; }
     </style>
+    <script>
+      /* Directory form of a real page. GitHub Pages answers /insights/ by looking
+       * for /insights/index.html, which the build does not emit, so the whole
+       * directory form 404s while /insights.html sits there at 200.
+       *
+       * The two hub directories get a real 301 at the Cloudflare edge. Deeper
+       * ones cannot: the edge would need regex_replace() to turn the last slash
+       * into ".html", and Cloudflare gate that function to the Business plan.
+       * So this page does it in the browser instead.
+       *
+       * It cannot loop. The rewrite always removes the trailing slash, so the
+       * second answer has nothing left to strip and falls through to this page.
+       */
+      (function () {
+        var path = location.pathname;
+        if (path.length < 3 || path.charAt(path.length - 1) !== '/') return;
+        location.replace(path.slice(0, -1) + '.html' + location.search + location.hash);
+      })();
+    </script>
   </head>
   <body>
     <main class="card">

@@ -408,7 +408,7 @@ export const ROUTE_HEADS = {
   '/medical-instruments': {
     title: 'Instrument, Medical & Telecom PCBA: Who Calibrates | TENMAY',
     description:
-      'Instrument front ends, medical acquisition and line cards: who produces the calibration figure, what ISO 9001 covers here, and why ISO 13485 and NEBS are not held.',
+      'Instrument front ends, medical acquisition and line cards: who produces the calibration figure, what ISO 9001 covers, and why ISO 13485 and NEBS are absent.',
     ogTitle: 'Instruments, Medical and Telecom PCBA — Who Signs the Number',
     ogDescription:
       'Three families whose certificate number is produced elsewhere: a front end, a lot record and a controlled stackup. What is built and inspected here, and what is metrology.',

@@ -19,6 +19,18 @@
 /applications/parking-sensor /applications/parking-sensor.html 301
 /applications/evse /applications/evse.html 301
 
+# Directory form. GitHub Pages answers /insights/ by looking for
+# /insights/index.html and returns 404, while /insights.html answers 200 — the
+# only two URLs on the site shaped this way. Both are live as 301s in a
+# Cloudflare Redirect Rule; echoed here so the intent survives a host change.
+/insights/ /insights.html 301
+/applications/ /applications.html 301
+
+# Deeper trailing slashes (/insights/what-is-pcba/) cannot be written as one
+# rule: the edge would need regex_replace() to turn the last slash into ".html",
+# which Cloudflare gate to the Business plan. public/404.html rewrites them in
+# the browser instead.
+
 # www → apex. GitHub Pages ignores this file entirely; the live redirect has to
 # be done at the host/DNS layer (a Cloudflare Redirect Rule on the www hostname).
 # Kept here so the rule is version-controlled and starts working the day the site
