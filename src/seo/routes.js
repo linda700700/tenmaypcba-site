@@ -10,6 +10,7 @@
 
 import { TOPICS } from '../data/topics';
 import { FAMILY_COUNT } from '../data/applicationFamilyIndex';
+import { hubFor } from '../data/scenarioHubs';
 
 export const SITE_URL = 'https://tenmaypcba.com';
 
@@ -384,6 +385,17 @@ export const ROUTE_HEADS = {
     ogTitle: 'Defence, Aerospace and Robotics PCBA',
     ogDescription:
       'What this floor holds, what it does not, and the four conditions that put a programme outside it — stated before the price.',
+  },
+  /* Vertical scenario hub: energy storage. Its members are family pages, not
+   * notes, so the copy lives in data/scenarioHubs.js and only the head is here.
+   * Further hubs of the same shape get one block each, not a new page. */
+  '/energy-storage': {
+    title: 'Energy Storage PCBA: BESS, Home Battery & Safety | TENMAY',
+    description:
+      'BESS BMU, rack master, home storage and detection boards: what a storage build record needs, and the UL, grid-code and EN 54 approvals this floor does not hold.',
+    ogTitle: 'Energy Storage PCBA — Where the Safety Chain Is Decided',
+    ogDescription:
+      'Four board families, four deciding steps, and the five programme conditions that put a storage build outside this floor — stated before the price.',
   },
   '/capabilities': {
     title: 'PCBA Manufacturing Capabilities & Equipment | TENMAY',

@@ -2,6 +2,7 @@ import React from 'react';
 import { MapPin, Phone, Mail, ShieldCheck, ArrowUp, MessageCircle, ArrowRight } from 'lucide-react';
 import { COMPANY, waLink, DEFAULT_WA_TEXT } from '../data/company';
 import { TOPICS } from '../data/topics';
+import { SCENARIO_HUBS } from '../data/scenarioHubs';
 
 export default function Footer() {
   const scrollToTop = () => {
@@ -165,6 +166,42 @@ export default function Footer() {
                   </span>
                   <span className="block text-[11px] leading-snug text-slate-400 mt-0.5">
                     {hub.blurb}
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+
+        {/* The vertical scenario hubs, on every page for the same reason the four
+            guides above are: each one answers a question that spans several board
+            families, and a buyer shopping a whole programme enters there rather
+            than on a single family page. Rendered from the same module the hub
+            pages render from, so a new hub appears here without a second edit. */}
+        <div className="pt-2 pb-6">
+          <div className="text-xs font-bold uppercase tracking-wider text-white mb-4">
+            Sector dossiers
+          </div>
+          <ul className="grid grid-cols-1 gap-x-8 gap-y-3 sm:grid-cols-2">
+            <li>
+              <a href="/defence-robotics.html" className="block group">
+                <span className="block text-[13px] font-semibold text-slate-200 group-hover:text-white transition-colors">
+                  Defence, aerospace &amp; robotics
+                </span>
+                <span className="block text-[11px] leading-snug text-slate-400 mt-0.5">
+                  what standard this floor holds, and what it does not
+                </span>
+              </a>
+            </li>
+            {Object.values(SCENARIO_HUBS).map((hub) => (
+              <li key={hub.slug}>
+                <a href={`/${hub.slug}.html`} className="block group">
+                  <span className="block text-[13px] font-semibold text-slate-200 group-hover:text-white transition-colors">
+                    {hub.kicker.split('·')[0].trim()}
+                  </span>
+                  <span className="block text-[11px] leading-snug text-slate-400 mt-0.5">
+                    {`${hub.members.length} families, and where the safety chain is decided`}
                   </span>
                 </a>
               </li>

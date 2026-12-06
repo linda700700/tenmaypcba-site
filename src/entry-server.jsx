@@ -6,6 +6,7 @@ import { ARTICLES, articleHead } from './lib/insights';
 import { FAMILIES } from './data/applicationFamilyIndex';
 import { TOPIC_BY_PATH, TOPIC_BY_SLUG, topicSlugs, topicForArticle } from './data/topics';
 import { resolvePage } from './lib/routePage';
+import { hubFor } from './data/scenarioHubs';
 import ArticlePage from './pages/ArticlePage';
 import ApplicationFamilyPage from './pages/ApplicationFamilyPage';
 import ApplicationsPage from './pages/ApplicationsPage';
@@ -17,6 +18,7 @@ import DefenceRoboticsPage from './pages/DefenceRoboticsPage';
 import InsightsPage from './pages/InsightsPage';
 import PrivacyPage from './pages/PrivacyPage';
 import RfqPage from './pages/RfqPage';
+import ScenarioHubPage from './pages/ScenarioHubPage';
 import TermsPage from './pages/TermsPage';
 import TopicPage from './pages/TopicPage';
 
@@ -58,6 +60,7 @@ const PAGES = {
   InsightsPage,
   PrivacyPage,
   RfqPage,
+  ScenarioHubPage,
   TermsPage,
   TopicPage,
 };
@@ -114,6 +117,13 @@ function shareImage(path) {
   // programme buyers recognise in a chat preview.
   if (path === '/defence-robotics') {
     return { image: '/assets/images/case-uav.webp', width: 1400, height: 933 };
+  }
+  /* A scenario hub leads with the photograph of the family it argues from, the
+   * same way the defence index leads with the flight controller. */
+  const hub = hubFor(path);
+  if (hub) {
+    const lead = FAMILIES[hub.members[0]];
+    if (lead) return { image: lead.image, width: 1400, height: 933 };
   }
   /* The seven pages above, and — through the note branch below — every note in
    * the hub they belong to. Until now 69 of 107 routes advertised
@@ -174,7 +184,7 @@ export const routes = [
         ? '0.3'
         : // A hub sits just under a service page: it is a landing page for a
           // question, but it is not the page a buyer should quote from.
-        TOPIC_BY_PATH[path] || path === '/defence-robotics'
+        TOPIC_BY_PATH[path] || path === '/defence-robotics' || hubFor(path)
         ? '0.8'
         : '0.9',
   })),

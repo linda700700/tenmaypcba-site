@@ -1,9 +1,10 @@
 import React, { useEffect, useState } from 'react';
 import {
-  ArrowRight, ChevronRight, MessageCircle, Layers, Gauge, PackageCheck,
+  ArrowRight, ChevronRight, MessageCircle, Layers, Gauge, PackageCheck, Zap,
   AlertTriangle, Quote, CheckCircle2, ShieldCheck,
 } from 'lucide-react';
 import { SECTORS, USE_CASE_FAQ, SECTOR_SPECS } from '../data/useCases';
+import { SCENARIO_HUBS } from '../data/scenarioHubs';
 import { FAMILIES, FAMILY_COUNT } from '../data/applicationFamilyIndex';
 import { familyFacts } from '../data/familyCards';
 import { waLink, DEFAULT_WA_TEXT } from '../data/company';
@@ -372,6 +373,26 @@ export default function ApplicationsPage({ initialHash = '' }) {
                     </span>
                   </span>
                 </a>
+
+                {/* The vertical dossiers, rendered from the same data the hub pages
+                    render from. Visible on every sector for the reason above: a
+                    crawler only sees what is in the markup. */}
+                {Object.values(SCENARIO_HUBS).map((hub) => (
+                  <a
+                    key={hub.slug}
+                    href={`/${hub.slug}.html`}
+                    className="group mt-3 flex items-start gap-2.5 rounded-lg border border-brand-200 bg-white px-3.5 py-3 text-[13.5px] font-semibold leading-snug text-brand-900 transition-colors hover:border-brand-500"
+                  >
+                    <Zap className="mt-0.5 h-4 w-4 shrink-0 text-brand-700" />
+                    <span>
+                      {`${hub.members.length} board families inside one system: which link of the safety chain a PCB decides, and which approvals this floor does not hold.`}
+                      <span className="mt-1 flex items-center gap-1 text-[12.5px] font-bold text-brand-700">
+                        {`${hub.kicker.split('·')[0].trim()} dossier`}
+                        <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+                      </span>
+                    </span>
+                  </a>
+                ))}
                 <div className="mt-5 flex items-center gap-2 border-t border-slate-100 pt-4 text-[13.5px] text-slate-600">
                   <Layers className="h-4 w-4 text-brand-600" />
                   Same floor, same inspection, every family

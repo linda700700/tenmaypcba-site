@@ -4,6 +4,7 @@ import { FOUNDER } from '../data/people';
 import { USE_CASE_FAQ } from '../data/useCases';
 import { FAMILIES, FAMILY_SLUGS } from '../data/applicationFamilyIndex';
 import { TOPIC_BY_PATH } from '../data/topics';
+import { SCENARIO_HUBS, SCENARIO_PATHS } from '../data/scenarioHubs';
 import { FAQS } from '../data/faq';
 import { canonicalFor, ROUTE_HEADS } from '../seo/routes';
 import { resolveHead } from '../lib/head';
@@ -49,6 +50,7 @@ const OWN_PAGE_ENTITY = new Set([
   '/pcba-cost-and-quotes',
   '/pcba-process-limits',
   '/defence-robotics',
+  ...SCENARIO_PATHS,
 ]);
 
 function familyFor(path) {
@@ -75,6 +77,11 @@ function breadcrumbsFor(path) {
      * trail follows the real navigation rather than the URL depth. */
     trail.push({ name: 'Insights', path: '/insights' });
     trail.push({ name: TOPIC_BY_PATH[path].navLabel, path });
+  } else if (SCENARIO_HUBS[path]) {
+    /* A vertical scenario hub sits under Applications in the navigation, so the
+     * trail follows the nav rather than the URL depth. */
+    trail.push({ name: 'Applications', path: '/applications' });
+    trail.push({ name: SCENARIO_HUBS[path].kicker, path });
   } else if (path === '/defence-robotics') {
     /* Sits under Applications in the navigation, so the trail follows the nav
      * rather than the URL depth. */

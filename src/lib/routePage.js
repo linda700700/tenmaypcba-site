@@ -20,6 +20,7 @@
 
 import { TOPIC_BY_PATH } from '../data/topics';
 import { articleBySlug } from './insights';
+import { hubFor } from '../data/scenarioHubs';
 
 /* Trailing slash and the .html suffix are cosmetic here: the host serves both
  * forms and the canonical URL drops both. */
@@ -34,6 +35,9 @@ export function resolvePage(rawPath, hash = '') {
   const path = normalizePath(rawPath);
 
   if (path === '/defence-robotics') return { name: 'DefenceRoboticsPage', props: {} };
+  /* Vertical scenario hubs (/energy-storage, …) are data-driven, so the
+   * test is a lookup rather than one line per hub. */
+  if (hubFor(path)) return { name: 'ScenarioHubPage', props: { hub: hubFor(path) } };
   if (TOPIC_BY_PATH[path]) return { name: 'TopicPage', props: { topic: TOPIC_BY_PATH[path] } };
   if (path.startsWith('/insights/')) {
     const article = articleBySlug(path.slice('/insights/'.length));
