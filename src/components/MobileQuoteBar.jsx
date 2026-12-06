@@ -48,7 +48,7 @@ export default function MobileQuoteBar({ path = '/' }) {
       <div className="flex items-center gap-2">
         <a
           href="/rfq.html"
-          className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-lg bg-white px-3 py-2.5 text-[13.5px] font-bold text-brand-900"
+          className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-1.5 rounded-lg bg-white px-3 py-2.5 text-[13.5px] font-bold leading-tight text-brand-900"
         >
           Send files for a quote
           <ArrowRight className="h-3.5 w-3.5" />

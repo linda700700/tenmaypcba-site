@@ -409,13 +409,16 @@ div[id]:not([id='root']) {
    at 16–22 px tall, which is a miss on a phone. Padding and a minimum height,
    never a bigger font: nothing should look heavier than it did.
    Scoped on purpose — a link inside a sentence keeps its own line box. */
+/* `a.inline-flex` is a type-plus-class selector, so it outranks a Tailwind
+   utility: without the guard below it silently beat `min-h-[44px]` on the
+   phone quote bar and rendered a primary button 37 px tall. */
 footer a,
 footer button,
 nav[class*="text-[13px]"] a,
-a.inline-flex,
-a.flex,
-button.inline-flex,
-button.flex {
+a.inline-flex:not([class*="min-h-"]),
+a.flex:not([class*="min-h-"]),
+button.inline-flex:not([class*="min-h-"]),
+button.flex:not([class*="min-h-"]) {
   min-height: 24px;
 }
 footer a,
@@ -428,8 +431,11 @@ nav[class*="text-[13px]"] a {
 /* The last two: section-header links set in 12.5 and 13.5 px. They are plain
    inline anchors, so expand the box with padding and pull it back with a
    negative margin — the hit area grows, the layout does not move. */
-a[class*="text-[12.5px]"],
-a[class*="text-[13.5px]"] {
+/* Anchors that are styled as buttons carry their own padding and background;
+   the text-link trick above must not reach them, or `padding-block: 3px` beats
+   `py-2.5` in the cascade and a 44 px button renders 24 px tall. */
+a[class*="text-[12.5px]"]:not([class*="bg-"]):not([class*="py-"]),
+a[class*="text-[13.5px]"]:not([class*="bg-"]):not([class*="py-"]) {
   padding-block: 3px;
   margin-block: -3px;
 }
