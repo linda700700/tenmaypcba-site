@@ -201,7 +201,7 @@ export default function Footer() {
                     {hub.kicker.split('·')[0].trim()}
                   </span>
                   <span className="block text-[11px] leading-snug text-slate-400 mt-0.5">
-                    {`${hub.members.length} families, and where the safety chain is decided`}
+                     {hub.footerLine || `${hub.members.length} families in one programme`}
                   </span>
                 </a>
               </li>

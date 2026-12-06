@@ -30,6 +30,28 @@ export const SCENARIO_HUBS = {
     members: ['bess', 'residential-storage', 'storage-safety', 'power-station'],
 
     kicker: 'Energy storage · four board families',
+    /* One line for the index card and the footer column; the kicker before the
+       middot is the label those two places print. */
+    tagline:
+      'Four board families inside one system: which link of the safety chain a PCB decides, and which approvals this floor does not hold.',
+    faqHeading: 'The questions a storage programme asks first',
+    footerLine: 'four families, and where the safety chain is decided',
+    sidebarHeading: 'Programme questions, in order',
+    wrongShopCaption:
+      'Conditions a storage programme can be checked against before a quote is requested',
+    sendList: [
+      'Gerber or ODB++ with the drill file',
+      'BOM with manufacturer part numbers',
+      'Coating or masking drawing, if the board is coated',
+      'Quantity, target date, and any certificate the contract names',
+    ],
+    questions: [
+      'Does the safety case lean on a certificate — 9540A, 1741, EN 54, UN38.3? If yes, this floor is the wrong one and the panel above says why.',
+      'Which board is the one the failure would be traced to, and is its gap or its cleanliness already drawn?',
+      'What is the board count per unit, and is the batch band per unit or per board?',
+      'What has to be coated, masked, potted or shielded — and is that a drawing rather than a message?',
+      'Which inspection record has to survive the audit, and for how many years?',
+    ],
     h1: 'Energy storage boards: where the safety chain is decided, and which link is a PCB',
     lede:
       'A storage system is a safety argument with boards inside it. The cell, the pack, the rack, the cabinet and the grid connection each have a claim to make, and most of those claims are not an assembler’s to make. This page sorts the four board families by which link of the chain each one actually decides, states what is held here, and names the certificates that are not.',
@@ -212,6 +234,216 @@ export const SCENARIO_HUBS = {
     ],
 
     /* The up-links at the foot. */
+    up: [
+      { label: 'All board families by application', href: '/applications.html' },
+      { label: 'Line capabilities and equipment', href: '/capabilities.html' },
+      { label: 'Company record and licence', href: '/company.html' },
+    ],
+  },
+
+  /* ------------------------------------------------------------------------
+   * Drives and motion. The second hub, and the test of whether the component
+   * above is really data-driven: it asks a question from a third direction —
+   * not "what certificate do you hold" (defence) and not "which link of the
+   * safety chain is a PCB" (storage), but "which acceptance test never happens
+   * in this building". Every drive family on the site answers that the same
+   * way: the load is somebody else's. */
+  '/industrial-drives': {
+    slug: 'industrial-drives',
+    members: ['vfd', 'servo', 'amr-agv', 'induction-drive'],
+
+    kicker: 'Industrial drives & motion · four board families',
+    h1: 'Drive and motion boards: the test that decides the job is not run in this building',
+    lede:
+      'A drive is accepted with a motor on it, a mobile robot with a chassis under it, and an induction board with a pan standing on it. None of those three loads exists on this floor, and no wording here should be read as a claim that it does. What this page does is sort the four families by where their acceptance test actually happens, state what is built and inspected here, and name the certificates and qualifications that are not.',
+    tagline:
+      'Four drive families, one shared gap: the motor, the chassis and the pan are the test bench, and none of the three is in this building.',
+    faqHeading: 'The questions a drive programme asks first',
+    footerLine: 'four families, and the test none of them runs here',
+    sidebarHeading: 'The acceptance question, in order',
+    wrongShopCaption:
+      'Conditions that put a drive programme outside this floor, checkable before a quote is asked for',
+    sendList: [
+      'Gerber or ODB++ with the drill file',
+      'BOM with manufacturer part numbers',
+      'Coating or masking drawing, if the board is coated',
+      'Stack-up and copper weight on a power board, and any thermal-pad requirement',
+    ],
+    questions: [
+      'Where does the acceptance test happen — in your plant, at a test house, or did you expect it here?',
+      'Which board carries the current, and is its copper weight and thermal pad already on the drawing?',
+      'How many boards make one shippable unit, and does the set ship together or board by board?',
+      'What has to be soldered by hand — terminal blocks, bus bars, busbars to a laminate — and is that priced as its own line?',
+      'Which standard does the contract name, and is it a board requirement or a machine requirement?',
+    ],
+
+    standards: [
+      {
+        standard: 'ISO 9001:2015',
+        held: true,
+        detail:
+          'Held, and it is what the build record rests on: one stencil, one programme and one profile fixed per lot, with paste-print and reflow data kept with the batch.',
+      },
+      {
+        standard: 'IATF 16949',
+        held: false,
+        detail:
+          'Not held. This floor holds ISO 9001 only, so a Tier supply position into a vehicle manufacturer is outside what it can support.',
+      },
+      {
+        standard: 'Functional safety — ISO 13849 / IEC 61508',
+        held: false,
+        detail:
+          'Not held, and no PL or SIL claim is made. A safety function is certified on the machine, with a test house, not on the board that carries it.',
+      },
+      {
+        standard: 'EMC — pre-compliance or compliance',
+        held: false,
+        detail:
+          'Not tested. There is no chamber here and no pre-scan, so a programme that puts EMC on the critical path before the first batch is planning around a gap.',
+      },
+      {
+        standard: 'CE / CCC / UL marks on the finished unit',
+        held: false,
+        detail:
+          'Granted to the appliance or the machine, not to a board. The board is built to the drawing; the declaration is the brand owner’s to make.',
+      },
+    ],
+
+    intro: {
+      heading: 'One gap is shared by all four, and it is a test bench',
+      paras: [
+        'Everything in this group is judged by what happens when current is pushed into something that moves, heats or resonates: a motor on a load bank, a chassis on a floor, a coil under a pan. That test is not run in this building on any of the four families, and no wording on this site should be read as a claim that it is.',
+        'That single gap shapes the quote more than any placement capability does. If the acceptance test lives at your plant, the board arrives as a sub-assembly with inspection evidence attached and the test is a line in your build, not a dispute. If a purchase order quietly assumes the assembler proves the drive, the gap surfaces after tooling, and both sides lose a month on a conversation that could have happened at the enquiry.',
+        'What is held is the part before the test: ISO 9001:2015, a defined build record per lot, heavy-copper power stages reflowed to a profile developed per board rather than reused, through-hole terminals and bus bars soldered in-house, and X-ray on the joints where voiding is invisible from the surface. That is the evidence the acceptance test is built on. It is not the test.',
+      ],
+    },
+
+    deciding: [
+      {
+        slug: 'vfd',
+        deciding: 'Reflow profile decides the power board, not placement accuracy',
+        here:
+          'A thick-copper ground pour and a row of electrolytics heat unevenly, so the profile is developed per board; terminal blocks and bus bars soldered in-house; X-ray on the IGBT and thermal-pad joints',
+        yours:
+          'Load-bank and motor test, firmware validation, EMC, and the CE or UL declaration on the drive',
+      },
+      {
+        slug: 'servo',
+        deciding: 'The same stack in a smaller frame, and the loop closes somewhere else',
+        here:
+          'Gate drive and current-sense front end placed and inspected at a finer pitch, encoder or fieldbus connector seated and pull-checked on the first article',
+        yours:
+          'Encoder alignment, loop tuning, motor-coupled functional test and the machine-level safety function',
+      },
+      {
+        slug: 'amr-agv',
+        deciding: 'Tens of amps per wheel through a connector, on a board that then moves',
+        here:
+          'Isolation respected in layout, heavy-copper drive stage built, connectors and coating to a drawing rather than to a message',
+        yours:
+          'Motor-load test on a running chassis, vehicle-level safety certification and the standards file',
+      },
+      {
+        slug: 'induction-drive',
+        deciding: 'The board is judged at the pan, and the pan is never connected here',
+        here:
+          'IGBT half-bridge and resonant capacitors placed and reflowed to a per-board profile, X-ray on the bridge joints, coating with the coil-side masked',
+        yours:
+          'Output power, efficiency and temperature rise under a real load, EMC, and CCC, CE or UL for the appliance',
+      },
+    ],
+
+    wrongShop: [
+      {
+        condition: 'The motor, the chassis or the pan is part of the acceptance test',
+        needs: 'A load bank, a running chassis or a resonant load — and somebody to sign the result',
+        here: 'Not here. The board is proven by inspection, never by running a load, and no test report is issued from this floor.',
+      },
+      {
+        condition: 'The contract names IATF 16949',
+        needs: 'Automotive-grade process control and a Tier supply position',
+        here: 'Not held. ISO 9001 only; the status panel above says so before the price does.',
+      },
+      {
+        condition: 'A functional-safety claim sits on the board itself — a PL or a SIL',
+        needs: 'ISO 13849 or IEC 61508 certification of the safety function',
+        here: 'Not held and not claimed. The function is certified on the machine, with a test house.',
+      },
+      {
+        condition: 'EMC has to be pre-scanned or certified before the first batch ships',
+        needs: 'A chamber or a test house on the critical path, and a report that goes with the unit',
+        here: 'No EMC testing of any kind here. The declaration belongs to the brand owner.',
+      },
+      {
+        condition: 'The board has to be potted, encapsulated or bonded to a heat spreader',
+        needs: 'Potting, encapsulation and thermal bonding as process steps, not as a note on a drawing',
+        here: 'Not done here. Conformal coating is the only protection applied on this floor.',
+      },
+    ],
+
+    quantity: {
+      heading: 'Board count per unit, and the two order shapes underneath it',
+      lede:
+        'This group is not one purchasing problem. A drive cabinet takes three boards at a few hundred sets and is dominated by setup and first-article work; an appliance board takes one to three boards at a thousand and up, where a high-mix floor stops being the cheapest option. Both are honest lines on the same page.',
+      columns: ['Board family', 'Boards per unit', 'Typical batch', 'What the process leans on'],
+    },
+
+    closing: {
+      heading: 'What a drive programme asks for that a board shop cannot answer alone',
+      paras: [
+        'Three things, and all three are boundary questions rather than capability questions. The first is where the acceptance test sits, because a drive that has not seen a motor has not been accepted, only assembled. The second is who owns the declaration — the mark on the unit, the EMC report, the safety function — because none of those is issued to an assembler and a contract that assumes otherwise is a contract with a hole in it.',
+        'The third is the hand-soldered content. A power board is not a placement job: terminal blocks, bus bars, relays and the joints that carry the current are soldered by hand or selectively, and that labour is a real line on the quote rather than a rounding error. Asking for it to be broken out is the fastest way to compare two quotes that look different for a reason.',
+        'None of that is a claim about capability. It is a description of where the boundary sits, and every line of it can be checked on a first article rather than taken on a promise.',
+      ],
+    },
+
+    faq: [
+      {
+        q: 'Which acceptance test in a drive programme can this floor not run?',
+        a: 'The one with a motor on it. There is no load bank, no running chassis and no resonant load here, so output power, efficiency, temperature rise under load and the commutation boundary are all unmeasured at this stage. What is provided instead is the evidence the acceptance test is built on: SPI before reflow, AOI after it, X-ray on the power joints where voiding is invisible from the surface, the reflow profile used, and material lot traceability for that build.',
+      },
+      {
+        q: 'Do you hold IATF 16949?',
+        a: 'No. This floor holds ISO 9001 with a scope of processing and assembly of digital electronics. An equipment maker or an aftermarket supplier is unaffected by that. A Tier supply position into a vehicle manufacturer is outside what the certificate supports, and that is worth knowing before an audit discovers it rather than after.',
+      },
+      {
+        q: 'Can you measure efficiency or temperature rise on a power stage?',
+        a: 'No. Both need the board loaded, and loading a power stage means the load, the instrumentation and the thermal environment — none of which exist here. What can be done is the part that decides whether the measurement will be repeatable later: the power joints X-rayed for voiding, the thermal pad area verified against the drawing, and one reflow profile fixed for the lot so the hundredth board is built like the first.',
+      },
+      {
+        q: 'How do four families with bands from fifty sets to ten thousand pieces sit on one floor?',
+        a: 'They sit on it as two different problems, and the page does not pretend otherwise. At fifty to five hundred sets the setup, the stencil and the first-article work dominate the price, so a high-mix floor with an in-house hand-solder step is the right shape. At a thousand pieces and upward the same work is dominated by hourly rate and line time, a dedicated line starts to win, and the honest answer is that the reason to be here weakens. Both bands are stated on the family pages and neither is averaged away here.',
+      },
+      {
+        q: 'On a three-board drive, what does the assembler actually own?',
+        a: 'One set, one ship date and three process profiles. The control board is the dense side with isolated gate drive, the power board is heavy copper with a thermal mass that needs its own profile, and the keypad board is small until a wrong footprint turns it into hand rework — so each gets its own first-article check rather than one check for the set. A drive missing one board is not shippable, which is why the three are quoted as three lines and built as one set.',
+      },
+      {
+        q: 'Who owns the CE mark, the EMC report and the safety function?',
+        a: 'The brand owner, with a test house. The CE or CCC or UL mark is granted to the appliance or the machine, the EMC declaration follows the finished unit, and a functional-safety claim is certified on the machine rather than on the board that carries it. What this floor provides is a board built to the drawing, with the inspection record that a test house or an auditor will ask to see.',
+      },
+    ],
+
+    notes: [
+      [
+        'vfd-three-boards-one-quote',
+        'Why a drive is quoted as three lines and built as one set, and what that does to a spare-board order.',
+      ],
+      [
+        'induction-tank-never-connected',
+        'The resonant half-bridge that behaves differently for every pan — the clearest case of a board this floor can build and cannot judge.',
+      ],
+      [
+        'no-iatf-16949',
+        'What the certificate does and does not cover, written for a buyer who has just been asked for one.',
+      ],
+      [
+        'what-aoi-xray-cannot-catch',
+        'What each inspection station proves, and what it still cannot — the honest substitute for a load test.',
+      ],
+    ],
+
     up: [
       { label: 'All board families by application', href: '/applications.html' },
       { label: 'Line capabilities and equipment', href: '/capabilities.html' },

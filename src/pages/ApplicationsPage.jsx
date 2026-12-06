@@ -385,7 +385,7 @@ export default function ApplicationsPage({ initialHash = '' }) {
                   >
                     <Zap className="mt-0.5 h-4 w-4 shrink-0 text-brand-700" />
                     <span>
-                      {`${hub.members.length} board families inside one system: which link of the safety chain a PCB decides, and which approvals this floor does not hold.`}
+                      {hub.tagline}
                       <span className="mt-1 flex items-center gap-1 text-[12.5px] font-bold text-brand-700">
                         {`${hub.kicker.split('·')[0].trim()} dossier`}
                         <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />

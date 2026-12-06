@@ -21,7 +21,7 @@ import { imgAttrs } from '../lib/imageSize';
  *
  * Why this page exists at all: a defence, space or robotics buyer asks a question
  * before price — what standard can you hold, and what happens to my programme if
- * you cannot hold it. The four family pages answer it board by board; a buyer
+ * you cannot hold it. The five family pages answer it board by board; a buyer
  * shopping a whole programme wants it answered once, up front, in a form they can
  * forward to whoever signs off. That is what this page is.
  *
@@ -32,12 +32,12 @@ import { imgAttrs } from '../lib/imageSize';
  * is told it is a wrong-shop condition here, so it self-selects out before a
  * sample is paid for.
  *
- * Structured data: CollectionPage with hasPart over the four family pages, plus
+ * Structured data: CollectionPage with hasPart over the five family pages, plus
  * FAQPage over the same five answers that are visible below. Both come from
  * arrays below so the markup cannot outrun the page.
  */
 
-const MEMBERS = ['uav', 'rugged-radio', 'thermal-imaging', 'humanoid'];
+const MEMBERS = ['uav', 'rugged-radio', 'thermal-imaging', 'humanoid', 'gnss'];
 
 /* The status panel. `held` decides the tick and the colour; nothing else. */
 const STANDARDS = [
@@ -94,6 +94,12 @@ const DECIDING = [
     here: 'One stencil, one programme and one profile per joint board; paste-print data trended per panel so drift shows before torque behaviour differs',
     yours: 'Joint-level torque characterisation, encoder calibration, firmware and safety limits',
   },
+  {
+    slug: 'gnss',
+    deciding: 'The RF section is a keep-out, and assembly decides whether the shield still shields',
+    here: 'Shield frame seated flat with its land masked before coating, hand-soldered SMA or TNC pigtails on a stated iron time, X-ray on the shield perimeter and the module ground pads',
+    yours: 'Antenna and RF characterisation, RTK fix accuracy and time-to-first-fix, radio type approval',
+  },
 ];
 
 /* The four conditions that put a programme outside this floor. Stated as
@@ -140,8 +146,8 @@ const FAQ = [
     a: 'You do, with your own counsel. Classification depends on the design, the end user and the destination, none of which this floor can determine. What can be said plainly is that ITAR-controlled technical data cannot be received here, so a controlled design has to be handled elsewhere before it reaches a quote.',
   },
   {
-    q: 'What is the smallest batch you will take on these four families?',
-    a: 'Fifty pieces, which is the floor minimum for any family. Above that the batch band differs: robot joint boards and rugged handhelds usually land between 100 and 1,000 sets, thermal cores between 50 and 500 because the detector is the constraint, and flight controllers between 100 and 1,000 sets where the flight controller, ESC and payload boards are quoted together.',
+    q: 'What is the smallest batch you will take on these five families?',
+    a: 'Fifty pieces, which is the floor minimum for any family. Above that the batch band differs: robot joint boards and rugged handhelds usually land between 100 and 1,000 sets, thermal cores between 50 and 500 because the detector is the constraint, flight controllers between 100 and 1,000 sets where the flight controller, ESC and payload boards are quoted together, and GNSS or telemetry sets between 50 and 500 where the shield and pigtail work sets the rate rather than the placement count.',
   },
 ];
 
@@ -155,7 +161,7 @@ function CollectionJsonLd() {
     url,
     name: 'Defence, Aerospace and Robotics PCBA',
     description:
-      'Flight controllers, rugged handhelds, thermal cores and robot joint boards: what this floor holds (ISO 9001) and what it does not (AS9100, NADCAP special processes, ITAR registration).',
+      'Flight controllers, rugged handhelds, thermal cores, robot joint boards and GNSS or telemetry modules: what this floor holds (ISO 9001) and what it does not (AS9100, NADCAP special processes, ITAR registration).',
     inLanguage: 'en',
     isPartOf: { '@id': `${SITE_URL}/#website` },
     publisher: { '@id': `${SITE_URL}/#organization` },
@@ -226,14 +232,14 @@ export default function DefenceRoboticsPage() {
           <div className="mt-5 grid grid-cols-1 items-start gap-8 lg:grid-cols-12">
             <div className="lg:col-span-7">
               <div className="font-mono text-[12.5px] uppercase tracking-[0.12em] text-brand-300">
-                Defence, aerospace &amp; robotics · four board families
+                Defence, aerospace &amp; robotics · five board families
               </div>
               <h1 className="mt-2 max-w-[760px] text-[30px] font-bold leading-[1.14] tracking-[-0.02em] text-white sm:text-[42px]">
                 Defence and robotics boards: the standard question, answered before the price
               </h1>
               <p className="mt-4 max-w-[660px] text-[16px] leading-relaxed text-brand-100">
                 A programme buyer asks what standard a floor can hold before asking what a board
-                costs, and rightly. This page answers it once for all four families: what is held,
+                costs, and rightly. This page answers it once for all five families: what is held,
                 what is not, which of the two decides whether your programme belongs here, and what
                 each family actually needs from the build.
               </p>
@@ -329,7 +335,7 @@ export default function DefenceRoboticsPage() {
               <figure>
                 <div className="flex items-center gap-2 text-[11.5px] font-bold uppercase tracking-[0.16em] text-brand-700">
                   <Table2 className="h-4 w-4" />
-                  Four families, four different deciding steps
+                  Five families, five different deciding steps
                 </div>
                 <div className="-mx-4 mt-4 overflow-x-auto px-4 sm:mx-0 sm:px-0">
                   <table className="w-full min-w-[760px] border-collapse text-left text-[13.5px]">
@@ -426,7 +432,7 @@ export default function DefenceRoboticsPage() {
               {/* family cards */}
               <section>
                 <h2 className="text-[22px] font-bold leading-snug tracking-tight text-slate-900 sm:text-[26px]">
-                  The four families, each with its own page
+                  The five families, each with its own page
                 </h2>
                 <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2">
                   {cards.map((f) => (

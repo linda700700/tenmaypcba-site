@@ -128,6 +128,7 @@ const NAV = [
           { label: 'Off-highway & agri controllers', href: '/applications/off-highway.html', kw: 'off-highway agricultural construction controller can valve driver coating sealed connector' },
           { label: 'DC charging power modules', href: '/applications/dc-charger.html', kw: 'dc fast charger power module pfc llc busbar cold plate 20kw' },
           { label: 'The storage safety chain', href: '/energy-storage.html', kw: 'energy storage bess ul 9540a ul 1741 en 54 safety chain rack master bmu' },
+          { label: 'Drives: the motor test gap', href: '/industrial-drives.html', kw: 'vfd servo amr induction drive motor load test iatf 16949 emc acceptance' },
         ],
       },
       {

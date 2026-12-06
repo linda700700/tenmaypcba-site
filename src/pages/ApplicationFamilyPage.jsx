@@ -14,7 +14,7 @@ import ARTICLE_FAMILIES from '../data/article-families.json';
  * up, and a question on the page is never left out of the markup.
  */
 
-const DEFENCE_FAMILIES = ['uav', 'rugged-radio', 'thermal-imaging', 'humanoid'];
+const DEFENCE_FAMILIES = ['uav', 'rugged-radio', 'thermal-imaging', 'humanoid', 'gnss'];
 
 function Section({ heading, paras }) {
   return (

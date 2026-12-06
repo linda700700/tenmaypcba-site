@@ -381,7 +381,7 @@ export const ROUTE_HEADS = {
   '/defence-robotics': {
     title: 'Defence & Robotics PCBA — Standards, In Writing | TENMAY',
     description:
-      'Flight controllers, rugged radios, thermal cores and robot joint boards. ISO 9001 held; AS9100, NADCAP and ITAR registration are not, and each is named.',
+      'Flight controllers, rugged radios, thermal cores, robot joint boards and GNSS modules. ISO 9001 held; AS9100, NADCAP and ITAR registration are not, and each is named.',
     ogTitle: 'Defence, Aerospace and Robotics PCBA',
     ogDescription:
       'What this floor holds, what it does not, and the four conditions that put a programme outside it — stated before the price.',
@@ -396,6 +396,14 @@ export const ROUTE_HEADS = {
     ogTitle: 'Energy Storage PCBA — Where the Safety Chain Is Decided',
     ogDescription:
       'Four board families, four deciding steps, and the five programme conditions that put a storage build outside this floor — stated before the price.',
+  },
+  '/industrial-drives': {
+    title: 'Drive & Motion PCBA: VFD, Servo, AMR, Induction | TENMAY',
+    description:
+      'VFD, servo, AMR and induction boards: which acceptance test this floor cannot run, what is held (ISO 9001) and what is not (IATF 16949, EMC, PL or SIL).',
+    ogTitle: 'Drives and Motion PCBA — The Test Bench That Is Not Here',
+    ogDescription:
+      'Four drive families, one shared gap: the motor, the chassis and the pan are the test bench. What is built here, and what stays with the machine builder.',
   },
   '/capabilities': {
     title: 'PCBA Manufacturing Capabilities & Equipment | TENMAY',

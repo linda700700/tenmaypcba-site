@@ -28,8 +28,13 @@ import { imgAttrs } from '../lib/imageSize';
  *   deciding table →  one row per family, restating the linked page
  *   wrong-shop table →  conditions a buyer can check themselves, as conditions
  *   quantity table →  boards per unit and batch band, read from the family records
- *   family cards  →  the four pages this hub is an index over
+ *   family cards  →  the pages this hub is an index over
  *   visible FAQ   →  the same array that feeds the FAQPage node
+ *
+ * Every visible string comes from the hub record — headings, the sidebar
+ * question list, the send list and the FAQ heading included. Nothing sector
+ * specific is typed into this file, so a second hub cannot inherit a sentence
+ * that belongs to the first.
  *
  * Two rules the markup follows, both inherited from the defence index:
  *
@@ -286,10 +291,10 @@ export default function ScenarioHubPage({ hub }) {
                 </div>
                 <div className="-mx-4 mt-4 overflow-x-auto px-4 sm:mx-0 sm:px-0">
                   <table className="w-full min-w-[760px] border-collapse text-left text-[13.5px]">
-                    <caption className="sr-only">
-                      Conditions a storage programme can be checked against before a quote is
-                      requested
-                    </caption>
+                     <caption className="sr-only">
+                       {hub.wrongShopCaption ||
+                         'Conditions a programme can be checked against before a quote is requested'}
+                     </caption>
                     <thead>
                       <tr className="border-b-2 border-amber-500/40">
                         <th scope="col" className="py-2.5 pr-4 font-bold text-slate-900">If your programme says…</th>
@@ -454,15 +459,11 @@ export default function ScenarioHubPage({ hub }) {
             <aside className="lg:col-span-4">
               <div className="space-y-5 lg:sticky lg:top-[150px]">
                 <div className="rounded-xl border border-brand-200/60 bg-slate-50 p-5">
-                  <h2 className="text-[15px] font-bold text-slate-900">Programme questions, in order</h2>
+                  <h2 className="text-[15px] font-bold text-slate-900">
+                    {hub.sidebarHeading || 'Programme questions, in order'}
+                  </h2>
                   <ol className="mt-3 space-y-3">
-                    {[
-                      'Does the safety case lean on a certificate — 9540A, 1741, EN 54, UN38.3? If yes, this floor is the wrong one and the panel above says why.',
-                      'Which board is the one the failure would be traced to, and is its gap or its cleanliness already drawn?',
-                      'What is the board count per unit, and is the batch band per unit or per board?',
-                      'What has to be coated, masked, potted or shielded — and is that a drawing rather than a message?',
-                      'Which inspection record has to survive the audit, and for how many years?',
-                    ].map((q, i) => (
+                    {hub.questions.map((q, i) => (
                       <li key={q} className="flex items-start gap-2.5 text-[13.5px] leading-snug text-slate-700">
                         <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand-700 font-mono text-[11px] font-bold text-white">
                           {i + 1}
@@ -478,12 +479,7 @@ export default function ScenarioHubPage({ hub }) {
                     What to send
                   </div>
                   <ul className="mt-3 space-y-2.5">
-                    {[
-                      'Gerber or ODB++ with the drill file',
-                      'BOM with manufacturer part numbers',
-                      'Coating or masking drawing, if the board is coated',
-                      'Quantity, target date, and any certificate the contract names',
-                    ].map((s) => (
+                    {hub.sendList.map((s) => (
                       <li key={s} className="flex items-start gap-2 text-[14.5px] leading-snug text-brand-50">
                         <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-brand-300" />
                         {s}
@@ -512,7 +508,7 @@ export default function ScenarioHubPage({ hub }) {
       <section className="border-y border-brand-200/50 bg-slate-50/70 py-12">
         <div className="mx-auto max-w-[900px] px-4 sm:px-6 lg:px-8">
           <h2 className="text-[24px] font-bold tracking-tight text-slate-900 sm:text-[28px]">
-            The questions a storage programme asks first
+            {hub.faqHeading || 'The questions this programme asks first'}
           </h2>
           <div className="mt-6 space-y-3">
             {hub.faq.map((f) => (
