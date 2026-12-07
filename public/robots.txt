@@ -32,6 +32,32 @@ Disallow: /tm-data.js
 Disallow: /sw.js
 
 # ------------------------------------------------------------
+# Probe paths.
+#
+# None of these has ever existed on this host: the site is static
+# files and a GitHub Pages origin, with no WordPress, no PHP and no
+# repository metadata. Measured over one week in the edge logs:
+# /wp-admin/install.php was requested 105 times and answered 404
+# every time, and /.circleci/config.yml 60 times. That is a
+# scanner looking for a different kind of server, and the only
+# thing it produces is 404s in the crawl report of a domain that
+# has better uses for its crawl budget.
+#
+# Stated in the wildcard group only. A crawler that ignores this
+# still spends its own request on a 404 rather than ours, so the
+# named answer-engine groups below do not repeat it — unlike
+# "Disallow: /*?*", which really does have to be repeated or that
+# crawler regains access to the parameterised URLs.
+# ------------------------------------------------------------
+
+Disallow: /wp-admin/
+Disallow: /wp-login.php
+Disallow: /xmlrpc.php
+Disallow: /.env
+Disallow: /.git/
+Disallow: /.circleci/
+
+# ------------------------------------------------------------
 # Answer-engine crawlers, named explicitly.
 #
 # Perplexity needs both halves to work: a robots.txt allow AND a
