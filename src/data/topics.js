@@ -36,7 +36,7 @@ export const TOPICS = [
     blurb: "whether one assembler should build the whole product",
     h1: "How to choose a PCBA supplier, board by board",
     lede:
-      "Eighteen notes on the decision that actually costs money: whether one assembler builds the whole product or the build splits. Eleven of them take one board family and ask that question again, because the answer changes with the board rather than with the price list. The other seven cover the checks that decide whether a quote is worth reading at all — what you are buying, whether the seller is the plant, which certificate your programme actually requires, whether the founding date means what it looks like, and what a second source has to rebuild.",
+      "Seventeen notes on the decision that actually costs money: whether one assembler builds the whole product or the build splits. Eleven of them take one board family and ask that question again, because the answer changes with the board rather than with the price list. The other six cover the checks that decide whether a quote is worth reading at all — what you are buying, whether the seller is the plant, which certificate your programme actually requires, and whether the founding date means what it looks like.",
     title: "How to Choose a PCBA Supplier: 11 Board Families",
     description:
       "One assembler or two? Eleven board families, the split that is safe on each, what splitting costs you, and the note that settles the decision on each one.",
@@ -250,17 +250,6 @@ export const TOPICS = [
           },
         ],
       },
-      {
-        heading: "And if you add a second source later",
-        intro:
-          "A different decision from splitting one product across two suppliers: the same board, a second plant, and a set of per-job steps that have to be paid for again.",
-        items: [
-          {
-            slug: "second-source-transfer-reorder",
-            why: "The drawing is yours and the recipe belongs to whoever built the board, which is what the transfer actually costs.",
-          },
-        ],
-      },
     ],
     up: [
       { label: "Board families by application", href: "/applications.html" },
@@ -276,11 +265,11 @@ export const TOPICS = [
     blurb: "what actually sits inside a PCBA price",
     h1: "What PCBA costs, and how to read a quote that holds",
     lede:
-      "Eleven notes on the arithmetic behind a PCBA price: which costs are fixed per job, how setup divides across a batch, where consigning flips, and why a second order costs less than the first. Written for the buyer who has a quote in hand and cannot tell what is inside it.",
-    title: "PCBA Cost and Quoting: 11 Notes That Move the Price",
+      "Nine notes on the arithmetic behind a PCBA price: which costs are fixed per job, how setup divides across a batch, where consigning flips, and why a second order costs less than the first. Written for the buyer who has a quote in hand and cannot tell what is inside it.",
+    title: "PCBA Cost and Quoting: 9 Notes That Move the Price",
     description:
       "Which PCBA quote lines move with quantity, which are recomputed on a design change, and which change with the supplier — plus where consigning flips.",
-    ogTitle: "PCBA Cost and Quoting — Eleven Notes",
+    ogTitle: "PCBA Cost and Quoting — Nine Notes",
     ogDescription:
       "A quote is not a number, it is eight line items with different behaviour. Read the behaviour before comparing the total.",
     quick: [
@@ -442,14 +431,6 @@ export const TOPICS = [
             slug: "what-is-hmlv-pcba",
             why: "HMLV is a production model, and both of its costs can be measured.",
           },
-          {
-            slug: "pilot-run-before-mass-production",
-            why: "Three quantities buy three different things, and only one of them is a lower unit price.",
-          },
-          {
-            slug: "sample-order-how-many-boards",
-            why: "The quantity is set by what the sample has to prove, and the smallest useful number is larger than most buyers expect.",
-          },
         ],
       },
       {
@@ -489,7 +470,7 @@ export const TOPICS = [
     blurb: "what the process proves and what it only appears to prove",
     h1: "What the process can do, and what it only appears to do",
     lede:
-      "Ten notes for the engineer still choosing footprints, panelisation, inspection, the revision that lands mid-build, and the parts themselves. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.",
+      "Nine notes for the engineer still choosing footprints, panelisation, inspection, the revision that lands mid-build, and the parts themselves. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.",
     title: "PCBA Process Limits: Yield, Inspection, DFM, Lead Time",
     description:
       "What SPI, AOI and X-ray each prove and still cannot prove, what limits 01005 yield, which limits are worth paying for, and the four clocks inside a lead time.",
@@ -656,10 +637,6 @@ export const TOPICS = [
           {
             slug: "four-clocks-in-a-pcba-lead-time",
             why: "Build, material, engineering and transit: one number for four waits is how promises break.",
-          },
-          {
-            slug: "quick-turn-pcba-three-days",
-            why: "What the three days contain, which clock is binding, and what no turnaround can compress.",
           },
         ],
       },
@@ -1017,6 +994,84 @@ export const TOPICS = [
     up: [
       { label: "One supplier or several, board by board", href: "/choose-a-pcba-supplier.html" },
       { label: "Board families by application", href: "/applications.html" },
+    ],
+  },
+  {
+    slug: "first-orders",
+    path: "/first-orders",
+    href: "/first-orders.html",
+    navLabel: "First orders",
+    blurb: "how a first order is sized, scheduled, and later replaced",
+    h1: "The first order: from a sample to a second source",
+    lede:
+      "Four notes on the order that sets everything after it. How a sample is sized so that it can answer a question, what a pilot run proves that a sample cannot, what three working days covers once the kit is complete, and what a second source has to rebuild when you add one later. The through-line is per-job work: it is paid once per plant, which is why a reorder is cheap and why a new supplier's first order is not.",
+    title: "PCBA First Orders: Sample, Pilot, Turnaround, Second Source",
+    description:
+      "How to size a sample order, what a pilot run proves, what three working days covers, and what a second source has to rebuild. Four notes on the first order.",
+    ogTitle: "PCBA First Orders \u2014 Sample to Second Source",
+    ogDescription:
+      "The fixed work is paid once per plant. That single fact explains why a sample is a purchase, why a reorder is cheap, and why a transfer is not.",
+    quick: [
+      "A sample quantity is set by the question it has to answer. Two boards prove the design assembles and say nothing about a defect rate.",
+      "Fifty pieces is the point where an ordinary shift can build the board, which is a different fact from the board being buildable at all.",
+      "Three working days runs from a complete kit with the first article approved. Everything before that point is a separate clock, and the parts are usually the longest one.",
+      "A second source starts from your drawing and rebuilds every per-job step, so its first order is priced as a first order.",
+      "The stencil, the program, the first article and the inspection recipes are paid once per plant. A reorder is cheap because that bill has already been settled.",
+    ],
+    firstRead: {
+      slug: "sample-order-how-many-boards",
+      why:
+        "Because the quantity decision comes before the price, it is the one buyers usually make by feel, and a sample that is too small cannot fail loudly enough to teach anything.",
+    },
+    steps: [
+      {
+        heading: "First: size the order",
+        intro:
+          "The number of boards decides what the run can prove. Two boards, twenty boards and fifty boards are three different experiments.",
+        items: [
+          {
+            slug: "sample-order-how-many-boards",
+            why: "What each quantity can and cannot decide, why the floor here is fifty, and the four items to freeze before asking for a price.",
+          },
+        ],
+      },
+      {
+        heading: "Second: what the pilot has to prove",
+        intro:
+          "A pilot is the build where the process stops being an experiment, and the quantity you choose decides which of its questions get answered.",
+        items: [
+          {
+            slug: "pilot-run-before-mass-production",
+            why: "What changes at 50, 500 and 5,000 pieces, and how much of it is an engineering decision rather than a price.",
+          },
+        ],
+      },
+      {
+        heading: "Third: what the schedule covers",
+        intro:
+          "Once the kit is complete, the remaining time is short and measurable. The note sets out what fits inside it and the five things that reset it.",
+        items: [
+          {
+            slug: "quick-turn-pcba-three-days",
+            why: "What three working days contains, what breaks it, and which waits no turnaround can compress.",
+          },
+        ],
+      },
+      {
+        heading: "Fourth: what a second source costs",
+        intro:
+          "Adding a supplier for a board that already runs is a risk decision, priced by what has to be rebuilt in the new building.",
+        items: [
+          {
+            slug: "second-source-transfer-reorder",
+            why: "What transfers, what stays with the first supplier, and how to qualify a second source against a baseline record set.",
+          },
+        ],
+      },
+    ],
+    up: [
+      { label: "What is inside a PCBA price", href: "/pcba-cost-and-quotes.html" },
+      { label: "One supplier or several, board by board", href: "/choose-a-pcba-supplier.html" },
     ],
   },
 ];

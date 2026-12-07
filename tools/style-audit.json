@@ -43,7 +43,7 @@
  },
  {
   "page": "/choose-a-pcba-supplier.html",
-  "words": 1786,
+  "words": 1699,
   "neg": 0,
   "xnoty": 0,
   "dash": 2,
@@ -52,7 +52,7 @@
   "tic": 0,
   "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.3,
+  "dash_per_300": 0.4,
   "tic_per_500": 0.0
  },
  {
@@ -112,6 +112,20 @@
   "tic_per_500": 0.21
  },
  {
+  "page": "/first-orders.html",
+  "words": 751,
+  "neg": 1,
+  "xnoty": 0,
+  "dash": 0,
+  "dash_all": 0,
+  "honest": 0,
+  "tic": 1,
+  "head_neg": 0,
+  "neg_per_k": 1.3,
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.67
+ },
+ {
   "page": "/index.html",
   "words": 6667,
   "neg": 9,
@@ -141,7 +155,7 @@
  },
  {
   "page": "/insights.html",
-  "words": 3514,
+  "words": 3541,
   "neg": 2,
   "xnoty": 0,
   "dash": 0,
@@ -169,7 +183,7 @@
  },
  {
   "page": "/pcba-cost-and-quotes.html",
-  "words": 1320,
+  "words": 1243,
   "neg": 0,
   "xnoty": 0,
   "dash": 0,
@@ -183,7 +197,7 @@
  },
  {
   "page": "/pcba-process-limits.html",
-  "words": 1253,
+  "words": 1224,
   "neg": 1,
   "xnoty": 1,
   "dash": 1,
@@ -323,7 +337,7 @@
  },
  {
   "page": "/insights/bom-substitution-checklist.html",
-  "words": 1650,
+  "words": 1648,
   "neg": 2,
   "xnoty": 0,
   "dash": 2,
@@ -407,17 +421,17 @@
  },
  {
   "page": "/insights/dfm-review-before-the-stencil.html",
-  "words": 1075,
+  "words": 1078,
   "neg": 0,
   "xnoty": 1,
   "dash": 1,
-  "dash_all": 3,
+  "dash_all": 4,
   "honest": 0,
   "tic": 1,
   "head_neg": 0,
   "neg_per_k": 0.0,
   "dash_per_300": 0.3,
-  "tic_per_500": 0.47
+  "tic_per_500": 0.46
  },
  {
   "page": "/insights/ebike-controller-display-split-sourcing.html",
@@ -505,7 +519,7 @@
  },
  {
   "page": "/insights/four-clocks-in-a-pcba-lead-time.html",
-  "words": 965,
+  "words": 970,
   "neg": 0,
   "xnoty": 0,
   "dash": 1,
@@ -673,7 +687,7 @@
  },
  {
   "page": "/insights/no-iatf-16949.html",
-  "words": 1420,
+  "words": 1414,
   "neg": 2,
   "xnoty": 1,
   "dash": 2,
@@ -729,11 +743,11 @@
  },
  {
   "page": "/insights/pcba-cost-breakdown-open-book.html",
-  "words": 1244,
+  "words": 1245,
   "neg": 0,
   "xnoty": 0,
   "dash": 1,
-  "dash_all": 2,
+  "dash_all": 4,
   "honest": 0,
   "tic": 0,
   "head_neg": 0,
@@ -757,21 +771,21 @@
  },
  {
   "page": "/insights/pcba-quote-what-it-should-contain.html",
-  "words": 1002,
+  "words": 996,
   "neg": 0,
   "xnoty": 0,
-  "dash": 1,
-  "dash_all": 6,
+  "dash": 0,
+  "dash_all": 5,
   "honest": 0,
   "tic": 0,
   "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.3,
+  "dash_per_300": 0.0,
   "tic_per_500": 0.0
  },
  {
   "page": "/insights/pcba-since-2008.html",
-  "words": 1677,
+  "words": 1673,
   "neg": 1,
   "xnoty": 0,
   "dash": 2,
@@ -785,7 +799,7 @@
  },
  {
   "page": "/insights/pcba-supplier-audit-checklist.html",
-  "words": 1144,
+  "words": 1149,
   "neg": 2,
   "xnoty": 0,
   "dash": 2,
@@ -799,7 +813,7 @@
  },
  {
   "page": "/insights/pilot-run-before-mass-production.html",
-  "words": 1879,
+  "words": 1886,
   "neg": 0,
   "xnoty": 0,
   "dash": 0,
@@ -841,11 +855,11 @@
  },
  {
   "page": "/insights/quick-turn-pcba-three-days.html",
-  "words": 1564,
+  "words": 1575,
   "neg": 0,
   "xnoty": 0,
   "dash": 2,
-  "dash_all": 6,
+  "dash_all": 5,
   "honest": 1,
   "tic": 1,
   "head_neg": 0,
@@ -911,7 +925,7 @@
  },
  {
   "page": "/insights/sample-order-how-many-boards.html",
-  "words": 1790,
+  "words": 1797,
   "neg": 0,
   "xnoty": 0,
   "dash": 2,
@@ -953,7 +967,7 @@
  },
  {
   "page": "/insights/shenzhen-pcba-factory-guide.html",
-  "words": 1323,
+  "words": 1318,
   "neg": 0,
   "xnoty": 1,
   "dash": 0,
@@ -1079,7 +1093,7 @@
  },
  {
   "page": "/insights/what-aoi-xray-cannot-catch.html",
-  "words": 1024,
+  "words": 1020,
   "neg": 0,
   "xnoty": 0,
   "dash": 1,
@@ -1093,17 +1107,17 @@
  },
  {
   "page": "/insights/what-is-hmlv-pcba.html",
-  "words": 1026,
+  "words": 1032,
   "neg": 0,
   "xnoty": 1,
-  "dash": 0,
-  "dash_all": 1,
+  "dash": 1,
+  "dash_all": 2,
   "honest": 0,
   "tic": 1,
   "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0,
-  "tic_per_500": 0.49
+  "dash_per_300": 0.3,
+  "tic_per_500": 0.48
  },
  {
   "page": "/insights/what-is-pcba.html",
@@ -1121,16 +1135,16 @@
  },
  {
   "page": "/insights/why-the-second-run-costs-less.html",
-  "words": 966,
+  "words": 960,
   "neg": 0,
   "xnoty": 1,
-  "dash": 1,
-  "dash_all": 5,
+  "dash": 0,
+  "dash_all": 4,
   "honest": 1,
   "tic": 1,
   "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.3,
+  "dash_per_300": 0.0,
   "tic_per_500": 0.52
  },
  {
