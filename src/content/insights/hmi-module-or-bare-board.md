@@ -15,7 +15,7 @@ An industrial HMI, a protocol gateway and a PLC I/O module are all the same comm
 
 A module is a product. It comes with a datasheet, an isolation rating, a stated withstand voltage, a CE or UL file and a warranty. When a customer's cabinet fails a dielectric test, the module vendor answers.
 
-A board is a component. It comes with an inspection report and a conformance statement to an assembly standard. When the customer's cabinet fails a dielectric test, the answer depends on whether the failure was the design, the assembly or the customer's own wiring — and establishing which one is your problem, not your assembler's.
+A board is a component. It comes with an inspection report and a conformance statement to an assembly standard. When the customer's cabinet fails a dielectric test, the answer depends on whether the failure was the design, the assembly or the customer's own wiring — and establishing which one is your problem.
 
 That difference is worth more than the price gap on most of these products, which is why the module market exists at all. It is also why buyers who assemble their own boards generally do so for one of three reasons: the I/O count is unusual, the form factor must fit an existing enclosure, or the volume justifies the certification work.
 
@@ -29,9 +29,9 @@ That difference is worth more than the price gap on most of these products, whic
 | Carrier to I/O board joint | Castellated or board-to-board joint with a hidden fillet | The module vendor |
 | Everything on this list | — | **You**, if you assembled the board |
 
-The first row is the one that matters most on this family. The design constraint for an HMI or PLC I/O board is isolation spacing, not density — the board looks sparse because the distances are the design. Assembly can quietly compromise all of it: a solder ball in an isolation slot, flux residue that was never washed, a coating sprayed across the barrier. Each reduces a distance that was calculated for a stated pollution degree.
+The first row is the one that matters most on this family. The design constraint for an HMI or PLC I/O board is isolation spacing. The board looks sparse because the distances are the design. Assembly can quietly compromise all of it: a solder ball in an isolation slot, flux residue that was never washed, a coating sprayed across the barrier. Each reduces a distance that was calculated for a stated pollution degree.
 
-This is a process-control family, not a placement family. A dense board fails visibly; an isolation failure shows up as a dielectric test result or, worse, a field event.
+This is a process-control family. A dense board fails visibly; an isolation failure shows up as a dielectric test result or, worse, a field event.
 
 ## The one place the board wins clearly
 
@@ -59,9 +59,9 @@ Note that none of this is a certification. The assembler builds and inspects to 
 - **The batch band.** This family normally runs 100 sets to 1,000 sets; below that the first-article work dominates and the coating mask is a fixed cost.
 - **Whether you intend to certify the end product yourself.** It changes what evidence you need from the build.
 
-The [HMI, gateway and PLC I/O page](/applications/hmi.html) states this floor's 01005 capability alongside the point that isolation spacing, not density, is the design constraint. The [EVSE control board](/applications/evse.html) is the same decision at mains voltage with a harder audit, and the [servo drive](/applications/servo.html) shares the isolation-through-assembly problem. [Consigned versus turnkey PCBA](/insights/consigned-vs-turnkey-pcba.html) covers the material side, which on this family is usually a small share of the total.
+The [HMI, gateway and PLC I/O page](/applications/hmi.html) states this floor's 01005 capability alongside the point that isolation spacing is the design constraint. The [EVSE control board](/applications/evse.html) is the same decision at mains voltage with a harder audit, and the [servo drive](/applications/servo.html) shares the isolation-through-assembly problem. [Consigned versus turnkey PCBA](/insights/consigned-vs-turnkey-pcba.html) covers the material side, which on this family is usually a small share of the total.
 
-Buy the module when the certificate is what you are selling. Assemble the board when the form factor or the channel count leaves no choice — and then buy process evidence, not placement capability.
+Buy the module when the certificate is what you are selling. Assemble the board when the form factor or the channel count leaves no choice — and then buy process evidence.
 
 On an unchanged revision the standard build here is 3 days from kitted parts, which is the number to plan a reorder against rather than a promise about component lead time.
 

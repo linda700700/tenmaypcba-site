@@ -31,11 +31,11 @@ An audit therefore asks a different question from a capability questionnaire. No
 | Material traceability | Components match the approved BOM | Assembler with supplier CoCs |
 | Calibration certificates for metering | The meter is accurate to a stated tolerance | Not the assembler |
 
-The last row is where buyers most often discover a gap mid-audit. Metering accuracy is a calibration function, and an assembly house that builds the metering board does not thereby calibrate the meter. If the product makes an accuracy claim, that evidence comes from a calibration process, not from an assembly record.
+The last row is where buyers most often discover a gap mid-audit. Metering accuracy is a calibration function, and an assembly house that builds the metering board does not thereby calibrate the meter. If the product makes an accuracy claim, that evidence comes from a calibration process.
 
 The second-to-last row is the one that is cheap to provide and expensive to reconstruct. If the assembler does not capture serial-to-lot at build, there is no retrospective way to create it.
 
-## Isolation is held by process, not by layout
+## Isolation is held by process
 
 The design constraint on this family is isolation and residual-current sensing. Mains, the pilot signal and the low-voltage control side must stay separated by the distances the standard requires, while the contactor carries both current and heat. EVSE boards often look sparse and cost more than their area suggests, because the distance is the design.
 
@@ -45,19 +45,19 @@ Assembly can compromise all of it: coating bridging the barrier, solder balls in
 
 This family is normally built in 100 sets to 1,000 sets. The market is regulated and moves slowly: a model is certified once and built for years, revisions come from a standards change or a new communications module rather than from fashion. Small batches, stable part numbers, and a buyer who values a repeatable build over the last fraction of a cent.
 
-That is a good shape for a mixed-production floor, and a poor shape for a plant optimized around a single high-volume product. The point worth being explicit about: on this family the sales argument is process discipline, not price. A supplier who competes on unit price here has probably not understood what is being bought.
+That is a good shape for a mixed-production floor, and a poor shape for a plant optimized around a single high-volume product. The point worth being explicit about: on this family the sales argument is process discipline. A supplier who competes on unit price here has probably not understood what is being bought.
 
 ## What to put in the enquiry
 
 1. **Gerber, BOM and centroid**, plus a drawing that marks the isolation barrier and the slot geometry.
 2. **The standard you are certifying to**, so the assembler knows what the record set has to support.
-3. **The record list you will audit against** — send it before the quote, not after the order.
+3. **The record list you will audit against** — send it before the quote.
 4. **Whether the metering calibration is yours or a third party's**, because it changes where the board ships to next.
 5. **The batch band and the expected model life**, since a stable multi-year build is what makes the documentation investment pay.
 
 The [EV charging point control board page](/applications/evse.html) states the batch band, the isolation constraint and what this floor does and does not issue. The [HMI and PLC I/O family](/applications/hmi.html) has the same isolation discipline without the safety file, and the [portable power station](/applications/power-station.html) shows the same coupling between a board set and a single certificate. [What AOI and X-ray cannot catch](/insights/what-aoi-xray-cannot-catch.html) sets out where the inspection record stops being useful as evidence.
 
-A supplier who says yes to everything and then hands over a thin file costs a certification cycle, not a batch. Ask for the file first.
+A supplier who says yes to everything and then hands over a thin file costs a certification cycle. Ask for the file first.
 
 On an unchanged revision the standard build here is 3 days from kitted parts, which is the number to plan a reorder against rather than a promise about component lead time.
 

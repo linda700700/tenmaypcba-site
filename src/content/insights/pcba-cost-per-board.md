@@ -30,7 +30,7 @@ Four things are charged once, whatever the batch size:
 
 - **Stencil** — laser-cut, per revision. Changes when the paste layer changes.
 - **Machine program and feeder setup** — per product, per revision.
-- **First-article inspection** — a real cost in engineering time, not a formality.
+- **First-article inspection** — a real cost in engineering time.
 - **Panelisation and tooling** — agreed at DFM, fixed for the revision.
 
 Divide four fixed costs by 50 and each board carries a hundred times the setup of a 5,000-piece run. Divide them by 5,000 and they almost disappear. Nothing about the assembly itself changed.
@@ -42,9 +42,9 @@ This is the honest explanation of why small batches cost more per board — and 
 The most under-estimated line is components. Two mechanisms:
 
 - **Reel and order multiples.** A part may only be sold in a reel of 3,000. You need 47. You buy 3,000, or you buy the reel minimum the distributor offers. The unused remainder is either stocked for you or lost.
-- **Line-item minimums per part number.** Many distributors price a line, not just a part. A BOM with 180 part numbers has 180 chances to hit a minimum.
+- **Line-item minimums per part number.** Many distributors price a line. A BOM with 180 part numbers has 180 chances to hit a minimum.
 
-Which is why a BOM review matters before the quote, not after: consolidating to approved equivalents, and flagging long-lead or end-of-life parts early, changes the numbers more than negotiating the placement rate usually does.
+Which is why a BOM review matters before the quote: consolidating to approved equivalents, and flagging long-lead or end-of-life parts early, changes the numbers more than negotiating the placement rate usually does.
 
 ## What a quote should show to be checkable
 
@@ -52,7 +52,7 @@ Six things. If a quote is missing more than two, treat the total as an estimate 
 
 1. **Bare board broken out** with layer count, material and finish
 2. **BOM line by line**, with the distributor and the price used on the quoting date
-3. **Placement points counted**, not estimated, with fine-pitch and through-hole content shown
+3. **Placement points counted**, with no estimates, with fine-pitch and through-hole content shown
 4. **Tooling and NRE as its own line**, with what it covers and whether it recurs
 5. **Test scope named** — what is inspected, what is electrically tested, and by whom
 6. **Assumptions written down** — quantity, revision, lead time basis, what is excluded
@@ -67,4 +67,4 @@ Reorders with an unchanged Gerber and BOM revision carry no repeat NRE. Lead tim
 
 If a part can be bought cheaper on the same terms and date, the quote is reworked before the order is placed. That is a checkable promise: you can compare the BOM line against a distributor price yourself.
 
-This note explains price structure, not price levels — those move with quantity, parts and date, and a number printed here would be wrong by the time you read it. For why the fixed lines hurt most at small volume, see [why a fifty-piece run costs what it does](/insights/fifty-piece-run-cost.html). For how to order at that size without paying for avoidable work, see [ordering fifty pieces of PCBA](/insights/fifty-piece-pcba-order.html).
+This note explains price structure. Price levels those move with quantity, parts and date, and a number printed here would be wrong by the time you read it. For why the fixed lines hurt most at small volume, see [why a fifty-piece run costs what it does](/insights/fifty-piece-run-cost.html). For how to order at that size without paying for avoidable work, see [ordering fifty pieces of PCBA](/insights/fifty-piece-pcba-order.html).

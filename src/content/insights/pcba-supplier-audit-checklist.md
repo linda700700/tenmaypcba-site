@@ -20,7 +20,7 @@ Ask for the business licence (营业执照) and read the **统一社会信用代
 
 Legitimate structures exist: separate trading arms, HK collection entities, group invoicing. But a legitimate structure is explained **before** you ask, in writing, with the relationship documented.
 
-## Check 2 — The certificate holder, not the certificate
+## Check 2 — The certificate holder
 
 A framed ISO 9001 on the factory wall proves nothing. Four things make a certificate checkable:
 
@@ -29,13 +29,13 @@ A framed ISO 9001 on the factory wall proves nothing. Four things make a certifi
 - **Which site does it cover?** A group certificate and a plant address are not the same thing.
 - **Is it current, and who accredited the body?** Ask for the PDF; check expiry and the accreditation mark.
 
-**A worked example, from our own file.** The ISO 9001 certificate 38822Q00487R0S is held by *Shenzhen Tengmei Technology Co., Ltd.* Our registered name is 深圳腾镁科技有限公司 and our English trading name is *Shenzhen Tenmay Technology Co., Ltd.* Three spellings, one entity — the certificate name is the pinyin romanisation of the registered Chinese name. The unified social credit code **91440300670000384N** is what resolves it, not the spelling. Any auditor who cannot explain a name mismatch should be treated as a finding, not a detail.
+**A worked example, from our own file.** The ISO 9001 certificate 38822Q00487R0S is held by *Shenzhen Tengmei Technology Co., Ltd.* Our registered name is 深圳腾镁科技有限公司 and our English trading name is *Shenzhen Tenmay Technology Co., Ltd.* Three spellings, one entity — the certificate name is the pinyin romanisation of the registered Chinese name. The unified social credit code **91440300670000384N** is what resolves it. Any auditor who cannot explain a name mismatch should be treated as a finding.
 
 ## Check 3 — Process limits stated as numbers
 
 A supplier who answers capability questions with adjectives is telling you they have not measured. Ask for the numbers, then check them against your design:
 
-| Question | A number, not an adjective |
+| Question | A number, asked instead of an adjective |
 |---|---|
 | Finest passive you place | 01005 (0.4 × 0.2 mm) |
 | Finest IC pitch | 0.30 mm |
@@ -61,7 +61,7 @@ A supplier who can answer the second table as precisely as the first is either h
 These four have no scripted answer, because the answer depends on your files:
 
 1. **"Open my Gerber and tell me what will not run on your line."** A real process engineer names a specific aperture, clearance or panelisation issue within a day. A salesperson says "no problem".
-2. **"What is the first article process for a board at my pitch, and who signs it off?"** Look for a role, a document and a photo, not a promise.
+2. **"What is the first article process for a board at my pitch, and who signs it off?"** Look for a role, a document and a photo.
 3. **"Show me the last lot record you shipped."** Redacted is fine. Nothing to show is not.
 4. **"What did you turn down last month, and why?"** If the answer is "nothing", the supplier is either new or not paying attention.
 
@@ -70,7 +70,7 @@ These four have no scripted answer, because the answer depends on your files:
 Four documents. If any is missing, the process did not happen in an auditable sense:
 
 1. First-article result, with the fixture or stencil ID and the revision it was built against
-2. Per-serial or per-lot inspection result — AOI/X-ray images attached, not just pass/fail
+2. Per-serial or per-lot inspection result — AOI/X-ray images attached alongside the pass/fail
 3. Failure log with disposition of every failed board
 4. Certificate of conformance, with the quantity, the revision and the shipment date
 

@@ -1,7 +1,7 @@
 ---
 title: "The 800 mm board is not the hard part of a treadmill build"
 seoTitle: "Treadmill Control Boards: Where Builds Actually Fail"
-description: "Motor drive, console and a board at the largest panel size carried. The placement is routine; field failures come from connectors and heat, not solder."
+description: "Motor drive, console and a board at the largest panel size carried. The placement is routine; field failures come from connectors and heat."
 date: 2026-11-17
 tags: Sourcing, Treadmill, Decision
 summary: "Buyers worry about board size and get caught by a console harness and a motor drive in a sealed plastic housing. Here is where to spend the attention instead."
@@ -22,8 +22,8 @@ But once it fits, board size stops being the risk. A large power board is heavy 
 
 | Failure | Where it starts | Detectable at the assembler? |
 | --- | --- | --- |
-| Console goes dead or flickers | Ribbon harness or connector lift after the handlebar is tightened | Partly — a pull test on the connector, not AOI |
-| Motor drive overheats | Thermal path in a sealed plastic housing; electrolytic life | No — housing-level design, not board |
+| Console goes dead or flickers | Ribbon harness or connector lift after the handlebar is tightened | Partly — a pull test on the connector |
+| Motor drive overheats | Thermal path in a sealed plastic housing; electrolytic life | No — a housing-level design question |
 | Speed reads wrong under load | Current sense path contamination or a marginal shunt joint | Partly — visible joints yes, drift no |
 | Incline or speed drifts | Connector contact resistance after vibration | No — appears in service |
 | Board works, safety key fails | Key switch is a harness and enclosure item | No — not a board function |
@@ -35,7 +35,7 @@ The pattern is consistent: the failures that generate service calls are mechanic
 On this family a connector that lifts when the console is bolted down reads as an intermittent fault that no AOI will ever find, and it will be attributed to the board. Two process items reduce that:
 
 - **A stated insertion and pull requirement** on the console connector, checked at first article.
-- **Strain relief designed in**, not added as a note. If the harness hangs off the connector with nothing taking the load, the joint takes it instead.
+- **Strain relief designed in**, as part of the drawing. If the harness hangs off the connector with nothing taking the load, the joint takes it instead.
 
 Most treadmill boards that come back from the field are not badly soldered. They are mechanically over-stressed at one connector, and the solder did what it was told.
 
@@ -43,7 +43,7 @@ Most treadmill boards that come back from the field are not badly soldered. They
 
 The drive board sits in a base with limited airflow, and the electrolytics on it have a life that is a function of temperature. The board's contribution is thermal vias and copper area under the switching devices; the housing's contribution is whether the heat has anywhere to go.
 
-This is a DFM conversation, not an assembly fix. If the design was thermally signed off on a bench in free air, the first summer is the real test. Worth raising at DFM: what the maximum expected ambient in the base is, and whether the capacitor choice assumed it.
+This is a DFM conversation. If the design was thermally signed off on a bench in free air, the first summer is the real test. Worth raising at DFM: what the maximum expected ambient in the base is, and whether the capacitor choice assumed it.
 
 ## The two boards are built in different worlds
 

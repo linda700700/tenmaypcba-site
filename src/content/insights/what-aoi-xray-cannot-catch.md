@@ -1,7 +1,7 @@
 ---
 title: "What SPI, AOI and X-ray can catch — and what they cannot"
 seoTitle: "What AOI and X-ray Can Catch — and What They Miss"
-description: "In-line inspection catches placement and joint defects, not electrical ones. What each station proves, what passes through it, and what still needs a test."
+description: "In-line inspection catches placement and joint defects. Electrical faults get through it. What each station proves, what passes through it, and what still needs a test."
 date: 2026-11-07
 tags: Inspection, Quality, AOI
 summary: "SPI checks paste, AOI checks what is visible, X-ray checks what is hidden. None of them checks whether the board works — and knowing the gap is what makes an inspection claim meaningful."
@@ -20,7 +20,7 @@ SPI verifies solder paste before placement. AOI verifies visible features after 
 | AOI | After reflow | Presence, polarity, rotation, offset, fillet shape, bridging | Anything under a package or in shadow |
 | X-ray | After reflow | Voids, bridging, head-in-pillow, ball collapse under BGA/QFN | Component presence, value, or function |
 
-The useful reading of that table: **the three stations cover three different moments, not three levels of the same check.**
+The useful reading of that table: **the three stations cover three different moments in the build.**
 
 ![Operator at an AOI station reviewing a board with flagged regions highlighted on screen](/assets/images/aoi-inspection.webp)
 
@@ -30,8 +30,8 @@ Optical inspection is a contrast problem before it is an algorithm problem. Thes
 
 - **Black component on black solder mask.** Low contrast means a marginal offset can pass.
 - **Anything under a package.** AOI is line-of-sight; a BGA joint is not in the line of sight. This is precisely why X-ray exists.
-- **Shadowed joints on a dense board.** Tall components cast occlusion; an inspector or an algorithm sees the top of the shadow, not the joint.
-- **Solder voids below the reporting threshold.** X-ray will show a void; whether it matters is a specification question, not a detection question.
+- **Shadowed joints on a dense board.** Tall components cast occlusion; an inspector or an algorithm sees the top of the shadow.
+- **Solder voids below the reporting threshold.** X-ray will show a void; whether it matters is a specification question.
 - **Wrong value, right package.** A 10 kΩ resistor substituted for a 1 kΩ one looks identical. No optical or X-ray station catches this — only electrical test or incoming verification does.
 - **Weak or cold joints that are still shaped correctly.** A joint can be visually acceptable and electrically intermittent.
 
@@ -45,7 +45,7 @@ Three things that are not inspection:
 2. **Functional test** — proves the assembly does what it is for, under power.
 3. **Boundary scan** — reaches nets that probing cannot touch.
 
-A program that claims "full inspection" and stops at AOI has covered placement, not function. A program that claims "100% tested" needs to say which of the three above it means. On a dense board with 0.3 mm pitch, the difference between the three is the difference between a joint check and a function check.
+A program that claims "full inspection" and stops at AOI has covered placement. A program that claims "100% tested" needs to say which of the three above it means. On a dense board with 0.3 mm pitch, the difference between the three is the difference between a joint check and a function check.
 
 ## What a supplier should be able to tell you
 

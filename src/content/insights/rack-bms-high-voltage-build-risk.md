@@ -24,7 +24,7 @@ The **cluster controller** is the communication and coordination board — CAN t
 
 None of these is a difficult board to place. The difficulty is that all three live in a cabinet where the working voltage is hundreds of volts, and every one of them is only as good as the spacing and the connector it was built with.
 
-## Creepage is your certifier's number, not ours
+## Creepage is your certifier's number
 
 The sense lines that run from a 1000 V stack down to a 5 V ADC need spacing that comes from the standard your pack is certified against — IEC 62619 for industrial storage, UL 1973 in North America — and from your certifier's reading of it. That number belongs on your drawing and in your stack-up.
 
@@ -36,11 +36,11 @@ This is the single most common misunderstanding in storage enquiries: the buyer 
 
 A rack BMS with twenty BMU drops has a twenty-way harness landing on it. Three things matter more than the board itself:
 
-- **Keyed and latched.** A sense connector that can be plugged in one position off, or that backs out under vibration, is a fault that appears in year three, not at first power-on.
+- **Keyed and latched.** A sense connector that can be plugged in one position off, or that backs out under vibration, is a fault that appears in year three.
 - **Strain relief at the board edge.** The harness in a cabinet is heavy and it hangs. A connector held only by its solder joints is a cold joint waiting for a service visit.
 - **Masking during coating.** Coating a connector body instead of masking it is worse than not coating at all: the contact resistance changes and nobody knows.
 
-All three are process decisions that have to be written into the build, not discovered at final inspection.
+All three are process decisions that have to be written into the build.
 
 ## THT, contactors and thermal mass
 
@@ -64,10 +64,10 @@ Their value is entirely in the year-three question. When a cabinet trips and the
 
 ## Where this floor stops
 
-Say it before the enquiry, not after the type test:
+Say it before the enquiry:
 
 - **No high-voltage functional test.** We do not have a test bench that takes a rack BMS to working voltage and exercises the contactor sequence. That belongs to the cabinet builder, whose firmware defines pass.
-- **No pack-level thermal or vibration qualification.** The chamber here takes boards, not modules, and it soaks rather than cycles.
+- **No pack-level thermal or vibration qualification.** The chamber here takes boards, and it soaks rather than cycles.
 - **No BMS firmware validation.** Balancing behaviour and state-of-charge accuracy are software and cell chemistry questions.
 - **No IEC 62619 or UL 1973 certification.** See above.
 
