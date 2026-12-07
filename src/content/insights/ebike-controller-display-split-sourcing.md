@@ -35,7 +35,7 @@ The last row is the one buyers underestimate. When a unit fails in the field and
 
 The controller end of an e-bike harness carries one wire per cell tap plus the motor phases and the hall signals. A single transposed tap reads to the BMS as a cell fault — or, worse, as nothing at all until a cell drifts months later. The connector keying will not save you, because the same crimp housing accepts the wrong order.
 
-Two rules follow. First, the harness drawing has a named owner before the first batch, and if the boards are split that owner is the buyer, not either assembler. Second, wire order is verified against the drawing at first article rather than assumed from the connector.
+Two rules follow. First, the harness drawing has a named owner before the first batch, and if the boards are split that owner is the buyer. Second, wire order is verified against the drawing at first article rather than assumed from the connector.
 
 An assembler who builds both boards can own that drawing and it stays coherent. Split the boards and you have taken on a document you may not have the resource to maintain — which is a perfectly good reason to keep them together.
 
@@ -56,8 +56,8 @@ Whether you split or not, the enquiry needs the same five things, and all five c
 
 1. **Gerber, BOM and centroid** for each board, as separate files even if they share a purchase order.
 2. **The pack series range** the controller must support, from 6S to 13S. A 13S board has more sense channels and a different connector, so it is not the same quote as a 6S board.
-3. **Coating or full potting**, and which connectors, terminals and programming pads must stay clear. This is a mask drawing, not a sentence in an email.
-4. **What the display must survive** — clamp torque, handlebar water, the harness pull — because the field failures in this family are mechanical, not solder joints.
+3. **Coating or full potting**, and which connectors, terminals and programming pads must stay clear. This is a mask drawing.
+4. **What the display must survive** — clamp torque, handlebar water, the harness pull — because the field failures in this family are mechanical.
 5. **Whether the display is on the same purchase order.** If it is, say so; a supplier quoting them together can price the shared setup, and one quoting separately cannot.
 
 The [e-bike and e-scooter controller page](/applications/ebike.html) states this floor's batch band, pack range and in-house coating capability. Two families that share the same problem — a heavy-current board beside a light logic board — are the [jump starter](/applications/jump-starter.html) and the [treadmill control board](/applications/treadmill.html). If the split is being driven by small quantities rather than by revision speed, [why a fifty-piece run costs more per board](/insights/fifty-piece-run-cost.html) shows which part of the gap is real and which is not.

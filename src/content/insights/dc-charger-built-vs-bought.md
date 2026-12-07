@@ -22,7 +22,7 @@ Four groups of parts, four different owners:
 |---|---|---|
 | Power modules | A module vendor, certified as a unit | Not assembled here; their efficiency and safety claims are theirs |
 | Control board | Assembled here to your design | Runs the state machine, the insulation monitoring inputs, the lock and the session |
-| Metering board | Assembled here, calibrated and certified elsewhere | Accuracy is a certification question, not an assembly one |
+| Metering board | Assembled here, calibrated and certified elsewhere | Accuracy is a certification question |
 | Interface and HMI | Assembled here, or bought as a module | Often the cheapest thing to buy whole and the easiest to build badly |
 
 If your supplier quotes you "a charger", ask which of those four lines they are actually performing.
@@ -47,7 +47,7 @@ Three things go wrong here repeatedly:
 
 None of these is caught by AOI. They are caught by specifying the joint, then inspecting it the way the specification says.
 
-## Metering is a certificate, not a calibration step
+## Metering is a certificate
 
 A charger that bills for energy carries a meter that has to be accurate to a defined class, and that accuracy is certified by a body against a standard. Assembling the metering board is not the same as certifying the meter, and no contract assembler should let a buyer believe otherwise.
 
@@ -57,7 +57,7 @@ The practical consequence: the metering board is usually bought as a certified s
 
 Chargers live outdoors, often at the coast, and conformal coating is standard on the control and interface boards. It is done here with the connectors and the test points masked by hand.
 
-What coating buys is tolerance to condensation and pollution on a board inside an enclosure that breathes. What it does not buy is an enclosure rating. A cabinet that takes water at the door gasket will take it regardless of what is on the board, and the coating callout should be written for the environment the board sees, not as a substitute for sealing the box.
+What coating buys is tolerance to condensation and pollution on a board inside an enclosure that breathes. What it does not buy is an enclosure rating. A cabinet that takes water at the door gasket will take it regardless of what is on the board, and the coating callout should be written for the environment the board sees.
 
 Potting is the other option and it is not done here. A control board potted into an enclosure is a different process with a different repair story, and it belongs with whoever owns the enclosure.
 

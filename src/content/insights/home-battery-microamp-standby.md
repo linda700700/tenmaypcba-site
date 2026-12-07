@@ -27,7 +27,7 @@ A hybrid home system is typically a module BMU, an inverter control board, a sta
 
 The voltage and current sense chain is a low-drift analogue problem, and the assembly contribution is not glamorous:
 
-- **Cleanliness.** Leakage across residue shows up as drift, not as a dead board.
+- **Cleanliness.** Leakage across residue shows up as drift.
 - **Thermal symmetry.** Two sense paths in different thermal environments read differently, and the layout decides that.
 - **Coating, with the sense area treated deliberately.** Coating protects; coating over a humidity-sensitive divider without thought changes its behaviour.
 
@@ -39,11 +39,11 @@ This is the family where the list is longest, so it is worth being blunt:
 
 - **No cells and no pack.** Balancing, state-of-charge accuracy and protection thresholds are proven by you; there is no BMS-against-a-real-pack test here.
 - **No grid-code or interconnection approval.** UL 1741, VDE-AR-N 4105 or the local equivalent, plus anti-islanding: neither tested nor certified here.
-- **No system-level storage safety certification.** UL 9540 / 9540A or its local equivalent is not held, not tested, and the fire test runs on a pack this floor never sees.
+- **No system-level storage safety certification.** UL 9540 / 9540A or its local equivalent is held nowhere here, tested nowhere here, and the fire test runs on a pack this floor never sees.
 - **No standby or sleep-current measurement.** There is no microamp-level bench and no long-duration logging, so a self-consumption figure has to come from your own measurement.
 - **No pack-level or system-level end-of-line test**, no ingress testing, no drop testing.
 
-None of that makes the build worthless. It defines what you are buying: boards assembled and recorded to a drawing, not a storage system validated.
+None of that makes the build worthless. It defines what you are buying: boards assembled and recorded to a drawing.
 
 ## Two hundred to two thousand, and a grid-code file that is not ours
 

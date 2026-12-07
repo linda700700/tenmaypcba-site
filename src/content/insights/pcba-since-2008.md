@@ -12,7 +12,7 @@ coverAlt: "Assembly line aisle with feeders loaded and boards moving between sta
 
 "PCBA since 2008" is on a thousand supplier profiles and it is almost never checked. That is odd, because it is the cheapest question in sourcing to verify and the one with the most direct bearing on whether a quote will still mean something in two years.
 
-This note is about the check, not about us. It ends with our own answer, stated plainly, including the part of our history that gets misread.
+This note is about the check. It ends with our own answer, stated plainly, including the part of our history that gets misread.
 
 ## The date is a field on a document, and you can ask for the document
 
@@ -53,7 +53,7 @@ Search history is weak evidence. Dated internal records are strong, because they
 
 Three more that cost one email each:
 
-- **Customer references with dates attached**, not logos. "They have supplied us since 2019, here is the part number" is checkable by asking the reference. A wall of logos is not.
+- **Customer references with dates attached.** "They have supplied us since 2019, here is the part number" is checkable by asking the reference. A wall of logos is not.
 - **Equipment nameplates.** Every placer and reflow oven has a manufacturer plate with a serial. A 2023 machine on a floor that claims 2009 is not a scandal — lines get replaced — but the *mix* of ages tells you whether the floor has been running continuously or was built in one go.
 - **The certificate, as issued rather than cropped.** The certificate number, the scope statement and the holder name are what a buyer checks against the issuing body. A cropped image is not a document.
 
@@ -87,4 +87,4 @@ The useful half of a capability statement is the negative half.
 4. Ask one customer reference for a date and a part number.
 5. Ask what the supplier does *not* hold. A supplier with a written negative list has thought about which programmes it should refuse.
 
-None of that requires a flight, and it is the difference between buying years and buying a story. The date is worth exactly what your ability to check it is worth — so ask it of every supplier in the comparison, not just the one you already like.
+None of that requires a flight, and it is the difference between buying years and buying a story. The date is worth exactly what your ability to check it is worth — so ask it of every supplier in the comparison.

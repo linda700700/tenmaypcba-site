@@ -14,11 +14,11 @@ A GNSS receiver or telemetry board has an RF front end, a baseband or module, an
 
 What makes this family worth its own note is that the things assembly can do to an RF front end are invisible to every test on this floor, and that the buyer usually learns about them from a position accuracy complaint rather than from incoming inspection.
 
-## The RF section is a keep-out, not a component list
+## The RF section is a keep-out
 
 Three areas need to be treated as protected rather than merely populated:
 
-- **Under and around the shield can.** Ground pads have to be fully formed before the can goes on; a void there is an RF ground that is not a ground. That is an X-ray check, done before the can is fitted, not after.
+- **Under and around the shield can.** Ground pads have to be fully formed before the can goes on; a void there is an RF ground that is not a ground. That is an X-ray check, done before the can is fitted.
 - **The antenna feed and matching network.** Solder mask, coating and flux residue around the feed change impedance. The mask drawing should say what stays bare, and the process should respect it.
 - **The keep-out around the antenna itself.** Any metal added near the radiating element — a stray solder ball, a shield fence in the wrong place — detunes it, and the tuning was done by somebody else, at design time.
 
@@ -30,7 +30,7 @@ A board with a coax pigtail has a joint that is both electrical and mechanical, 
 
 - **Connector-to-board joints** need the right amount of solder and the right amount of heat. Too little is intermittent; too much damages the dielectric inside the connector, which shows up as loss rather than as an open.
 - **The pigtail is a handle.** Whoever assembles the unit will lift the board by it at least once. Strain relief is a drawing item.
-- **Sealing at the enclosure.** The connector bulkhead seal belongs to the enclosure, not to the board, and the two need to be designed together.
+- **Sealing at the enclosure.** The connector bulkhead seal belongs to the enclosure, and the two need to be designed together.
 
 ## What is not measured, and what that costs the buyer
 

@@ -72,7 +72,7 @@ const STANDARDS = [
 const DECIDING = [
   {
     slug: 'uav',
-    deciding: 'The inertial sensor is stressed by the build, not by the flight',
+    deciding: 'The inertial sensor is stressed by the build',
     here: 'Panel and reflow profile chosen to keep the IMU flat; X-ray on the heavy-copper ESC joints; coating where the airframe asks for it',
     yours: 'Inertial calibration, flight test, radio and EMC approval, airworthiness',
   },
@@ -114,7 +114,7 @@ const WRONG_SHOP = [
   {
     condition: 'Special processes must be NADCAP-accredited on the same lot',
     needs: 'Anodising, passivation or plating accredited and traceable with the boards',
-    here: 'Bought in. The accreditation belongs to the finishing shop, not to this floor.',
+    here: 'Bought in. The accreditation belongs to the finishing shop.',
   },
   {
     condition: 'The drawings are ITAR-controlled, or the end user is a foreign military programme',
@@ -523,7 +523,7 @@ export default function DefenceRoboticsPage() {
                     {[
                       'Does the contract name AS9100, NADCAP or ITAR? If yes, this floor is the wrong one and the page above says why.',
                       'Does the build need calibration inside the same house? Inertial, RF and radiometric calibration all sit outside.',
-                      'What is the batch band, and is the board count per unit clear? Robot joints and flight controllers are sets, not boards.',
+                      'What is the batch band, and is the board count per unit clear? Robot joints and flight controllers are sets.',
                       'What has to be coated, masked, shielded or potted — and is that already drawn?',
                       'Who signs the first article, and what evidence does that signature need?',
                     ].map((q, i) => (

@@ -55,7 +55,7 @@ const sections = [
         <p>
           We treat those files as your confidential information: access is limited to the people quoting and
           building the job, they are not published, and they are not reused for another customer. We sign an
-          NDA on request — ask before you send, not after.
+          NDA on request — ask before you send.
         </p>
       </>
     ),
@@ -117,13 +117,13 @@ const sections = [
       <>
         <p>
           We try to state capability as it stands, including the work that goes to a partner. Even so, the site is
-          general information, not a specification for your design: minimum component size, board limits and
+          general information: minimum component size, board limits and
           inspection coverage are confirmed at DFM for each job, and the confirmed figures on your quote
           prevail.
         </p>
         <p>
           Engineering notes published under Insights describe what we have observed on our own line. They
-          are guidance, not a warranty that a particular design will reach a particular yield.
+          are guidance.
         </p>
       </>
     ),

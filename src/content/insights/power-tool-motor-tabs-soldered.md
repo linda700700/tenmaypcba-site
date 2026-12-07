@@ -14,15 +14,15 @@ A brushless tool controller is a power board that lives inside a handle. No fan,
 
 What is not simple is that the board's two hardest joints are the ones carrying the motor current, and they are made by hand or by selective solder rather than by the placer. On a tool, the assembly's job is those joints, the coating, and the fact that there are five thousand of them.
 
-## A power board, not a computing board
+## A power board first
 
 Two or three ounces of copper on the power side, a heavy-copper bridge under a heatsink or a potted block, and a control section that could fit on a fingernail. Everything about the build follows from that split:
 
 - **The bridge needs a documented reflow profile.** Heavy copper on one side and fine traces on the other is a compromise, and a profile borrowed from another board is a latent void.
-- **Voiding under the FETs is the yield number.** Not the placement count, not the AOI pass rate. A voided joint on a 20 A bridge is a device that runs hot and derates in the user's hand.
+- **Voiding under the FETs is the yield number.** The placement count and the AOI pass rate are the wrong numbers. A voided joint on a 20 A bridge is a device that runs hot and derates in the user's hand.
 - **The heatsink interface is mechanical.** Pad or paste, flatness, and the torque on the mounting screws. All three belong on the drawing.
 
-## The motor tabs are soldered, not placed
+## The motor tabs are soldered by hand
 
 The motor connects to the board through tabs or a terminal block, and that joint carries the full phase current. It is through-hole, it is thermally massive, and it is done in-house here by selective or hand solder with the joint specified and inspected.
 

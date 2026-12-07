@@ -7,7 +7,7 @@ import { LEGAL } from '../data/legal';
  * The cookie table has to match what the code actually loads:
  *   - Google Analytics 4 (GA_ID in index.html), consent default "denied"
  *   - one localStorage key, tm-consent, written by the banner
- *   - a service worker cache for /assets/, which stores files, not people
+ *   - a service worker cache for /assets/, which stores files
  * No advertising or third-party marketing cookie exists on this site.
  */
 
@@ -15,7 +15,7 @@ const COOKIES = [
   {
     name: 'tm-consent',
     provider: 'Tenmay',
-    kind: 'Local storage, not a cookie',
+    kind: 'Local storage, under a cookie-like name',
     purpose: 'Remembers whether you accepted or rejected analytics, so the banner is not shown again.',
     life: 'Until you clear site data',
     required: true,
@@ -39,7 +39,7 @@ const COOKIES = [
   {
     name: 'tm-assets-*',
     provider: 'Tenmay',
-    kind: 'Browser cache, not a cookie',
+    kind: 'Browser cache, under a cookie-like name',
     purpose: 'Holds stylesheets, scripts and photographs so a returning visit does not re-download them. Contains no personal data and is emptied on every deploy.',
     life: 'Until the next release',
     required: true,
