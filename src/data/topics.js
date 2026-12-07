@@ -265,7 +265,7 @@ export const TOPICS = [
     blurb: "what actually sits inside a PCBA price",
     h1: "What PCBA costs, and how to read a quote that holds",
     lede:
-      "Nine notes on the arithmetic behind a PCBA price: which costs are fixed per job, how setup divides across a batch, where consigning flips, and why a second order costs less than the first. Written for the buyer who has a quote in hand and cannot tell what is inside it.",
+      "Ten notes on the arithmetic behind a PCBA price: which costs are fixed per job, how setup divides across a batch, where consigning flips, and why a second order costs less than the first. Written for the buyer who has a quote in hand and cannot tell what is inside it.",
     title: "PCBA Cost and Quoting: 9 Notes That Move the Price",
     description:
       "Which PCBA quote lines move with quantity, which are recomputed on a design change, and which change with the supplier — plus where consigning flips.",
@@ -431,6 +431,10 @@ export const TOPICS = [
             slug: "what-is-hmlv-pcba",
             why: "HMLV is a production model, and both of its costs can be measured.",
           },
+          {
+            slug: "pilot-run-before-mass-production",
+            why: "Three quantities buy three different things, and only one of them is a lower unit price.",
+          },
         ],
       },
       {
@@ -470,7 +474,7 @@ export const TOPICS = [
     blurb: "what the process proves and what it only appears to prove",
     h1: "What the process can do, and what it only appears to do",
     lede:
-      "Nine notes for the engineer still choosing footprints, panelisation, inspection, the revision that lands mid-build, and the parts themselves. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.",
+      "Ten notes for the engineer still choosing footprints, panelisation, inspection, the revision that lands mid-build, and the parts themselves. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.",
     title: "PCBA Process Limits: Yield, Inspection, DFM, Lead Time",
     description:
       "What SPI, AOI and X-ray each prove and still cannot prove, what limits 01005 yield, which limits are worth paying for, and the four clocks inside a lead time.",
@@ -637,6 +641,10 @@ export const TOPICS = [
           {
             slug: "four-clocks-in-a-pcba-lead-time",
             why: "Build, material, engineering and transit: one number for four waits is how promises break.",
+          },
+          {
+            slug: "quick-turn-pcba-three-days",
+            why: "What the three days contain, which clock is binding, and what no turnaround can compress.",
           },
         ],
       },

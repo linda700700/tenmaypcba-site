@@ -250,6 +250,42 @@ export const ARTICLE_FAQ = {
       a: 'Authorised channel required for named line items, no brokered stock without written approval, a date-code window, and certificates of conformance retained and retrievable by lot. A general request to use genuine parts cannot be audited; these four can.',
     },
   ],
+  'pilot-run-before-mass-production': [
+    {
+      q: 'What is a pilot run in PCBA production?',
+      a: 'The build where the process stops being an experiment. It proves the tooling is real, that the process repeats on an ordinary shift, and that the record exists. It does not prove field reliability, which belongs to the product qualification rather than the build.',
+    },
+    {
+      q: 'How small can a pilot run be?',
+      a: 'Fifty pieces on this floor, and that is a real minimum rather than a negotiating position. Below it, the setup carried by the job is a larger share of the price than the boards themselves are.',
+    },
+    {
+      q: 'What has to be frozen before a pilot run starts?',
+      a: 'Four things with a named owner each: one Gerber and BOM revision with a person who can authorise a change, the panel and break-away layout, the coating mask drawing where the board is coated, and the test specification with its limits and its signatory.',
+    },
+    {
+      q: 'What should a pilot run leave behind?',
+      a: 'The agreed panel and aperture set, the machine program tied to a revision, the photographed first-article record, the test specification with results per serial where traceability is needed, and a deviations list with who approved each one. Those five artefacts are also why an unchanged reorder costs less.',
+    },
+  ],
+  'quick-turn-pcba-three-days': [
+    {
+      q: 'How fast is a quick-turn PCBA order here?',
+      a: 'Three working days for a production run on an unchanged revision, measured from a complete kit and an approved first article. The order date starts procurement and engineering, which are separate clocks and usually the longer ones.',
+    },
+    {
+      q: 'When does the three-day PCBA clock start?',
+      a: 'When the kit is complete and the first article is approved. A run cannot start on a partial kit, because the panel waits and the reserved machine time is lost either way.',
+    },
+    {
+      q: 'What breaks a fast PCBA turnaround?',
+      a: 'An incomplete kit, an unapproved first article, a revision that arrives mid-build, a component on a long lead, and outsourced electrical test with its own queue. The first four are visible at the BOM and DFM review rather than at the machine.',
+    },
+    {
+      q: 'Can a quick-turn order skip the first article?',
+      a: 'No. The first article is where the stencil, the program, the feeder load and the drawing are checked against each other before the rest of the batch follows. Skipping it is how a whole batch shares one mistake.',
+    },
+  ],
   'ecn-cut-in-point-mid-build': [
     {
       q: 'What is a cut-in point on a PCBA build?',

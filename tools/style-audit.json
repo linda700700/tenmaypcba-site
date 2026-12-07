@@ -141,7 +141,7 @@
  },
  {
   "page": "/insights.html",
-  "words": 3282,
+  "words": 3386,
   "neg": 2,
   "xnoty": 0,
   "dash": 0,
@@ -169,7 +169,7 @@
  },
  {
   "page": "/pcba-cost-and-quotes.html",
-  "words": 1243,
+  "words": 1276,
   "neg": 0,
   "xnoty": 0,
   "dash": 0,
@@ -183,7 +183,7 @@
  },
  {
   "page": "/pcba-process-limits.html",
-  "words": 1224,
+  "words": 1253,
   "neg": 1,
   "xnoty": 1,
   "dash": 1,
@@ -323,7 +323,7 @@
  },
  {
   "page": "/insights/bom-substitution-checklist.html",
-  "words": 1648,
+  "words": 1650,
   "neg": 2,
   "xnoty": 0,
   "dash": 2,
@@ -407,17 +407,17 @@
  },
  {
   "page": "/insights/dfm-review-before-the-stencil.html",
-  "words": 1078,
+  "words": 1075,
   "neg": 0,
   "xnoty": 1,
   "dash": 1,
-  "dash_all": 4,
+  "dash_all": 3,
   "honest": 0,
   "tic": 1,
   "head_neg": 0,
   "neg_per_k": 0.0,
   "dash_per_300": 0.3,
-  "tic_per_500": 0.46
+  "tic_per_500": 0.47
  },
  {
   "page": "/insights/ebike-controller-display-split-sourcing.html",
@@ -505,7 +505,7 @@
  },
  {
   "page": "/insights/four-clocks-in-a-pcba-lead-time.html",
-  "words": 970,
+  "words": 965,
   "neg": 0,
   "xnoty": 0,
   "dash": 1,
@@ -729,11 +729,11 @@
  },
  {
   "page": "/insights/pcba-cost-breakdown-open-book.html",
-  "words": 1245,
+  "words": 1243,
   "neg": 0,
   "xnoty": 0,
   "dash": 1,
-  "dash_all": 4,
+  "dash_all": 3,
   "honest": 0,
   "tic": 0,
   "head_neg": 0,
@@ -798,6 +798,20 @@
   "tic_per_500": 0.0
  },
  {
+  "page": "/insights/pilot-run-before-mass-production.html",
+  "words": 1813,
+  "neg": 0,
+  "xnoty": 0,
+  "dash": 0,
+  "dash_all": 1,
+  "honest": 1,
+  "tic": 0,
+  "head_neg": 0,
+  "neg_per_k": 0.0,
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.0
+ },
+ {
   "page": "/insights/power-station-three-board-supplier.html",
   "words": 1248,
   "neg": 0,
@@ -824,6 +838,20 @@
   "neg_per_k": 0.0,
   "dash_per_300": 0.0,
   "tic_per_500": 0.0
+ },
+ {
+  "page": "/insights/quick-turn-pcba-three-days.html",
+  "words": 1501,
+  "neg": 0,
+  "xnoty": 0,
+  "dash": 2,
+  "dash_all": 6,
+  "honest": 1,
+  "tic": 1,
+  "head_neg": 0,
+  "neg_per_k": 0.0,
+  "dash_per_300": 0.4,
+  "tic_per_500": 0.33
  },
  {
   "page": "/insights/rack-bms-high-voltage-build-risk.html",
@@ -1023,7 +1051,7 @@
  },
  {
   "page": "/insights/what-aoi-xray-cannot-catch.html",
-  "words": 1020,
+  "words": 1024,
   "neg": 0,
   "xnoty": 0,
   "dash": 1,
