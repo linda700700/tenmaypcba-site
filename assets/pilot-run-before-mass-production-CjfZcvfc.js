@@ -83,5 +83,7 @@ On an unchanged revision, the second order is cheaper precisely because those fi
 
 **When should the volume plant take over?** When the board is simple enough that nobody needs to argue about it, and the price is the only variable left. At 20,000 pieces the same board is usually cheaper at a volume plant, and saying so before the enquiry is cheaper for both sides than saying it after the quote.
 
+Three notes sit either side of this one. [How to size a sample order](/insights/sample-order-how-many-boards.html) covers the quantity decision that comes before a pilot. [What three working days covers](/insights/quick-turn-pcba-three-days.html) is the schedule the pilot actually runs on. And [adding a second source](/insights/second-source-transfer-reorder.html) is the same pilot work repeated in a different building, priced as a first order.
+
 Send the Gerber, the BOM, the centroid and the quantity you are planning, and the reply should tell you which band you are in and what the pilot would have to contain at that revision.
 `;export{e as default};

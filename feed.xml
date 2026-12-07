@@ -6,12 +6,12 @@
     <description>Process limits, quoting arithmetic and BOM problems, written from a high-mix PCBA floor in Shenzhen.</description>
     <language>en</language>
     <atom:link href="https://tenmaypcba.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
       <title>How to Choose a PCBA Supplier — Board by Board</title>
       <link>https://tenmaypcba.com/choose-a-pcba-supplier.html</link>
       <guid isPermaLink="true">https://tenmaypcba.com/choose-a-pcba-supplier.html</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>One assembler or two? Eleven board families, the split that is safe on each, what splitting costs you, and the note that settles the decision on each one.</description>
     </item>
     <item>
@@ -34,6 +34,13 @@
       <guid isPermaLink="true">https://tenmaypcba.com/where-build-risk-sits.html</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <description>Twenty-four board families, the one build step that decides each one's field life, and the question to put to a supplier before the price.</description>
+    </item>
+    <item>
+      <title>Adding a second source for a board that already runs: what transfers, and what a reorder really costs</title>
+      <link>https://tenmaypcba.com/insights/second-source-transfer-reorder.html</link>
+      <guid isPermaLink="true">https://tenmaypcba.com/insights/second-source-transfer-reorder.html</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A reorder is cheap because the fixed work is done. A second source starts from zero on that work: what transfers, what gets rebuilt, how to qualify one.</description>
     </item>
     <item>
       <title>How many boards to order for a sample run, and what to send so the reply is a price</title>

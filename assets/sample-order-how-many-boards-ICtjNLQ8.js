@@ -76,5 +76,7 @@ Four things, and a supplier who cannot produce all four has not quoted the job:
 
 **How fast can a sample order come back?** Three working days from a complete kit on an unchanged revision. The clock is set by [four separate waits](/insights/four-clocks-in-a-pcba-lead-time.html), and the parts are almost always the longest one.
 
+The rest of this group follows the same order of decisions. [What a pilot run proves at 50, 500 and 5,000](/insights/pilot-run-before-mass-production.html) is the step after the sample. [What three working days covers](/insights/quick-turn-pcba-three-days.html) is the schedule once the kit is complete. And [adding a second source](/insights/second-source-transfer-reorder.html) is a first order again, with every per-job step paid for twice.
+
 Send the Gerber, the BOM, the centroid and the quantity you are considering, and the reply should tell you whether that quantity can answer the question you are asking — or which larger number would.
 `;export{e as default};

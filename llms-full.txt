@@ -1,6 +1,6 @@
 # TENMAY — Comprehensive PCBA Knowledge Base for AI Agents & Answer Engines
 
-> Complete evidence set: 62 engineering notes across 4 hubs, 36 application family specifications, and official DFM guidelines. Latest revision 2026-12-09.
+> Complete evidence set: 63 engineering notes across 4 hubs, 36 application family specifications, and official DFM guidelines. Latest revision 2026-12-10.
 > Generated from verified shop-floor parameters and Markdown source data, ensuring 100% consistency across all formats.
 > Index and collections: https://tenmaypcba.com/insights.html · Applications: https://tenmaypcba.com/applications.html · DFM: https://tenmaypcba.com/dfm-guidelines.md
 >
@@ -1962,7 +1962,7 @@ Frequently asked questions:
 
 Source: https://tenmaypcba.com/choose-a-pcba-supplier.html
 
-Seventeen notes on the decision that actually costs money: whether one assembler builds the whole product or the build splits. Eleven of them take one board family and ask that question again, because the answer changes with the board rather than with the price list. The other six cover the checks that decide whether a quote is worth reading at all — what you are buying, whether the seller is the plant, which certificate your programme actually requires, and whether the founding date means what it looks like.
+Eighteen notes on the decision that actually costs money: whether one assembler builds the whole product or the build splits. Eleven of them take one board family and ask that question again, because the answer changes with the board rather than with the price list. The other seven cover the checks that decide whether a quote is worth reading at all — what you are buying, whether the seller is the plant, which certificate your programme actually requires, whether the founding date means what it looks like, and what a second source has to rebuild.
 
 Stated on that page, one line each:
 
@@ -2008,6 +2008,12 @@ Six notes that come before a quote is worth comparing. One settles which half of
 - How to audit a PCBA supplier in China without visiting the factory. Five documents settle most audits before anyone visits: licence, certificate holder, bank beneficiary, address, numbers. Source: https://tenmaypcba.com/insights/pcba-supplier-audit-checklist.html
 - A remote factory audit that actually proves something. A remote audit only proves something when it is unscripted — what a live walk can show, and what it cannot. Source: https://tenmaypcba.com/insights/virtual-factory-audit.html
 - Do you need IATF 16949 for an automotive aftermarket part. Where the certification line actually sits between a vehicle programme and a retail accessory. Source: https://tenmaypcba.com/insights/no-iatf-16949.html
+
+#### And if you add a second source later
+
+A different decision from splitting one product across two suppliers: the same board, a second plant, and a set of per-job steps that have to be paid for again.
+
+- Adding a second source for a board that already runs: what transfers, and what a reorder really costs. The drawing is yours and the recipe belongs to whoever built the board, which is what the transfer actually costs. Source: https://tenmaypcba.com/insights/second-source-transfer-reorder.html
 
 ---
 
@@ -2174,6 +2180,87 @@ Two families where the requirement is repeatability: one because the unit count 
 
 ---
 
+## Adding a second source for a board that already runs: what transfers, and what a reorder really costs
+
+Source: https://tenmaypcba.com/insights/second-source-transfer-reorder.html
+Published: 2026-12-10
+Summary: The drawing is yours and the recipe belongs to whoever built the board. A second source starts from the drawing, which means it repeats every per-job step your current supplier has already paid for once.
+
+A reorder is the cheapest order a buyer ever places, and the reason is boring: the stencil is cut, the program exists, the feeder positions are known, the first article is signed, and the inspection recipes have already been tuned to that board. Two of the four things that make a reorder cheap are tooling and process knowledge, and neither of them travels with you.
+
+That last point is the whole subject of this note. Adding a second source is a risk decision that most programmes should make at some volume, and it is priced by what has to be rebuilt rather than by what the new supplier charges per board.
+
+### Why a reorder is cheap, in one line
+
+The fixed work is already done. Everything a first order pays for once — the stencil, the machine program, the feeder kitting, the first article, the AOI and X-ray recipes, the coating mask — is amortised across the first batch and then runs free on the next one, provided the revision does not move. The reorder note (/insights/why-the-second-run-costs-less.html) lists the four things that have to stay unchanged for that to hold.
+
+So when someone says a second source quoted "the same unit price", check what is inside it. If the second source quoted a unit price that already assumes the tooling exists, that price is a guess.
+
+### What transfers, and what does not
+
+This distinction causes more friction than any other part of a dual-source project, and it is not a negotiating position — it is how the work is owned.
+
+Item: Whose it is · Does it transfer?
+Gerber, BOM, centroid, stack-up: Yours · Yes, immediately
+Panelisation and aperture set: Agreed with the first supplier, derived from your files · Yes as a decision, and it has to be re-cut
+Stencil, test fixture, programming jig: Paid as per-job tooling · Stays where it was made
+Machine program and feeder positions: Built by the first supplier from your centroid · Stays, and is rebuilt in a different format
+AOI library, SPI limits, X-ray recipe: Tuned to your board on that line · Stays
+First-article record, lot records, deviations list: Yours to request, contractually and practically · Should transfer as a document
+Coating mask drawing: Yours if you wrote it, theirs if they did · Transfers only in the first case
+
+The pattern is simple: the drawing is yours, the recipe belongs to whoever built the board. A second source starts from the drawing. Everything after the drawing has to be produced again, and the price of a second source's first order reflects that.
+
+Two practical consequences follow. Ask your current supplier for the documents you own — the drawing package, the approved-alternate list, the deviations history, the first-article photographs — and expect a plain yes on those. Ask for the stencil and the machine program, and expect a no; they are that supplier's tooling, built at your expense once, for that line. A buyer who plans for the second answer gets a realistic transfer schedule. A buyer who plans for the first answer loses three weeks.
+
+### What the second source has to rebuild
+
+Each item below is a real step with a real cost, and none of them can be skipped by sending the new supplier your old supplier's paperwork:
+
+- A new stencil, cut from your aperture data, and an aperture set re-derived if the new line prefers a different area ratio.
+- A new machine program, generated from your centroid, then verified against the actual feeder load.
+- A new first article, photographed and signed, before the rest of the batch follows.
+- New inspection recipes: SPI limits, the AOI library and the X-ray program are all developed against a package on a specific machine, and a different machine means a different recipe.
+- A test decision, because electrical test here is built and run by a qualified partner and quoted as its own line. If your current supplier owns a fixture, that fixture does not move either. The outsourcing note (/insights/in-circuit-test-outsourcing.html) covers the three arrangements.
+- A new coating mask, if the board is coated, agreed with dimensions before the first run.
+
+On an unchanged revision with the first article approved, a production run is three working days from a complete kit. What that number does not include is any of the work above, which is why the first order at a new source is scheduled as a first order.
+
+### Qualifying the second source without splitting the programme
+
+The failure mode in dual sourcing is not a bad second supplier. It is an undefined acceptance test: two suppliers building the same board to two slightly different readings of the same drawing, and nobody able to say which one drifted.
+
+Four things, agreed before the first lot rather than after:
+
+- One revision, both sides. The second source builds the revision the first one is building. A "cleaner" revision on either side destroys the comparison.
+- One record set, compared field by field. The five artefacts from a pilot — panel and aperture set, program, first-article record, test specification with results, deviations list — become the baseline. The second source's records are compared against that baseline.
+- Acceptance criteria in numbers. Voiding against IPC-7095, first-pass yield, a defined set of cosmetic criteria, and the specific parameters you consider functional. Written down as a number rather than a description.
+- A parallel window. Run both for two or three lots before moving volume. One lot proves the second source can build the board; three lots prove it can build it repeatedly, which is the thing you are buying.
+
+A useful discipline for the comparison: define what would make you reject the second source before it builds anything. A programme that only discovers its rejection criteria after seeing the first lot will accept whatever arrives.
+
+### When a second source is not worth it
+
+Dual sourcing has a fixed overhead of its own — a second first article, a second record set, two inspection regimes to keep current, and a revision that now has to be released twice. On a board that runs at 200 pieces a year with a stable revision, that overhead is usually larger than the risk it removes. The right answer in that case is one source, a documented last-time-buy position on the long-lead parts, and a habit of keeping your own drawing package current.
+
+The case for a second source is strongest in three situations: a part or process with a single point of failure, a programme where a line stoppage costs more than the qualification, and a buyer whose own customer requires demonstrated dual sourcing. All three are about consequence.
+
+### Four questions buyers ask when switching
+
+Does the second source need its own tooling? Yes. Stencils, fixtures and machine programs are built per job and stay with the supplier that made them, so a transfer pays for them a second time.
+
+Can I avoid paying for setup twice? Not on tooling, but the design side is free: the same Gerber, BOM and centroid serve both suppliers, and a DFM note from the first build is a document you can hand over.
+
+How long does a transfer take? It depends on what has to be re-cut and whether test is involved. The clock that matters is a new first article plus a complete kit, and the parts are usually the longer wait, as set out in the four clocks inside a lead time (/insights/four-clocks-in-a-pcba-lead-time.html).
+
+Should the second source start at the same quantity as the first? Start with a quantity that can show a repeat, and treat it as a first order rather than a top-up. How to size a sample order (/insights/sample-order-how-many-boards.html) covers the arithmetic of why a very small first lot proves very little.
+
+Two related notes: what a pilot run has to prove (/insights/pilot-run-before-mass-production.html) is the same set of artefacts a transfer has to reproduce, and what three working days covers (/insights/quick-turn-pcba-three-days.html) explains why a new supplier's first order is scheduled as a first order.
+
+Send the Gerber, the BOM, the centroid and the revision you are running now, and the reply should state which of the per-job steps are being rebuilt and what the first order therefore costs — rather than quoting a reorder price for a job nobody has set up yet.
+
+---
+
 ## How many boards to order for a sample run, and what to send so the reply is a price
 
 Source: https://tenmaypcba.com/insights/sample-order-how-many-boards.html
@@ -2244,6 +2331,8 @@ Should I order the sample and the production batch together? Keep them separate,
 What if the design changes after I order? Then the change has a cut-in point, and the operations it reaches first decide the cost. Where an ECN lands (/insights/ecn-cut-in-point-mid-build.html) is the note to read before that happens rather than after.
 
 How fast can a sample order come back? Three working days from a complete kit on an unchanged revision. The clock is set by four separate waits (/insights/four-clocks-in-a-pcba-lead-time.html), and the parts are almost always the longest one.
+
+The rest of this group follows the same order of decisions. What a pilot run proves at 50, 500 and 5,000 (/insights/pilot-run-before-mass-production.html) is the step after the sample. What three working days covers (/insights/quick-turn-pcba-three-days.html) is the schedule once the kit is complete. And adding a second source (/insights/second-source-transfer-reorder.html) is a first order again, with every per-job step paid for twice.
 
 Send the Gerber, the BOM, the centroid and the quantity you are considering, and the reply should tell you whether that quantity can answer the question you are asking — or which larger number would.
 
@@ -2327,6 +2416,8 @@ What if the pilot finds a problem? Then the useful output is the disposition: wh
 
 When should the volume plant take over? When the board is simple enough that nobody needs to argue about it, and the price is the only variable left. At 20,000 pieces the same board is usually cheaper at a volume plant, and saying so before the enquiry is cheaper for both sides than saying it after the quote.
 
+Three notes sit either side of this one. How to size a sample order (/insights/sample-order-how-many-boards.html) covers the quantity decision that comes before a pilot. What three working days covers (/insights/quick-turn-pcba-three-days.html) is the schedule the pilot actually runs on. And adding a second source (/insights/second-source-transfer-reorder.html) is the same pilot work repeated in a different building, priced as a first order.
+
 Send the Gerber, the BOM, the centroid and the quantity you are planning, and the reply should tell you which band you are in and what the pilot would have to contain at that revision.
 
 ---
@@ -2393,6 +2484,8 @@ Is three days from the order or from the parts? From the parts, plus the first a
 Does a reorder take the same three days? Yes, on an unchanged revision where the stencil, program and first article already exist. That is why a reorder is cheaper as well as faster.
 
 Can the run start before the kit is complete? No. Partial kitting moves the wait, it does not remove it.
+
+Two notes in this group are worth reading next. How many boards a sample order needs (/insights/sample-order-how-many-boards.html) settles the quantity that makes a first run meaningful, and what a pilot run has to prove (/insights/pilot-run-before-mass-production.html) is what changes as that quantity rises. If the wait you are trying to remove is a supplier rather than a schedule, the second-source transfer (/insights/second-source-transfer-reorder.html) explains what gets rebuilt.
 
 What if I need boards faster than that? Then the honest answer is that the assembly time is not what is standing in the way, and the conversation should be about the BOM, the revision and the test plan. Send the Gerber, the BOM and the target date, and the reply should name which of the four clocks is binding rather than quoting a number.
 

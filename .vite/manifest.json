@@ -1,6 +1,6 @@
 {
-  "_LegalShell-DTM_xpKj.js": {
-    "file": "assets/LegalShell-DTM_xpKj.js",
+  "_LegalShell-BJRkNeX3.js": {
+    "file": "assets/LegalShell-BJRkNeX3.js",
     "name": "LegalShell",
     "imports": [
       "_react-BFDfz19Z.js",
@@ -24,7 +24,7 @@
     "name": "react"
   },
   "index.html": {
-    "file": "assets/index-Rp65OFKL.js",
+    "file": "assets/index-BErw9Sk5.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -81,6 +81,7 @@
       "src/content/insights/robot-vacuum-ict-decision.md?raw",
       "src/content/insights/rugged-radio-coating-is-the-product.md?raw",
       "src/content/insights/sample-order-how-many-boards.md?raw",
+      "src/content/insights/second-source-transfer-reorder.md?raw",
       "src/content/insights/servo-drive-shared-stack-with-vfd.md?raw",
       "src/content/insights/shenzhen-pcba-factory-guide.md?raw",
       "src/content/insights/smart-glasses-hinge-yield.md?raw",
@@ -385,7 +386,7 @@
     "isDynamicEntry": true
   },
   "src/content/insights/pilot-run-before-mass-production.md?raw": {
-    "file": "assets/pilot-run-before-mass-production-CVfyVfnU.js",
+    "file": "assets/pilot-run-before-mass-production-CjfZcvfc.js",
     "name": "pilot-run-before-mass-production",
     "src": "src/content/insights/pilot-run-before-mass-production.md?raw",
     "isDynamicEntry": true
@@ -403,7 +404,7 @@
     "isDynamicEntry": true
   },
   "src/content/insights/quick-turn-pcba-three-days.md?raw": {
-    "file": "assets/quick-turn-pcba-three-days-CUiy4Gb6.js",
+    "file": "assets/quick-turn-pcba-three-days-DfjjalDF.js",
     "name": "quick-turn-pcba-three-days",
     "src": "src/content/insights/quick-turn-pcba-three-days.md?raw",
     "isDynamicEntry": true
@@ -433,9 +434,15 @@
     "isDynamicEntry": true
   },
   "src/content/insights/sample-order-how-many-boards.md?raw": {
-    "file": "assets/sample-order-how-many-boards-DDl026vV.js",
+    "file": "assets/sample-order-how-many-boards-ICtjNLQ8.js",
     "name": "sample-order-how-many-boards",
     "src": "src/content/insights/sample-order-how-many-boards.md?raw",
+    "isDynamicEntry": true
+  },
+  "src/content/insights/second-source-transfer-reorder.md?raw": {
+    "file": "assets/second-source-transfer-reorder-CiHsRD8z.js",
+    "name": "second-source-transfer-reorder",
+    "src": "src/content/insights/second-source-transfer-reorder.md?raw",
     "isDynamicEntry": true
   },
   "src/content/insights/servo-drive-shared-stack-with-vfd.md?raw": {
@@ -739,7 +746,7 @@
     "isDynamicEntry": true
   },
   "src/pages/ApplicationFamilyPage.jsx": {
-    "file": "assets/ApplicationFamilyPage-lPzJDFSw.js",
+    "file": "assets/ApplicationFamilyPage-BPKNcvI3.js",
     "name": "ApplicationFamilyPage",
     "src": "src/pages/ApplicationFamilyPage.jsx",
     "isDynamicEntry": true,
@@ -750,7 +757,7 @@
     ]
   },
   "src/pages/ApplicationsPage.jsx": {
-    "file": "assets/ApplicationsPage-QoWgsDFF.js",
+    "file": "assets/ApplicationsPage-Q6sR3kVp.js",
     "name": "ApplicationsPage",
     "src": "src/pages/ApplicationsPage.jsx",
     "isDynamicEntry": true,
@@ -762,7 +769,7 @@
     ]
   },
   "src/pages/ArticlePage.jsx": {
-    "file": "assets/ArticlePage-DMIZhfJ6.js",
+    "file": "assets/ArticlePage-BnbJH68s.js",
     "name": "ArticlePage",
     "src": "src/pages/ArticlePage.jsx",
     "isDynamicEntry": true,
@@ -773,7 +780,7 @@
     ]
   },
   "src/pages/AssemblyPage.jsx": {
-    "file": "assets/AssemblyPage-Gu4ntWlw.js",
+    "file": "assets/AssemblyPage-6Ffagvg6.js",
     "name": "AssemblyPage",
     "src": "src/pages/AssemblyPage.jsx",
     "isDynamicEntry": true,
@@ -784,7 +791,7 @@
     ]
   },
   "src/pages/CapabilitiesPage.jsx": {
-    "file": "assets/CapabilitiesPage-D8FRlu6l.js",
+    "file": "assets/CapabilitiesPage-a_zOvJAV.js",
     "name": "CapabilitiesPage",
     "src": "src/pages/CapabilitiesPage.jsx",
     "isDynamicEntry": true,
@@ -795,7 +802,7 @@
     ]
   },
   "src/pages/CompanyPage.jsx": {
-    "file": "assets/CompanyPage-CmfwXhui.js",
+    "file": "assets/CompanyPage-Drzt0qZ7.js",
     "name": "CompanyPage",
     "src": "src/pages/CompanyPage.jsx",
     "isDynamicEntry": true,
@@ -806,19 +813,19 @@
     ]
   },
   "src/pages/CookiePage.jsx": {
-    "file": "assets/CookiePage-BKT_im9x.js",
+    "file": "assets/CookiePage-DHM8-2N7.js",
     "name": "CookiePage",
     "src": "src/pages/CookiePage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-DTM_xpKj.js",
+      "_LegalShell-BJRkNeX3.js",
       "_icons-DPm0nMD3.js",
       "index.html"
     ]
   },
   "src/pages/DefenceRoboticsPage.jsx": {
-    "file": "assets/DefenceRoboticsPage-BIs0nh4u.js",
+    "file": "assets/DefenceRoboticsPage-CAaKqxb6.js",
     "name": "DefenceRoboticsPage",
     "src": "src/pages/DefenceRoboticsPage.jsx",
     "isDynamicEntry": true,
@@ -830,7 +837,7 @@
     ]
   },
   "src/pages/InsightsPage.jsx": {
-    "file": "assets/InsightsPage-CgV-ERGP.js",
+    "file": "assets/InsightsPage-BvLKxOX9.js",
     "name": "InsightsPage",
     "src": "src/pages/InsightsPage.jsx",
     "isDynamicEntry": true,
@@ -841,19 +848,19 @@
     ]
   },
   "src/pages/PrivacyPage.jsx": {
-    "file": "assets/PrivacyPage-Bj8Hw7Ja.js",
+    "file": "assets/PrivacyPage-lUwa-CfR.js",
     "name": "PrivacyPage",
     "src": "src/pages/PrivacyPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-DTM_xpKj.js",
+      "_LegalShell-BJRkNeX3.js",
       "index.html",
       "_icons-DPm0nMD3.js"
     ]
   },
   "src/pages/RfqPage.jsx": {
-    "file": "assets/RfqPage-Haz8V6V8.js",
+    "file": "assets/RfqPage-BelPF8JL.js",
     "name": "RfqPage",
     "src": "src/pages/RfqPage.jsx",
     "isDynamicEntry": true,
@@ -864,7 +871,7 @@
     ]
   },
   "src/pages/ScenarioHubPage.jsx": {
-    "file": "assets/ScenarioHubPage-Dbk3CNg7.js",
+    "file": "assets/ScenarioHubPage-Dn0lYJPg.js",
     "name": "ScenarioHubPage",
     "src": "src/pages/ScenarioHubPage.jsx",
     "isDynamicEntry": true,
@@ -876,19 +883,19 @@
     ]
   },
   "src/pages/TermsPage.jsx": {
-    "file": "assets/TermsPage-BI7Ey6Tg.js",
+    "file": "assets/TermsPage-NjEIWYov.js",
     "name": "TermsPage",
     "src": "src/pages/TermsPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-DTM_xpKj.js",
+      "_LegalShell-BJRkNeX3.js",
       "index.html",
       "_icons-DPm0nMD3.js"
     ]
   },
   "src/pages/TopicPage.jsx": {
-    "file": "assets/TopicPage-D5zvq3Hk.js",
+    "file": "assets/TopicPage-BON4mP0y.js",
     "name": "TopicPage",
     "src": "src/pages/TopicPage.jsx",
     "isDynamicEntry": true,
