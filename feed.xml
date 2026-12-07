@@ -6,7 +6,7 @@
     <description>Process limits, quoting arithmetic and BOM problems, written from a high-mix PCBA floor in Shenzhen.</description>
     <language>en</language>
     <atom:link href="https://tenmaypcba.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
       <title>How to Choose a PCBA Supplier — Board by Board</title>
       <link>https://tenmaypcba.com/choose-a-pcba-supplier.html</link>
@@ -15,10 +15,10 @@
       <description>One assembler or two? Eleven board families, the split that is safe on each, what splitting costs you, and the note that settles the decision on each one.</description>
     </item>
     <item>
-      <title>PCBA Cost and Quoting — Nine Notes</title>
+      <title>PCBA Cost and Quoting — Eleven Notes</title>
       <link>https://tenmaypcba.com/pcba-cost-and-quotes.html</link>
       <guid isPermaLink="true">https://tenmaypcba.com/pcba-cost-and-quotes.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description>Which PCBA quote lines move with quantity, which are recomputed on a design change, and which change with the supplier — plus where consigning flips.</description>
     </item>
     <item>
@@ -34,6 +34,13 @@
       <guid isPermaLink="true">https://tenmaypcba.com/where-build-risk-sits.html</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <description>Twenty-four board families, the one build step that decides each one's field life, and the question to put to a supplier before the price.</description>
+    </item>
+    <item>
+      <title>How many boards to order for a sample run, and what to send so the reply is a price</title>
+      <link>https://tenmaypcba.com/insights/sample-order-how-many-boards.html</link>
+      <guid isPermaLink="true">https://tenmaypcba.com/insights/sample-order-how-many-boards.html</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Five boards cannot show a defect rate. What each quantity can actually decide, why the floor here is fifty, and the four items to freeze before you ask.</description>
     </item>
     <item>
       <title>The pilot run before mass production: what changes at 50, 500 and 5,000 pieces</title>
