@@ -141,7 +141,7 @@
  },
  {
   "page": "/insights.html",
-  "words": 3386,
+  "words": 3453,
   "neg": 2,
   "xnoty": 0,
   "dash": 0,
@@ -151,7 +151,7 @@
   "head_neg": 1,
   "neg_per_k": 0.6,
   "dash_per_300": 0.0,
-  "tic_per_500": 0.15
+  "tic_per_500": 0.14
  },
  {
   "page": "/medical-instruments.html",
@@ -169,7 +169,7 @@
  },
  {
   "page": "/pcba-cost-and-quotes.html",
-  "words": 1276,
+  "words": 1320,
   "neg": 0,
   "xnoty": 0,
   "dash": 0,
@@ -729,11 +729,11 @@
  },
  {
   "page": "/insights/pcba-cost-breakdown-open-book.html",
-  "words": 1243,
+  "words": 1244,
   "neg": 0,
   "xnoty": 0,
   "dash": 1,
-  "dash_all": 3,
+  "dash_all": 2,
   "honest": 0,
   "tic": 0,
   "head_neg": 0,
@@ -757,16 +757,16 @@
  },
  {
   "page": "/insights/pcba-quote-what-it-should-contain.html",
-  "words": 996,
+  "words": 1002,
   "neg": 0,
   "xnoty": 0,
-  "dash": 0,
-  "dash_all": 5,
+  "dash": 1,
+  "dash_all": 6,
   "honest": 0,
   "tic": 0,
   "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0,
+  "dash_per_300": 0.3,
   "tic_per_500": 0.0
  },
  {
@@ -799,7 +799,7 @@
  },
  {
   "page": "/insights/pilot-run-before-mass-production.html",
-  "words": 1813,
+  "words": 1822,
   "neg": 0,
   "xnoty": 0,
   "dash": 0,
@@ -902,6 +902,20 @@
   "xnoty": 0,
   "dash": 1,
   "dash_all": 4,
+  "honest": 0,
+  "tic": 0,
+  "head_neg": 0,
+  "neg_per_k": 0.0,
+  "dash_per_300": 0.3,
+  "tic_per_500": 0.0
+ },
+ {
+  "page": "/insights/sample-order-how-many-boards.html",
+  "words": 1732,
+  "neg": 0,
+  "xnoty": 0,
+  "dash": 2,
+  "dash_all": 6,
   "honest": 0,
   "tic": 0,
   "head_neg": 0,
@@ -1065,17 +1079,17 @@
  },
  {
   "page": "/insights/what-is-hmlv-pcba.html",
-  "words": 1032,
+  "words": 1026,
   "neg": 0,
   "xnoty": 1,
-  "dash": 1,
-  "dash_all": 2,
+  "dash": 0,
+  "dash_all": 1,
   "honest": 0,
   "tic": 1,
   "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.3,
-  "tic_per_500": 0.48
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.49
  },
  {
   "page": "/insights/what-is-pcba.html",
@@ -1093,16 +1107,16 @@
  },
  {
   "page": "/insights/why-the-second-run-costs-less.html",
-  "words": 960,
+  "words": 966,
   "neg": 0,
   "xnoty": 1,
-  "dash": 0,
-  "dash_all": 4,
+  "dash": 1,
+  "dash_all": 5,
   "honest": 1,
   "tic": 1,
   "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.0,
+  "dash_per_300": 0.3,
   "tic_per_500": 0.52
  },
  {

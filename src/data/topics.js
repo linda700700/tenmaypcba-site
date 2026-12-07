@@ -265,11 +265,11 @@ export const TOPICS = [
     blurb: "what actually sits inside a PCBA price",
     h1: "What PCBA costs, and how to read a quote that holds",
     lede:
-      "Ten notes on the arithmetic behind a PCBA price: which costs are fixed per job, how setup divides across a batch, where consigning flips, and why a second order costs less than the first. Written for the buyer who has a quote in hand and cannot tell what is inside it.",
-    title: "PCBA Cost and Quoting: 9 Notes That Move the Price",
+      "Eleven notes on the arithmetic behind a PCBA price: which costs are fixed per job, how setup divides across a batch, where consigning flips, and why a second order costs less than the first. Written for the buyer who has a quote in hand and cannot tell what is inside it.",
+    title: "PCBA Cost and Quoting: 11 Notes That Move the Price",
     description:
       "Which PCBA quote lines move with quantity, which are recomputed on a design change, and which change with the supplier — plus where consigning flips.",
-    ogTitle: "PCBA Cost and Quoting — Nine Notes",
+    ogTitle: "PCBA Cost and Quoting — Eleven Notes",
     ogDescription:
       "A quote is not a number, it is eight line items with different behaviour. Read the behaviour before comparing the total.",
     quick: [
@@ -434,6 +434,10 @@ export const TOPICS = [
           {
             slug: "pilot-run-before-mass-production",
             why: "Three quantities buy three different things, and only one of them is a lower unit price.",
+          },
+          {
+            slug: "sample-order-how-many-boards",
+            why: "The quantity is set by what the sample has to prove, and the smallest useful number is larger than most buyers expect.",
           },
         ],
       },

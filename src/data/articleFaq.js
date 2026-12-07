@@ -250,6 +250,24 @@ export const ARTICLE_FAQ = {
       a: 'Authorised channel required for named line items, no brokered stock without written approval, a date-code window, and certificates of conformance retained and retrievable by lot. A general request to use genuine parts cannot be audited; these four can.',
     },
   ],
+  'sample-order-how-many-boards': [
+    {
+      q: 'How many boards should a PCBA sample order contain?',
+      a: 'It depends on the question the sample has to answer. Two to five boards confirm that the design assembles. Ten to twenty confirm the process runs twice the same way. Fifty is the point where an ordinary shift can build it and a first-pass result means something.',
+    },
+    {
+      q: 'Why is the minimum fifty pieces here?',
+      a: 'Below fifty, the per-job work does not fit into the price: stencil, machine program, feeder kitting, first article and the panel are spread over too few boards to price sensibly. A buyer who genuinely needs five boards is better served by a prototype service, and is told so before the enquiry.',
+    },
+    {
+      q: 'What should a PCBA sample quote request contain?',
+      a: 'One Gerber and BOM revision with a date, the buying status of every part including what is consigned, the test expectation including whether electrical test is needed, and the coating mask drawing where the board is coated. A package missing those gets a question back instead of a price.',
+    },
+    {
+      q: 'Can a sample order be combined with the production batch?',
+      a: 'Keep them separate even on the same revision and panel. A sample order that is really the first shipment has no room to absorb what the sample teaches you, and the quantity decision gets made before the evidence arrives.',
+    },
+  ],
   'pilot-run-before-mass-production': [
     {
       q: 'What is a pilot run in PCBA production?',
