@@ -56,7 +56,7 @@ export const FAMILIES = {
       {
         heading: 'Where this family strains the line',
         paras: [
-          'Reflow profile, not placement, is the constraint. A power board with a thick copper ground pour and a row of electrolytics heats unevenly, so the profile is developed per board rather than reused from the previous job. That is one reason a new drive PCB costs more on the first run than the second.',
+          'Reflow profile is where the constraint sits. A power board with a thick copper ground pour and a row of electrolytics heats unevenly, so the profile is developed per board rather than reused from the previous job. That is one reason a new drive PCB costs more on the first run than the second.',
           'Through-hole content is heavy: terminal blocks, relays and bus connections that have to be hand or selectively soldered. This floor runs that work in-house, which is why drives are a comfortable fit rather than a favour — a pure placement house has to subcontract exactly this step.',
           'Conformal coating is usually specified for drives because they live in cabinets with dust and humidity. Coating is done here, with connectors and test points masked by hand, which is a real labour line on the quote and not a rounding error.',
         ],
@@ -65,7 +65,7 @@ export const FAMILIES = {
         heading: 'What inspection proves, and what it does not',
         paras: [
           'Solder paste inspection runs before reflow on the fine-pitch side, so a thin or shifted print is caught while it can still be washed off. AOI runs after reflow on every board. X-ray is used on the IGBT and thermal-pad joints, where voiding under a power device is invisible from the surface and is the failure that shows up as a hot drive in the field.',
-          'What none of that proves is that the drive works. In-circuit and functional test with a load bank are not run in-house — that step sits with the drive builder, and it is the right place for it, because the pass criteria belong to the firmware and the motor, not to the assembler. If your process requires full functional test at the assembler, this is the wrong shop and saying so early saves both sides a month.',
+          'What none of that proves is that the drive works. In-circuit and functional test with a load bank are not run in-house — that step sits with the drive builder, and it is the right place for it, because the pass criteria belong to the firmware and the motor; the assembler has no vote. If your process requires full functional test at the assembler, this is the wrong shop and saying so early saves both sides a month.',
         ],
       },
       {
@@ -116,7 +116,7 @@ export const FAMILIES = {
     },
     h1: 'Jump starter and air compressor board assembly',
     lede:
-      'A 12 V jump starter with a built-in compressor is two boards in one enclosure: a main board doing battery management, clamp switching, boost and display, and a motor-drive board for the compressor. Both are heavy-copper work where the solder joint, not the placement, decides whether the product survives its first winter.',
+      'A 12 V jump starter with a built-in compressor is two boards in one enclosure: a main board doing battery management, clamp switching, boost and display, and a motor-drive board for the compressor. Both are heavy-copper work where the joint decides whether the product survives its first winter, and the placement is the easy half.',
     facts: [
       ['Boards per unit', '2 (main, compressor drive)'],
       ['Typical batch', '100 – 1,000 sets'],
@@ -134,7 +134,7 @@ export const FAMILIES = {
       {
         heading: 'Heavy copper is the whole difficulty',
         paras: [
-          'High-current paths need copper weight, and copper weight changes how the board heats in reflow. The clamp terminals and the MOSFET legs are through-hole parts sized for hundreds of amps peak, so the solder has to flow through the barrel and form a fillet, not sit on the surface as a blob. That is a hand or selective solder step with a defined profile, and it is where a cheap quote usually hides its cost.',
+          'High-current paths need copper weight, and copper weight changes how the board heats in reflow. The clamp terminals and the MOSFET legs are through-hole parts sized for hundreds of amps peak, so the solder has to flow through the barrel and form a fillet; a surface blob fails. That is a hand or selective solder step with a defined profile, and it is where a cheap quote usually hides its cost.',
           'X-ray on those joints is not optional here. A terminal that looks soldered from above and is hollow inside passes a visual check, ships, and comes back as a warranty claim after the first cold morning. The same applies to the thermal pad under the switching devices, where voids raise the junction temperature in exactly the duty cycle this product is sold for.',
         ],
       },
@@ -148,7 +148,7 @@ export const FAMILIES = {
       {
         heading: 'Format, batch and where the money goes',
         paras: [
-          'The 2-in-1 format is no longer a differentiator — in 2026 retail listings the combined unit is the default, with models such as the NOCO Boost+Air AX65, GOOLOO A3 (3000 A / 150 PSI with auto shut-off), KOLTGOO 4500 A and Sozun 7000 A all shipping with a compressor. That observation is about what the products are, not a market-size claim.',
+          'The 2-in-1 format is no longer a differentiator — in 2026 retail listings the combined unit is the default, with models such as the NOCO Boost+Air AX65, GOOLOO A3 (3000 A / 150 PSI with auto shut-off), KOLTGOO 4500 A and Sozun 7000 A all shipping with a compressor. That observation is about what the products are; no market-size claim is being made.',
           'A hundred to a thousand units is the realistic first order. At that size the setup — stencil, programme, first article and the coating mask — is a visible share of the unit cost, which is why a second order at the same revision is meaningfully cheaper than the first. If your plan needs the landed cost to fall below a retail-driven ceiling on the first batch, that arithmetic is worth doing before the tooling is cut rather than after.',
         ],
       },
@@ -158,7 +158,7 @@ export const FAMILIES = {
       items: [
         'Cell testing, pack assembly and finished-goods functional test — the boards are built, coated and inspected; the unit is assembled and tested by the brand owner.',
         'IATF 16949 process for Tier-1 automotive supply.',
-        'Safety certification work — the CE, UL or UN 38.3 file belongs to the brand owner, not the assembler.',
+        'Safety certification work — the CE, UL or UN 38.3 file belongs to the brand owner, and that is where the certification conversation has to happen.',
       ],
     },
     faq: [
@@ -250,7 +250,7 @@ export const FAMILIES = {
       },
       {
         q: 'Can the console board use 01005 parts?',
-        a: 'Yes. Placement runs down to 01005 and 0.3 mm IC pitch on Yamaha YSM20/YSM10 lines, with SPI before reflow and AOI after it. The practical limit is usually the connector footprint, not the smallest passive.',
+        a: 'Yes. Placement runs down to 01005 and 0.3 mm IC pitch on Yamaha YSM20/YSM10 lines, with SPI before reflow and AOI after it. The practical limit is usually the connector footprint; the smallest passive is the least of it.',
       },
     ],
   },
@@ -291,7 +291,7 @@ export const FAMILIES = {
         paras: [
           'The handlebar display is a small double-sided board: an LCD or segment driver, a keypad or touch interface, a backlight driver and a comms line back to the controller. It is cheap per unit and it is the part of the product that marketing changes — a new screen, a Bluetooth module, a different button layout, a different enclosure.',
           'That is why it is quoted as its own line. A display change should not disturb the controller approval, and the two rarely share a batch size. Keeping them separate is what lets a 500-set controller run sit beside a 200-set display run without either one being repriced.',
-          'Fine-pitch work on the display is routine: 01005 passives and 0.3 mm IC pitch are inside the window, with SPI before reflow and AOI after it. The practical limit is usually the connector footprint and the flex tail, not the smallest passive.',
+          'Fine-pitch work on the display is routine: 01005 passives and 0.3 mm IC pitch are inside the window, with SPI before reflow and AOI after it. The practical limit is usually the connector footprint and the flex tail; the smallest passive is the least of it.',
         ],
       },
       {
@@ -299,14 +299,14 @@ export const FAMILIES = {
         paras: [
           'Conformal coating is common on both boards because a bike lives outdoors. Coating is applied here after inspection, with connectors, test pads and the programming header masked by hand — that masking is real labour and it is quoted rather than absorbed.',
           'Potting or full encapsulation is a different process and is not done in-house; if the design calls for a filled housing, that step sits with whoever does the mechanical assembly.',
-          'In-circuit and functional test under load — motor, brake, throttle, battery emulation — are not run here. That test belongs with the brand owner or the final assembly house, because the pass criteria depend on the firmware, the motor and the battery pack, not on the assembler.',
+          'In-circuit and functional test under load — motor, brake, throttle, battery emulation — are not run here. That test belongs with the brand owner or the final assembly house, because the pass criteria depend on the firmware, the motor and the battery pack — none of which this floor writes.',
         ],
       },
       {
         heading: 'Batch band and where the cost sits',
         paras: [
           'Two hundred to two thousand sets is the normal band. Below that, stencil, programme and first-article work dominate the unit price; above it, the buyer is usually a brand with its own contract manufacturer and the conversation moves to price per placement point, which is not where a high-mix floor wins.',
-          'The recurring cost driver on this family is the terminal soldering and the coating masking, not the placement. A design that moves phase connections onto SMT pads, or that leaves a clean coating keep-out, gets cheaper on every order without renegotiating anything.',
+          'The recurring cost driver on this family is the terminal soldering and the coating masking. A design that moves phase connections onto SMT pads, or that leaves a clean coating keep-out, gets cheaper on every order without renegotiating anything.',
         ],
       },
     ],
@@ -386,7 +386,7 @@ export const FAMILIES = {
         heading: 'Batch band and the honest caveat',
         paras: [
           'One hundred to five hundred sets is the band this fits. It is a deliberately narrow one: the category leaders test in-house and buy in tens of thousands, so the realistic entry is the second-tier brand, the new brand launching its first unit, or the established brand adding a model without rebuilding its line.',
-          'That is a judgement about where the work is, not a market forecast, and it is offered as judgement. If you are planning five thousand units a month from day one, a dedicated line will beat this floor on price and you should say so early rather than after a sample run.',
+          'That is a judgement about where the work is, and it is offered as judgement. If you are planning five thousand units a month from day one, a dedicated line will beat this floor on price and you should say so early rather than after a sample run.',
         ],
       },
     ],
@@ -504,7 +504,7 @@ export const FAMILIES = {
       imageAlt:
         'Open floor-standing control cabinet with servo drive modules, shielded motor cables running out to an indexing conveyor on packaging machinery',
       caption:
-        'In the finished product: each module in that cabinet is a control board and a power board clamped to a heatsink — and the encoder feedback that decides whether the axis is right belongs to the machine builder, not to this floor.',
+        'In the finished product: each module in that cabinet is a control board and a power board clamped to a heatsink — and the encoder feedback that decides whether the axis is right belongs to the machine builder, outside this floor’s scope.',
     },
     h1: 'Servo drive and soft starter boards, the same stack as an inverter',
     lede:
@@ -519,7 +519,7 @@ export const FAMILIES = {
       {
         heading: 'What separates a servo board from an inverter board',
         paras: [
-          'The control board is denser and faster. Gate-drive timing, current-loop bandwidth and encoder feedback all push toward shorter traces, tighter impedance control and more careful grounding than an inverter control board of the same power rating. From an assembly standpoint that means more fine-pitch packages on the same panel, not a different process.',
+          'The control board is denser and faster. Gate-drive timing, current-loop bandwidth and encoder feedback all push toward shorter traces, tighter impedance control and more careful grounding than an inverter control board of the same power rating. From an assembly standpoint that means more fine-pitch packages on the same panel; the process does not change.',
           'The power board is smaller but electrically hotter per square centimetre. Servo drives are usually overdriven for their frame size because the load is intermittent, so the thermal pad under the output devices carries more current density than an inverter of similar dimensions.',
           'Encoders add a third element: a differential receiver stage, sometimes on the control board and sometimes on its own small board near the connector. It is the part of the assembly most sensitive to a marginal joint, because a single intermittent line produces a position error rather than a dead unit.',
         ],
@@ -601,7 +601,7 @@ export const FAMILIES = {
         paras: [
           'Every channel on a PLC I/O module has to survive a dielectric test between field side and logic side. That pushes creepage and clearance onto the layout, which in turn spreads parts out and often forces slots or cut-outs in the board.',
           'From an assembly standpoint the consequence is unusual: the board is not dense in the way a phone board is dense, but it has long isolated spans, mixed through-hole terminals on the field side, and often a second reflow pass for parts on the bottom.',
-          'Those isolation spans are also where coating matters most. Coating over a properly spaced gap adds margin; coating badly applied around a connector can bridge nothing and hide everything. On this family the masking drawing is part of the job, not an afterthought.',
+          'Those isolation spans are also where coating matters most. Coating over a properly spaced gap adds margin; coating badly applied around a connector can bridge nothing and hide everything. On this family the masking drawing is part of the job.',
         ],
       },
       {
@@ -685,7 +685,7 @@ export const FAMILIES = {
         heading: 'The commercial truth about this family',
         paras: [
           'Volume is enormous and margin is thin. The buyer is often a lighting brand or a charger brand that has quoted the finished product to a retailer at a fixed price, so the board price is a residual rather than a negotiation.',
-          'That means this family is won on yield and on labour content, not on placement rate. A design that eliminates a hand-soldered wire, or that lets the transformer go through selective solder in the same pass, changes the unit cost more than any rate discussion.',
+          'That means this family is won on yield and on labour content; nobody wins it on placement rate. A design that eliminates a hand-soldered wire, or that lets the transformer go through selective solder in the same pass, changes the unit cost more than any rate discussion.',
           'It is included here because the process fit is real and because high volume does arrive — but a buyer whose only question is price per board will usually find a larger plant that beats this floor. Saying that early is cheaper for both sides than a sample run.',
         ],
       },
@@ -755,7 +755,7 @@ export const FAMILIES = {
       {
         heading: 'The image-sensor carrier is the precision part',
         paras: [
-          'The sensor sits on its own small board or on a rigid-flex tail, positioned to a fraction of a millimetre relative to the lens mount. Assembly tolerance here is optical, not just electrical: a sensor that is 0.1 mm off centre produces focus falloff at the corners that no firmware can correct.',
+          'The sensor sits on its own small board or on a rigid-flex tail, positioned to a fraction of a millimetre relative to the lens mount. Assembly tolerance here is optical as much as electrical: a sensor that is 0.1 mm off centre produces focus falloff at the corners that no firmware can correct.',
           'That makes this board the one to agree at DFM rather than after the first batch. Panelisation, carrier design, and how the board is supported during reflow all affect how flat the sensor lands.',
           'The mainboard itself is conventional dense SMT: the encoder SoC, DDR, flash, power rails and the connectors for the sensor, the display and the GPS module. Fine pitch and double-sided, well inside the window, but with a lot of small passives and a real risk of tombstoning on 01005 parts if the paste print is not controlled.',
         ],
@@ -763,7 +763,7 @@ export const FAMILIES = {
       {
         heading: 'Heat is the design constraint nobody quotes for',
         paras: [
-          'A dashcam in a parked car in summer sees ambient well above 70 °C at the board. The encoder runs hot, the supercapacitor or battery runs hot, and the housing is sealed. Thermal design is done in copper, thermal vias and sometimes a graphite sheet, not with a fan.',
+          'A dashcam in a parked car in summer sees ambient well above 70 °C at the board. The encoder runs hot, the supercapacitor or battery runs hot, and the housing is sealed. Thermal design is done in copper, thermal vias and sometimes a graphite sheet; there is no fan to help.',
           'For assembly that means the copper distribution matters more than usual: a board with heavy thermal relief on the ground plane reflows differently from one without, and the profile has to be developed for the actual stackup rather than copied from a similar product.',
           'It also means conformal coating is often specified not for water but for condensation and dust. Coating is applied here with the lens mount, connectors and any test pads masked.',
         ],
@@ -860,7 +860,7 @@ export const FAMILIES = {
         paras: [
           'Potting into the housing, ultrasonic welding, and any mechanical sealing — outside this building.',
           'Vehicle-level compatibility, E-mark or ECE regulation testing, and any OEM approval. Those are the brand owner’s obligations.',
-          'Range calibration for parking sensors, which depends on the housing, the bumper cut-out and the transducer, not on the board alone.',
+          'Range calibration for parking sensors, which depends on the housing, the bumper cut-out and the transducer as much as on the board.',
         ],
       },
     ],
@@ -900,7 +900,7 @@ export const FAMILIES = {
       imageAlt:
         'White AC wallbox charger on a concrete pillar in a residential garage, charging cable running to a white electric car',
       caption:
-        'In the finished product: that wallbox holds a control board, a pilot-signal board and a residual-current detection board — and the trip test that decides whether it is safe to touch is a type test, not an assembly step.',
+        'In the finished product: that wallbox holds a control board, a pilot-signal board and a residual-current detection board — and the trip test that decides whether it is safe to touch is a type test and sits outside the build.',
     },
     h1: 'EV charging control boards, where the assembly buys you paperwork',
     lede:
@@ -923,7 +923,7 @@ export const FAMILIES = {
       {
         heading: 'Why certification changes the assembly requirement',
         paras: [
-          'CE, UKCA, UL and EN 61851 / IEC 61851 approval applies to the finished charging equipment, not to the board. The brand owner holds the certificate. But the test house will ask for evidence about the assembly: coating process, isolation distances as built, and lot traceability.',
+          'CE, UKCA, UL and EN 61851 / IEC 61851 approval applies to the finished charging equipment. The brand owner holds the certificate. But the test house will ask for evidence about the assembly: coating process, isolation distances as built, and lot traceability.',
           'That is the real value of a documented assembler on this family. It is not that the board is hard to place — it is that a certificate submission needs an assembly record that survives scrutiny, and a shop that cannot produce one turns a two-month certification into a six-month one.',
           'Practically: first-article records, coating drawings with masking defined, and per-lot inspection data are the deliverables here, alongside the boards themselves.',
         ],
@@ -1021,7 +1021,7 @@ export const FAMILIES = {
         heading: 'What inspection proves, and what stays with the airframe',
         paras: [
           'SPI before reflow, AOI after it and X-ray on the power joints prove that the solder is where it should be. They prove nothing about behaviour: no inertial calibration, no vibration or thermal-drift test, no flight test, no radio or EMC approval. Those need the airframe, the firmware and a test house, and they belong to whoever owns the aircraft.',
-          'One boundary is worth stating plainly because it decides fit before price does: this is commercial IPC-A-610 workmanship inside the confirmed process window, not aerospace process control. No AS9100, no NADCAP special-process accreditation and no ITAR-registered handling is held here, and a programme that requires any of them is the wrong shop regardless of the batch size.',
+          'One boundary is worth stating plainly because it decides fit before price does: this is commercial IPC-A-610 workmanship inside the confirmed process window. No AS9100, no NADCAP special-process accreditation and no ITAR-registered handling is held here, and a programme that requires any of them is the wrong shop regardless of the batch size.',
         ],
       },
       {
@@ -1081,7 +1081,7 @@ export const FAMILIES = {
     ],
     sections: [
       {
-        heading: 'Coating here is a specification, not a finish',
+        heading: 'Coating here is a specification',
         paras: [
           'On a consumer board coating is often optional. On a field terminal it is the difference between a unit that survives a wet shift and one that comes back with corrosion under a shield can. That turns the masking drawing into the central document of the job: connectors, test points, pogo pads, antenna feeds, acoustic ports and any pressure-equalisation vent are defined as keep-outs before the first board is coated.',
           'The work itself is two passes over the field side with a cure between them for a specified thickness, then inspection under UV so a missed area is visible rather than assumed. It is hand labour with a mask, and it is quoted as its own line because a buyer comparing quotes across suppliers is usually comparing this line.',
@@ -1163,7 +1163,7 @@ export const FAMILIES = {
         heading: 'Why this is a cleaning and masking problem before it is a placement problem',
         paras: [
           'The detector front end is a bias supply, a low-noise regulator chain, a high-resolution converter and a differential input that runs at microvolt levels. At those levels flux residue is not cosmetic: it is a leakage path and a noise source, and it shows up as fixed-pattern artefacts rather than as a dead board.',
-          'That makes ionic cleanliness part of the process rather than a housekeeping detail, and it makes the mask drawing the other half of the job. The detector window, the lens barrel interface and the connector contacts are hard keep-outs for coating; a coated window is a scrapped core, not a rework.',
+          'That makes ionic cleanliness part of the process rather than a housekeeping detail, and it makes the mask drawing the other half of the job. The detector window, the lens barrel interface and the connector contacts are hard keep-outs for coating; a coated window is a scrapped core.',
           'Placement density is real but familiar: fine-pitch BGA and QFN on a small board, with SPI before reflow and AOI after it. X-ray goes on the BGA and on the flex attach, where a partially soldered joint reads as an intermittent column defect in the image rather than as a failure.',
         ],
       },
@@ -1248,7 +1248,7 @@ export const FAMILIES = {
         heading: 'Density and heat inside a 30 mm circle',
         paras: [
           'The board carries a GaN or MOSFET bridge, a current shunt, gate drive, the MCU and the encoder interface, sometimes with a magnetic encoder on the same side as the power stage. Fine pitch and 01005 passives are routine; what is not routine is the shape. A circular board wastes panel area, so the quoted price per board is higher than a rectangular board of the same area, and that arithmetic is worth showing before the layout is frozen.',
-          'Thermally, the joint is a small sealed volume with a gearbox beside it. The bridge devices sit on thermal pads to the housing, and voids under those pads show up as derating at the top of the duty cycle rather than as a failure on the bench. X-ray on the power joints and on the encoder package is part of the build, not an extra.',
+          'Thermally, the joint is a small sealed volume with a gearbox beside it. The bridge devices sit on thermal pads to the housing, and voids under those pads show up as derating at the top of the duty cycle rather than as a failure on the bench. X-ray on the power joints and on the encoder package is part of the build.',
         ],
       },
       {
@@ -1317,7 +1317,7 @@ export const FAMILIES = {
       {
         heading: 'The hinge is where the yield lives',
         paras: [
-          'A rigid-flex that crosses a hinge is a fatigue part, not just an interconnect. Bend radius, stiffener length, coverlay openings and how the flex is routed inside the arm all decide whether it survives the fold cycle, and all of them are decided before a single board is placed.',
+          'A rigid-flex that crosses a hinge is a fatigue part as well as an interconnect. Bend radius, stiffener length, coverlay openings and how the flex is routed inside the arm all decide whether it survives the fold cycle, and all of them are decided before a single board is placed.',
           'On the assembly side the risk is the flex attach: a joint that is marginally soldered passes AOI, passes a bench test, and opens after twenty thousand cycles. X-ray on the attach, a carrier that does not flex the joint during handling, and panel support through reflow are the three controls, and on this family they matter more than placement speed.',
         ],
       },
@@ -1339,7 +1339,7 @@ export const FAMILIES = {
         heading: 'Batch band, second-sourcing and commercial reality',
         paras: [
           'Volume is real and the buyers are brand owners, solution houses and the accessory makers around them. The category leaders quote in the tens of thousands and buy on a dedicated line. The workable entry here is the second source, the pilot build before a brand commits a line, and the accessory or charging board around the main product.',
-          'That is judgement about where the work sits, not a forecast. If your first order is five thousand sets and the only open question is price per board, a dedicated high-volume house will beat this floor and the honest answer is to say so before a sample run rather than after it.',
+          'That is judgement about where the work sits. If your first order is five thousand sets and the only open question is price per board, a dedicated high-volume house will beat this floor and the honest answer is to say so before a sample run rather than after it.',
         ],
       },
     ],
@@ -1379,7 +1379,7 @@ export const FAMILIES = {
       imageAlt:
         'Data centre rack with a 1U power shelf of rectifier modules, a copper busbar above and a battery backup unit below',
       caption:
-        'In the finished product: each rectifier module in that shelf is a PFC board and a DC-DC board on a shared heatsink — and the efficiency figure a buyer asks for is measured on a load bank, not on this floor.',
+        'In the finished product: each rectifier module in that shelf is a PFC board and a DC-DC board on a shared heatsink — and the efficiency figure a buyer asks for is measured on a load bank.',
     },
     h1: 'Server power and BBU boards, where the busbar decides the build',
     lede:
@@ -1402,7 +1402,7 @@ export const FAMILIES = {
       {
         heading: 'Voiding is the inspection target',
         paras: [
-          'The failure mode on this family is thermal, not electrical. A void under a paralleled MOSFET, a bridge diode or a current shunt raises the junction temperature on exactly the load profile the shelf is sold for, and it reads as a module that derates at full rack load while passing every bench check.',
+          'The failure mode on this family is thermal. A void under a paralleled MOSFET, a bridge diode or a current shunt raises the junction temperature on exactly the load profile the shelf is sold for, and it reads as a module that derates at full rack load while passing every bench check.',
           'That makes X-ray on the power joints the inspection that decides shipment, with SPI before reflow and AOI after it covering the rest. Copper distribution on these boards is uneven by design, so the reflow profile is developed per board rather than carried over from the previous module — one reason a second order at an unchanged revision is cheaper than the first.',
         ],
       },
@@ -1476,7 +1476,7 @@ export const FAMILIES = {
         ],
       },
       {
-        heading: 'The rack master is an isolation board, not a computing board',
+        heading: 'The rack master is an isolation board',
         paras: [
           'Contactor drive with pre-charge, insulation monitoring, isolated communication and the logic that decides when it is safe to close. That combination puts creepage and clearance back at the centre of the layout, with slots or cut-outs in the board and generous spacing across the sense side.',
           'Assembly has to respect that gap: no solder splash across it, no coating bridging a masked area, no flux residue tracking between the field side and the logic side. Contactors and terminal blocks are through-hole and are soldered in-house, and the masking drawing for coating is part of the job rather than an afterthought.',
@@ -1547,7 +1547,7 @@ export const FAMILIES = {
     ],
     sections: [
       {
-        heading: 'A power board, not a computing board',
+        heading: 'A power board first',
         paras: [
           'Six or nine MOSFETs in a bridge, one or two shunts, a gate driver, a hall interface and a trigger input. At 20 – 40 A of phase current the layout is decided by copper and cooling rather than by pin count: thicker outer layers, a wide bridge bus, thermal vias under the devices, and a heatsink or a pad that clamps them to the housing.',
           'That shape is why this family lands on a floor set up for power work. The smallest part on the board is usually an 0402 decoupling capacitor; the part that decides yield is the void under a power device, which is exactly what the X-ray after reflow is looking at.',
@@ -1555,7 +1555,7 @@ export const FAMILIES = {
         ],
       },
       {
-        heading: 'The motor tabs are soldered, not placed',
+        heading: 'The motor tabs are soldered by hand',
         paras: [
           'Three motor tabs and a battery contact set are through-hole, and a cold joint on either does not fail at inspection — it heats up in the customer’s hand three months later. Terminals are soldered in-house on this floor rather than subcontracted, and they are quoted as their own line because the labour depends on tab size and wire gauge.',
           'The switch is the other hand-work item. A trigger or rocker is often a flying lead or a press-fit block, and the strain relief behind it is what fails first in the field. This is the part of a tool board where a proper fixture and a defined solder order earn their money.',
@@ -1640,7 +1640,7 @@ export const FAMILIES = {
         ],
       },
       {
-        heading: 'The connector is the failure point, not the placement',
+        heading: 'The connector is the failure point',
         paras: [
           'A warehouse robot is plugged and unplugged every working day: battery, lidar, bumper, e-stop and a service laptop. Every one of those is a board-mounted connector carrying mechanical load, so the footprint and the solder joint — not the placement accuracy — decide whether a fleet stays up.',
           'That is why connector and through-hole work is quoted as its own line here and done on this floor rather than subcontracted, and why a connector change late in a programme is a re-qualification rather than a drawing update.',
@@ -1650,7 +1650,7 @@ export const FAMILIES = {
       {
         heading: 'Coating, dust, and the parts a photograph does not show',
         paras: [
-          'AMRs run in warehouses full of cardboard dust and, on food and pharma sites, through washdown. Coating is applied here with connectors, pressure sensors and any optical area masked by hand; the keep-out drawing is agreed before the first run and checked after coating, not during a dispute.',
+          'AMRs run in warehouses full of cardboard dust and, on food and pharma sites, through washdown. Coating is applied here with connectors, pressure sensors and any optical area masked by hand; the keep-out drawing is agreed before the first run and checked after coating, before any dispute can start.',
           'Vibration is the other quiet requirement. If the design needs underfill or staking under heavy parts, raise it at the DFM stage: it is not part of the standard build, and a board that leaves here without it should not be assumed to have it.',
           'Potting or full encapsulation is not done in-house, and neither is bonding a board onto a thermal chassis. Those are mechanical steps and they belong with whoever assembles the robot.',
         ],
@@ -1684,7 +1684,7 @@ export const FAMILIES = {
       },
       {
         q: 'How is the isolation barrier protected?',
-        a: 'It is a keep-out on the masking drawing agreed before the first run, with connectors and sensing areas masked by hand, checked at AOI for splash and residue, and inspected again after coating. A bridged barrier is a scrapped board, not a rework.',
+        a: 'It is a keep-out on the masking drawing agreed before the first run, with connectors and sensing areas masked by hand, checked at AOI for splash and residue, and inspected again after coating. A bridged barrier is a scrapped board.',
       },
       {
         q: 'Can you solder the battery and motor connectors in-house?',
@@ -1731,13 +1731,13 @@ export const FAMILIES = {
         paras: [
           'A home battery spends most of its life asleep. What sells it is how little it takes out of its own pack while it waits, and what ruins a product review is a sleep current higher than the datasheet promised. That is a board-level number. It is set by the housekeeping supply, the sense dividers, the pull-ups on a bus that never sleeps, and whatever the communication board keeps alive.',
           'It is also a number this floor cannot produce. There is no microamp-level current bench, no long-duration logging, nothing that would let anyone here stand behind a self-consumption figure. That number has to be your measurement, and saying so is cheaper than being asked for the evidence later.',
-          'What assembly does contribute is checkable instead. Leakage paths left by coating residue, flux not fully removed near a high-impedance node, a divider placed beside a switching node, contamination inside a connector. Those are the failures that turn a careful standby design into a product that flattens its own pack, and they are process control, not measurement.',
+          'What assembly does contribute is checkable instead. Leakage paths left by coating residue, flux not fully removed near a high-impedance node, a divider placed beside a switching node, contamination inside a connector. Those are the failures that turn a careful standby design into a product that flattens its own pack, and they are process control.',
         ],
       },
       {
         heading: 'Sensing that holds its calibration for years',
         paras: [
-          'Voltage and current sensing on a stack is a chain: shunt or current transformer, isolated amplifier, reference, converter. Calibration of that chain happens with the brand, not here — nothing on this floor calibrates — so no accuracy claim can start with us.',
+          'Voltage and current sensing on a stack is a chain: shunt or current transformer, isolated amplifier, reference, converter. Calibration of that chain happens with the brand; nothing on this floor calibrates — so no accuracy claim can start with us.',
           'What happens on the board still decides whether the claim survives. A void under a shunt changes its effective resistance and its thermal behaviour. Kelvin connections routed with unequal copper carry a thermal EMF that arrives as an offset moving with load. An isolated amplifier placed close to the switching node picks up the edge it was meant to ignore.',
           'Those are layout and process decisions, worth arguing about before the first article, because a drift complaint two years into a field population is not something either side can trace back to a solder joint.',
         ],
@@ -1748,7 +1748,7 @@ export const FAMILIES = {
           'Two hundred to two thousand pieces per board, with fifty as the minimum. Above that band the buyer is comparing against a plant running one model continuously with test at every station; below it, setup and first-article time dominate.',
           'The variant pressure is real and it arrives faster than in the cabinet family: 48 V and high-voltage stacks, single-phase and three-phase, one version per interconnection rule, a version with and without a backup transfer switch. Each variant needs its own first article. Patching variants on the line mid-batch is how a stack ends up with two different boards under one part number.',
           'And the approval that lets the product connect to a house belongs to the unit and the brand: UL 1741 in the United States, VDE-AR-N 4105 in Germany and the equivalent rule wherever it ships, plus the system-level safety certification. None of that is tested or held here.',
-          'No market figure or shipment number is used on this page. The judgement is about the boards and the order shape, not the size of the home storage market.',
+          'No market figure or shipment number is used on this page. The judgement is about the boards and the order shape.',
         ],
       },
     ],
@@ -1757,7 +1757,7 @@ export const FAMILIES = {
       items: [
         'Battery, pack and cell behaviour: there are no cells and no pack here, and no BMS-against-a-real-pack test. Balancing, state-of-charge accuracy and protection thresholds are proven by you.',
         'Grid-code and interconnection approval — UL 1741, VDE-AR-N 4105 or the local equivalent — and anti-islanding: neither tested nor certified here.',
-        'System-level storage safety certification such as UL 9540 / 9540A or its local equivalent: not held, not tested, and the fire test is run on a pack this floor never sees.',
+        'System-level storage safety certification such as UL 9540 / 9540A or its local equivalent: held nowhere here, tested nowhere here, and the fire test is run on a pack this floor never sees.',
         'Standby and sleep current: not measured here. There is no microamp-level bench and no long-duration logging, so a self-consumption figure has to come from your own measurement.',
         'Calibration of the voltage and current sensing chain, outdoor ingress, drop testing, and any expectation of a pack-level or system-level end-of-line test.',
       ],
@@ -1817,7 +1817,7 @@ export const FAMILIES = {
       {
         heading: 'The output fires once, so the one thing worth testing is never tested',
         paras: [
-          'The driver stage holds energy — a capacitor or a small pack — and a switch that dumps it into an actuator. Firing it requires the device itself, and the device does not live on this floor. So the board is assembled, inspected, coated and packed, and it is never fired. Not once, not as a sample.',
+          'The driver stage holds energy — a capacitor or a small pack — and a switch that dumps it into an actuator. Firing it requires the device itself, and the device does not live on this floor. So the board is assembled, inspected, coated and packed, and it is never fired: not once, and not as a sample.',
           'The consequence is the honest core of this page. The mechanism that kills a dormant driver is the stored energy going away: capacitor leakage, electrolyte loss, a switch whose threshold drifted. All of it is invisible to SPI, to AOI and to X-ray, and none of it appears in a soak at temperature, because a soak does not hold the capacitor charged for two years.',
           'A board on this family can pass every inspection this shop performs and still be incapable of its only job. That is not a reason to avoid the family; it is a reason to be explicit that the evidence has to be produced by the pack maker, on aged samples, with the device attached.',
         ],
@@ -1836,7 +1836,7 @@ export const FAMILIES = {
           'Three hundred to three thousand pieces, with fifty as the minimum. The variants are real: aerosol, valve and clean-agent actuators; one zone and several; 24 V and 48 V cabinet rails; a version with a sounder and one without. Each gets its own first article.',
           'The paperwork sits with the system. Detection certification follows the EN 54 series in Europe and its local equivalents elsewhere; the cell-level fire propagation test behind a storage safety claim — UL 9540A and its relatives — is run on a pack, by the pack maker, and never here; hazardous-area versions need their own approval that this floor does not hold.',
           'Buyers in this family are the safety subsystem vendors and the suppression module makers who supply the cabinet integrators. They are not shopping for the cheapest assembly. They are shopping for a supplier who will not quietly change a masking drawing, because a masking change is a false-trigger change.',
-          'No market figure or shipment number is used on this page. The judgement is about the boards and the order shape, not the size of the storage safety market.',
+          'No market figure or shipment number is used on this page. The judgement is about the boards and the order shape.',
         ],
       },
     ],
@@ -1907,7 +1907,7 @@ export const FAMILIES = {
         paras: [
           'High-impedance inputs care about things nobody sees on a photograph. Flux residue, ionic contamination and coating creeping over a guard ring all shift a reading that the instrument’s accuracy claim rests on. Say which process you want — no-clean or water-wash — and expect the board to be designed for that answer.',
           'Water-wash is the cleaner process and the harsher one. Connectors, piezo elements and unsealed sensors usually do not survive it, and a board specified for wash with an open connector on it is a mismatch worth catching at DFM rather than at the first lot.',
-          'Coating is applied in-house with the sensor connectors, any optical area and the guard regions masked by hand, to a drawing agreed before the first run. That masking is quoted as its own line because it is labour, not an overhead.',
+          'Coating is applied in-house with the sensor connectors, any optical area and the guard regions masked by hand, to a drawing agreed before the first run. That masking is quoted as its own line because it is labour.',
         ],
       },
       {
@@ -1947,7 +1947,7 @@ export const FAMILIES = {
       },
       {
         q: 'Will you water-wash the boards?',
-        a: 'Only if the design tolerates it. Wash is cleaner for high-impedance analog work and harsher on connectors, piezo elements and unsealed sensors. Tell us which process the design assumes at DFM and the answer follows from the board, not from preference.',
+        a: 'Only if the design tolerates it. Wash is cleaner for high-impedance analog work and harsher on connectors, piezo elements and unsealed sensors. Tell us which process the design assumes at DFM and the answer follows from the board.',
       },
       {
         q: 'What documentation comes with a lot?',
@@ -1968,7 +1968,7 @@ export const FAMILIES = {
       imageAlt:
         'Open telecom equipment shelf with dense shielded line cards, coaxial pigtails, SFP cages and fibre jumpers',
       caption:
-        'In the finished product: each line card in that shelf is a dense multilayer board with impedance-controlled traces and press-fit connectors — the kind of stack-up that is quoted from your fab drawing, not from a default.',
+        'In the finished product: each line card in that shelf is a dense multilayer board with impedance-controlled traces and press-fit connectors — the kind of stack-up that is quoted from your fab drawing.',
     },
     h1: 'Telecom boards: impedance is a stackup decision, shielding is an assembly one',
     lede:
@@ -1991,9 +1991,9 @@ export const FAMILIES = {
       {
         heading: 'Shield cans, coax and the order of operations',
         paras: [
-          'Cans are fitted to your drawing: reflowed with the board where the design allows it, or added after wash where the can would trap flux. The decision follows the shielding and cleaning requirement, not convenience on the line.',
+          'Cans are fitted to your drawing: reflowed with the board where the design allows it, or added after wash where the can would trap flux. The decision follows the shielding and cleaning requirement.',
           'Board-edge cage connectors and coaxial jacks take mechanical load from every cable that is plugged into them, and the solder joint behind them is what eventually cracks. They are through-hole or press-fit work, handled after reflow and inspected rather than assumed.',
-          'If the mechanical drawing is still moving, say so before the first build. A connector that changes after the stencil is cut is a re-qualification here, not a drawing update.',
+          'If the mechanical drawing is still moving, say so before the first build. A connector that changes after the stencil is cut is a re-qualification here.',
         ],
       },
       {
@@ -2028,7 +2028,7 @@ export const FAMILIES = {
       },
       {
         q: 'Do you fit shield cans?',
-        a: 'Yes, to your drawing — reflowed with the board where the design allows, or added after wash where a can would trap flux. Which one applies is decided by the shielding and cleaning requirement before the first run, not on the line.',
+        a: 'Yes, to your drawing — reflowed with the board where the design allows, or added after wash where a can would trap flux. Which one applies is decided by the shielding and cleaning requirement before the first run.',
       },
       {
         q: 'Do you test a line card?',
@@ -2053,7 +2053,7 @@ export const FAMILIES = {
       imageAlt:
         'Benchtop test instruments on a workbench, a waveform on the screen of the unit in front, knobs and BNC sockets with probes connected',
       caption:
-        'In the finished product: a bench instrument is a front-panel board, a measurement board behind shielding and a power board — and the calibration that makes the reading true is done by the instrument maker, not here.',
+        'In the finished product: a bench instrument is a front-panel board, a measurement board behind shielding and a power board — and the calibration that makes the reading true is done by the instrument maker.',
     },
     h1: 'Instrument boards: fifty to five hundred, and mostly revisions',
     lede:
@@ -2066,7 +2066,7 @@ export const FAMILIES = {
     ],
     sections: [
       {
-        heading: 'Small batches are the product, not a phase before volume',
+        heading: 'Small batches are the product',
         paras: [
           'An instrument maker does not get to a hundred thousand units and stop worrying. A model sells in hundreds, then a variant sells in tens, and each of those needs its own stencil, its own first article and a build that starts within days of the parts arriving.',
           'A high-mix floor prices that better than a dedicated line because the setup is what it does all day. The honest limit is at the other end: at a few thousand a month, a line that never changes over beats this one on unit price, and the page says so rather than quoting and hoping.',
@@ -2092,7 +2092,7 @@ export const FAMILIES = {
       {
         heading: 'Calibration, accuracy and the parts that are not ours',
         paras: [
-          'An instrument’s accuracy claim rests on calibration against a traceable standard, and that is metrology, not assembly. It happens at the instrument maker or a calibration laboratory, on a finished unit, with its own certificate.',
+          'An instrument’s accuracy claim rests on calibration against a traceable standard, and that is metrology. It happens at the instrument maker or a calibration laboratory, on a finished unit, with its own certificate.',
           'This floor’s contribution is the part before that: joints that are inspected rather than assumed, a lot record that ties the build to its materials, and first-article images that show what the front end actually looked like when it left.',
           'What is not available here: in-circuit or functional test of the instrument, calibration, EMC or safety testing, and any statement about measurement uncertainty. A board from this floor has been assembled and inspected; it has not been characterised.',
         ],
@@ -2101,7 +2101,7 @@ export const FAMILIES = {
     limits: {
       heading: 'Where this floor cannot carry an instrument programme',
       items: [
-        'Calibration and any accuracy or uncertainty statement — metrology, not assembly.',
+        'Calibration and any accuracy or uncertainty statement — metrology.',
         'In-circuit or functional test of the finished instrument, and EMC or safety qualification.',
         'Runs above a few thousand sets a month, where a dedicated line wins on unit price.',
         'Potting or full encapsulation of a front end; coating is what this floor does.',
@@ -2118,7 +2118,7 @@ export const FAMILIES = {
       },
       {
         q: 'Will you wash the boards?',
-        a: 'Only if the design tolerates it. Wash is cleaner for high-impedance front ends and harsher on relays, unsealed connectors and acoustic parts. The process is decided at DFM from the board, not from preference on the line.',
+        a: 'Only if the design tolerates it. Wash is cleaner for high-impedance front ends and harsher on relays, unsealed connectors and acoustic parts. The process is decided at DFM from the board.',
       },
       {
         q: 'Do you calibrate or test the instrument?',
@@ -2139,7 +2139,7 @@ export const FAMILIES = {
       imageAlt:
         'Pressure transmitter mounted on a stainless process pipe in a plant, round aluminium housing, two-wire cable running away in a tray',
       caption:
-        'In the finished product: that housing holds a sensor-signal board and a loop-powered output board — and the drift that decides whether it is any good only shows up after months in the plant, not on a bench here.',
+        'In the finished product: that housing holds a sensor-signal board and a loop-powered output board — and the drift that decides whether it is any good only shows up after months in the plant.',
     },
     h1: 'Transmitter boards: the op-amp is the easy part, the seal is not',
     lede:
@@ -2156,14 +2156,14 @@ export const FAMILIES = {
         paras: [
           'A round transmitter board carries perhaps eighty components, which makes it look like easy work and quote like easy work. It is not: the board sits behind an accuracy claim of a fraction of a percent, and a joint that would be invisible on a consumer product becomes a drift complaint in year three, returned from a plant that has already lost a batch because of it.',
           'The placement is fine-pitch but not dense — an instrumentation amplifier, a DAC, a voltage reference, a handful of passives that set the gain, and the terminal block. What the job actually asks for is a stable reflow profile and a clean board, because leakage paths across a high-impedance node are what move the reading.',
-          'Coatings and wash are decided by the housing, not by preference. A potted transmitter is washed before potting; an open-frame sensor is usually no-clean, because the cell and its vent tube will not survive water.',
+          'Coatings and wash are decided by the housing. A potted transmitter is washed before potting; an open-frame sensor is usually no-clean, because the cell and its vent tube will not survive water.',
         ],
       },
       {
         heading: 'Where the work stops: potting, sealing and calibration',
         paras: [
           'Potting and encapsulation are not done here. There is no dispensing cell for filled epoxy or polyurethane, and a potted assembly is a process with its own voids, its own cure schedule and its own inspection — pretending otherwise would be the fastest way to hand back a batch that fails a leak test.',
-          'The same applies to the seal. The O-ring or gasket that keeps the housing dry is assembled by whoever builds the instrument, and the IP rating belongs to that assembly and its test, not to a bare board that left this floor.',
+          'The same applies to the seal. The O-ring or gasket that keeps the housing dry is assembled by whoever builds the instrument, and the IP rating belongs to that assembly and its test.',
           'Calibration is the third boundary. A 4–20 mA trim needs a pressure standard, a deadweight tester or a reference gauge with traceable uncertainty. That equipment belongs to the sensor maker or an accredited lab. What leaves here is a board that is electrically correct to your drawing, with its inspection record.',
         ],
       },
@@ -2225,7 +2225,7 @@ export const FAMILIES = {
       imageAlt:
         'Smart watch worn on a wrist with the screen lit, notebook and a cup of coffee on a wooden desk behind',
       caption:
-        'In the finished product: a watch like that is a main board, a display board and a sensor board stacked into a case the size of a matchbox — and the microamp budget that decides battery life is set at design, not at assembly.',
+        'In the finished product: a watch like that is a main board, a display board and a sensor board stacked into a case the size of a matchbox — and the microamp budget that decides battery life is set at design.',
     },
     h1: 'Wearable boards: almost nothing on them, and almost no room for a second attempt',
     lede:
@@ -2324,7 +2324,7 @@ export const FAMILIES = {
     ],
     sections: [
       {
-        heading: 'The RF section is a keep-out, not a component',
+        heading: 'The RF section is a keep-out',
         paras: [
           'Under a shield can the design assumes a clean ground reference: stitching vias around the frame, a continuous ground under the filter and a lid that contacts the frame along its whole length. Assembly decides whether that assumption survives — a frame that sits a few hundredths high, or a solder joint that wicks under it and lifts a corner, turns a shielded section into an antenna.',
           'Coating is the other place the RF section can change. The shield interior is never coated, the frame land is masked before coating, and the antenna feed is masked to the drawing. Coating that creeps under a shield changes the dielectric loading of the microstrip, which is a shift nobody sees until the fix takes three times as long.',
@@ -2336,7 +2336,7 @@ export const FAMILIES = {
         paras: [
           'SMA and TNC connectors with short semi-rigid or flexible pigtails are hand-soldered here, usually after the reflow stage, and the failure mode is thermal rather than mechanical: too much iron time and the dielectric inside the connector migrates, which shows up as a loss figure that nobody can explain.',
           'The joint that X-ray is used for is the shield perimeter and the ground pads under the module, where voiding is invisible from outside and is the mechanism behind an intermittent receiver rather than a dead one. Connector seating and strain relief are checked by eye and by pull, on the first article and at a sampling rate agreed with the customer.',
-          'Mechanical fit is part of the assembly here: the pigtail has to route without being pinched when the lid closes, and the board has to sit flat on the casting. That gets checked on the first article in the housing, not on bare boards.',
+          'Mechanical fit is part of the assembly here: the pigtail has to route without being pinched when the lid closes, and the board has to sit flat on the casting. That gets checked on the first article in the housing.',
         ],
       },
       {
@@ -2351,7 +2351,7 @@ export const FAMILIES = {
         heading: 'Fifty to five hundred a year, and that is the point',
         paras: [
           'A ground station, an RTK base or a telemetry unit is built in small numbers and iterated often. Fifty to five hundred sets with a three-day repeat build is worth more to that buyer than a lower unit price on a thousand pieces they will not order twice.',
-          'The recurring engineering work is the module and the antenna: GNSS modules go end-of-life on a schedule that has nothing to do with the product’s, and a receiver that changes module usually changes its RF matching with it. That is a DFM conversation and a re-qualification of the first article, not a silent substitution.',
+          'The recurring engineering work is the module and the antenna: GNSS modules go end-of-life on a schedule that has nothing to do with the product’s, and a receiver that changes module usually changes its RF matching with it. That is a DFM conversation and a re-qualification of the first article.',
           'No market figure is used on this page. The claim is about the order shape and the process content — an RF board behind a shield, a few dozen to a few hundred a year — not about the size of any market.',
         ],
       },
@@ -2422,14 +2422,14 @@ export const FAMILIES = {
         heading: 'This family is priced in cents and ordered in thousands',
         paras: [
           'Cabinet makers compare receiver cards at the cent level, so this family is decided by the run rather than by the conversation. Eight lines and the placement rate are what make it work here, and even then the price is decided less by the placer than by panel utilisation and by how much hand work is left after reflow.',
-          'So the quote is written on the panel, not the board. Board size, panel size, how many up, where the break-away tabs go, how many pieces the order has to reach before the setup is absorbed — those are the numbers that decide whether a card is worth building, and they are stated before the price is.',
+          'So the quote is written on the panel. Board size, panel size, how many up, where the break-away tabs go, how many pieces the order has to reach before the setup is absorbed — those are the numbers that decide whether a card is worth building, and they are stated before the price is.',
           'One to ten thousand pieces is the band. Below a thousand the setup dominates; above ten thousand the buyer is usually large enough to have a captive line, and the conversation becomes a rate comparison this floor does not win.',
         ],
       },
       {
         heading: 'What is not measured here: the colour, the wall, the EMC',
         paras: [
-          'Nothing on this floor can tell you how the wall looks. Colour, brightness, gamma, greyscale depth and refresh rate are properties of the finished cabinet measured with a colourimeter on a live screen, and they belong to the cabinet maker — the receiver card is one input to them, not the measurement.',
+          'Nothing on this floor can tell you how the wall looks. Colour, brightness, gamma, greyscale depth and refresh rate are properties of the finished cabinet measured with a colourimeter on a live screen, and they belong to the cabinet maker — the receiver card is one input to them.',
           'There is also no functional test of the card: no in-house in-circuit or functional test, so a card leaves here as a verified assembly rather than a verified product. Device programming from your supplied image is done in-house, but the function of that image is not exercised.',
           'Outdoor cabinets bring a further set of tests that are not performed here — ingress protection, salt fog, UV ageing, thermal soak of the sealed cabinet. Those belong to the enclosure and the finished luminaire or cabinet, and a bare board that passed inspection has not been through any of them. Mains-side EMC is not measured either: no pre-compliance scan, no compliance test report.',
         ],
@@ -2502,7 +2502,7 @@ export const FAMILIES = {
         paras: [
           'A controller that lives on a sprayer or an excavator sees water, dust, oil mist and a wash-down hose. Conformal coating is what stands between that and a leaking current path, and it is applied here in-house over a mask list agreed before the first run: connector pins, thread inserts, pressure-sensor ports, test pads and any surface that has to make electrical contact later.',
           'The masking is the labour and the risk. A pin that gets coated will not mate, and a masked area that is too generous leaves an uncoated ring right where water collects. On this family the mask drawing is reviewed against the housing drawing rather than against the board, because it is the housing that decides where water arrives.',
-          'Coating under a power device is a separate decision. A device bolted to the casting for heat wants bare metal and a thermal interface, not a dielectric layer — so the coating has to stop at the device footprint, and the sequence is coat, then mount, or mask, then coat, then mount. Which one applies is settled at DFM, not on the line.',
+          'Coating under a power device is a separate decision. A device bolted to the casting for heat wants bare metal and a thermal interface rather than a dielectric layer — so the coating has to stop at the device footprint, and the sequence is coat, then mount, or mask, then coat, then mount. Which one applies is settled at DFM.',
         ],
       },
       {
@@ -2525,7 +2525,7 @@ export const FAMILIES = {
       {
         heading: 'A hundred machines is a normal order, and it stays a hundred',
         paras: [
-          'An implement or an attachment is built in hundreds, not tens of thousands, and the controller follows the machine. A hundred to a thousand sets, with the same board revised once or twice and then left alone for a decade, is the shape here — which means the repeat build and the stocked spare matter more than the piece price.',
+          'An implement or an attachment is built in hundreds, and the controller follows the machine. A hundred to a thousand sets, with the same board revised once or twice and then left alone for a decade, is the shape here — which means the repeat build and the stocked spare matter more than the piece price.',
           'That long life is also the risk. A controller designed in 2019 is still in production when two of its semiconductors have gone end-of-life, and the substitution is never free: a different MOSFET changes the gate drive, a different transceiver changes the termination. The BOM lifecycle review, with a written second source and a documented substitute, is the recurring engineering service on this family.',
           'No market figure and no shipment number is used on this page. The claim is about the order shape and the process content — a coated board in a casting, a hundred to a thousand a year — not about the size of the off-highway market.',
         ],
@@ -2615,7 +2615,7 @@ export const FAMILIES = {
           'Car audio is a retail accessory market, so the same board ships as several products: different firmware, a different output device, sometimes a different connector set. That is exactly the shape a high-mix floor handles well, provided the variants are treated as separate builds with their own first article rather than as one build with parts changed on the line.',
           'Five hundred to five thousand pieces is the band. Below that the setup and the NRE dominate; above it, the buyer is comparing on rate against plants that run one product continuously, and a high-mix line does not win that comparison on price.',
           'On this family no IATF 16949 is required, because a 12 V retail amplifier sold as a consumer product is not a vehicle component in the regulated sense. That is the same line the site draws everywhere else, and it is worth knowing before an enquiry is written.',
-          'No market figure is used on this page. The judgement rests on the board — heavy copper, through-hole capacitors, a clamped thermal path — and on the order shape, not on the size of the car audio market.',
+          'No market figure is used on this page. The judgement rests on the board — heavy copper, through-hole capacitors, a clamped thermal path — and on the order shape.',
         ],
       },
     ],
@@ -2661,7 +2661,7 @@ export const FAMILIES = {
       imageAlt:
         'DC fast charger cabinet at a highway service area at dusk, large screen lit, liquid-cooled cable plugged into a car',
       caption:
-        'In the finished product: a DC fast charger is a stack of power modules, a control board and a metering board — the modules are bought as modules, so what is assembled here is the control and the interface, not the conversion stage.',
+        'In the finished product: a DC fast charger is a stack of power modules, a control board and a metering board — the modules are bought as modules, so what is assembled here is the control and the interface; the conversion stage arrives as a module.',
     },
     h1: 'A charging power module is argued over in efficiency points, and nobody here owns a load bank',
     lede:
@@ -2678,14 +2678,14 @@ export const FAMILIES = {
         paras: [
           'The devices in a module like this are not held by solder alone. They are clamped to a cold plate through a thermal interface, and the joints carry current in the tens of amps while the plate underneath is trying to pull heat out of the same area. That makes the build order the design: mask, print, reflow, clean, coat where the drawing asks, then mount, then torque.',
           'Voiding under those devices is the yield number, exactly as it is on a car amplifier, and for the same reason — it is invisible from outside and it shows up as a device that runs hot. X-ray on the power joints and on the bus bar attachments is the inspection that carries this family; AOI tells you the driver section is right, and that is the easy half.',
-          'The bus bar is the other mechanical item. A laminated bar bolted across the board carries the DC output, and a bar that sits a fraction off flat loads one end of the joint more than the other. Screw torque and sequence on the bar are specified, and they are checked on the first article in the assembly, not on bare boards.',
+          'The bus bar is the other mechanical item. A laminated bar bolted across the board carries the DC output, and a bar that sits a fraction off flat loads one end of the joint more than the other. Screw torque and sequence on the bar are specified, and they are checked on the first article in the assembly.',
         ],
       },
       {
         heading: 'Everything the buyer wants to know is measured elsewhere',
         paras: [
           'There is no electronic load bank on this floor. Output power, efficiency curves, power factor, current harmonics and thermal behaviour under load are therefore not measured here at all — they come from the charger maker’s own test setup or from a test house with the right instrumentation.',
-          'The coolant side is the same story. The cold plate is not pressure-tested, not leak-tested and not flow-tested by us; here the plate is a mechanical interface that the board is mounted to. Glycol compatibility, flow rate and pressure drop belong to whoever builds the cooling loop.',
+          'The coolant side is the same story. The cold plate is never pressure-tested, leak-tested or flow-tested here; here the plate is a mechanical interface that the board is mounted to. Glycol compatibility, flow rate and pressure drop belong to whoever builds the cooling loop.',
           'Isolation is the third one buyers assume without asking. There is no hipot or dielectric-strength test at this floor, and no insulation-resistance measurement. The creepage and clearance on a mains-facing board are held by design and by assembly — the proof that the isolation holds is a safety test, and it happens at the charger level with the module in place.',
         ],
       },
@@ -2698,11 +2698,11 @@ export const FAMILIES = {
         ],
       },
       {
-        heading: 'A hundred modules is a programme, not a batch',
+        heading: 'A hundred modules is a programme',
         paras: [
           'A charger cabinet takes a handful of modules, and a charger maker builds cabinets in tens or hundreds while iterating the firmware continuously. One hundred to a thousand modules a year, on a board revised twice, is the real shape — and the repeat build with a stable stencil and profile matters more than a rate.',
           'The engineering risk on this family is change. A power module is designed around a device that is available, a magnetics set that is wound to order, and a bus bar geometry that is drawn to the casting. Any one of those changing reopens the first article, and quietly substituting a device because it is in stock is how a module acquires a thermal problem nobody can explain.',
-          'No market figure, shipment number or installed-base number is used on this page. The band comes from the order shape and the process content, not from the size of any charging market.',
+          'No market figure, shipment number or installed-base number is used on this page. The band comes from the order shape and the process content.',
         ],
       },
     ],
@@ -2748,7 +2748,7 @@ export const FAMILIES = {
       imageAlt:
         'Security camera mounted under a roof eave at night, infrared ring around the lens and an Ethernet cable entering through a sealed gland',
       caption:
-        'In the finished product: that dome is a sensor board, a main SoC board and a PoE board, and the sealed gland on the cable is what decides whether the whole unit survives a winter — a sealing step done here only to the board, not to the housing.',
+        'In the finished product: that dome is a sensor board, a main SoC board and a PoE board, and the sealed gland on the cable is what decides whether the whole unit survives a winter — a sealing step done here to the board alone.',
     },
     h1: 'An IP camera board is easy to assemble and hard to prove, because the proof is an image',
     lede:
@@ -2763,7 +2763,7 @@ export const FAMILIES = {
       {
         heading: 'The SoC is a thermal and a reflow problem at the same time',
         paras: [
-          'A camera SoC is a large BGA on a small board with a heatsink on top of it, and both facts land on assembly. The package needs a profile that gets every ball to collapse on a board that has almost no thermal mass to buffer it, and it needs a ground path that actually reaches the housing — because a camera that throttles in summer is a support ticket, not a spec failure.',
+          'A camera SoC is a large BGA on a small board with a heatsink on top of it, and both facts land on assembly. The package needs a profile that gets every ball to collapse on a board that has almost no thermal mass to buffer it, and it needs a ground path that actually reaches the housing — because a camera that throttles in summer is a support ticket.',
           'X-ray on the SoC perimeter and on the thermal vias under it is where this is checked. Voiding in the thermal array is the mechanism behind a unit that benchmarks correctly on a bench and drops frames after an hour in an outdoor housing.',
           'Board warp is the second-order version of the same problem. A thin square board with a heavy connector on one edge and a heatsink screwed to the middle bows in the oven; if it bows, the sensor connector and the lens mount no longer line up, and the result is a soft corner that everyone blames on the lens.',
         ],
@@ -2771,7 +2771,7 @@ export const FAMILIES = {
       {
         heading: 'PoE, connectors and the parts that get pulled',
         paras: [
-          'An RJ45 with integrated magnetics is a tall, heavy, through-hole part on the edge of a thin board, and it is the part an installer yanks. Its joints are soldered and inspected as a mechanical joint, not just an electrical one, and the isolation barrier inside the jack is a property of the part rather than of the assembly.',
+          'An RJ45 with integrated magnetics is a tall, heavy, through-hole part on the edge of a thin board, and it is the part an installer yanks. Its joints are soldered and inspected as a mechanical joint as well as an electrical one, and the isolation barrier inside the jack is a property of the part rather than of the assembly.',
           'The board-to-board connector to the sensor is fine-pitch and unforgiving: a board that is a fraction out of flat will seat, pass a continuity check, and lose one lane intermittently in the field. On this family the connector is mated and checked with the actual sensor board on the first article.',
           'The access-control reader board beside it is the opposite kind of work: a relay, a screw terminal, a buzzer, a tamper switch and a printed antenna coil, all through-hole on a small board, where the joint quality matters more than the pitch.',
         ],
@@ -2781,7 +2781,7 @@ export const FAMILIES = {
         paras: [
           'There is no image tuning and no optical work of any kind on this floor. Lens focusing, IR-cut alignment, white balance, low-light noise measurement and resolution testing are all camera-level activities that need a chart, a light box and a person looking at the result. None of that happens here, and there is no in-house functional test at all — no ICT, no FCT.',
           'Protocol and firmware validation is likewise outside. ONVIF conformance, RTSP behaviour, PoE negotiation and the firmware image itself are the brand’s work; device programming from a supplied image is done in-house, and the function of that image is not exercised.',
-          'The environmental and compliance side is the same boundary as everywhere else on this site: no IP or IK testing of the finished camera, no salt fog, no EMC measurement. An outdoor camera rating belongs to the housing assembly and its test report, not to the board inside it.',
+          'The environmental and compliance side is the same boundary as everywhere else on this site: no IP or IK testing of the finished camera, no salt fog, no EMC measurement. An outdoor camera rating belongs to the housing assembly and its test report.',
         ],
       },
       {
@@ -2790,7 +2790,7 @@ export const FAMILIES = {
           'One camera platform ships as a dozen products: different sensor, different lens, with or without IR, PoE or 12 V, a dome and a bullet version of the same internals. That is a variant family rather than a single build, and it is handled well here provided each variant gets its own first article instead of being patched on the line.',
           'Five hundred to five thousand pieces is the band. Below that, setup and NRE dominate the price; above it, the buyer is comparing against plants that run one model continuously with in-circuit test at every step, and that is a different kind of supplier.',
           'The recurring engineering work is the sensor and the SoC: image sensors go end-of-life on a short cycle and a replacement usually changes the connector, the power sequencing and the lens mount together. That is a redesign conversation, and it is worth having before the stock runs out rather than after.',
-          'No market figure or shipment number is used on this page. The judgement is about the board and the order shape, not the size of the surveillance market.',
+          'No market figure or shipment number is used on this page. The judgement is about the board and the order shape.',
         ],
       },
     ],
@@ -2839,7 +2839,7 @@ export const FAMILIES = {
     },
     h1: 'A payment terminal has one trace that must never be nicked, and nothing on this floor can prove it survived',
     lede:
-      'Under the shield of a payment terminal there is a fine loop of copper that the secure element watches. Drill it, nick it, or let resin creep over it, and the terminal decides it has been opened and destroys its own keys. That loop is an assembly feature before it is a security feature — which is why this family is judged by what the floor cannot test, not by what it can place.',
+      'Under the shield of a payment terminal there is a fine loop of copper that the secure element watches. Drill it, nick it, or let resin creep over it, and the terminal decides it has been opened and destroys its own keys. That loop is an assembly feature before it is a security feature — which is why this family is judged by what the floor cannot test.',
     facts: [
       ['Boards per unit', '2 – 4 (main, keypad / reader, printer, display)'],
       ['Typical batch', '500 – 5,000 pcs'],
@@ -2850,7 +2850,7 @@ export const FAMILIES = {
       {
         heading: 'Start with the audit, because the buyer will',
         paras: [
-          'Payment hardware carries a certification chain that belongs to the product and a set of scheme rules about who may build the security-relevant parts of it. Those rules are about the manufacturer of the secure module, not about the assembler of the board — but the conversation is easier to have at the start than in the middle. So: this floor holds ISO 9001 and nothing else in that chain. No PCI PTS approval, no EMVCo test report, no scheme audit, no secure facility.',
+          'Payment hardware carries a certification chain that belongs to the product and a set of scheme rules about who may build the security-relevant parts of it. Those rules are about the manufacturer of the secure module rather than the assembler of the board — but the conversation is easier to have at the start than in the middle. So: this floor holds ISO 9001 and nothing else in that chain. No PCI PTS approval, no EMVCo test report, no scheme audit, no secure facility.',
           'That is not automatically disqualifying. Plenty of terminals are assembled by contract manufacturers outside the certification scope, with the security-relevant certification held by the brand or by the module vendor. But it does mean the boundary has to be written down before the first build, and it means a programme whose scheme approval depends on the assembler being inside that scope is the wrong programme for this shop. Saying so on page one is cheaper for both sides than discovering it at the audit.',
           'What the floor does bring to this family is ordinary and checkable: in-line SPI before placement, AOI after reflow, X-ray on the fine-pitch and BGA joints, coating in-house, and a lot record that follows the lot. That is the evidence a payment buyer can actually use here.',
         ],
@@ -2859,7 +2859,7 @@ export const FAMILIES = {
         heading: 'The tamper mesh is an assembly feature before it is a security feature',
         paras: [
           'The mesh is a continuous loop routed around the secure element, often on more than one layer, monitored by the element itself. Its continuity is not a design abstraction: every process decision that touches the board can break it or degrade it. Via fill and mask clearance where the mesh crosses a via field. The dam or resin that keeps conformal coating out from under a press-fit shield. Screw torque and board flatness where the housing presses down on the loop.',
-          'A hairline in a mesh trace under a shield is invisible to both tools that inspect this floor. AOI sees the top surface and the joints; X-ray sees solder. Neither of them sees a scratch left by a probe, a nick from depanelling, or resin that crept where it should not have. In the field that presents as a terminal that bricks itself — which reads to the customer as a security event, not a manufacturing defect.',
+          'A hairline in a mesh trace under a shield is invisible to both tools that inspect this floor. AOI sees the top surface and the joints; X-ray sees solder. Neither of them sees a scratch left by a probe, a nick from depanelling, or resin that crept where it should not have. In the field that presents as a terminal that bricks itself — which reads to the customer as a security event.',
           'So the design rules matter more on this family than on any other page here: keep mesh traces away from breakaway edges and from the test-pad layer, keep probes off the mesh, and specify the coating keep-out around the shield explicitly rather than leaving it to the applicator. Those are the brand’s decisions, and they are worth making early.',
         ],
       },
@@ -2867,7 +2867,7 @@ export const FAMILIES = {
         heading: 'The parts that get abused: printer, keypad, card slot',
         paras: [
           'The main board is the easy half. The rest of the terminal is a set of mechanical joints that are pulled, pressed and inserted thousands of times: a thermal printer connector on a flex, a dome array bonded to a keypad board, a card-slot head on its own small board, a display connector, a battery contact.',
-          'Those joints are soldered and then inspected as mechanical joints, because that is how they fail — a cracked fillet under a connector shell rather than a dry joint in the middle of a land. Through-hole and selective solder work is where a terminal programme spends its time, not on the SoC.',
+          'Those joints are soldered and then inspected as mechanical joints, because that is how they fail — a cracked fillet under a connector shell rather than a dry joint in the middle of a land. Through-hole and selective solder work is where a terminal programme spends its time.',
           'Fine pitch still applies, at the secure element and around it. That is where the 0.30 mm pitch floor and the X-ray call do their work, and where a first article is worth running before a batch rather than after one.',
         ],
       },
@@ -2877,7 +2877,7 @@ export const FAMILIES = {
           'Five hundred to five thousand pieces is the band, with fifty as the minimum. Below it, setup and NRE dominate; above it, the buyer is comparing against plants running one model continuously with in-circuit test at every step, and that is a different kind of supplier with a different cost structure.',
           'A terminal platform is a variant family: the same main board with and without a printer, a keypad version and a touch version, contact and contactless readers, different regional radios. That is handled well here provided each variant gets its own first article instead of being patched on the line mid-batch.',
           'The recurring engineering pressure in this family is the secure element and its firmware. Those parts go end-of-life on a shorter cycle than the terminal housing, and a replacement usually changes the mesh layout around it as well as the part itself — because a new package means new keep-outs. That is a redesign conversation worth starting before the stock runs out.',
-          'No market figure or shipment number is used on this page. The judgement is about the board and the order shape, not the size of the payments market.',
+          'No market figure or shipment number is used on this page. The judgement is about the board and the order shape.',
         ],
       },
     ],
@@ -2941,7 +2941,7 @@ export const FAMILIES = {
         paras: [
           'When an induction board is quoted, the negotiation is almost never about placement points. It is about which IGBT and which resonant capacitors are on the BOM, because those two part families decide both the cost of the board and the shape of its failure. A cheaper IGBT with a narrower safe operating area turns a pan-slid-off event into a blown device.',
           'Assembly decisions land directly on that: how flat the tab sits on the heatsink, whether the thermal interface is applied to a specified thickness or by eye, whether the device is held by a spring clip or a screw and at what torque, and whether the solder under the tab is voided. A voided tab joint raises the junction temperature for the same electrical work, and the margin the buyer paid for in the IGBT is spent on the joint instead.',
-          'Creepage between the half-bridge and the coil terminals is the other assembly-controlled property. It is set by layout, by coating, and by how much solder and flux residue is left around the terminals — which is a process question, not a design one.',
+          'Creepage between the half-bridge and the coil terminals is the other assembly-controlled property. It is set by layout, by coating, and by how much solder and flux residue is left around the terminals — which is a process question.',
         ],
       },
       {
@@ -2957,7 +2957,7 @@ export const FAMILIES = {
         paras: [
           'There is no resonant load here. No coil plate, no pan, no way to run the half-bridge into a real tank. Which means output power, efficiency, temperature rise under load, and the commutation boundary where the devices let go are all unmeasured on this floor — those are the numbers the buyer actually sells on, and they get established on the brand’s own bench.',
           'EMC is the hard gate for appliance drives and it is not done here: no pre-compliance scan, no conducted or radiated measurement. A board that assembles perfectly and fails the scan is a real and common outcome in this family, and pretending otherwise would be the least useful thing this page could do.',
-          'Safety certification is the same boundary as everywhere on this site. CCC, CE, UL and the rest are granted to the appliance, not to the board inside it, and no part of that approval happens here. The glass panel, the coil plate, the fan shroud and the thermal design of the housing are outside this page entirely.',
+          'Safety certification is the same boundary as everywhere on this site. CCC, CE, UL and the rest are granted to the appliance, and no part of that approval happens here. The glass panel, the coil plate, the fan shroud and the thermal design of the housing are outside this page entirely.',
         ],
       },
       {
@@ -2966,7 +2966,7 @@ export const FAMILIES = {
           'One thousand to ten thousand pieces is the band, with fifty as the minimum. Below a thousand, setup and NRE dominate and the buyer is better served by a smaller shop; above ten thousand, the comparison is against plants running one model continuously with in-circuit test at every station, and the argument becomes cents per board rather than capability.',
           'This is a price-driven family and it is worth being straight about that. The BOM is dominated by the IGBT, the resonant capacitors and the heatsink, none of which assembly can improve, and the labour content per board is small. The buyer who does well here is the one whose design is already settled and who needs a floor to build it consistently — not one still tuning the tank.',
           'Volume brings one genuine advantage: a stable, repeated build is where the process controls that this family depends on actually get reliable. Tab flatness and thermal interface application are done by the same hands on the same fixture, and that consistency is worth more on a ten-thousand-piece run than on a hundred-piece one.',
-          'No market figure or shipment number is used on this page. The judgement is about the board stack and the order shape, not the size of the appliance market.',
+          'No market figure or shipment number is used on this page. The judgement is about the board stack and the order shape.',
         ],
       },
     ],
@@ -2975,7 +2975,7 @@ export const FAMILIES = {
       items: [
         'No resonant load and no coil plate, so output power, efficiency, temperature rise under load and the commutation boundary are all unmeasured here.',
         'No EMC pre-compliance or compliance testing — the hard gate for this family, and not something this floor can clear for you.',
-        'No safety certification of any kind: CCC, CE and UL are granted to the appliance, not to the board.',
+        'No safety certification of any kind: CCC, CE and UL are granted to the appliance.',
         'Potting and full encapsulation are not done here; conformal coating is the only protection applied on this floor.',
         'No glass panel, coil plate, fan shroud or enclosure work, and no programme that expects the assembler to prove the tank.',
       ],
@@ -2983,11 +2983,11 @@ export const FAMILIES = {
     faq: [
       {
         q: 'Can you test the board with a coil or a pan?',
-        a: 'No. There is no resonant load here, so output power, efficiency, temperature rise and the point where the IGBTs let go are established on your bench, not on ours. What leaves this floor is a verified assembly with its lot record.',
+        a: 'No. There is no resonant load here, so output power, efficiency, temperature rise and the point where the IGBTs let go are established on your bench. What leaves this floor is a verified assembly with its lot record.',
       },
       {
         q: 'Do you do EMC testing?',
-        a: 'No. There is no conducted or radiated measurement here, not even pre-compliance. EMC is the gate that decides whether an appliance drive ships, so it needs a laboratory, and that is a separate supplier from the assembler.',
+        a: 'No. There is no conducted or radiated measurement here, pre-compliance included. EMC is the gate that decides whether an appliance drive ships, so it needs a laboratory, and that is a separate supplier from the assembler.',
       },
       {
         q: 'Is the board potted or only coated?',
@@ -3205,7 +3205,7 @@ export const RELATED = {
   ],
   'led-display': [
     ['led-driver', 'The same LED vocabulary in a different job: connector joints instead of mains isolation.'],
-    ['dashcam', 'Display and image electronics where the connector set, not the placer, sets the life.'],
+    ['dashcam', 'Display and image electronics where the connector set sets the life.'],
     ['telecom', 'Fine pitch, controlled impedance and long boards, without the cent-level pricing.'],
   ],
   'off-highway': [
