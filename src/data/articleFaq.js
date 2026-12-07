@@ -61,7 +61,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'What is the order-multiple trap on a small build?',
-      a: 'A line needing 50 pieces of a part sold only in reels of 5,000 is a purchasing decision, not a pricing detail. Decide in advance whether the balance is bought and stocked, consigned by you, or avoided by choosing a part with a smaller multiple.',
+      a: 'A line needing 50 pieces of a part sold only in reels of 5,000 is a purchasing decision; the price per part is the smaller question. Decide in advance whether the balance is bought and stocked, consigned by you, or avoided by choosing a part with a smaller multiple.',
     },
   ],
   'consigned-vs-turnkey-pcba': [
@@ -85,7 +85,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'Which dashcam board actually carries the risk?',
-      a: 'The sensor carrier. Everything the customer judges — sharpness, colour, low-light performance, whether a plate is readable at speed — comes from the sensor and the optics, not from the SoC.',
+      a: 'The sensor carrier. Everything the customer judges — sharpness, colour, low-light performance, whether a plate is readable at speed — comes from the sensor and the optics.',
     },
     {
       q: 'When should the sensor module be split from the other boards?',
@@ -145,13 +145,13 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'Do the three order models carry different minimums?',
-      a: 'No. Full turnkey, partial turnkey and consigned kit all carry the same 50-piece minimum, so the model is a commercial choice about what you already hold, not a scheduling one.',
+      a: 'No. Full turnkey, partial turnkey and consigned kit all carry the same 50-piece minimum, so the model is a commercial choice about what you already hold.',
     },
   ],
   'fifty-piece-run-cost': [
     {
       q: 'Why does a 50-piece run cost more per board than 5,000?',
-      a: 'The gap is arithmetic, not a small-order penalty. Stencil, programming, first-article inspection, changeover and kitting happen once per job, so dividing them by 50 instead of 5,000 raises the unit price even when nothing about the process changed.',
+      a: 'The gap is arithmetic. Stencil, programming, first-article inspection, changeover and kitting happen once per job, so dividing them by 50 instead of 5,000 raises the unit price even when nothing about the process changed.',
     },
     {
       q: 'How much of the gap is just division?',
@@ -183,7 +183,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'Where does risk concentrate on an HMI or PLC I/O board?',
-      a: 'Isolation spacing, not density. The board looks sparse because the distances are the design, and assembly can quietly compromise all of it — so process evidence matters more than placement capability.',
+      a: 'Isolation spacing. The board looks sparse because the distances are the design, and assembly can quietly compromise all of it — so process evidence matters more than placement capability.',
     },
     {
       q: 'When is assembling your own board the only option?',
@@ -229,7 +229,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'When does an LED driver family stop being a good fit?',
-      a: 'Above roughly ten thousand pieces a month, where a dedicated high-volume plant wins on rate. At that volume the work is capacity filler for a high-mix floor, not a route to a durable relationship.',
+      a: 'Above roughly ten thousand pieces a month, where a dedicated high-volume plant wins on rate. At that volume the work is capacity filler for a high-mix floor.',
     },
   ],
   'counterfeit-parts-and-cmrt': [
@@ -285,7 +285,7 @@ export const ARTICLE_FAQ = {
   'parking-sensor-potting-before-test': [
     {
       q: 'Why does potting before test turn a defect into scrap?',
-      a: 'Potting is irreversible. Once the compound cures, the board inside it is not inspectable, not reworkable and not repairable, so a defect that would have been a two-minute rework becomes a scrapped unit.',
+      a: 'Potting is irreversible. Once the compound cures, the board inside it is past inspection, past rework and past repair, so a defect that would have been a two-minute rework becomes a scrapped unit.',
     },
     {
       q: 'Is coating the same decision as potting?',
@@ -313,7 +313,7 @@ export const ARTICLE_FAQ = {
   'pcba-quote-what-it-should-contain': [
     {
       q: 'What should a PCBA quote contain besides a unit price?',
-      a: 'Four answers, not one: what is included, what is excluded, who carries the risk, and what makes the number move. A quote giving only the unit price is not wrong — it is just not comparable to anything else.',
+      a: 'Four things, all of them needed: what is included, what is excluded, who carries the risk, and what makes the number move. A quote giving only the unit price is not wrong — it is just not comparable to anything else.',
     },
     {
       q: 'Why do two quotes for the same board differ?',
@@ -373,7 +373,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'What is the risk of consolidating both product lines?',
-      a: 'Structural, not commercial. If one assembler holds the stencil, programme, profile, coating mask and first-article history for both lines, moving the build means re-creating all of it somewhere else.',
+      a: 'Structural. If one assembler holds the stencil, programme, profile, coating mask and first-article history for both lines, moving the build means re-creating all of it somewhere else.',
     },
     {
       q: 'What is servo-specific rather than shared with a VFD?',
@@ -439,7 +439,7 @@ export const ARTICLE_FAQ = {
   'what-aoi-xray-cannot-catch': [
     {
       q: 'What do SPI, AOI and X-ray each verify?',
-      a: 'SPI verifies solder paste before placement. AOI verifies visible features after reflow. X-ray verifies joints hidden under packages such as BGA and QFN. They cover three different moments, not three levels of the same check.',
+      a: 'SPI verifies solder paste before placement. AOI verifies visible features after reflow. X-ray verifies joints hidden under packages such as BGA and QFN. They cover three different moments in the build.',
     },
     {
       q: 'What can none of those stations catch?',
@@ -635,7 +635,7 @@ export const ARTICLE_FAQ = {
   'amr-connector-is-the-failure-point': [
     {
       q: 'What fails first on an AMR or AGV board?',
-      a: 'The connector, not the solder joint. Robot boards are unplugged far more often than consumer boards, so mating-cycle rating, latching, keying and strain relief at the board edge decide field life.',
+      a: 'The connector. Robot boards are unplugged far more often than consumer boards, so mating-cycle rating, latching, keying and strain relief at the board edge decide field life.',
     },
     {
       q: 'Does a coating protect an AMR board from wash-down?',
@@ -713,7 +713,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'What happens to ingress and hazardous-area approval?',
-      a: 'Ingress, burst and leak testing of the housing, the resulting IP rating, and ATEX or IECEx certification are all outside the build. Assembly controls the board, not the seal or the certificate.',
+      a: 'Ingress, burst and leak testing of the housing, the resulting IP rating, and ATEX or IECEx certification are all outside the build. Assembly controls the board.',
     },
   ],
   'wearable-no-room-for-a-second-attempt': [
@@ -755,13 +755,13 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'Is colour or brightness calibrated before shipping?',
-      a: 'No. Colour, brightness, gamma and refresh calibration at cabinet level, wall-level tests and EMC or IP testing are all outside this build. The assembler is bought for consistency, not for proof of the picture.',
+      a: 'No. Colour, brightness, gamma and refresh calibration at cabinet level, wall-level tests and EMC or IP testing are all outside this build. The assembler is bought for consistency; the picture is proved elsewhere.',
     },
   ],
   'off-highway-coating-in-a-casting': [
     {
       q: 'Why is coating the product on an off-highway controller?',
-      a: 'The board lives in dust, oil mist, condensation and wash-down spray. What is masked, which material, what thickness, and how it is re-coated after rework decide whether the controller survives, not the schematic.',
+      a: 'The board lives in dust, oil mist, condensation and wash-down spray. What is masked, which material, what thickness, and how it is re-coated after rework decide whether the controller survives.',
     },
     {
       q: 'Which joints on a controller are inspected rather than assumed?',
@@ -793,7 +793,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'Does the gland seal the board?',
-      a: 'No. The gland seals the housing, not the board. Conformal coating protects the board from condensation; it does not make the camera waterproof, and an enclosure that takes water at the gasket takes it regardless.',
+      a: 'No. The gland seals the housing. Conformal coating protects the board from condensation; it does not make the camera waterproof, and an enclosure that takes water at the gasket takes it regardless.',
     },
     {
       q: 'Is image tuning or ONVIF conformance part of the build?',
@@ -825,7 +825,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'Which approvals are outside the build?',
-      a: 'EMC pre-compliance and compliance testing, and appliance safety certification such as CCC, CE or UL — those are granted to the appliance, not to the board. Glass panel, coil plate and enclosure work are also outside.',
+      a: 'EMC pre-compliance and compliance testing, and appliance safety certification such as CCC, CE or UL — those are granted to the appliance. Glass panel, coil plate and enclosure work are also outside.',
     },
   ],
 };

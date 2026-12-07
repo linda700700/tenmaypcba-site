@@ -92,15 +92,15 @@ const capabilityRows = [
   [
     'PCBA contract manufacturing',
     'Yes, continuous',
-    `Since ${HISTORY.pcbaSince}. The LED lighting line was a product venture inside this business, not a predecessor to it`,
+    `Since ${HISTORY.pcbaSince}. The LED lighting line was a product venture inside this business`,
   ],
   ['SMT and through-hole assembly', 'Yes', 'Eight Yamaha lines, 5,000,000 placement points per day, from 01005 upward'],
-  ['Bare PCB fabrication', 'No', 'Boards are bought from qualified partner fabs. This is an assembly house, not a PCB house'],
+  ['Bare PCB fabrication', 'No', 'Boards are bought from qualified partner fabs. This is an assembly house'],
   ['In-circuit test', 'Not in-house', 'Fixture and program are built with a qualified partner and quoted as a separate line'],
   ['Finished LED lighting fixtures', 'No longer made', 'LED driver boards are still assembled — as boards, which is a different job from building a fixture'],
   ['IATF 16949', 'Not held', 'Not claimed anywhere on this site'],
   ['ISO 13485', 'Not held', 'Not claimed anywhere on this site'],
-  ['Certified IPC Class 3 process', 'Not held', 'IPC-A-610 is the workmanship reference; a Class 3 build is quoted on request, not certified'],
+  ['Certified IPC Class 3 process', 'Not held', 'IPC-A-610 is the workmanship reference; a Class 3 build is quoted on request'],
   ['Minimum order', 'Yes', '50 pieces upward, three working days standard once the kit is complete'],
 ];
 
@@ -156,12 +156,12 @@ export default function CompanyPage() {
     {
       date: COMPANY.foundedFull,
       title: 'Established, assembling boards',
-      body: 'The founding date printed on the licence. Contract assembly was the business from the first year, not a later move into it.',
+      body: 'The founding date printed on the licence. Contract assembly was the business from the first year.',
     },
     {
       date: 'LED product venture',
       title: `A product line, sold as ${HISTORY.ledBrand}`,
-      body: `At one point the company developed its own LED lighting product and sold it under the ${HISTORY.ledBrand} brand. It sat on top of the assembly business — it was a product the company made, not a change in what the company was.`,
+      body: `At one point the company developed its own LED lighting product and sold it under the ${HISTORY.ledBrand} brand. It sat on top of the assembly business — it was a product the company made.`,
     },
     {
       date: 'Venture wound down',
@@ -176,7 +176,7 @@ export default function CompanyPage() {
     {
       date: ISO_CERT.editionWithdrawn,
       title: `ISO 9001:2015 withdrawn, revised by ${ISO_CERT.editionReplacedBy}`,
-      body: 'Recorded here because it changes what the certificate means. Transition is with the certification body, not with us.',
+      body: 'Recorded here because it changes what the certificate means. Transition is with the certification body.',
     },
   ];
 

@@ -14,14 +14,14 @@ const smtTable = [
   ['Maximum board size', '800 × 480 mm', 'Larger panels quoted on request', 'Panelisation agreed at DFM stage'],
   ['Minimum board size', '50 × 50 mm with breakaway', '10 × 10 mm single board', 'Carrier fixture for boards below 50 mm'],
   ['Board thickness range', '0.8 – 3.2 mm standard', 'Thinner stock run on a carrier', 'Confirmed against the stackup at DFM'],
-  ['Board layer count', 'Set by the board fab', '1 – 32 layers typical', 'Layer count is a fab decision, not an assembly limit'],
+  ['Board layer count', 'Set by the board fab', '1 – 32 layers typical', 'Layer count is a fab decision'],
   ['Component height', 'up to 25 mm', 'up to 30 mm', 'Tall parts placed last to avoid nozzle clash'],
   ['Feeder positions', '120 per line', '240 across dual-lane setup', 'Reel barcode bound to machine program'],
   ['Solder paste', 'SAC305 lead-free, Type 4', 'Type 3 / Type 5 for fine aperture', 'Lead-containing process available on request'],
   ['Stencil', 'Laser-cut stainless, 0.10 – 0.15 mm', 'Electropolished, nano-coated, step stencil', 'Aperture area ratio reviewed above 0.66'],
   ['Reflow', 'Lead-free, SAC305', 'Profile run on a coupon each shift', 'Thermal profile archived per product'],
-  ['Changeover', 'Quoted per build', 'Feeder carts pre-kitted between jobs', 'High-mix scheduling is the default, not the exception'],
-  ['Production lines', '8 lines', 'Yamaha YSM20 / YSM10', 'Eight lines in parallel, not one line with extra heads'],
+  ['Changeover', 'Quoted per build', 'Feeder carts pre-kitted between jobs', 'High-mix scheduling is the default'],
+  ['Production lines', '8 lines', 'Yamaha YSM20 / YSM10', 'Eight lines running in parallel'],
   ['Minimum order quantity', '50 pieces', 'Smaller runs reviewed case by case', 'No tooling charge on an unchanged revision'],
   // Scope is in the label because the THT table below carries a different
   // number for a different scope. Two rows both called "Standard lead time"
@@ -51,7 +51,7 @@ const testTable = [
   ['Pre-reflow AOI', 'Sampled', '100% on fine-pitch and BGA products', 'Catches placement offset before scrap'],
   ['Post-reflow AOI', '100% 3D AOI', 'Dual-camera 3D, 30 mm component height', 'First and last article images retained'],
   ['X-ray inspection', '2D, sampled by lot', '3D CT, 100% on BGA and QFN', 'Void percentage reported against IPC-7095'],
-  ['BGA void acceptance', 'Reported against IPC-7095', 'Per ball, not averaged across the package', 'Out-of-spec lots are reworked or scrapped, not shipped'],
+  ['BGA void acceptance', 'Reported against IPC-7095', 'Scored per ball, never averaged across the package', 'Out-of-spec lots are reworked or scrapped before they ship'],
   ['In-circuit test', 'Not in-house', 'Fixture and program built with a qualified partner', 'Quoted as a separate line item when ICT is required'],
   ['Functional test', 'Not in-house', 'Jig and program built and run by a qualified test partner', 'Quoted as its own line item; coverage agreed before production'],
   ['Firmware programming', 'Manual or single-gang programmer', 'Gang programming with checksum verification', 'Version bound to serial number'],
@@ -100,11 +100,11 @@ const processSteps = [
   ['03', 'Incoming quality control (IQC)', 'Reels and trays are checked for part number, quantity, date code and packaging integrity against the BOM. Moisture-sensitive parts go directly into dry storage.', '/assets/images/tht-selective-solder.webp'],
   ['04', 'Bare-board incoming inspection', 'Boards are checked for thickness, warpage, surface finish, hole registration and mask alignment before they are allowed onto the line. Out-of-spec lots are quarantined and reported.', null],
   ['05', 'Stencil fabrication & line setup', 'A laser-cut, electropolished stencil is produced from the paste layer, and the machine program, feeder carts and nozzle set are prepared for the specific product.', '/assets/images/macro-joints.webp'],
-  ['06', 'Solder paste printing', 'Paste is printed in a temperature-controlled room with squeegee pressure and speed set per aperture. The first three prints are measured, not eyeballed.', null],
+  ['06', 'Solder paste printing', 'Paste is printed in a temperature-controlled room with squeegee pressure and speed set per aperture. The first three prints are measured.', null],
   ['07', '3D solder paste inspection', 'Volume, area, height and offset are measured on every pad. Prints outside the SPC window are washed and reprinted automatically, and the trend is logged per board.', null],
   ['08', 'SMT placement', 'High-speed and fine-pitch heads place passives and ICs in a single pass. On-the-fly vision verifies lead coplanarity and rotation on every fine-pitch device.', '/assets/images/feeder-kitting.webp'],
   ['09', 'Reflow soldering', 'Boards pass through a ten-zone nitrogen-purged oven on a profile developed for that assembly. The profile is archived against the product record and re-verified on every run.', '/assets/images/hero-line-aisle.webp'],
-  ['10', 'Post-reflow AOI', 'Every board is optically compared to the golden image. Misalignment, tombstoning, insufficient solder and wrong-polarity parts are caught before test, not after.', null],
+  ['10', 'Post-reflow AOI', 'Every board is optically compared to the golden image. Misalignment, tombstoning, insufficient solder and wrong-polarity parts are caught before test.', null],
   ['11', '3D X-ray inspection', 'BGA, CSP and QFN joints are radiographed in 3D. Void percentage and joint geometry are reported per ball against IPC-7095, rather than reduced to a pass or fail.', '/assets/images/aoi-inspection.webp'],
   ['12', 'THT insertion & selective soldering', 'Through-hole parts are inserted to an optical template, then soldered by dual-wave or programmable selective nozzle with nitrogen shielding on fine joints.', null],
   ['13', 'Flux cleaning & bake-out', 'Boards are cleaned where the flux chemistry requires it and baked where moisture uptake matters, with time and temperature recorded for the lot.', null],
@@ -307,7 +307,7 @@ export default function CapabilitiesPage() {
               <SectionTitle id="smt" kicker="Table 01">SMT assembly — standard vs advanced</SectionTitle>
               <CapTable rows={smtTable} />
               <p className="text-[13px] text-slate-500">
-                Values are production limits, not marketing targets. Anything outside the advanced column is quoted
+                Values are production limits. Anything outside the advanced column is quoted
                 individually after engineering review.
               </p>
             </div>
@@ -327,7 +327,7 @@ export default function CapabilitiesPage() {
                 load, because there is no electronic load bank in this building. Efficiency, power-factor and
                 full-load figures therefore come from your own test house or lab, never from us.
               </p>
-              {/* Three tiers, not a range: a soak nobody wrote down cannot be referenced
+              {/* Three tiers rather than a range: a soak nobody wrote down cannot be referenced
                   when a field failure is argued about two years later. */}
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 {soakTiers.map((t) => (

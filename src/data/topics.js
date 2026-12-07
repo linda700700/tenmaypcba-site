@@ -287,7 +287,7 @@ export const TOPICS = [
     tables: [
       {
         caption:
-          "How each quote line behaves. This is the arithmetic of our own quotes, not a price list: no figure here is a quotation, and none should be read as one.",
+          "How each quote line behaves. This is the arithmetic of our own quotes: no figure here is a quotation, and none should be read as one.",
         columns: [
           "Quote line",
           "Moves with quantity?",
@@ -346,7 +346,7 @@ export const TOPICS = [
           {
             cells: [
               "Coating or potting",
-              "Partly — batch size drives the mix, not the pass",
+              "Partly — batch size drives the mix",
               "Yes — new keep-out areas and connectors",
               "Yes — new material and cure profile",
             ],
@@ -429,7 +429,7 @@ export const TOPICS = [
           },
           {
             slug: "what-is-hmlv-pcba",
-            why: "HMLV is a production model, not a batch size — and both of its costs can be measured.",
+            why: "HMLV is a production model, and both of its costs can be measured.",
           },
         ],
       },
@@ -513,7 +513,7 @@ export const TOPICS = [
             cells: [
               "X-ray — BGA, QFN, power devices",
               "Voiding and wetting on joints no camera can see, read by an operator",
-              "Whether the die or the die-attach is good: it images solder, not silicon",
+              "Whether the die or the die-attach is good: it images solder",
             ],
           },
           {
@@ -534,13 +534,13 @@ export const TOPICS = [
       },
       {
         caption:
-          "The four limits that actually change a quote. Trigger is the design condition; cost is what it does to the build, not what it does to the unit price.",
+          "The four limits that actually change a quote. Trigger is the design condition; cost is what it does to the build.",
         columns: ["Limit", "Triggered when", "What it costs"],
         rows: [
           {
             cells: [
               "01005 passives (0.4 × 0.2 mm)",
-              "Board area or loop inductance decides it, not preference",
+              "Board area or loop inductance decides it",
               "Area-ratio stencil, finer paste class, and hand rework effectively stops being an option",
             ],
           },
@@ -568,7 +568,7 @@ export const TOPICS = [
           {
             cells: [
               "Potting or heavy coating",
-              "The field environment, not the board",
+              "The field environment decides it, not the board",
               "The last irreversible step — test has to move ahead of it, which is a process decision",
             ],
           },

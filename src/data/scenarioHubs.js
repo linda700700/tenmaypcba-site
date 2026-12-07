@@ -74,7 +74,7 @@ export const SCENARIO_HUBS = {
         standard: 'UL 1741 / grid-code approval',
         held: false,
         detail:
-          'Not tested, not certified. Anti-islanding and interconnection approval belong to the brand owner and a certified laboratory.',
+          'Never tested, never certified. Anti-islanding and interconnection approval belong to the brand owner and a certified laboratory.',
       },
       {
         standard: 'EN 54 / ATEX for detection',
@@ -104,7 +104,7 @@ export const SCENARIO_HUBS = {
     deciding: [
       {
         slug: 'bess',
-        deciding: 'The rack master is an isolation board, not a computing board',
+        deciding: 'The rack master is an isolation board',
         here:
           'Creepage and clearance respected through layout, contactors and terminal blocks soldered in-house, and the coating masking drawing fixed before the first board so nothing bridges the gap',
         yours:
@@ -112,7 +112,7 @@ export const SCENARIO_HUBS = {
       },
       {
         slug: 'residential-storage',
-        deciding: 'Standby current is set by process residue, not by the circuit',
+        deciding: 'Standby current is set by process residue',
         here:
           'Cleanliness controlled as a process step, the isolated sensing chain placed and inspected, the stack interconnect written into the drawing rather than agreed in a message',
         yours:
@@ -142,7 +142,7 @@ export const SCENARIO_HUBS = {
       {
         condition: 'The safety case rests on a cell-level fire test',
         needs: 'UL 9540A or the local equivalent, run on the pack',
-        here: 'Not held, not testable here. The fire test happens on a pack this floor never sees.',
+        here: 'Neither held nor testable here. The fire test happens on a pack this floor never sees.',
       },
       {
         condition: 'The unit has to be grid-approved',
@@ -196,7 +196,7 @@ export const SCENARIO_HUBS = {
       },
       {
         q: 'Which board in a storage system is the hardest to build, and why?',
-        a: 'The rack master, because it is an isolation board and not a computing board. Contactor drive with pre-charge, insulation monitoring and an isolated bus put creepage and clearance back at the centre of the layout, and assembly then has to respect the gap — no solder splash across it, no coating bridging a masked area, no flux residue tracking between the field side and the logic side. That is a process question, not a placement question.',
+        a: 'The rack master, because it is an isolation board and not a computing board. Contactor drive with pre-charge, insulation monitoring and an isolated bus put creepage and clearance back at the centre of the layout, and assembly then has to respect the gap — no solder splash across it, no coating bridging a masked area, no flux residue tracking between the field side and the logic side. That is a process question.',
       },
       {
         q: 'Can you test a board against a real pack and a load bank?',
@@ -221,7 +221,7 @@ export const SCENARIO_HUBS = {
       ],
       [
         'evse-audit-record-set',
-        'The same record question asked on the charging side: whether one serial can be tied to one build lot is the audit’s first ask, not the unit price.',
+        'The same record question asked on the charging side: whether one serial can be tied to one build lot is the audit’s first ask.',
       ],
       [
         'pcba-supplier-audit-checklist',
@@ -294,7 +294,7 @@ export const SCENARIO_HUBS = {
         standard: 'Functional safety — ISO 13849 / IEC 61508',
         held: false,
         detail:
-          'Not held, and no PL or SIL claim is made. A safety function is certified on the machine, with a test house, not on the board that carries it.',
+          'Not held, and no PL or SIL claim is made. A safety function is certified on the machine, with a test house.',
       },
       {
         standard: 'EMC — pre-compliance or compliance',
@@ -306,7 +306,7 @@ export const SCENARIO_HUBS = {
         standard: 'CE / CCC / UL marks on the finished unit',
         held: false,
         detail:
-          'Granted to the appliance or the machine, not to a board. The board is built to the drawing; the declaration is the brand owner’s to make.',
+          'Granted to the appliance or the machine. The board is built to the drawing; the declaration is the brand owner’s to make.',
       },
     ],
 
@@ -314,7 +314,7 @@ export const SCENARIO_HUBS = {
       heading: 'One gap is shared by all four, and it is a test bench',
       paras: [
         'Everything in this group is judged by what happens when current is pushed into something that moves, heats or resonates: a motor on a load bank, a chassis on a floor, a coil under a pan. That test is not run in this building on any of the four families, and no wording on this site should be read as a claim that it is.',
-        'That single gap shapes the quote more than any placement capability does. If the acceptance test lives at your plant, the board arrives as a sub-assembly with inspection evidence attached and the test is a line in your build, not a dispute. If a purchase order quietly assumes the assembler proves the drive, the gap surfaces after tooling, and both sides lose a month on a conversation that could have happened at the enquiry.',
+        'That single gap shapes the quote more than any placement capability does. If the acceptance test lives at your plant, the board arrives as a sub-assembly with inspection evidence attached and the test is a line in your build. If a purchase order quietly assumes the assembler proves the drive, the gap surfaces after tooling, and both sides lose a month on a conversation that could have happened at the enquiry.',
         'What is held is the part before the test: ISO 9001:2015, a defined build record per lot, heavy-copper power stages reflowed to a profile developed per board rather than reused, through-hole terminals and bus bars soldered in-house, and X-ray on the joints where voiding is invisible from the surface. That is the evidence the acceptance test is built on. It is not the test.',
       ],
     },
@@ -322,7 +322,7 @@ export const SCENARIO_HUBS = {
     deciding: [
       {
         slug: 'vfd',
-        deciding: 'Reflow profile decides the power board, not placement accuracy',
+        deciding: 'Reflow profile decides the power board',
         here:
           'A thick-copper ground pour and a row of electrolytics heat unevenly, so the profile is developed per board; terminal blocks and bus bars soldered in-house; X-ray on the IGBT and thermal-pad joints',
         yours:
@@ -377,7 +377,7 @@ export const SCENARIO_HUBS = {
       },
       {
         condition: 'The board has to be potted, encapsulated or bonded to a heat spreader',
-        needs: 'Potting, encapsulation and thermal bonding as process steps, not as a note on a drawing',
+        needs: 'Potting, encapsulation and thermal bonding as process steps',
         here: 'Not done here. Conformal coating is the only protection applied on this floor.',
       },
     ],
@@ -504,13 +504,13 @@ export const SCENARIO_HUBS = {
         standard: 'Calibration with an uncertainty statement',
         held: false,
         detail:
-          'Not produced here on any of the three families. Calibration and any accuracy or uncertainty statement are metrology, not assembly, and no calibration certificate is issued from this floor.',
+          'Not produced here on any of the three families. Calibration and any accuracy or uncertainty statement are metrology, and no calibration certificate is issued from this floor.',
       },
       {
         standard: 'NEBS / carrier qualification',
         held: false,
         detail:
-          'Not performed. Operator approval testing and NEBS qualification belong to the equipment maker and the operator, not to the board supplier.',
+          'Not performed. Operator approval testing and NEBS qualification belong to the equipment maker and the operator.',
       },
       {
         standard: 'EMC or safety qualification of the finished unit',
@@ -565,7 +565,7 @@ export const SCENARIO_HUBS = {
       {
         condition: 'A calibration certificate with an uncertainty statement has to ship with the boards',
         needs: 'A metrology lab, calibrated references and an accredited calibration route',
-        here: 'Not here. Calibration and any accuracy statement are metrology, not assembly, and nothing of that kind is issued from this floor.',
+        here: 'Not here. Calibration and any accuracy statement are metrology, and nothing of that kind is issued from this floor.',
       },
       {
         condition: 'The line card needs RF alignment or a functional test before it ships',
@@ -607,7 +607,7 @@ export const SCENARIO_HUBS = {
       },
       {
         q: 'Can a calibration certificate ship with the boards?',
-        a: 'No. Calibration and any accuracy or uncertainty statement are metrology, not assembly, and no calibration certificate is issued from this floor. What ships instead is the evidence calibration rests on: SPI before reflow, AOI after it, X-ray on hidden joints, the reflow profile used for that lot, material lot traceability, and inspection results tied to the serial. A buyer who needs an accredited figure needs a metrology lab, and the useful question for an assembler is whether the board will still measure the same after a year in the field.',
+        a: 'No. Calibration and any accuracy or uncertainty statement are metrology, and no calibration certificate is issued from this floor. What ships instead is the evidence calibration rests on: SPI before reflow, AOI after it, X-ray on hidden joints, the reflow profile used for that lot, material lot traceability, and inspection results tied to the serial. A buyer who needs an accredited figure needs a metrology lab, and the useful question for an assembler is whether the board will still measure the same after a year in the field.',
       },
       {
         q: 'Which of the three is the hardest to keep quiet?',
