@@ -1970,13 +1970,13 @@ Stated on that page, one line each:
 - Splitting is normal when the second board changes on a different clock: a console, a display, a keypad.
 - Some splits are not a choice. Active lens alignment on a dashcam is not an assembly step, so no assembler can keep it in one house.
 - On a safety-related board the first question is not unit price but whether one serial can be tied to one build lot.
-- On a dense consumer board the requirement that decides who can quote is test coverage, not placement capability.
+- On a dense consumer board the requirement that decides who can quote is test coverage; placement capability is the part every supplier already has.
 
 #### First: one supplier, two, or three?
 
-The unit you buy is usually the product, not the board. These four notes work out where the unit actually is.
+The unit you buy is usually the product, with the board somewhere inside it. These four notes work out where that unit actually sits.
 
-- Quoting a VFD as three boards or as one set. Why the set, not the board, is the unit — and why both pricing views are worth asking for. Source: https://tenmaypcba.com/insights/vfd-three-boards-one-quote.html
+- Quoting a VFD as three boards or as one set. Why the set is the unit, why the board alone answers less than buyers expect, and why both pricing views are worth asking for. Source: https://tenmaypcba.com/insights/vfd-three-boards-one-quote.html
 - Sharing a build stack between servo drives and VFDs. When sharing a stack with a VFD is real leverage, and when it quietly hands your supplier pricing power. Source: https://tenmaypcba.com/insights/servo-drive-shared-stack-with-vfd.html
 - Should one assembler build all three portable power station boards. The inverter decides output quality, so it is the board worth keeping next to the BMS. Source: https://tenmaypcba.com/insights/power-station-three-board-supplier.html
 - Should you buy the e-bike controller and display from one assembler. Two boards on two revision clocks: split the build, but never split the harness drawing. Source: https://tenmaypcba.com/insights/ebike-controller-display-split-sourcing.html
@@ -1985,14 +1985,14 @@ The unit you buy is usually the product, not the board. These four notes work ou
 
 Once the build is split, something unowned is left in the gap. These four notes name what it is on each family.
 
-- Where liability sits on a jump starter with an air compressor. One failed switch can destroy a vehicle's electronics. That risk has to be written down, not assumed. Source: https://tenmaypcba.com/insights/jump-starter-safety-liability.html
+- Where liability sits on a jump starter with an air compressor. One failed switch can destroy a vehicle's electronics, so that risk has to be written down before it is allocated. Source: https://tenmaypcba.com/insights/jump-starter-safety-liability.html
 - What an EVSE control board audit actually asks for. On a safety-related board the first question is whether one serial can be tied to one lot. Source: https://tenmaypcba.com/insights/evse-audit-record-set.html
 - Who owns the optics on a dashcam build. Lens alignment is not assembly, so no choice of assembler can keep it in one house. Source: https://tenmaypcba.com/insights/dashcam-optics-not-an-assembly-step.html
 - Potting before test turns a defect into scrap. Cheap board, irreversible potting: the order of the last two operations sets the scrap rate. Source: https://tenmaypcba.com/insights/parking-sensor-potting-before-test.html
 
 #### Third: what must stay with you?
 
-Three notes where the honest answer is that a step belongs inside your own building — or must be bought in, not assembled.
+Three notes where the answer is that a step belongs inside your own building, or has to be bought in from a specialist.
 
 - Do you actually need in-circuit test on a robot vacuum mainboard. Specify ICT and most high-mix floors are out of the running. Know what you are buying before you do. Source: https://tenmaypcba.com/insights/robot-vacuum-ict-decision.html
 - The 800 mm board is not the hard part of a treadmill build. The 800 mm board is the easy question; a console harness in a sealed housing is not. Source: https://tenmaypcba.com/insights/treadmill-large-board-mechanics.html
@@ -2002,7 +2002,7 @@ Three notes where the honest answer is that a step belongs inside your own build
 
 Six notes that come before a quote is worth comparing. One settles which half of the job you are even buying, two settle whether the seller is the plant, one says how to prove it without flying there, one settles which certificate your programme requires, and one takes the founding date apart.
 
-- PCBA since 2008: what a founding date proves, and what it does not. A founding date proves the entity persisted, not that the SMT floor existed then. What to ask for instead. Source: https://tenmaypcba.com/insights/pcba-since-2008.html
+- PCBA since 2008: what a founding date proves, and what it does not. A founding date proves the entity persisted. Whether an SMT floor existed then is a separate question, and here is what to ask for. Source: https://tenmaypcba.com/insights/pcba-since-2008.html
 - What is PCBA? PCB vs PCBA, and what the extra letter buys you. PCB or PCBA decides who can quote you at all — and which half of the job is yours to buy. Source: https://tenmaypcba.com/insights/what-is-pcba.html
 - Finding a real PCBA factory in Shenzhen, when half of them are trading offices. Three checks settle in under an hour whether a Shenzhen supplier is a factory or a trading office. Source: https://tenmaypcba.com/insights/shenzhen-pcba-factory-guide.html
 - How to audit a PCBA supplier in China without visiting the factory. Five documents settle most audits before anyone visits: licence, certificate holder, bank beneficiary, address, numbers. Source: https://tenmaypcba.com/insights/pcba-supplier-audit-checklist.html
@@ -2527,7 +2527,7 @@ The family page for this product is AI and data centre power boards (/applicatio
 
 Source: https://tenmaypcba.com/insights/amr-connector-is-the-failure-point.html
 Published: 2026-11-19
-Summary: Drive, battery and sensor boards in a vehicle that gets serviced. The failure that matters is mechanical, and it is decided by connector choice and coating, not by placement.
+Summary: Drive, battery and sensor boards in a vehicle that gets serviced. The failure that matters is mechanical, and connector choice and coating decide it while placement barely enters the argument.
 
 An AMR or AGV carries two to four boards: a drive board per wheel pair or per motor, a battery interface board, and something that talks to the sensors. A fleet is a hundred robots; a hundred robots is four hundred boards, then another four hundred when the fleet doubles.
 
@@ -3064,7 +3064,7 @@ The family page is IP cameras, NVR and access control boards (/applications/ip-c
 
 Source: https://tenmaypcba.com/insights/led-receiver-card-ribbon-headers.html
 Published: 2026-11-19
-Summary: A cabinet card is cheap, long, and covered in headers that get cycled during install. Why the connector and the through-hole fill decide the field failure, not the placement.
+Summary: A cabinet card is cheap, long, and covered in headers that get cycled during install. The connector and the through-hole fill decide the field failure; placement is the step everyone watches instead.
 
 An LED display is a wall of identical cabinets, each with one or more receiver cards and a sender card upstream. The receiver card is long and narrow, usually with eight or more ribbon headers along its edge feeding hub boards, and it is ordered in thousands because the wall is measured in square metres.
 
@@ -3485,7 +3485,7 @@ The family page is robot joint and actuator boards (/applications/humanoid.html)
 
 Source: https://tenmaypcba.com/insights/rugged-radio-coating-is-the-product.html
 Published: 2026-11-19
-Summary: A rugged device survives because of the box and the conformal coat, not the schematic. Where the assembly decision actually lives, and why the shield can dictates the rework path.
+Summary: A rugged device survives on the box and the conformal coat, which the schematic never shows. Where the assembly decision actually lives, and why the shield can dictates the rework path.
 
 A rugged handheld is sold on the environment it survives. Almost none of that survival is electrical. It is the housing, the gasket, the keypad and — on the board — the coating, the shield cans and the connectors that take the abuse. That makes this one of the few families where the assembly step is the product, and where a buyer who treats coating as a cosmetic line item will get a device that passes the drop test once and corrodes on a dock in year two.
 
@@ -4262,7 +4262,7 @@ Table 03 on capabilities.html (/capabilities.html) lists what each inspection st
 
 Source: https://tenmaypcba.com/insights/jump-starter-safety-liability.html
 Published: 2026-11-17
-Summary: A jump starter can destroy a vehicle's electronics if one switch fails. That risk has to be allocated in the paperwork, not assumed from a good build.
+Summary: A jump starter can destroy a vehicle's electronics if one switch fails. That risk has to be allocated in the paperwork; a good build does not allocate anything.
 
 A jump starter with an integrated air compressor is two boards: a main board carrying the high-current MOSFET switch and the battery management, and a compressor drive board. Assembly is not the hard part. The hard part is that this product connects a lithium pack to somebody's vehicle electronics through a switch you built.
 
@@ -4779,7 +4779,7 @@ Last reviewed: 2026-11-17 · Send a board stack for review: WhatsApp (https://wa
 
 Source: https://tenmaypcba.com/insights/robot-vacuum-ict-decision.html
 Published: 2026-11-17
-Summary: Specify ICT and most high-mix floors are out. That is a legitimate choice — but know what you are buying, because ICT proves connectivity, not that the robot works.
+Summary: Specify ICT and most high-mix floors are out. That is a legitimate choice, provided you know what it buys: connectivity, and nothing about whether the robot works.
 
 Robot vacuum is the densest family on this site: 01005 passives, 0.3 mm IC pitch, double-sided assembly, three to four boards per unit. It is also the family where buyers most often arrive with a test requirement already written into their specification — in-circuit test, on every board. That single line decides which assemblers can quote at all.
 
@@ -5451,7 +5451,7 @@ We review every file before quoting, in-house, and we return the findings as que
 
 Source: https://tenmaypcba.com/insights/why-the-second-run-costs-less.html
 Published: 2026-11-14
-Summary: A reorder is cheaper because the fixed work is already done, not because the supplier likes you. Four things must stay unchanged for that to hold.
+Summary: A reorder is cheaper because the fixed work is already done. Four things stay unchanged for that to hold. Four things must stay unchanged for that to hold.
 
 On a fifty-piece run, the one-time work is a large share of the unit price. On the same job a second time, most of it has already been paid. That is the whole mechanism — and it has conditions. When one of the conditions breaks, the saving disappears and buyers are usually surprised by how completely.
 
@@ -5610,7 +5610,7 @@ Last reviewed: 2026-11-17 · Send the BOM and Gerber for a DFM read: WhatsApp (h
 
 Source: https://tenmaypcba.com/insights/what-is-hmlv-pcba.html
 Published: 2026-11-07
-Summary: HMLV is a production model, not a batch size. The cost difference comes from setup amortisation and changeover time, and both can be measured.
+Summary: HMLV is a production model that happens to be measured in batch size. The cost difference comes from setup amortisation and changeover time, and both can be measured.
 
 HMLV stands for high-mix, low-volume. It describes a production model where a factory runs many different products in small batches, rather than one product in large batches. The cost of HMLV comes from setup and changeover being repeated far more often; the benefit is that a small order can be built at all.
 

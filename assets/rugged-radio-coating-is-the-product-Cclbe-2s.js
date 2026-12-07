@@ -4,7 +4,7 @@ seoTitle: "Rugged Handheld and Radio PCBA: Coating as the Spec"
 description: "Shield cans, press-fit pins and a coating that has to survive a field. What an assembly floor decides on a rugged radio, and the RF work that stays outside."
 date: 2026-11-19
 tags: Sourcing, Rugged Radio, Decision
-summary: "A rugged device survives because of the box and the conformal coat, not the schematic. Where the assembly decision actually lives, and why the shield can dictates the rework path."
+summary: "A rugged device survives on the box and the conformal coat, which the schematic never shows. Where the assembly decision actually lives, and why the shield can dictates the rework path."
 cover: "/assets/images/scene-rugged-radio.webp"
 coverThumb: "/assets/images/scene-rugged-radio-700w.webp"
 coverAlt: "Gloved hand holding a rugged two-way radio on a construction site, antenna, channel knob and push-to-talk, water droplets on the housing"

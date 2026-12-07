@@ -4,7 +4,7 @@ seoTitle: "LED Display Receiver Card PCBA: The Connector Failure"
 description: "Long thin cards, eight ribbon headers, and thousands of pieces priced in cents. Where an LED display build loses money, and the calibration that is not ours."
 date: 2026-11-19
 tags: Sourcing, LED Display, Decision
-summary: "A cabinet card is cheap, long, and covered in headers that get cycled during install. Why the connector and the through-hole fill decide the field failure, not the placement."
+summary: "A cabinet card is cheap, long, and covered in headers that get cycled during install. The connector and the through-hole fill decide the field failure; placement is the step everyone watches instead."
 cover: "/assets/images/scene-led-display.webp"
 coverThumb: "/assets/images/scene-led-display-700w.webp"
 coverAlt: "Indoor LED video wall filling a mall atrium, cabinet grid visible across a blue and amber gradient, shoppers in silhouette below"

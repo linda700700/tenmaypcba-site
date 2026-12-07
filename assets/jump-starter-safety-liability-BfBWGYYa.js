@@ -4,7 +4,7 @@ seoTitle: "Jump Starter PCBA: Safety, Liability and the Quote"
 description: "Two boards, a high-current switch, a compressor motor. The assembly is simple; what needs agreeing is who certifies what before a battery is connected."
 date: 2026-11-17
 tags: Sourcing, Jump Starter, Safety, Decision
-summary: "A jump starter can destroy a vehicle's electronics if one switch fails. That risk has to be allocated in the paperwork, not assumed from a good build."
+summary: "A jump starter can destroy a vehicle's electronics if one switch fails. That risk has to be allocated in the paperwork; a good build does not allocate anything."
 cover: "/assets/images/case-jump-starter.webp"
 coverThumb: "/assets/images/case-jump-starter-700w.webp"
 coverAlt: "Portable jump starter and air compressor unit with clamps, showing the internal high-current board and battery pack"
