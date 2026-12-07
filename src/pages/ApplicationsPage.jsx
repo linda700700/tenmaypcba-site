@@ -488,12 +488,12 @@ export default function ApplicationsPage({ initialHash = '' }) {
               {
                 icon: Gauge,
                 title: 'Fifty pieces is a normal order',
-                body: 'High-mix low-volume is the business, not a favour. Batch bands run from 50 to 5,000 with the same setup discipline on both ends.',
+                body: 'High-mix low-volume is the business here. Batch bands run from 50 to 5,000 with the same setup discipline on both ends.',
               },
               {
                 icon: PackageCheck,
                 title: 'Three days is the standard build',
-                body: 'Counting from kitted parts, not from the quote. Long-lead components are called out before you commit, because they set the date.',
+                body: 'Counting from kitted parts, because that is when the line can start. Long-lead components are called out before you commit, since they set the date.',
               },
               {
                 icon: AlertTriangle,

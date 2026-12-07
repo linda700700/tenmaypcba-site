@@ -4,7 +4,7 @@ seoTitle: "AMR and AGV Board Assembly: Where Robots Fail First"
 description: "Two to four boards per robot, a battery interface at 48 V and connectors that are unplugged during service. What an assembly floor decides on an AMR programme."
 date: 2026-11-19
 tags: Sourcing, AMR, Decision
-summary: "Drive, battery and sensor boards in a vehicle that gets serviced. The failure that matters is mechanical, and it is decided by connector choice and coating, not by placement."
+summary: "Drive, battery and sensor boards in a vehicle that gets serviced. The failure that matters is mechanical, and connector choice and coating decide it while placement barely enters the argument."
 cover: "/assets/images/scene-amr-agv.webp"
 coverThumb: "/assets/images/scene-amr-agv-700w.webp"
 coverAlt: "Low-profile AMR carrying a pallet of cartons along a warehouse aisle, lidar on top and a blue light strip across the front"

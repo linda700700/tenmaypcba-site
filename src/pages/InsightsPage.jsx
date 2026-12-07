@@ -21,7 +21,7 @@ export default function InsightsPage() {
             Insights
           </div>
           <h1 className="mt-3 max-w-[760px] text-[32px] font-bold leading-[1.15] text-[#0A2A1C] sm:text-[40px] lg:text-[46px]">
-            Notes from the line, not from the brochure
+            Notes written from the line
           </h1>
           <p className="mt-4 max-w-[680px] text-[15.5px] leading-relaxed text-slate-700">
             Process limits, quoting arithmetic and BOM problems, written by the people who

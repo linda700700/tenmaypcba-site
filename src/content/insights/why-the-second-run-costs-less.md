@@ -4,7 +4,7 @@ seoTitle: "Why a PCBA Reorder Costs Less Than the First Run"
 description: "Setup, programming, stencil and first-article approval are paid once. What carries over to a reorder, what is charged again, and what cancels the saving."
 date: 2026-11-14
 tags: Costing, Reorders, HMLV
-summary: "A reorder is cheaper because the fixed work is already done, not because the supplier likes you. Four things must stay unchanged for that to hold."
+summary: "A reorder is cheaper because the fixed work is already done. Four things stay unchanged for that to hold. Four things must stay unchanged for that to hold."
 cover: "/assets/images/feeder-kitting.webp"
 coverThumb: "/assets/images/feeder-kitting-thumb.webp"
 coverAlt: "Operator checking component reels against a printed BOM before loading them onto a feeder cart"

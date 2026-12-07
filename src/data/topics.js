@@ -48,7 +48,7 @@ export const TOPICS = [
       "Splitting is normal when the second board changes on a different clock: a console, a display, a keypad.",
       "Some splits are not a choice. Active lens alignment on a dashcam is not an assembly step, so no assembler can keep it in one house.",
       "On a safety-related board the first question is not unit price but whether one serial can be tied to one build lot.",
-      "On a dense consumer board the requirement that decides who can quote is test coverage, not placement capability.",
+      "On a dense consumer board the requirement that decides who can quote is test coverage; placement capability is the part every supplier already has.",
     ],
     firstRead: {
       slug: "robot-vacuum-ict-decision",
@@ -58,7 +58,7 @@ export const TOPICS = [
     tables: [
       {
         caption:
-          "Eleven families, one question each. The verdict column is this site's own reading of the linked note, not a quotation.",
+          "Eleven families, one question each. The verdict column is this site's reading of the linked note, and the note carries the evidence.",
         columns: ["Board family", "One factory, or split?", "What splitting costs you", "The note"],
         linkColumn: 3,
         rows: [
@@ -129,7 +129,7 @@ export const TOPICS = [
           {
             cells: [
               "Robot vacuum mainboard",
-              "Decided by test coverage, not by price",
+              "Decided by test coverage before price is discussed",
               "An ICT gap that no assembler on the shortlist can close for you",
             ],
             slug: "robot-vacuum-ict-decision",
@@ -157,11 +157,11 @@ export const TOPICS = [
       {
         heading: "First: one supplier, two, or three?",
         intro:
-          "The unit you buy is usually the product, not the board. These four notes work out where the unit actually is.",
+          "The unit you buy is usually the product, with the board somewhere inside it. These four notes work out where that unit actually sits.",
         items: [
           {
             slug: "vfd-three-boards-one-quote",
-            why: "Why the set, not the board, is the unit — and why both pricing views are worth asking for.",
+            why: "Why the set is the unit, why the board alone answers less than buyers expect, and why both pricing views are worth asking for.",
           },
           {
             slug: "servo-drive-shared-stack-with-vfd",
@@ -184,7 +184,7 @@ export const TOPICS = [
         items: [
           {
             slug: "jump-starter-safety-liability",
-            why: "One failed switch can destroy a vehicle's electronics. That risk has to be written down, not assumed.",
+            why: "One failed switch can destroy a vehicle's electronics, so that risk has to be written down before it is allocated.",
           },
           {
             slug: "evse-audit-record-set",
@@ -203,7 +203,7 @@ export const TOPICS = [
       {
         heading: "Third: what must stay with you?",
         intro:
-          "Three notes where the honest answer is that a step belongs inside your own building — or must be bought in, not assembled.",
+          "Three notes where the answer is that a step belongs inside your own building, or has to be bought in from a specialist.",
         items: [
           {
             slug: "robot-vacuum-ict-decision",
@@ -226,7 +226,7 @@ export const TOPICS = [
         items: [
           {
             slug: "pcba-since-2008",
-            why: "A founding date proves the entity persisted, not that the SMT floor existed then. What to ask for instead.",
+            why: "A founding date proves the entity persisted. Whether an SMT floor existed then is a separate question, and here is what to ask for.",
           },
           {
             slug: "what-is-pcba",

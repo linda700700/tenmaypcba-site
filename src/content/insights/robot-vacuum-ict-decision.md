@@ -4,7 +4,7 @@ seoTitle: "Robot Vacuum PCBA: Do You Really Need In-Circuit Test?"
 description: "ICT quietly decides which assemblers can quote a robot vacuum at all. Here is what it proves, what it misses, and how to specify it honestly."
 date: 2026-11-17
 tags: Sourcing, Robot Vacuum, Testing, Decision
-summary: "Specify ICT and most high-mix floors are out. That is a legitimate choice — but know what you are buying, because ICT proves connectivity, not that the robot works."
+summary: "Specify ICT and most high-mix floors are out. That is a legitimate choice, provided you know what it buys: connectivity, and nothing about whether the robot works."
 cover: "/assets/images/case-robot-vacuum.webp"
 coverThumb: "/assets/images/case-robot-vacuum-700w.webp"
 coverAlt: "Robot vacuum cleaner with its underside cover removed showing the mainboard, drive wheels and sensor module"

@@ -70,7 +70,7 @@ export const SECTORS = [
         batch: '100 – 500',
         heat: 'Crowded',
         basis:
-          'Category leaders test in-house and buy in tens of thousands. The realistic entry is second-source and accessory boards, not the flagship unit.',
+          'Category leaders test in-house and buy in tens of thousands. The realistic entry is second-source and accessory boards, and the flagship unit stays with the plant that already has it.',
       },
       {
         id: 'robot-vacuum',
@@ -135,7 +135,7 @@ export const SECTORS = [
         batch: '500 – 5,000',
         heat: 'Many variants, one platform',
         basis:
-          'No market figure used. One platform ships as a dozen products, so the fit is the variant shape — provided each variant gets its own first article — while the image itself is proven by the brand, not here.',
+          'No market figure used. One platform ships as a dozen products, so the fit is the variant shape — provided each variant gets its own first article — while the image itself is proven by the brand at its own bench.',
       },
       {
         id: 'pos-terminal',
@@ -249,7 +249,7 @@ export const SECTORS = [
         batch: '100 – 1,000',
         heat: 'Certification-gated',
         basis:
-          'Many identical small boards plus a few isolation-critical ones. The buying argument is consistency and a record set that survives an audit, not unit price — which is a fit for this floor rather than a volume claim.',
+          'Many identical small boards plus a few isolation-critical ones. The buying argument is consistency and a record set that survives an audit; unit price is the smaller term — which is a fit for this floor rather than a volume claim.',
       },
       {
         id: 'residential-storage',
@@ -262,7 +262,7 @@ export const SECTORS = [
         batch: '200 – 2,000',
         heat: 'Variant-heavy',
         basis:
-          'Three or four different boards per unit at a few hundred units, and the number that decides the product is a standby current nobody here can measure. The buying argument is consistency across a variant family, not unit price.',
+          'Three or four different boards per unit at a few hundred units, and the number that decides the product is a standby current nobody here can measure. The buying argument is consistency across a variant family; unit price is the smaller term.',
       },
       {
         id: 'storage-safety',
@@ -390,7 +390,7 @@ export const SECTORS = [
         batch: '100 – 1,000',
         heat: 'Regulated, so slower',
         basis:
-          'Certification (CE / UL / EN 61851) sits with the brand owner, not the assembler. Boards are quotable, but expect the buyer to audit process records before the first order.',
+          'Certification (CE / UL / EN 61851) sits with the brand owner; the assembler supplies the build record it rests on. Boards are quotable, but expect the buyer to audit process records before the first order.',
       },
       {
         id: 'car-audio',
@@ -479,7 +479,7 @@ export const SECTORS = [
         batch: '50 – 500',
         heat: 'Iterating per site',
         basis:
-          'A judged fit, not a market claim: receivers and ground units are built in dozens and revised often, and the shield, coating and connector work is done in-house rather than subcontracted.',
+          'A judged fit rather than a market claim: receivers and ground units are built in dozens and revised often, and the shield, coating and connector work is done in-house rather than subcontracted.',
       },
     ],
   },  {
