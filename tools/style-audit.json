@@ -379,9 +379,9 @@
  },
  {
   "page": "/insights/dashcam-optics-not-an-assembly-step.html",
-  "words": 1250,
+  "words": 1238,
   "neg": 1,
-  "xnoty": 3,
+  "xnoty": 0,
   "dash": 3,
   "dash_all": 13,
   "honest": 0,
@@ -505,9 +505,9 @@
  },
  {
   "page": "/insights/four-clocks-in-a-pcba-lead-time.html",
-  "words": 982,
+  "words": 970,
   "neg": 0,
-  "xnoty": 4,
+  "xnoty": 0,
   "dash": 1,
   "dash_all": 7,
   "honest": 0,
@@ -515,7 +515,7 @@
   "head_neg": 0,
   "neg_per_k": 0.0,
   "dash_per_300": 0.3,
-  "tic_per_500": 0.51
+  "tic_per_500": 0.52
  },
  {
   "page": "/insights/gnss-rf-section-keep-out.html",
@@ -701,9 +701,9 @@
  },
  {
   "page": "/insights/parking-sensor-potting-before-test.html",
-  "words": 1244,
+  "words": 1232,
   "neg": 1,
-  "xnoty": 3,
+  "xnoty": 0,
   "dash": 0,
   "dash_all": 9,
   "honest": 0,

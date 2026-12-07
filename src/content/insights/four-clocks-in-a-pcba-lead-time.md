@@ -14,7 +14,7 @@ coverAlt: "Long aisle between SMT lines with feeder carts and reels of component
 
 ## Clock one — the build
 
-This is the short one. Once the parts are kitted, the stencil is cut, the programme is loaded and the first article has been approved, a standard run on this floor is three working days. Panel count, not board count, sets the shape of that: a small board that panels up well is quick, a board near the 800 × 480 mm limit is fewer per pass and slower per unit.
+This is the short one. Once the parts are kitted, the stencil is cut, the programme is loaded and the first article has been approved, a standard run on this floor is three working days. Panel count sets the shape of that: a small board that panels up well is quick, a board near the 800 × 480 mm limit is fewer per pass and slower per unit.
 
 The build clock is the one a supplier can control, and the one buyers tend to quote to their own customers. That is the mistake.
 
@@ -24,7 +24,7 @@ Component lead time is usually the real date. Two boards with identical process 
 
 Practical rules:
 
-- **Long-lead parts decide the schedule, not the average part.** Ask which line on the BOM is the critical path before the order is placed, not after.
+- **Long-lead parts decide the schedule.** Ask which line on the BOM is the critical path before the order is placed.
 - **A broker part shortens the clock and lengthens the risk.** Same part number, unknown storage history. It is a legitimate choice for a prototype and a bad one for a production run.
 - **Consigned material moves the clock to you.** The floor cannot start until the box arrives and has been counted and checked against the BOM. Shipping a partial kit does not start a partial build.
 
@@ -45,7 +45,7 @@ Ex-works is not delivered. Air freight from Shenzhen to Europe or North America 
 | Build | The assembly floor | Kitted parts, approved first article, unchanged revision |
 | Material | Distributor and allocation | Earlier BOM freeze, approved alternatives, avoiding broker stock |
 | Engineering | Both sides | DFM answered before the parts order |
-| Transit | Carrier and customs | Correct paperwork; mode chosen deliberately, not by default |
+| Transit | Carrier and customs | Correct paperwork; mode chosen deliberately |
 
 A realistic date is the longest of the first three plus the fourth. When someone quotes a single number, the useful question is which clock they are quoting — and whether the answer includes the material.
 

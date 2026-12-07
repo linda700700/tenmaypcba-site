@@ -14,7 +14,7 @@ A dashcam is three boards — a sensor carrier, a mainboard, and a display board
 
 ## The sensor board is the product
 
-Everything the customer judges — sharpness, colour, low-light performance, whether the plate is readable at speed — comes from the sensor and the optics, not from the SoC. The mainboard processes what the sensor delivers. If the sensor module is compromised, no amount of processing recovers it.
+Everything the customer judges — sharpness, colour, low-light performance, whether the plate is readable at speed — comes from the sensor and the optics. The mainboard processes what the sensor delivers. If the sensor module is compromised, no amount of processing recovers it.
 
 That has a sourcing consequence: the sensor carrier is the one board where "we assembled it and it passed inspection" is not an answer. A board can be perfectly assembled and still produce a soft image, because the lens was focused against a target that does not match the real scene, or because the holder was seated with a tilt that only appears after the housing is clipped shut.
 
@@ -39,7 +39,7 @@ X-ray on those joints is the control that an assembler genuinely owns. Ask for i
 
 The sensor carrier has its own version of the same problem: the sensor's own pads are fine pitch and the flex attach is a mechanical joint that gets pulled when the housing is assembled. A lifted flex trace passes inspection and fails when the unit is clipped to a windscreen.
 
-## The thermal decision belongs to the housing, not the board
+## The thermal decision belongs to the housing
 
 A dashcam sits in direct sun behind glass. The housing design and the thermal path decide whether the SoC throttles; the board's job is to conduct heat out of the package through thermal vias and pad geometry.
 
@@ -49,7 +49,7 @@ Where this becomes a sourcing question is in the specification: if the thermal p
 
 Split when you have an optics partner who already does alignment and validation, because they own the acceptance criteria and you want one party answering for image quality. Keep the boards together when the volumes are small and the sensor is a standard module with a factory-focused lens — no alignment step, no split needed.
 
-The rule is simple: split where the acceptance criteria live, not where the boards are.
+The rule is simple: split where the acceptance criteria live.
 
 ## What to put in the enquiry
 

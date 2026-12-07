@@ -14,7 +14,7 @@ A parking sensor control board is small, heavily panelised, and almost always co
 
 ## The irreversible step
 
-Coating is reversible in principle — it can be stripped, with effort and some risk to the board. Potting is not. Once the compound cures, the board inside it is not inspectable, not reworkable and not repairable. A defect that would have been a two-minute rework becomes a scrapped unit with the compound, the housing and the labour already spent.
+Coating is reversible in principle — it can be stripped, with effort and some risk to the board. Potting is not. Once the compound cures, the board inside it is past inspection, past rework and past repair. A defect that would have been a two-minute rework becomes a scrapped unit with the compound, the housing and the labour already spent.
 
 That means the test coverage question is not "how much testing do we want". It is "what must be proven before the point of no return".
 
@@ -36,7 +36,7 @@ The physical difficulty on this family is access. A board small enough to be hea
 
 Two practical consequences:
 
-- **Test points are a DFM item, not a test item.** If they are not on the Gerber in accessible locations, the fixture discussion is over before it starts. Raise it with the layout, not with the assembler after the first batch.
+- **Test points are a DFM item.** If they are not on the Gerber in accessible locations, the fixture discussion is over before it starts. Raise it with the layout.
 - **Panellisation decides whether test is cheap or expensive.** Testing in panel form is generally faster; testing after depanelisation means handling a small board with a connector on it. Ask which one the fixture assumes.
 
 ## Coating and potting are not the same decision
