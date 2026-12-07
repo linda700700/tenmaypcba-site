@@ -14,7 +14,7 @@ A rugged handheld is sold on the environment it survives. Almost none of that su
 
 Two or three boards typically: a main board, a keypad and display board, and an RF power amplifier board if the design separates it.
 
-## Coating here is a specification, not a finish
+## Coating here is a specification
 
 Conformal coating is applied here by spray with hand masking. What makes it a specification rather than a finish is that four things have to be written down and then checked:
 
@@ -46,7 +46,7 @@ These are drawing decisions. They get executed here, and if the drawing is silen
 
 - **RF alignment, power calibration and waveform conformance.** These need a shielded room and the OEM's service software.
 - **Drop, vibration, IP-rating and salt-fog qualification.** These run at an environmental test house against the finished device.
-- **AS9100, NADCAP processing and ITAR-registered handling** for defence programmes. ISO 9001 is what is held, and a programme that requires more should know that before the enquiry, not after.
+- **AS9100, NADCAP processing and ITAR-registered handling** for defence programmes. ISO 9001 is what is held, and a programme that requires more should know that before the enquiry.
 - **Potting, overmoulding and closing the housing.** Coating is applied here; the box is not assembled here.
 
 ## What to send for a quote

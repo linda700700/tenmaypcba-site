@@ -24,7 +24,7 @@ export const FAQS = [
   },
   {
     q: 'Do you do in-circuit and functional test?',
-    a: 'Not in-house. ICT fixtures and functional test rigs are built with a qualified partner and quoted as a separate line item when a project needs them. What we do in-house is SPI before placement, AOI after reflow and X-ray on BGA and QFN joints, read by an operator rather than a pass light.',
+    a: 'Through a qualified partner. ICT fixtures and functional test rigs are built with a qualified partner and quoted as a separate line item when a project needs them. What we do in-house is SPI before placement, AOI after reflow and X-ray on BGA and QFN joints, read by an operator rather than a pass light.',
   },
   {
     q: 'Which quality system and workmanship standard apply?',

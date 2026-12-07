@@ -55,7 +55,7 @@ const sections = [
         <LegalList
           items={[
             'What we receive: the files you choose, their original filenames, their size, and the time they arrived. A manufacturing file often carries your name or your company in its title block or metadata. That metadata stays in the file as received and is read for one purpose only, which is to prepare the quote.',
-            'Why: to review the design for manufacturability, to price the assembly, and to build it if you order. Nothing else \u2014 not marketing, not a product catalogue, not a case study.',
+            'Why: to review the design for manufacturability, to price the assembly, and to build it if you order. Nothing else \u2014 no marketing, no product catalogue, no case study.',
             'Who can open it: our engineering team and the one sales contact handling your request. Not other customers. Not a subcontractor unless you agree in writing. Not any analytics or advertising service \u2014 the scripts on our site never see these files.',
             'Where it sits: on our own server, outside the public web root, reachable only through the link token we gave you or by a signed-in member of staff. The folder is not indexed by search engines and no page links to it.',
             `How long: deleted ${LEGAL.uploadRetentionDays} days after upload unless an order follows. If an order follows, the design files are kept as production records for as long as accounting and tax law requires, and then deleted.`,

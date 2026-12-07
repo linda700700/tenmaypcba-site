@@ -18,7 +18,7 @@ Assembling one is not difficult in the way a 400-part server board is difficult.
 
 Three things set the yield ceiling, and none of them is the placement head:
 
-1. **Stencil aperture for 01005.** A paste deposit that is a little large bridges; a little small leaves an open. The window is narrow and it is a stencil decision, not a machine setting.
+1. **Stencil aperture for 01005.** A paste deposit that is a little large bridges; a little small leaves an open. The window is narrow and it is a stencil decision.
 2. **Paste type and reflow.** Fine-powder paste and a profile developed for that board. Reusing a profile from a 0402 product is the most common cause of a batch that "should have worked".
 3. **Support and depanelisation.** Thin boards, often 0.6 mm or less, with a rigid-flex attached. Flexing during depanel is a cracked joint that passes inspection.
 
@@ -28,7 +28,7 @@ That is why the sensible question to ask an assembler is not "what is your place
 
 Wearables often need underfill at the rigid-flex joint and around a flip-chip or a fine-pitch package that will see drop energy. Underfill is not a standard step on this floor: it is agreed per design at DFM, because it changes the rework story completely — a board that is underfilled is a board that cannot be repaired, only replaced.
 
-The corollary is worth stating: if your design needs underfill, say so at the enquiry, because that decision affects stencil, handling and inspection, not just one extra operation at the end.
+The corollary is worth stating: if your design needs underfill, say so at the enquiry, because that decision affects stencil, handling and inspection, well beyond one extra operation at the end.
 
 ## The tests this family usually needs and will not find here
 

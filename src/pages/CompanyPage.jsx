@@ -96,7 +96,7 @@ const capabilityRows = [
   ],
   ['SMT and through-hole assembly', 'Yes', 'Eight Yamaha lines, 5,000,000 placement points per day, from 01005 upward'],
   ['Bare PCB fabrication', 'No', 'Boards are bought from qualified partner fabs. This is an assembly house'],
-  ['In-circuit test', 'Not in-house', 'Fixture and program are built with a qualified partner and quoted as a separate line'],
+  ['In-circuit test', 'Via a qualified partner', 'Fixture and program are built with a qualified partner and quoted as a separate line'],
   ['Finished LED lighting fixtures', 'No longer made', 'LED driver boards are still assembled — as boards, which is a different job from building a fixture'],
   ['IATF 16949', 'Not held', 'Not claimed anywhere on this site'],
   ['ISO 13485', 'Not held', 'Not claimed anywhere on this site'],

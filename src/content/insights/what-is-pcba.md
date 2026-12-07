@@ -53,7 +53,7 @@ Ask which of the eight happen on site. "We do turnkey" is not an answer to that 
 
 Two things are routinely assumed and routinely wrong:
 
-- **Bare-board fabrication.** Many assembly houses, including ours, do not fabricate. Boards are purchased from qualified partner fabs and inspected on arrival. That is a supply choice, not a quality shortcut — but you should know which model you are buying.
+- **Bare-board fabrication.** Many assembly houses, including ours, do not fabricate. Boards are purchased from qualified partner fabs and inspected on arrival. That is a supply choice — but you should know which model you are buying.
 - **Electrical test.** SPI, AOI and X-ray prove that solder joints are formed correctly. They do not prove the board works. In-circuit test (ICT) and functional test (FCT) are a separate purchase, and a plant can legitimately be excellent at assembly and not own a tester.
 
 If a supplier's answer to "do you test it?" is "we inspect 100%", they have answered a different question.
@@ -68,7 +68,7 @@ Three questions, in this order:
 
 ## Where we sit in this split
 
-We are an assembly house, not a PCB fabricator, and we say so first. Eight Yamaha YSM20/YSM10 lines, 01005 to 0.30 mm pitch, boards to 800 × 480 mm double-sided, in-line 3D SPI, AOI and X-ray on every shift, with through-hole, selective solder, conformal coating, programming and box build in the same building. Minimum order 50 pieces, three working days from kitted parts.
+We are an assembly house, and we say so first. Eight Yamaha YSM20/YSM10 lines, 01005 to 0.30 mm pitch, boards to 800 × 480 mm double-sided, in-line 3D SPI, AOI and X-ray on every shift, with through-hole, selective solder, conformal coating, programming and box build in the same building. Minimum order 50 pieces, three working days from kitted parts.
 
 Bare boards come from qualified partner fabs. In-circuit and functional test are not in the building — they run through a qualified partner and are quoted as their own line. Both facts are on [capabilities.html](/capabilities.html), because a buyer who finds out at tooling stage has been misled by omission.
 
