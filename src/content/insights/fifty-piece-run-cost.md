@@ -10,7 +10,7 @@ coverThumb: "/assets/images/hero-line-aisle-thumb.webp"
 coverAlt: "SMT line aisle with placement machines, feeder carts loaded with component reels, and an operator at a machine console further down the line"
 ---
 
-The gap is arithmetic, not a small-order penalty. Every job carries work that happens once regardless of batch size — stencil, programming, first-article inspection, changeover, kitting. Spread that over fifty boards instead of five thousand and the per-board number rises sharply even when nothing about the process changed.
+The gap is arithmetic. Every job carries work that happens once regardless of batch size — stencil, programming, first-article inspection, changeover, kitting. Spread that over fifty boards instead of five thousand and the per-board number rises sharply even when nothing about the process changed.
 
 ## Which costs are fixed per job?
 
@@ -90,6 +90,6 @@ Four things move the number, in order of effect:
 
 For the wider picture — when a mixed-production model costs more than volume, and when it does not — read [what HMLV means in PCBA](/insights/what-is-hmlv-pcba.html). The [capabilities page](/capabilities.html) states the volume and timing window this floor runs today, including the fifty-piece minimum and three-day standard lead time.
 
-A fifty-piece run is normal business on a high-mix line. It should be priced as arithmetic, not as a favour.
+A fifty-piece run is normal business on a high-mix line. It should be priced as arithmetic.
 
 *Last reviewed: 2026-11-17 · Send the BOM and Gerber for a DFM read: [WhatsApp](https://wa.me/8617361058693)*

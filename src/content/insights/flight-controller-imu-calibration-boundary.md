@@ -22,7 +22,7 @@ Three things on it decide whether the build is repeatable:
 
 - **The IMU's placement relative to the board datum.** Not the absolute position — the consistency of it, board to board, so that the airframe calibration offsets stay in a narrow window.
 - **Strain around the IMU.** A board that flexes under a mounting screw transmits that flex into the sensor. Where the mounting holes sit relative to the part is a layout decision; how much paste and how much reflow stress land on the part is an assembly one.
-- **The connector and pad finish.** A USB or SWD connector that lifts a pad on the third reflash is a bricked board, and it happens after your test, not during it.
+- **The connector and pad finish.** A USB or SWD connector that lifts a pad on the third reflash is a bricked board, and it happens after your test.
 
 ## The ESC board is the opposite problem in the same airframe
 
@@ -53,6 +53,6 @@ This is also why a returned-board argument is worth settling in writing: if a dr
 
 ## What to send for a quote
 
-Gerber with the stack-up, the BOM with the IMU and any alternate named exactly, the centroid, the connector list with the mating half, the coating callout if the ESC is coated, and the quantity split across the two or three boards. At 100 to 1,000 sets the build is three working days from kitted parts, so the clock that actually matters is component lead time, not the line.
+Gerber with the stack-up, the BOM with the IMU and any alternate named exactly, the centroid, the connector list with the mating half, the coating callout if the ESC is coated, and the quantity split across the two or three boards. At 100 to 1,000 sets the build is three working days from kitted parts, so the clock that actually matters is component lead time.
 
 The family page is [UAV and flight controller boards](/applications/uav.html). For what inspection genuinely covers, see [what AOI and X-ray can and cannot catch](/insights/what-aoi-xray-cannot-catch.html); for the lead-time argument, [the four clocks inside a PCBA lead time](/insights/four-clocks-in-a-pcba-lead-time.html).

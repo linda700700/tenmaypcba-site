@@ -50,7 +50,7 @@ If a line must not be substituted — a specific regulator, a matched pair, an M
 
 The common failure is a substitution that is right on the headline spec and wrong in the detail. Before approving an alternate, check:
 
-| Parameter | What to compare, not just copy |
+| Parameter | What to compare |
 | --- | --- |
 | Tolerance and temperature coefficient | Nominal value, then drift over the operating range |
 | Voltage rating | Include the derating margin the design assumes |
@@ -85,7 +85,7 @@ For small runs, this single item causes more price movement than any other line 
 
 ## 7. What is the order multiple?
 
-A line needing 50 pcs of a part sold in reels of 5,000 pcs is a purchasing decision, not a pricing detail. Decide in advance how the balance is handled: bought and stocked, consigned by you, or avoided by choosing a part with a smaller multiple. The material-policy section of [why a 50-piece run costs more per board](/insights/fifty-piece-run-cost.html) sets out the three options.
+A line needing 50 pcs of a part sold in reels of 5,000 pcs is a purchasing decision. Decide in advance how the balance is handled: bought and stocked, consigned by you, or avoided by choosing a part with a smaller multiple. The material-policy section of [why a 50-piece run costs more per board](/insights/fifty-piece-run-cost.html) sets out the three options.
 
 ## 8. Is the date code and provenance on record?
 

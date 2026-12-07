@@ -323,9 +323,9 @@
  },
  {
   "page": "/insights/bom-substitution-checklist.html",
-  "words": 1655,
+  "words": 1648,
   "neg": 2,
-  "xnoty": 2,
+  "xnoty": 0,
   "dash": 2,
   "dash_all": 10,
   "honest": 0,
@@ -477,9 +477,9 @@
  },
  {
   "page": "/insights/fifty-piece-run-cost.html",
-  "words": 1493,
+  "words": 1485,
   "neg": 0,
-  "xnoty": 2,
+  "xnoty": 0,
   "dash": 3,
   "dash_all": 12,
   "honest": 0,
@@ -487,13 +487,13 @@
   "head_neg": 0,
   "neg_per_k": 0.0,
   "dash_per_300": 0.6,
-  "tic_per_500": 0.33
+  "tic_per_500": 0.34
  },
  {
   "page": "/insights/flight-controller-imu-calibration-boundary.html",
-  "words": 1155,
+  "words": 1149,
   "neg": 1,
-  "xnoty": 2,
+  "xnoty": 0,
   "dash": 1,
   "dash_all": 3,
   "honest": 0,
@@ -501,7 +501,7 @@
   "head_neg": 0,
   "neg_per_k": 0.9,
   "dash_per_300": 0.3,
-  "tic_per_500": 0.43
+  "tic_per_500": 0.44
  },
  {
   "page": "/insights/four-clocks-in-a-pcba-lead-time.html",
@@ -589,9 +589,9 @@
  },
  {
   "page": "/insights/instrument-front-end-noise-floor.html",
-  "words": 1078,
+  "words": 1069,
   "neg": 0,
-  "xnoty": 2,
+  "xnoty": 0,
   "dash": 1,
   "dash_all": 4,
   "honest": 0,
@@ -617,9 +617,9 @@
  },
  {
   "page": "/insights/jump-starter-safety-liability.html",
-  "words": 1217,
+  "words": 1213,
   "neg": 0,
-  "xnoty": 2,
+  "xnoty": 0,
   "dash": 0,
   "dash_all": 5,
   "honest": 0,
@@ -645,9 +645,9 @@
  },
  {
   "page": "/insights/led-receiver-card-ribbon-headers.html",
-  "words": 1039,
+  "words": 1033,
   "neg": 0,
-  "xnoty": 2,
+  "xnoty": 0,
   "dash": 0,
   "dash_all": 2,
   "honest": 1,
@@ -757,9 +757,9 @@
  },
  {
   "page": "/insights/pcba-quote-what-it-should-contain.html",
-  "words": 1003,
+  "words": 996,
   "neg": 0,
-  "xnoty": 2,
+  "xnoty": 0,
   "dash": 0,
   "dash_all": 5,
   "honest": 0,
@@ -799,9 +799,9 @@
  },
  {
   "page": "/insights/power-station-three-board-supplier.html",
-  "words": 1260,
+  "words": 1248,
   "neg": 0,
-  "xnoty": 2,
+  "xnoty": 0,
   "dash": 1,
   "dash_all": 8,
   "honest": 0,
@@ -855,9 +855,9 @@
  },
  {
   "page": "/insights/robot-vacuum-ict-decision.html",
-  "words": 1297,
+  "words": 1289,
   "neg": 1,
-  "xnoty": 2,
+  "xnoty": 0,
   "dash": 2,
   "dash_all": 9,
   "honest": 1,

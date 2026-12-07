@@ -14,7 +14,7 @@ A unit price answers one question: what does one board cost. A buyer actually ne
 
 ## The eleven lines
 
-Ask for these as separate lines, not folded into one number. A supplier who can produce them has quoted the job; one who cannot has given an estimate.
+Ask for these as separate lines. A supplier who can produce them has quoted the job; one who cannot has given an estimate.
 
 | Line | Why it changes the comparison |
 | --- | --- |
@@ -34,7 +34,7 @@ Ask for these as separate lines, not folded into one number. A supplier who can 
 
 **Material ownership.** A turnkey price and a consigned price can differ by more than the parts, because turnkey carries sourcing risk, inventory and obsolescence. Comparing them without stating which is which is comparing two different products.
 
-**Test scope.** SPI, AOI and X-ray inspect solder joints. They do not power the board. If one quote includes functional test and another stops at AOI, the cheaper one has not covered the same ground — and the gap is real work, not margin.
+**Test scope.** SPI, AOI and X-ray inspect solder joints. They do not power the board. If one quote includes functional test and another stops at AOI, the cheaper one has not covered the same ground — and the gap is real work.
 
 **Yield.** A quote that assumes 100% first-pass yield on a board that will not achieve it is a lower number with a hidden second invoice. Ask what happens to the boards that fail.
 

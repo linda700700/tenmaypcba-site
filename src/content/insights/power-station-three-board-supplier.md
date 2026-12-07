@@ -16,7 +16,7 @@ A portable power station is three boards: the battery management board, the inve
 
 Everything a buyer notices about a power station comes from the inverter. Whether a resistive load starts, whether a motor load trips, whether the output is a clean sine or a modified square, whether the unit hums under a light load — all of it is the inverter control board.
 
-That makes the inverter the board where a build defect is diagnosed as a design problem. A cold joint on a switching device, a bus capacitor fitted with the wrong lead length, a gate resistor that drifted — each one presents to the end user as a product that is not very good, not as a board that was assembled badly. If you split the inverter away from the rest, understand that you have also split the diagnosis.
+That makes the inverter the board where a build defect is diagnosed as a design problem. A cold joint on a switching device, a bus capacitor fitted with the wrong lead length, a gate resistor that drifted — each one presents to the end user as a product that is not very good. If you split the inverter away from the rest, understand that you have also split the diagnosis.
 
 ## What the three boards need from an assembler
 
@@ -56,7 +56,7 @@ Split when the display is the only thing changing, when your volumes have outgro
 4. **Whether the set is potted or conformally coated**, and which connectors stay clear.
 5. **Whether the three boards are one purchase order.** A supplier who knows they ship as a set will test them as a set; one quoting three independent lines will not.
 
-The [portable power station page](/applications/power-station.html) carries this floor's batch band and the three-board split. The [EVSE control board](/applications/evse.html) is the other family on this site where the certification record, not the unit price, is the deciding factor, and the [servo drive](/applications/servo.html) shares the same heavy-copper-beside-fine-pitch problem as the inverter. If you are comparing quotes that differ mainly on setup charges, [why a fifty-piece run costs more per board](/insights/fifty-piece-run-cost.html) separates the fixed side from the variable side.
+The [portable power station page](/applications/power-station.html) carries this floor's batch band and the three-board split. The [EVSE control board](/applications/evse.html) is the other family on this site where the certification record is the deciding factor, and the [servo drive](/applications/servo.html) shares the same heavy-copper-beside-fine-pitch problem as the inverter. If you are comparing quotes that differ mainly on setup charges, [why a fifty-piece run costs more per board](/insights/fifty-piece-run-cost.html) separates the fixed side from the variable side.
 
 On an unchanged revision the standard build here is 3 days from kitted parts, which is the number to plan a reorder against rather than a promise about component lead time.
 

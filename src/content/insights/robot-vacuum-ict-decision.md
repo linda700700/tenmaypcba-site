@@ -38,7 +38,7 @@ If your specification says ICT on every board, it is not a criticism of the asse
 
 It is worth keeping these two apart, because buyers often conflate them. A board can be at the limit of what the placement floor handles and still be perfectly testable, and a board can be easy to place and impossible to test without a fixture.
 
-On this family the density is real: 01005 passives and 0.3 mm pitch on both sides means the paste print and the reflow profile carry the yield, and hand rework on a 01005 is usually a scrap decision rather than a repair. That is a process argument for using an assembler who does fine pitch routinely, not an argument about test.
+On this family the density is real: 01005 passives and 0.3 mm pitch on both sides means the paste print and the reflow profile carry the yield, and hand rework on a 01005 is usually a scrap decision rather than a repair. That is a process argument for using an assembler who does fine pitch routinely.
 
 The test argument is different. On a dense double-sided board, the risk you cannot see is under the packages: the SoC, the memory, the thermal pads on the driver side. X-ray covers those. Everything above the board is covered by AOI. What remains uncovered is the electrical behaviour of the assembled unit, and no amount of AOI substitutes for a powered test.
 
@@ -47,7 +47,7 @@ The test argument is different. On a dense double-sided board, the risk you cann
 Ask these four questions in this order:
 
 1. **What are the field failures we have actually seen?** If they are connector and mechanical, ICT will not help. If they are missing or wrong components on a dense board, it will.
-2. **Does the design have test points, and are they accessible on both sides?** ICT on a double-sided 01005 board needs probe access designed in, not added later.
+2. **Does the design have test points, and are they accessible on both sides?** ICT on a double-sided 01005 board needs probe access designed in.
 3. **Who owns the fixture?** If the assembler owns it, the fixture leaves when you leave. If you own it, you can move the build.
 4. **What is the sample plan?** Full ICT on every board and ICT on a first-article plus sample basis are different costs and different assurances. Most buyers who say "ICT on everything" have not priced the fixture maintenance.
 

@@ -47,7 +47,7 @@ None of that is evasive. It is simply that an assembly house builds a board to a
 
 The switch and its terminals are where a build defect becomes a safety event. Two things are worth specifying:
 
-1. **X-ray on the MOSFET and the high-current terminals**, not just AOI. A void under a power device is invisible from the surface, and it is what turns a marginal joint into a hot spot.
+1. **X-ray on the MOSFET and the high-current terminals**, rather than AOI alone. A void under a power device is invisible from the surface, and it is what turns a marginal joint into a hot spot.
 2. **Through-hole fill criteria stated on the drawing.** A terminal pin wetted on one side passes continuity and heats under load. Say what fill percentage and what hole fill is acceptable, and say whether it is inspected by cross-section or by X-ray.
 
 Coating comes after that, and the coating mask has to leave the terminals and the clamp contact area clear. On a damp-boot product, a coated terminal is a bad connection waiting to happen.
@@ -69,7 +69,7 @@ Ask for the DFM note on that specific path. Not because the assembler designed i
 
 The [jump starter page](/applications/jump-starter.html) states the two-board split, the high-current switch and terminal arrangement and the batch band. The [e-bike controller](/applications/ebike.html) carries the same heavy-current-beside-logic problem with a potting mask on top, and the [LED driver](/applications/led-driver.html) is the other family where a through-hole joint is the classic field failure. [What AOI and X-ray cannot catch](/insights/what-aoi-xray-cannot-catch.html) explains why the high-current joints need the X-ray rather than the camera.
 
-The build is ordinary. The allocation of risk is not — write it down before the first batch, not after the first claim.
+The build is ordinary. The allocation of risk is not — write it down before the first batch.
 
 On an unchanged revision the standard build here is 3 days from kitted parts, which is the number to plan a reorder against rather than a promise about component lead time.
 

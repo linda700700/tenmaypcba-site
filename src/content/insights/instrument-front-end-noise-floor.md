@@ -14,9 +14,9 @@ A bench instrument is the kind of product where the buyer is an engineer who wil
 
 That combination — low volume, high scrutiny, constant revision — decides what the supplier relationship has to look like, and it is not the same relationship that suits a consumer product.
 
-## Small batches are the product, not a phase before volume
+## Small batches are the product
 
-Instrument makers sometimes apologise for ordering fifty. There is nothing to apologise for: fifty pieces with four revisions a year is a normal instrument programme, and it is the shape this floor is built for. The cost structure is the one described in [why fifty pieces cost more per board](/insights/fifty-piece-run-cost.html) — setup amortised over fifty, not over five thousand.
+Instrument makers sometimes apologise for ordering fifty. There is nothing to apologise for: fifty pieces with four revisions a year is a normal instrument programme, and it is the shape this floor is built for. The cost structure is the one described in [why fifty pieces cost more per board](/insights/fifty-piece-run-cost.html) — setup amortised over fifty.
 
 What makes it work is that the revisions are cheap. A stencil change and a re-profile on a fifty-piece run is a few hundred dollars; the same change on a five-thousand-piece run with tooling and test fixtures is a different conversation. A supplier who cannot do a fifty-piece revision economically will make you live with the design you have, which is worse for the instrument than the unit price is good.
 

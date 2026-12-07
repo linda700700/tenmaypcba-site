@@ -26,7 +26,7 @@ An AOI pass rate says nothing about any of those three. A pull test on the first
 
 ## This family is priced in cents and ordered in thousands
 
-At 1,000 to 10,000 pcs, the economics are dominated by material and yield, not by setup. Which changes the honest advice: the lever here is not negotiation, it is the panel design and the process stability.
+At 1,000 to 10,000 pcs, the economics are dominated by material and yield. Which changes the honest advice: the lever here is not negotiation, it is the panel design and the process stability.
 
 - **Panelisation matters more than on any other family.** Long boards with a high header count want a panel that carries them flat through reflow and depanelisation.
 - **One stencil revision, held.** A card that is re-tooled between batches at this price point is a batch that will differ.
@@ -43,7 +43,7 @@ Nothing on this floor produces a picture. Specifically not available:
 - **Cabinet mechanical assembly, power-supply integration, front-face lamination.**
 - **Any end-to-end proof that the finished screen works** before it ships.
 
-So the acceptance plan is yours: a test jig on the hub interface, a burn-in rack, and a cabinet-level visual check at the integrator. That is normal for this industry — but it means the assembler is being bought for consistency, not for proof.
+So the acceptance plan is yours: a test jig on the hub interface, a burn-in rack, and a cabinet-level visual check at the integrator. That is normal for this industry — but it means the assembler is being bought for consistency.
 
 ## Where the board stops and somebody else starts
 
