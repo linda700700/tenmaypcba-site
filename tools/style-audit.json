@@ -43,7 +43,7 @@
  },
  {
   "page": "/choose-a-pcba-supplier.html",
-  "words": 1699,
+  "words": 1786,
   "neg": 0,
   "xnoty": 0,
   "dash": 2,
@@ -52,7 +52,7 @@
   "tic": 0,
   "head_neg": 0,
   "neg_per_k": 0.0,
-  "dash_per_300": 0.4,
+  "dash_per_300": 0.3,
   "tic_per_500": 0.0
  },
  {
@@ -141,7 +141,7 @@
  },
  {
   "page": "/insights.html",
-  "words": 3453,
+  "words": 3514,
   "neg": 2,
   "xnoty": 0,
   "dash": 0,
@@ -673,7 +673,7 @@
  },
  {
   "page": "/insights/no-iatf-16949.html",
-  "words": 1414,
+  "words": 1420,
   "neg": 2,
   "xnoty": 1,
   "dash": 2,
@@ -771,7 +771,7 @@
  },
  {
   "page": "/insights/pcba-since-2008.html",
-  "words": 1673,
+  "words": 1677,
   "neg": 1,
   "xnoty": 0,
   "dash": 2,
@@ -785,7 +785,7 @@
  },
  {
   "page": "/insights/pcba-supplier-audit-checklist.html",
-  "words": 1149,
+  "words": 1144,
   "neg": 2,
   "xnoty": 0,
   "dash": 2,
@@ -799,7 +799,7 @@
  },
  {
   "page": "/insights/pilot-run-before-mass-production.html",
-  "words": 1822,
+  "words": 1879,
   "neg": 0,
   "xnoty": 0,
   "dash": 0,
@@ -841,7 +841,7 @@
  },
  {
   "page": "/insights/quick-turn-pcba-three-days.html",
-  "words": 1501,
+  "words": 1564,
   "neg": 0,
   "xnoty": 0,
   "dash": 2,
@@ -851,7 +851,7 @@
   "head_neg": 0,
   "neg_per_k": 0.0,
   "dash_per_300": 0.4,
-  "tic_per_500": 0.33
+  "tic_per_500": 0.32
  },
  {
   "page": "/insights/rack-bms-high-voltage-build-risk.html",
@@ -911,7 +911,7 @@
  },
  {
   "page": "/insights/sample-order-how-many-boards.html",
-  "words": 1732,
+  "words": 1790,
   "neg": 0,
   "xnoty": 0,
   "dash": 2,
@@ -922,6 +922,20 @@
   "neg_per_k": 0.0,
   "dash_per_300": 0.3,
   "tic_per_500": 0.0
+ },
+ {
+  "page": "/insights/second-source-transfer-reorder.html",
+  "words": 1862,
+  "neg": 0,
+  "xnoty": 0,
+  "dash": 0,
+  "dash_all": 9,
+  "honest": 0,
+  "tic": 1,
+  "head_neg": 0,
+  "neg_per_k": 0.0,
+  "dash_per_300": 0.0,
+  "tic_per_500": 0.27
  },
  {
   "page": "/insights/servo-drive-shared-stack-with-vfd.html",
@@ -939,7 +953,7 @@
  },
  {
   "page": "/insights/shenzhen-pcba-factory-guide.html",
-  "words": 1318,
+  "words": 1323,
   "neg": 0,
   "xnoty": 1,
   "dash": 0,

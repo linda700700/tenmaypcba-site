@@ -250,6 +250,24 @@ export const ARTICLE_FAQ = {
       a: 'Authorised channel required for named line items, no brokered stock without written approval, a date-code window, and certificates of conformance retained and retrievable by lot. A general request to use genuine parts cannot be audited; these four can.',
     },
   ],
+  'second-source-transfer-reorder': [
+    {
+      q: 'Does tooling transfer when I move a board to a second PCBA supplier?',
+      a: 'No. Stencils, fixtures and programming jigs are built per job and stay with the supplier that made them, and the machine program, feeder positions and inspection recipes are that supplier\'s work product. The drawing package you own does transfer, so the second source starts from the Gerber, the BOM and the centroid.',
+    },
+    {
+      q: 'Why is a second source priced like a first order?',
+      a: 'Because it is one. A reorder is cheap since the stencil, program, first article and inspection recipes already exist, and a new supplier has none of them. Its first order carries every per-job step again, which is a cost structure rather than a penalty.',
+    },
+    {
+      q: 'How do you qualify a second PCBA source against the first?',
+      a: 'One revision on both sides, one record set compared field by field, acceptance criteria written as numbers against IPC-7095 voiding and first-pass yield, and a parallel window of two or three lots before volume moves.',
+    },
+    {
+      q: 'Is dual sourcing always worth it?',
+      a: 'No. Dual sourcing carries its own fixed overhead: a second first article, a second record set, two inspection regimes and a revision released twice. On a low-volume board with a stable revision that overhead usually exceeds the risk it removes.',
+    },
+  ],
   'sample-order-how-many-boards': [
     {
       q: 'How many boards should a PCBA sample order contain?',

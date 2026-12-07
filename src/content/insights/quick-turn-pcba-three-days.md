@@ -67,4 +67,6 @@ That is a narrower promise than "24-hour turnaround", and it is the one that hol
 
 **Can the run start before the kit is complete?** No. Partial kitting moves the wait, it does not remove it.
 
+Two notes in this group are worth reading next. [How many boards a sample order needs](/insights/sample-order-how-many-boards.html) settles the quantity that makes a first run meaningful, and [what a pilot run has to prove](/insights/pilot-run-before-mass-production.html) is what changes as that quantity rises. If the wait you are trying to remove is a supplier rather than a schedule, [the second-source transfer](/insights/second-source-transfer-reorder.html) explains what gets rebuilt.
+
 **What if I need boards faster than that?** Then the honest answer is that the assembly time is not what is standing in the way, and the conversation should be about the BOM, the revision and the test plan. Send the Gerber, the BOM and the target date, and the reply should name which of the four clocks is binding rather than quoting a number.

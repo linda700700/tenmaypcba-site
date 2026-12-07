@@ -36,7 +36,7 @@ export const TOPICS = [
     blurb: "whether one assembler should build the whole product",
     h1: "How to choose a PCBA supplier, board by board",
     lede:
-      "Seventeen notes on the decision that actually costs money: whether one assembler builds the whole product or the build splits. Eleven of them take one board family and ask that question again, because the answer changes with the board rather than with the price list. The other six cover the checks that decide whether a quote is worth reading at all — what you are buying, whether the seller is the plant, which certificate your programme actually requires, and whether the founding date means what it looks like.",
+      "Eighteen notes on the decision that actually costs money: whether one assembler builds the whole product or the build splits. Eleven of them take one board family and ask that question again, because the answer changes with the board rather than with the price list. The other seven cover the checks that decide whether a quote is worth reading at all — what you are buying, whether the seller is the plant, which certificate your programme actually requires, whether the founding date means what it looks like, and what a second source has to rebuild.",
     title: "How to Choose a PCBA Supplier: 11 Board Families",
     description:
       "One assembler or two? Eleven board families, the split that is safe on each, what splitting costs you, and the note that settles the decision on each one.",
@@ -247,6 +247,17 @@ export const TOPICS = [
           {
             slug: "no-iatf-16949",
             why: "Where the certification line actually sits between a vehicle programme and a retail accessory.",
+          },
+        ],
+      },
+      {
+        heading: "And if you add a second source later",
+        intro:
+          "A different decision from splitting one product across two suppliers: the same board, a second plant, and a set of per-job steps that have to be paid for again.",
+        items: [
+          {
+            slug: "second-source-transfer-reorder",
+            why: "The drawing is yours and the recipe belongs to whoever built the board, which is what the transfer actually costs.",
           },
         ],
       },
