@@ -470,7 +470,7 @@ export const TOPICS = [
     blurb: "what the process proves and what it only appears to prove",
     h1: "What the process can do, and what it only appears to do",
     lede:
-      "Eight notes for the engineer still choosing footprints, panelisation, inspection and the revision that lands mid-build. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.",
+      "Nine notes for the engineer still choosing footprints, panelisation, inspection, the revision that lands mid-build, and the parts themselves. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.",
     title: "PCBA Process Limits: Yield, Inspection, DFM, Lead Time",
     description:
       "What SPI, AOI and X-ray each prove and still cannot prove, what limits 01005 yield, which limits are worth paying for, and the four clocks inside a lead time.",
@@ -613,7 +613,7 @@ export const TOPICS = [
       {
         heading: "What inspection is worth",
         intro:
-          "Two notes that convert a quality claim into a scope you can hold a supplier to: what the stations prove, and what to do when the test you need is not on the supplier's floor.",
+          "Three notes that convert a quality claim into a scope you can hold a supplier to: what the stations prove, what incoming screening can and cannot establish, and what to do when the test you need is not on the supplier's floor.",
         items: [
           {
             slug: "what-aoi-xray-cannot-catch",
@@ -622,6 +622,10 @@ export const TOPICS = [
           {
             slug: "in-circuit-test-outsourcing",
             why: "A fixture has to exist whether or not your assembler runs ICT. Three arrangements and what each costs you.",
+          },
+          {
+            slug: "counterfeit-parts-and-cmrt",
+            why: "The screen catches surfaces. The declaration is answered three steps upstream, and knowing which is which changes the question.",
           },
         ],
       },

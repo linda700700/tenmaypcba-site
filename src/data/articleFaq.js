@@ -232,6 +232,24 @@ export const ARTICLE_FAQ = {
       a: 'Above roughly ten thousand pieces a month, where a dedicated high-volume plant wins on rate. At that volume the work is capacity filler for a high-mix floor, not a route to a durable relationship.',
     },
   ],
+  'counterfeit-parts-and-cmrt': [
+    {
+      q: 'Can an assembler guarantee that components are genuine?',
+      a: 'Not by inspection. Incoming checks catch a wrong part, a mislabelled reel, a mixed or forged date code and damaged packaging, and decapsulation can confirm a die. Provenance is decided by the channel the part was bought through, so the auditable requirement is the channel, the checks on arrival and a quarantine rule for rejects.',
+    },
+    {
+      q: 'Who can provide a conflict-minerals declaration for a PCBA?',
+      a: 'The component maker issues it, because the smelters are in its supply chain. An assembly floor can pass on the declarations it received for the parts bought on your BOM and map them to your line items, but it cannot generate smelter information for a design it did not create.',
+    },
+    {
+      q: 'What does incoming quality control check on a reel?',
+      a: 'Part number and marking, quantity against the order, date code, and packaging integrity against the BOM, with moisture-sensitive parts moved into dry storage before they reach a line. Solderability and decapsulation are available on request and are sample-based.',
+    },
+    {
+      q: 'What should an RFQ say about component sourcing?',
+      a: 'Authorised channel required for named line items, no brokered stock without written approval, a date-code window, and certificates of conformance retained and retrievable by lot. A general request to use genuine parts cannot be audited; these four can.',
+    },
+  ],
   'ecn-cut-in-point-mid-build': [
     {
       q: 'What is a cut-in point on a PCBA build?',

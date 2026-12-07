@@ -141,7 +141,7 @@
  },
  {
   "page": "/insights.html",
-  "words": 3223,
+  "words": 3275,
   "neg": 2,
   "xnoty": 8,
   "dash": 0,
@@ -151,7 +151,7 @@
   "head_neg": 0,
   "neg_per_k": 0.6,
   "dash_per_300": 0.0,
-  "tic_per_500": 0.16
+  "tic_per_500": 0.15
  },
  {
   "page": "/medical-instruments.html",
@@ -183,7 +183,7 @@
  },
  {
   "page": "/pcba-process-limits.html",
-  "words": 1189,
+  "words": 1234,
   "neg": 1,
   "xnoty": 4,
   "dash": 1,
@@ -192,7 +192,7 @@
   "tic": 0,
   "head_neg": 0,
   "neg_per_k": 0.8,
-  "dash_per_300": 0.3,
+  "dash_per_300": 0.2,
   "tic_per_500": 0.0
  },
  {
@@ -253,7 +253,7 @@
  },
  {
   "page": "/insights/01005-placement-what-limits-yield.html",
-  "words": 1429,
+  "words": 1432,
   "neg": 0,
   "xnoty": 4,
   "dash": 2,
@@ -267,11 +267,11 @@
  },
  {
   "page": "/insights/01005-vs-0201.html",
-  "words": 947,
+  "words": 943,
   "neg": 0,
   "xnoty": 1,
   "dash": 0,
-  "dash_all": 8,
+  "dash_all": 7,
   "honest": 0,
   "tic": 0,
   "head_neg": 0,
@@ -361,6 +361,20 @@
   "head_neg": 0,
   "neg_per_k": 0.7,
   "dash_per_300": 0.2,
+  "tic_per_500": 0.0
+ },
+ {
+  "page": "/insights/counterfeit-parts-and-cmrt.html",
+  "words": 1561,
+  "neg": 0,
+  "xnoty": 0,
+  "dash": 0,
+  "dash_all": 3,
+  "honest": 1,
+  "tic": 0,
+  "head_neg": 0,
+  "neg_per_k": 0.0,
+  "dash_per_300": 0.0,
   "tic_per_500": 0.0
  },
  {
@@ -491,7 +505,7 @@
  },
  {
   "page": "/insights/four-clocks-in-a-pcba-lead-time.html",
-  "words": 981,
+  "words": 982,
   "neg": 0,
   "xnoty": 4,
   "dash": 1,
@@ -1009,7 +1023,7 @@
  },
  {
   "page": "/insights/what-aoi-xray-cannot-catch.html",
-  "words": 1040,
+  "words": 1037,
   "neg": 0,
   "xnoty": 5,
   "dash": 1,
