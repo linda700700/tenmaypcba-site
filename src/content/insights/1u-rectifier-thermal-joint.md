@@ -12,7 +12,7 @@ coverAlt: "X-ray image of BGA and power device solder joints on a screen at the 
 
 A 1U rectifier module is usually described by its output — 3 kW, 48 V, 97 % efficient. Almost none of that is decided on the assembly floor. What is decided on the assembly floor is whether the joint under the switching devices and the thermal pad between the board and the heatsink is continuous, because that joint is what the efficiency figure quietly depends on.
 
-This is the one board family where the inspection step, not the placement step, is the interesting part of the quotation.
+This is the one board family where the inspection step is the interesting part of the quotation.
 
 ## What is on the board
 
@@ -33,9 +33,9 @@ X-ray is how that joint is judged, and on this product it is read by an operator
 
 The same reasoning applies to the interface between the board and the heatsink: the pad or the paste, the flatness of the board, and the torque on the mounting screws. A warped board with a good pad still leaves an air gap in the middle.
 
-## Thick copper changes the reflow profile, not the placement
+## Thick copper changes the reflow profile
 
-Power boards carry 2 to 4 oz copper on the power side and 1 oz on the control side. The thermal mass difference across one panel means the profile has to be developed for that board, not reused from the previous job. That is one reason a first run is more expensive than the second: the profile work happens once, and it happens properly or it happens again.
+Power boards carry 2 to 4 oz copper on the power side and 1 oz on the control side. The thermal mass difference across one panel means the profile has to be developed for that board. That is one reason a first run is more expensive than the second: the profile work happens once, and it happens properly or it happens again.
 
 On this floor the profile is developed per board and the first article is X-rayed and photographed before the lot proceeds.
 
@@ -59,7 +59,7 @@ Potting is not done here, and on this family that is rarely a loss — the enclo
 
 ## What an assembler cannot measure for you
 
-The number on the datasheet is efficiency at a defined load, and it is measured on a load bank with power analysers, at temperature, over time. That measurement happens at the module designer, not here.
+The number on the datasheet is efficiency at a defined load, and it is measured on a load bank with power analysers, at temperature, over time. That measurement happens at the module designer.
 
 So the honest scope line on a rectifier enquiry is: placed, reflowed, X-rayed on the thermal joints, inspected, recorded. Not characterised. If your qualification plan needs the efficiency curve from the build lot rather than the design, that is a test house or your own bench, and it is worth saying so before the order rather than after.
 

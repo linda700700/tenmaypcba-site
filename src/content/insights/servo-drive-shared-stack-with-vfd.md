@@ -1,7 +1,7 @@
 ---
 title: "Sharing a build stack between servo drives and VFDs"
 seoTitle: "Servo and VFD Boards: One Build Stack or Two?"
-description: "Servo drives and VFDs share a power stage, not a market. Consolidating them at one assembler is leverage until it becomes a single point of failure."
+description: "Servo drives and VFDs share a power stage. Consolidating them at one assembler is leverage until it becomes a single point of failure."
 date: 2026-11-17
 tags: Sourcing, Servo, VFD, Decision
 summary: "One stack, two products, smaller batches. The saving is real; the risk is that a design nobody else can build becomes a supplier with pricing power."
@@ -17,7 +17,7 @@ A servo drive and a variable frequency drive are not the same product sold twice
 | Element | VFD | Servo | Shared? |
 | --- | --- | --- | --- |
 | Power stage | IGBT bridge, DC bus, electrolytics | Often IGBT or MOSFET bridge, DC bus | Yes — same solder and thermal problem |
-| Gate drive | Isolated, one per phase | Isolated, faster switching | Yes in structure, not in tuning |
+| Gate drive | Isolated, one per phase | Isolated, faster switching | Yes in structure, with tuning left to you |
 | Encoder interface | Usually none, or a simple pulse input | Differential pairs, high-rate, noise-critical | No — servo only |
 | Control | Speed loop | Position and velocity loop | Same silicon, different firmware |
 | Terminals | Mains, motor, braking | Mains, motor, encoder, STO | Yes, and both are through-hole |
@@ -28,7 +28,7 @@ Two of the four boards in a typical servo — the power board and the control bo
 
 Consolidating at one assembler buys three concrete things:
 
-1. **One reflow profile development.** A power board with a thick copper pour and a row of electrolytics heats unevenly; the profile is developed per board, not inherited. If the servo power board is a variant of the VFD power board, part of that work carries over.
+1. **One reflow profile development.** A power board with a thick copper pour and a row of electrolytics heats unevenly; the profile is developed per board. If the servo power board is a variant of the VFD power board, part of that work carries over.
 2. **One coating specification and one mask drawing.** Both families are usually conformally coated. One supplier, one coating material, one set of keep-clear zones.
 3. **One conformance conversation.** If both product lines sit under the same quality system and the same documentation, an audit covers both.
 
@@ -48,7 +48,7 @@ Three symptoms worth watching for:
 
 Everything else in a servo drive is a VFD problem with tighter timing. The encoder interface is not. Differential pairs at high rate, a shield that has to be terminated at one end and not the other, and a connector that must survive a cable being pulled — that is a four-layer fine-pitch board with a specific routing requirement, and it is where a servo build fails first.
 
-Practical consequences for the enquiry: ask for the encoder board's differential pair routing rules and the stack-up, not just the Gerber. If an assembler treats it as a digital board and routes it like one, the drive will run and then lose position under noise. That failure appears in the field, not on the bench, and it is expensive to attribute.
+Practical consequences for the enquiry: ask for the encoder board's differential pair routing rules and the stack-up, alongside the Gerber. If an assembler treats it as a digital board and routes it like one, the drive will run and then lose position under noise. That failure appears in the field, and it is expensive to attribute.
 
 ## When to split
 

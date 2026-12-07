@@ -23,7 +23,7 @@ So the honest first question is not "how good are your lines" but **"who owns my
 | Arrangement | What it looks like | You gain | You lose |
 |---|---|---|---|
 | In-house ICT at the assembler | Fixture and program built and run on the same site | Same-day feedback, one PO, one schedule | Higher unit price; smaller plants rarely offer it |
-| Partner test, managed by the assembler | Fixture built by a qualified test house, run there, results returned per serial, quoted as its own line | One commercial contact; test record still documented; assembly keeps its 50-piece minimum | Boards travel once more; feedback is hours-to-a-day, not immediate |
+| Partner test, managed by the assembler | Fixture built by a qualified test house, run there, results returned per serial, quoted as its own line | One commercial contact; test record still documented; assembly keeps its 50-piece minimum | Boards travel once more; feedback is hours-to-a-day |
 | Test at your own plant or your ODM | Boards ship untested electrically | Full control of test coverage and data | You carry freight, re-test logistics and the cost of catching defects late |
 
 There is no fourth option. A visual-only release is not a test arrangement; it is an absence.
@@ -34,7 +34,7 @@ When the test step is outsourced, the risk moves into the wording. Four clauses 
 
 - **Fixture ownership.** State who owns the fixture and where it is stored. Owning it yourself is what makes a second source possible later.
 - **Program source.** The test program derives from your netlist. Require it delivered to you, with the revision it was built against.
-- **Record format.** Results **per serial**, not a pass/fail count. Ask for the columns before the first lot, not after.
+- **Record format.** Results **per serial**, with the columns agreed before the first lot.
 - **Failure handling.** What happens to a board that fails — reworked how, logged where, re-tested by whom. A batch-level "reworked" note is not a record.
 
 ## What records to demand
@@ -51,7 +51,7 @@ For each lot, four documents. If any is missing, the test did not happen in any 
 ICT is not a virtue in itself. It is worth its cost when a fault is expensive to find later and cheap to find now.
 
 - **Skip it** when the board is simple, the batch is small, and a functional check at your own bench catches what matters. A 50-piece run of a keypad board rarely justifies a fixture.
-- **Skip it** when your product's real pass criteria live in firmware and mechanics, not in net continuity. A VFD is the clearest case: the drive's load test belongs with the drive builder, whose firmware defines pass and fail.
+- **Skip it** when your product's real pass criteria live in firmware and mechanics. A VFD is the clearest case: the drive's load test belongs with the drive builder, whose firmware defines pass and fail.
 - **Never skip it** when the board is dense, double-sided, 01005 with 0.3 mm pitch, and the failure mode is an intermittent that only shows up in the field. On a robot vacuum mainboard, ICT is usually the requirement that decides which assemblers can quote at all.
 
 That last point is why our own capability page states plainly that in-circuit and functional test are not run in-house. It costs us enquiries from buyers who need one roof. It saves the ones who would have found out at the tooling stage.
@@ -60,6 +60,6 @@ That last point is why our own capability page states plainly that in-circuit an
 
 Solder joints are covered inside the building: in-line 3D SPI before placement, AOI after reflow on every board, X-ray on BGA, QFN and power-device joints read by an operator rather than a green light, with images filed against the lot. Thickness, warpage and finish are checked on incoming bare boards. Every first article is photographed and filed.
 
-What is not covered inside the building is electrical proof of function. That runs through a qualified test partner, coordinated by us, quoted as a separate line. We say so at quotation, not at shipment.
+What is not covered inside the building is electrical proof of function. That runs through a qualified test partner, coordinated by us, quoted as a separate line. We say so at quotation.
 
 Table 03 on [capabilities.html](/capabilities.html) lists what each inspection step proves and where it stops. For the general shape of the problem, [what AOI and X-ray still cannot catch](/insights/what-aoi-xray-cannot-catch.html) is the companion note.

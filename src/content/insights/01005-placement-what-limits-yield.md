@@ -14,7 +14,7 @@ The placement head is almost never the limit. A 01005 part is about 0.4 × 0.2 m
 
 ## Is the placement machine the limit?
 
-No, and treating it as the limit leads to the wrong fixes. A board that places cleanly and still fails at reflow or at AOI is showing a paste-volume problem, not a positioning problem. Turning up placement accuracy cannot deposit more solder.
+No, and treating it as the limit leads to the wrong fixes. A board that places cleanly and still fails at reflow or at AOI is showing a paste-volume problem. Turning up placement accuracy cannot deposit more solder.
 
 At this size the process stops being about positioning and starts being about deposit — how much solder lands on the pad, and how much of it stays where it was put.
 
@@ -28,7 +28,7 @@ When that ratio falls too low, paste stays in the aperture and releases unevenly
 | --- | --- | --- |
 | Thinner stencil foil | Better area ratio at the same aperture | Less paste volume for the larger parts sharing the panel |
 | Laser-cut or electroformed apertures | Cleaner wall finish, more consistent release | Higher stencil cost per revision |
-| Aperture geometry adjusted to the land, not copied from it | A centred deposit | Time at the DFM stage |
+| Aperture geometry adjusted to the land | A centred deposit | Time at the DFM stage |
 | Nano-coating on the foil | Release when a thin foil is not an option | Consumable cost per stencil |
 
 ## Which paste type does 01005 need?
@@ -41,7 +41,7 @@ Type 3 paste in a 01005 aperture is a volume problem before it is a printing pro
 | Type 4 | 01005 alongside 0402 and above | The normal compromise on mixed panels |
 | Type 5 | Apertures below the 01005 window | Finer powder oxidises faster and shortens stencil life |
 
-The compromise is worth stating plainly: a Type 5 paste left on the stencil across a long run behaves worse than a Type 4 paste refreshed on schedule. On a mixed panel the paste choice is made for the whole board, not for the smallest part alone.
+The compromise is worth stating plainly: a Type 5 paste left on the stencil across a long run behaves worse than a Type 4 paste refreshed on schedule. On a mixed panel the paste choice is made for the whole board.
 
 ## Which pad and mask choices cause 01005 defects?
 
@@ -59,7 +59,7 @@ The third one is survivable at 0402 and a tombstone at 01005. It is a layout fix
 
 Placement force and nozzle choice are where the machine earns its place. Too much force embeds the part in the paste and squeezes it sideways; too little leaves it sitting on top, and reflow pulls it off-centre. Vacuum nozzles sized to the part, with force set low, are the normal configuration.
 
-Vision also needs clean contrast between part and background. Black parts on dark tape, or parts with a mirror finish, occasionally need a different lighting recipe. That is a per-part setup item, not a per-board one — which is exactly why high-mix work carries setup cost a single-product line never sees.
+Vision also needs clean contrast between part and background. Black parts on dark tape, or parts with a mirror finish, occasionally need a different lighting recipe. That is a per-part setup item, which is exactly why high-mix work carries setup cost a single-product line never sees.
 
 ## What can inspection actually verify at 01005?
 

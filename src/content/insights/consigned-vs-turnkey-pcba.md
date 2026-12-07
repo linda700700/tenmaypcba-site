@@ -10,7 +10,7 @@ coverThumb: "/assets/images/feeder-kitting-thumb.webp"
 coverAlt: "Component reels loaded on an SMT feeder cart, the form a consigned kit arrives in"
 ---
 
-**The short answer: consigning is cheaper when you already own the parts or can buy them at a genuine contract price; turnkey is cheaper when your own purchasing time costs more than the margin the factory adds. The flip point usually sits somewhere between 500 and a few thousand pieces, and it is driven by three costs, not by the unit price of the assembly.**
+**The short answer: consigning is cheaper when you already own the parts or can buy them at a genuine contract price; turnkey is cheaper when your own purchasing time costs more than the margin the factory adds. The flip point usually sits somewhere between 500 and a few thousand pieces, and it is driven by three costs.**
 
 Below is where each cost sits, what it does at 50, 500 and 5,000 pieces, and the four questions that decide it for a specific build.
 
@@ -24,8 +24,8 @@ Below is where each cost sits, what it does at 50, 500 and 5,000 pieces, and the
 
 Two more costs sit underneath those three and are easy to forget:
 
-- **Incoming inspection.** Consigned parts still have to be counted, checked for date code and provenance, and dried if moisture-sensitive. If your factory does not log this, you find out at reflow, not at goods-in.
-- **Cash and storage.** Consigning moves inventory onto your balance sheet and into your warehouse. At 5,000 pcs that is a real carrying cost, not a footnote.
+- **Incoming inspection.** Consigned parts still have to be counted, checked for date code and provenance, and dried if moisture-sensitive. If your factory does not log this, you find out at reflow.
+- **Cash and storage.** Consigning moves inventory onto your balance sheet and into your warehouse. At 5,000 pcs that is a real carrying cost.
 
 ## Three decision rules
 
@@ -46,7 +46,7 @@ Consign the allocated part, let the factory buy the rest. This is the case parti
 | Partial turnkey | Gerber, BOM, centroid, plus the long-lead parts | The constrained lines | Quote splits: your consigned lines excluded, rest pass-through |
 | Consigned kit | Gerber, BOM, centroid and the full kit | Everything | Quote is assembly plus tooling only; incoming check is against your BOM line by line |
 
-At Tenmay all three run on the same lines at the same minimum — fifty pieces — so the model is a commercial choice, not a scheduling one.
+At Tenmay all three run on the same lines at the same minimum — fifty pieces — so the model is a commercial choice.
 
 ## Four questions that settle it for a specific build
 
