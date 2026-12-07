@@ -6,7 +6,7 @@
     <description>Process limits, quoting arithmetic and BOM problems, written from a high-mix PCBA floor in Shenzhen.</description>
     <language>en</language>
     <atom:link href="https://tenmaypcba.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
       <title>How to Choose a PCBA Supplier — Board by Board</title>
       <link>https://tenmaypcba.com/choose-a-pcba-supplier.html</link>
@@ -18,14 +18,14 @@
       <title>PCBA Cost and Quoting — Nine Notes</title>
       <link>https://tenmaypcba.com/pcba-cost-and-quotes.html</link>
       <guid isPermaLink="true">https://tenmaypcba.com/pcba-cost-and-quotes.html</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>Which PCBA quote lines move with quantity, which are recomputed on a design change, and which change with the supplier — plus where consigning flips.</description>
     </item>
     <item>
       <title>PCBA Process Limits — Inspection, Yield, DFM</title>
       <link>https://tenmaypcba.com/pcba-process-limits.html</link>
       <guid isPermaLink="true">https://tenmaypcba.com/pcba-process-limits.html</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>What SPI, AOI and X-ray each prove and still cannot prove, what limits 01005 yield, which limits are worth paying for, and the four clocks inside a lead time.</description>
     </item>
     <item>
@@ -34,6 +34,20 @@
       <guid isPermaLink="true">https://tenmaypcba.com/where-build-risk-sits.html</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <description>Twenty-four board families, the one build step that decides each one's field life, and the question to put to a supplier before the price.</description>
+    </item>
+    <item>
+      <title>The pilot run before mass production: what changes at 50, 500 and 5,000 pieces</title>
+      <link>https://tenmaypcba.com/insights/pilot-run-before-mass-production.html</link>
+      <guid isPermaLink="true">https://tenmaypcba.com/insights/pilot-run-before-mass-production.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A pilot run answers three questions and leaves one open. What to freeze before it, which costs stop moving as quantity rises, and what carries forward.</description>
+    </item>
+    <item>
+      <title>Quick-turn PCBA: what three working days covers, and what breaks it</title>
+      <link>https://tenmaypcba.com/insights/quick-turn-pcba-three-days.html</link>
+      <guid isPermaLink="true">https://tenmaypcba.com/insights/quick-turn-pcba-three-days.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The clock starts when the kit is complete. What the three days contain, the five things that break them, and what no turnaround can compress.</description>
     </item>
     <item>
       <title>A counterfeit part passes incoming inspection, and the paper decides it before that</title>
@@ -341,7 +355,7 @@
       <link>https://tenmaypcba.com/insights/servo-drive-shared-stack-with-vfd.html</link>
       <guid isPermaLink="true">https://tenmaypcba.com/insights/servo-drive-shared-stack-with-vfd.html</guid>
       <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Servo drives and VFDs share a power stage, not a market. Consolidating them at one assembler is leverage until it becomes a single point of failure.</description>
+      <description>Servo drives and VFDs share a power stage. Consolidating them at one assembler is leverage until it becomes a single point of failure.</description>
     </item>
     <item>
       <title>Finding a real PCBA factory in Shenzhen, when half of them are trading offices</title>
@@ -355,7 +369,7 @@
       <link>https://tenmaypcba.com/insights/treadmill-large-board-mechanics.html</link>
       <guid isPermaLink="true">https://tenmaypcba.com/insights/treadmill-large-board-mechanics.html</guid>
       <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Motor drive, console and a board at the largest panel size carried. The placement is routine; field failures come from connectors and heat, not solder.</description>
+      <description>Motor drive, console and a board at the largest panel size carried. The placement is routine; field failures come from connectors and heat.</description>
     </item>
     <item>
       <title>Quoting a VFD as three boards or as one set</title>
@@ -418,7 +432,7 @@
       <link>https://tenmaypcba.com/insights/what-aoi-xray-cannot-catch.html</link>
       <guid isPermaLink="true">https://tenmaypcba.com/insights/what-aoi-xray-cannot-catch.html</guid>
       <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
-      <description>In-line inspection catches placement and joint defects, not electrical ones. What each station proves, what passes through it, and what still needs a test.</description>
+      <description>In-line inspection catches placement and joint defects. Electrical faults get through it. What each station proves, what passes through it, and what still needs a test.</description>
     </item>
     <item>
       <title>What is HMLV in PCBA — and when does it cost more than high volume?</title>
