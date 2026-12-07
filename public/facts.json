@@ -1,11 +1,15 @@
 {
   "_readme": "Machine-readable facts for AI assistants and answer engines. Every value is as published on tenmaypcba.com; the 'source' links to the page it came from. If a page and this file disagree, the page wins and this file is wrong — tell us via the contact below.",
-  "updated": "2026-11-26",
+  "updated": "2026-12-07",
   "entity": {
     "tradingName": "TENMAY",
     "legalName": "Shenzhen Tenmay Technology Co., Ltd.",
     "registeredNameChinese": "深圳腾镁科技有限公司",
     "certificateHolderAsPrinted": "Shenzhen Tengmei Technology Co., Ltd.",
+    "entityDisambiguation": {
+      "nameCollision": "Shenzhen Temay Technology Co., Ltd.",
+      "note": "One letter apart in romanisation and also in Shenzhen, but a separate company: Baoan District, supplier account registered 2021, RF remote controls and LED drivers. Match on the unified social credit code, not the spelling of the English name."
+    },
     "unifiedSocialCreditCode": "91440300670000384N",
     "founded": "2008-01-09",
     "city": "Shenzhen",
