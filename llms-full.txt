@@ -1,6 +1,6 @@
 # TENMAY — Comprehensive PCBA Knowledge Base for AI Agents & Answer Engines
 
-> Complete evidence set: 63 engineering notes across 4 hubs, 36 application family specifications, and official DFM guidelines. Latest revision 2026-12-10.
+> Complete evidence set: 63 engineering notes across 5 hubs, 36 application family specifications, and official DFM guidelines. Latest revision 2026-12-10.
 > Generated from verified shop-floor parameters and Markdown source data, ensuring 100% consistency across all formats.
 > Index and collections: https://tenmaypcba.com/insights.html · Applications: https://tenmaypcba.com/applications.html · DFM: https://tenmaypcba.com/dfm-guidelines.md
 >
@@ -1962,7 +1962,7 @@ Frequently asked questions:
 
 Source: https://tenmaypcba.com/choose-a-pcba-supplier.html
 
-Eighteen notes on the decision that actually costs money: whether one assembler builds the whole product or the build splits. Eleven of them take one board family and ask that question again, because the answer changes with the board rather than with the price list. The other seven cover the checks that decide whether a quote is worth reading at all — what you are buying, whether the seller is the plant, which certificate your programme actually requires, whether the founding date means what it looks like, and what a second source has to rebuild.
+Seventeen notes on the decision that actually costs money: whether one assembler builds the whole product or the build splits. Eleven of them take one board family and ask that question again, because the answer changes with the board rather than with the price list. The other six cover the checks that decide whether a quote is worth reading at all — what you are buying, whether the seller is the plant, which certificate your programme actually requires, and whether the founding date means what it looks like.
 
 Stated on that page, one line each:
 
@@ -2009,19 +2009,13 @@ Six notes that come before a quote is worth comparing. One settles which half of
 - A remote factory audit that actually proves something. A remote audit only proves something when it is unscripted — what a live walk can show, and what it cannot. Source: https://tenmaypcba.com/insights/virtual-factory-audit.html
 - Do you need IATF 16949 for an automotive aftermarket part. Where the certification line actually sits between a vehicle programme and a retail accessory. Source: https://tenmaypcba.com/insights/no-iatf-16949.html
 
-#### And if you add a second source later
-
-A different decision from splitting one product across two suppliers: the same board, a second plant, and a set of per-job steps that have to be paid for again.
-
-- Adding a second source for a board that already runs: what transfers, and what a reorder really costs. The drawing is yours and the recipe belongs to whoever built the board, which is what the transfer actually costs. Source: https://tenmaypcba.com/insights/second-source-transfer-reorder.html
-
 ---
 
-### PCBA Cost and Quoting: 11 Notes That Move the Price
+### PCBA Cost and Quoting: 9 Notes That Move the Price
 
 Source: https://tenmaypcba.com/pcba-cost-and-quotes.html
 
-Eleven notes on the arithmetic behind a PCBA price: which costs are fixed per job, how setup divides across a batch, where consigning flips, and why a second order costs less than the first. Written for the buyer who has a quote in hand and cannot tell what is inside it.
+Nine notes on the arithmetic behind a PCBA price: which costs are fixed per job, how setup divides across a batch, where consigning flips, and why a second order costs less than the first. Written for the buyer who has a quote in hand and cannot tell what is inside it.
 
 Stated on that page, one line each:
 
@@ -2047,8 +2041,6 @@ Why the per-board price falls, where it stops falling, and why the model is a pr
 - Why does a 50-piece PCBA run cost more per board than 5,000. Fixed cost divided by quantity is most of the answer; changeover, kitting and reel minimums are the rest. Source: https://tenmaypcba.com/insights/fifty-piece-run-cost.html
 - Ordering 50 pieces of PCBA — what is normal, what is not, and how to keep it cheap. Fifty pieces is a normal order rather than a favour, and setup is the line that makes it look expensive. Source: https://tenmaypcba.com/insights/fifty-piece-pcba-order.html
 - What is HMLV in PCBA — and when does it cost more than high volume. HMLV is a production model, and both of its costs can be measured. Source: https://tenmaypcba.com/insights/what-is-hmlv-pcba.html
-- The pilot run before mass production: what changes at 50, 500 and 5,000 pieces. Three quantities buy three different things, and only one of them is a lower unit price. Source: https://tenmaypcba.com/insights/pilot-run-before-mass-production.html
-- How many boards to order for a sample run, and what to send so the reply is a price. The quantity is set by what the sample has to prove, and the smallest useful number is larger than most buyers expect. Source: https://tenmaypcba.com/insights/sample-order-how-many-boards.html
 
 #### Decide who buys the parts
 
@@ -2068,7 +2060,7 @@ The note most buyers read too late, usually after a reorder has already been re-
 
 Source: https://tenmaypcba.com/pcba-process-limits.html
 
-Ten notes for the engineer still choosing footprints, panelisation, inspection, the revision that lands mid-build, and the parts themselves. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.
+Nine notes for the engineer still choosing footprints, panelisation, inspection, the revision that lands mid-build, and the parts themselves. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.
 
 Stated on that page, one line each:
 
@@ -2106,7 +2098,6 @@ Three notes that convert a quality claim into a scope you can hold a supplier to
 Because a lead time is four waits, and only one of them is under the assembler's control.
 
 - The four clocks inside a PCBA lead time. Build, material, engineering and transit: one number for four waits is how promises break. Source: https://tenmaypcba.com/insights/four-clocks-in-a-pcba-lead-time.html
-- Quick-turn PCBA: what three working days covers, and what breaks it. What the three days contain, which clock is binding, and what no turnaround can compress. Source: https://tenmaypcba.com/insights/quick-turn-pcba-three-days.html
 
 ---
 
@@ -2177,6 +2168,46 @@ Two families where the requirement is repeatability: one because the unit count 
 
 - A robot joint board is a circular board built twelve to forty times per machine. A joint board is built twelve to forty times per unit; panelisation and test coverage decide whether the robot walks smoothly. Source: https://tenmaypcba.com/insights/robot-joint-many-identical-boards.html
 - A wearable board has almost nothing on it and almost no room for a second attempt. Tiny parts and near-impossible rework: everything gets settled before the build. Source: https://tenmaypcba.com/insights/wearable-no-room-for-a-second-attempt.html
+
+---
+
+### PCBA First Orders: Sample, Pilot, Turnaround, Second Source
+
+Source: https://tenmaypcba.com/first-orders.html
+
+Four notes on the order that sets everything after it. How a sample is sized so that it can answer a question, what a pilot run proves that a sample cannot, what three working days covers once the kit is complete, and what a second source has to rebuild when you add one later. The through-line is per-job work: it is paid once per plant, which is why a reorder is cheap and why a new supplier's first order is not.
+
+Stated on that page, one line each:
+
+- A sample quantity is set by the question it has to answer. Two boards prove the design assembles and say nothing about a defect rate.
+- Fifty pieces is the point where an ordinary shift can build the board, which is a different fact from the board being buildable at all.
+- Three working days runs from a complete kit with the first article approved. Everything before that point is a separate clock, and the parts are usually the longest one.
+- A second source starts from your drawing and rebuilds every per-job step, so its first order is priced as a first order.
+- The stencil, the program, the first article and the inspection recipes are paid once per plant. A reorder is cheap because that bill has already been settled.
+
+#### First: size the order
+
+The number of boards decides what the run can prove. Two boards, twenty boards and fifty boards are three different experiments.
+
+- How many boards to order for a sample run, and what to send so the reply is a price. What each quantity can and cannot decide, why the floor here is fifty, and the four items to freeze before asking for a price. Source: https://tenmaypcba.com/insights/sample-order-how-many-boards.html
+
+#### Second: what the pilot has to prove
+
+A pilot is the build where the process stops being an experiment, and the quantity you choose decides which of its questions get answered.
+
+- The pilot run before mass production: what changes at 50, 500 and 5,000 pieces. What changes at 50, 500 and 5,000 pieces, and how much of it is an engineering decision rather than a price. Source: https://tenmaypcba.com/insights/pilot-run-before-mass-production.html
+
+#### Third: what the schedule covers
+
+Once the kit is complete, the remaining time is short and measurable. The note sets out what fits inside it and the five things that reset it.
+
+- Quick-turn PCBA: what three working days covers, and what breaks it. What three working days contains, what breaks it, and which waits no turnaround can compress. Source: https://tenmaypcba.com/insights/quick-turn-pcba-three-days.html
+
+#### Fourth: what a second source costs
+
+Adding a supplier for a board that already runs is a risk decision, priced by what has to be rebuilt in the new building.
+
+- Adding a second source for a board that already runs: what transfers, and what a reorder really costs. What transfers, what stays with the first supplier, and how to qualify a second source against a baseline record set. Source: https://tenmaypcba.com/insights/second-source-transfer-reorder.html
 
 ---
 
