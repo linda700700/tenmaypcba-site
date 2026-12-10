@@ -46,6 +46,7 @@ export function resolvePage(rawPath, hash = '') {
   if (path === '/insights') return { name: 'InsightsPage', props: {} };
   if (path === '/assembly') return { name: 'AssemblyPage', props: {} };
   if (path === '/capabilities') return { name: 'CapabilitiesPage', props: {} };
+  if (path === '/dfm-guidelines') return { name: 'DfmGuidelinesPage', props: {} };
   if (path === '/rfq') return { name: 'RfqPage', props: {} };
   if (path === '/privacy') return { name: 'PrivacyPage', props: {} };
   if (path === '/terms') return { name: 'TermsPage', props: {} };

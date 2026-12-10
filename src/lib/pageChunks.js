@@ -21,6 +21,7 @@ const CHUNKS = {
   AssemblyPage: () => import('../pages/AssemblyPage.jsx'),
   CapabilitiesPage: () => import('../pages/CapabilitiesPage.jsx'),
   CompanyPage: () => import('../pages/CompanyPage.jsx'),
+  DfmGuidelinesPage: () => import('../pages/DfmGuidelinesPage.jsx'),
   CookiePage: () => import('../pages/CookiePage.jsx'),
   DefenceRoboticsPage: () => import('../pages/DefenceRoboticsPage.jsx'),
   InsightsPage: () => import('../pages/InsightsPage.jsx'),

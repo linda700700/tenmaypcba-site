@@ -421,6 +421,14 @@ export const ROUTE_HEADS = {
     ogDescription:
       'Placement, inspection, coating and board limits stated as they are, including what we do not do in-house.',
   },
+  '/dfm-guidelines': {
+    title: 'PCBA DFM Guidelines — Design Rules and Tolerances | TENMAY',
+    description:
+      'Fiducials, tooling rails, V-score web thickness, stencil apertures, area ratio 0.66, reflow profile and five inspection gates — the rules this floor builds to.',
+    ogTitle: 'PCBA Design Rules and DFM Tolerances',
+    ogDescription:
+      'The clearances, apertures and gate limits that decide whether a board yields here, written for the engineer laying it out.',
+  },
 
   /* The four topic hubs. Their heads live in data/topics.js so the page copy
    * and the <title> cannot drift apart; spreading them here keeps one map for
