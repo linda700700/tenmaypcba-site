@@ -1,6 +1,6 @@
 {
-  "_LegalShell-BVCGGcO4.js": {
-    "file": "assets/LegalShell-BVCGGcO4.js",
+  "_LegalShell-BgKLaUdw.js": {
+    "file": "assets/LegalShell-BgKLaUdw.js",
     "name": "LegalShell",
     "imports": [
       "_react-BFDfz19Z.js",
@@ -24,7 +24,7 @@
     "name": "react"
   },
   "index.html": {
-    "file": "assets/index-BjEujKfx.js",
+    "file": "assets/index-fKzOp2V-.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -176,7 +176,7 @@
     "isDynamicEntry": true
   },
   "src/content/insights/bess-bms-pcba-manufacturing-risks.md?raw": {
-    "file": "assets/bess-bms-pcba-manufacturing-risks-Ch8t1g5x.js",
+    "file": "assets/bess-bms-pcba-manufacturing-risks-CfEx0R_A.js",
     "name": "bess-bms-pcba-manufacturing-risks",
     "src": "src/content/insights/bess-bms-pcba-manufacturing-risks.md?raw",
     "isDynamicEntry": true
@@ -218,7 +218,7 @@
     "isDynamicEntry": true
   },
   "src/content/insights/dfm-review-before-the-stencil.md?raw": {
-    "file": "assets/dfm-review-before-the-stencil-BBt9fmb-.js",
+    "file": "assets/dfm-review-before-the-stencil-BlCGGOCK.js",
     "name": "dfm-review-before-the-stencil",
     "src": "src/content/insights/dfm-review-before-the-stencil.md?raw",
     "isDynamicEntry": true
@@ -242,13 +242,13 @@
     "isDynamicEntry": true
   },
   "src/content/insights/fifty-piece-pcba-order.md?raw": {
-    "file": "assets/fifty-piece-pcba-order-CLXD9a0b.js",
+    "file": "assets/fifty-piece-pcba-order-DYJqGiWF.js",
     "name": "fifty-piece-pcba-order",
     "src": "src/content/insights/fifty-piece-pcba-order.md?raw",
     "isDynamicEntry": true
   },
   "src/content/insights/fifty-piece-run-cost.md?raw": {
-    "file": "assets/fifty-piece-run-cost-ROgobmdB.js",
+    "file": "assets/fifty-piece-run-cost-DRHwMisZ.js",
     "name": "fifty-piece-run-cost",
     "src": "src/content/insights/fifty-piece-run-cost.md?raw",
     "isDynamicEntry": true
@@ -290,13 +290,13 @@
     "isDynamicEntry": true
   },
   "src/content/insights/induction-tank-never-connected.md?raw": {
-    "file": "assets/induction-tank-never-connected-BmaYWdj5.js",
+    "file": "assets/induction-tank-never-connected-BprsldQx.js",
     "name": "induction-tank-never-connected",
     "src": "src/content/insights/induction-tank-never-connected.md?raw",
     "isDynamicEntry": true
   },
   "src/content/insights/instrument-front-end-noise-floor.md?raw": {
-    "file": "assets/instrument-front-end-noise-floor-BjERVmzF.js",
+    "file": "assets/instrument-front-end-noise-floor-C3vfkBT4.js",
     "name": "instrument-front-end-noise-floor",
     "src": "src/content/insights/instrument-front-end-noise-floor.md?raw",
     "isDynamicEntry": true
@@ -320,7 +320,7 @@
     "isDynamicEntry": true
   },
   "src/content/insights/led-receiver-card-ribbon-headers.md?raw": {
-    "file": "assets/led-receiver-card-ribbon-headers-DazQsgqq.js",
+    "file": "assets/led-receiver-card-ribbon-headers-CqaTSFub.js",
     "name": "led-receiver-card-ribbon-headers",
     "src": "src/content/insights/led-receiver-card-ribbon-headers.md?raw",
     "isDynamicEntry": true
@@ -344,7 +344,7 @@
     "isDynamicEntry": true
   },
   "src/content/insights/parking-sensor-potting-before-test.md?raw": {
-    "file": "assets/parking-sensor-potting-before-test-D5ewWV1G.js",
+    "file": "assets/parking-sensor-potting-before-test-BuaRmHy0.js",
     "name": "parking-sensor-potting-before-test",
     "src": "src/content/insights/parking-sensor-potting-before-test.md?raw",
     "isDynamicEntry": true
@@ -356,7 +356,7 @@
     "isDynamicEntry": true
   },
   "src/content/insights/pcba-cost-breakdown-open-book.md?raw": {
-    "file": "assets/pcba-cost-breakdown-open-book-Dv0LM0tr.js",
+    "file": "assets/pcba-cost-breakdown-open-book-Bni7OKvt.js",
     "name": "pcba-cost-breakdown-open-book",
     "src": "src/content/insights/pcba-cost-breakdown-open-book.md?raw",
     "isDynamicEntry": true
@@ -398,7 +398,7 @@
     "isDynamicEntry": true
   },
   "src/content/insights/power-tool-motor-tabs-soldered.md?raw": {
-    "file": "assets/power-tool-motor-tabs-soldered-Cp22hMcA.js",
+    "file": "assets/power-tool-motor-tabs-soldered-DBQcoO_A.js",
     "name": "power-tool-motor-tabs-soldered",
     "src": "src/content/insights/power-tool-motor-tabs-soldered.md?raw",
     "isDynamicEntry": true
@@ -416,19 +416,19 @@
     "isDynamicEntry": true
   },
   "src/content/insights/robot-joint-many-identical-boards.md?raw": {
-    "file": "assets/robot-joint-many-identical-boards-D8MPDd_J.js",
+    "file": "assets/robot-joint-many-identical-boards-aZ3Jm_XK.js",
     "name": "robot-joint-many-identical-boards",
     "src": "src/content/insights/robot-joint-many-identical-boards.md?raw",
     "isDynamicEntry": true
   },
   "src/content/insights/robot-vacuum-ict-decision.md?raw": {
-    "file": "assets/robot-vacuum-ict-decision-jmpYIftI.js",
+    "file": "assets/robot-vacuum-ict-decision-D1OgkG6w.js",
     "name": "robot-vacuum-ict-decision",
     "src": "src/content/insights/robot-vacuum-ict-decision.md?raw",
     "isDynamicEntry": true
   },
   "src/content/insights/rugged-radio-coating-is-the-product.md?raw": {
-    "file": "assets/rugged-radio-coating-is-the-product-BaLsJZuo.js",
+    "file": "assets/rugged-radio-coating-is-the-product-DkZ-tR8j.js",
     "name": "rugged-radio-coating-is-the-product",
     "src": "src/content/insights/rugged-radio-coating-is-the-product.md?raw",
     "isDynamicEntry": true
@@ -440,7 +440,7 @@
     "isDynamicEntry": true
   },
   "src/content/insights/second-source-transfer-reorder.md?raw": {
-    "file": "assets/second-source-transfer-reorder-B7fUO0l7.js",
+    "file": "assets/second-source-transfer-reorder-DGx0PaTF.js",
     "name": "second-source-transfer-reorder",
     "src": "src/content/insights/second-source-transfer-reorder.md?raw",
     "isDynamicEntry": true
@@ -458,13 +458,13 @@
     "isDynamicEntry": true
   },
   "src/content/insights/smart-glasses-hinge-yield.md?raw": {
-    "file": "assets/smart-glasses-hinge-yield-DvtCYpFF.js",
+    "file": "assets/smart-glasses-hinge-yield-B5uYhTw-.js",
     "name": "smart-glasses-hinge-yield",
     "src": "src/content/insights/smart-glasses-hinge-yield.md?raw",
     "isDynamicEntry": true
   },
   "src/content/insights/telecom-impedance-and-shield-cans.md?raw": {
-    "file": "assets/telecom-impedance-and-shield-cans-cHWLI4g7.js",
+    "file": "assets/telecom-impedance-and-shield-cans-7hD0n2LN.js",
     "name": "telecom-impedance-and-shield-cans",
     "src": "src/content/insights/telecom-impedance-and-shield-cans.md?raw",
     "isDynamicEntry": true
@@ -476,7 +476,7 @@
     "isDynamicEntry": true
   },
   "src/content/insights/transmitter-board-seal-not-opamp.md?raw": {
-    "file": "assets/transmitter-board-seal-not-opamp-DHKj1GAO.js",
+    "file": "assets/transmitter-board-seal-not-opamp-DZc6Q9FK.js",
     "name": "transmitter-board-seal-not-opamp",
     "src": "src/content/insights/transmitter-board-seal-not-opamp.md?raw",
     "isDynamicEntry": true
@@ -500,7 +500,7 @@
     "isDynamicEntry": true
   },
   "src/content/insights/wearable-no-room-for-a-second-attempt.md?raw": {
-    "file": "assets/wearable-no-room-for-a-second-attempt-z16n7RSG.js",
+    "file": "assets/wearable-no-room-for-a-second-attempt-CjW4Dm2v.js",
     "name": "wearable-no-room-for-a-second-attempt",
     "src": "src/content/insights/wearable-no-room-for-a-second-attempt.md?raw",
     "isDynamicEntry": true
@@ -512,7 +512,7 @@
     "isDynamicEntry": true
   },
   "src/content/insights/what-is-hmlv-pcba.md?raw": {
-    "file": "assets/what-is-hmlv-pcba-UnyOs_MA.js",
+    "file": "assets/what-is-hmlv-pcba-sXf6NSLJ.js",
     "name": "what-is-hmlv-pcba",
     "src": "src/content/insights/what-is-hmlv-pcba.md?raw",
     "isDynamicEntry": true
@@ -542,13 +542,13 @@
     "isDynamicEntry": true
   },
   "src/data/families/bess.json": {
-    "file": "assets/bess-C38_84PS.js",
+    "file": "assets/bess-CNahpNvs.js",
     "name": "bess",
     "src": "src/data/families/bess.json",
     "isDynamicEntry": true
   },
   "src/data/families/car-audio.json": {
-    "file": "assets/car-audio-aNooaXNQ.js",
+    "file": "assets/car-audio-BGm49DMe.js",
     "name": "car-audio",
     "src": "src/data/families/car-audio.json",
     "isDynamicEntry": true
@@ -638,7 +638,7 @@
     "isDynamicEntry": true
   },
   "src/data/families/off-highway.json": {
-    "file": "assets/off-highway-BA50gIuc.js",
+    "file": "assets/off-highway-DCM2wqcY.js",
     "name": "off-highway",
     "src": "src/data/families/off-highway.json",
     "isDynamicEntry": true
@@ -662,7 +662,7 @@
     "isDynamicEntry": true
   },
   "src/data/families/power-tool.json": {
-    "file": "assets/power-tool-CvPTxH_l.js",
+    "file": "assets/power-tool-CVjypjbu.js",
     "name": "power-tool",
     "src": "src/data/families/power-tool.json",
     "isDynamicEntry": true
@@ -680,13 +680,13 @@
     "isDynamicEntry": true
   },
   "src/data/families/rugged-radio.json": {
-    "file": "assets/rugged-radio-29slW_2v.js",
+    "file": "assets/rugged-radio-CVocXPyV.js",
     "name": "rugged-radio",
     "src": "src/data/families/rugged-radio.json",
     "isDynamicEntry": true
   },
   "src/data/families/sensors.json": {
-    "file": "assets/sensors-kvYk6z0m.js",
+    "file": "assets/sensors-Bnzz7xHH.js",
     "name": "sensors",
     "src": "src/data/families/sensors.json",
     "isDynamicEntry": true
@@ -740,13 +740,13 @@
     "isDynamicEntry": true
   },
   "src/data/families/wearables.json": {
-    "file": "assets/wearables-V2CBAob_.js",
+    "file": "assets/wearables-CU1nAZPd.js",
     "name": "wearables",
     "src": "src/data/families/wearables.json",
     "isDynamicEntry": true
   },
   "src/pages/ApplicationFamilyPage.jsx": {
-    "file": "assets/ApplicationFamilyPage-CkP55EEr.js",
+    "file": "assets/ApplicationFamilyPage-CDn2SPHR.js",
     "name": "ApplicationFamilyPage",
     "src": "src/pages/ApplicationFamilyPage.jsx",
     "isDynamicEntry": true,
@@ -757,7 +757,7 @@
     ]
   },
   "src/pages/ApplicationsPage.jsx": {
-    "file": "assets/ApplicationsPage-C9VDgTkv.js",
+    "file": "assets/ApplicationsPage-BcJRZoo2.js",
     "name": "ApplicationsPage",
     "src": "src/pages/ApplicationsPage.jsx",
     "isDynamicEntry": true,
@@ -769,7 +769,7 @@
     ]
   },
   "src/pages/ArticlePage.jsx": {
-    "file": "assets/ArticlePage-CZpALAGC.js",
+    "file": "assets/ArticlePage-h7aJvAZ0.js",
     "name": "ArticlePage",
     "src": "src/pages/ArticlePage.jsx",
     "isDynamicEntry": true,
@@ -780,7 +780,7 @@
     ]
   },
   "src/pages/AssemblyPage.jsx": {
-    "file": "assets/AssemblyPage-C8n4YHba.js",
+    "file": "assets/AssemblyPage-CxYuvUBy.js",
     "name": "AssemblyPage",
     "src": "src/pages/AssemblyPage.jsx",
     "isDynamicEntry": true,
@@ -791,7 +791,7 @@
     ]
   },
   "src/pages/CapabilitiesPage.jsx": {
-    "file": "assets/CapabilitiesPage-DBZpfPst.js",
+    "file": "assets/CapabilitiesPage-9Bl5AeSS.js",
     "name": "CapabilitiesPage",
     "src": "src/pages/CapabilitiesPage.jsx",
     "isDynamicEntry": true,
@@ -802,7 +802,7 @@
     ]
   },
   "src/pages/CompanyPage.jsx": {
-    "file": "assets/CompanyPage-CfAvwlRM.js",
+    "file": "assets/CompanyPage-Dg3eATUu.js",
     "name": "CompanyPage",
     "src": "src/pages/CompanyPage.jsx",
     "isDynamicEntry": true,
@@ -813,19 +813,19 @@
     ]
   },
   "src/pages/CookiePage.jsx": {
-    "file": "assets/CookiePage-D_2JE6sn.js",
+    "file": "assets/CookiePage-Bk8M65uO.js",
     "name": "CookiePage",
     "src": "src/pages/CookiePage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-BVCGGcO4.js",
+      "_LegalShell-BgKLaUdw.js",
       "_icons-DPm0nMD3.js",
       "index.html"
     ]
   },
   "src/pages/DefenceRoboticsPage.jsx": {
-    "file": "assets/DefenceRoboticsPage-qZp1pzKA.js",
+    "file": "assets/DefenceRoboticsPage-CdXmsLiD.js",
     "name": "DefenceRoboticsPage",
     "src": "src/pages/DefenceRoboticsPage.jsx",
     "isDynamicEntry": true,
@@ -837,7 +837,7 @@
     ]
   },
   "src/pages/InsightsPage.jsx": {
-    "file": "assets/InsightsPage-OTRQY0nA.js",
+    "file": "assets/InsightsPage-mxCTCDpf.js",
     "name": "InsightsPage",
     "src": "src/pages/InsightsPage.jsx",
     "isDynamicEntry": true,
@@ -848,19 +848,19 @@
     ]
   },
   "src/pages/PrivacyPage.jsx": {
-    "file": "assets/PrivacyPage-ClqvyvYz.js",
+    "file": "assets/PrivacyPage-BeKCGTQO.js",
     "name": "PrivacyPage",
     "src": "src/pages/PrivacyPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-BVCGGcO4.js",
+      "_LegalShell-BgKLaUdw.js",
       "index.html",
       "_icons-DPm0nMD3.js"
     ]
   },
   "src/pages/RfqPage.jsx": {
-    "file": "assets/RfqPage-CTCok2H6.js",
+    "file": "assets/RfqPage-D7tCoFZ1.js",
     "name": "RfqPage",
     "src": "src/pages/RfqPage.jsx",
     "isDynamicEntry": true,
@@ -871,7 +871,7 @@
     ]
   },
   "src/pages/ScenarioHubPage.jsx": {
-    "file": "assets/ScenarioHubPage-eSuFdg4n.js",
+    "file": "assets/ScenarioHubPage-WBqS1dU2.js",
     "name": "ScenarioHubPage",
     "src": "src/pages/ScenarioHubPage.jsx",
     "isDynamicEntry": true,
@@ -883,19 +883,19 @@
     ]
   },
   "src/pages/TermsPage.jsx": {
-    "file": "assets/TermsPage-BIfizvE4.js",
+    "file": "assets/TermsPage-CqnF6dQG.js",
     "name": "TermsPage",
     "src": "src/pages/TermsPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-BVCGGcO4.js",
+      "_LegalShell-BgKLaUdw.js",
       "index.html",
       "_icons-DPm0nMD3.js"
     ]
   },
   "src/pages/TopicPage.jsx": {
-    "file": "assets/TopicPage-Blb3hZAK.js",
+    "file": "assets/TopicPage-Dt9-WG05.js",
     "name": "TopicPage",
     "src": "src/pages/TopicPage.jsx",
     "isDynamicEntry": true,

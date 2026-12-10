@@ -804,7 +804,7 @@ Core facts:
 
 Process and manufacturing details:
 #### Coating here is a specification
-On a consumer board coating is often optional. On a field terminal it is the difference between a unit that survives a wet shift and one that comes back with corrosion under a shield can. That turns the masking drawing into the central document of the job: connectors, test points, pogo pads, antenna feeds, acoustic ports and any pressure-equalisation vent are defined as keep-outs before the first board is coated.
+On a consumer board coating is often optional. On a field terminal it is the difference between a unit that survives a wet shift and one that comes back with corrosion under a shield can. That turns the masking drawing into the central document of the job: connectors, test points, pogo pads, antenna feeds, acoustic ports and any pressure-equalization vent are defined as keep-outs before the first board is coated.
 The work itself is two passes over the field side with a cure between them for a specified thickness, then inspection under UV so a missed area is visible rather than assumed. It is hand labor with a mask, and it is quoted as its own line because a buyer comparing quotes across suppliers is usually comparing this line.
 What coating does not do is make the product waterproof. Water ingress is decided by the housing gasket, the keypad seal and the connector boots. Coating decides whether condensation and humidity kill the board that is already inside a sealed shell.
 
@@ -814,7 +814,7 @@ Rugged products also carry press-fit or castellated module joints and spring con
 Fine-pitch placement runs down to 01005 and 0.3 mm pitch where the design needs it, with SPI before reflow and AOI after it. On this family the inspection that gets the most attention is not the densest one — it is X-ray on the module and can pads, because those are the joints that fail in a pocket rather than on a bench.
 
 #### What stays with the buyer, without exception
-Radio alignment and calibration need a shielded room and the manufacturer’s service software. Protocol and waveform conformance need the network or the standard harness. Drop, vibration, ingress and salt-fog qualification need environmental chambers and a test house. Battery pack assembly, keypad overmoulding and housing sealing are mechanical work.
+Radio alignment and calibration need a shielded room and the manufacturer’s service software. Protocol and waveform conformance need the network or the standard harness. Drop, vibration, ingress and salt-fog qualification need environmental chambers and a test house. Battery pack assembly, keypad overmolding and housing sealing are mechanical work.
 What this floor provides is the assembly, the coating to an agreed drawing, the inspection records and the first-article evidence those qualification submissions ask for. On a program with an audit trail, that record set is worth more than a lower piece price, because a missing record turns a short qualification into a long one.
 
 #### Batch band, field maintenance and reorder rhythm
@@ -1088,7 +1088,7 @@ Programming and any functional check at board level are agreed per product. What
 
 #### Coating, and the housing that is not ours
 Tools live in dust, rain and the back of a van, so coating is common on the controller: applied here after inspection, with the motor tabs, battery contacts, programming pads and any thermal area masked by hand. On a gasketed tool the coating is the primary protection; on a potted one it is belt-and-braces.
-Potting, overmoulding and pressing the board into a housing are mechanical processes and sit outside this building, as does motor and gearbox assembly. If the design calls for the board encapsulated, that step belongs to whoever closes the tool.
+Potting, overmolding and pressing the board into a housing are mechanical processes and sit outside this building, as does motor and gearbox assembly. If the design calls for the board encapsulated, that step belongs to whoever closes the tool.
 Masking is real labor and it appears on the quote rather than in the margin. A design that keeps the tabs and the heatsink area clear of the coating keep-out gets cheaper on every run without anyone renegotiating anything.
 
 #### Batch size, and why the volume argument turns early
@@ -1098,7 +1098,7 @@ No market-size figure is used on this page. The claim is about the shape of the 
 
 Manufacturing limits and boundaries:
 - Motor, gearbox and switch test under load — a dynamometer or torque rig belongs at the tool brand’s end-of-line station.
-- Potting, overmoulding and closing the housing around the board.
+- Potting, overmolding and closing the housing around the board.
 - Volumes above roughly 10,000 sets a month, where a dedicated high-volume line wins on unit price.
 
 Frequently asked questions:
@@ -1464,7 +1464,7 @@ That makes the BOM review the recurring service rather than the first build: a l
 No market figure is used on this page. The fit rests on the order shape — a small round board, a few hundred pieces, a decade of production — and on nothing else.
 
 Manufacturing limits and boundaries:
-- Potting, encapsulation and any overmoulding of the assembled board — not done here.
+- Potting, encapsulation and any overmolding of the assembled board — not done here.
 - Pressure calibration, the 4–20 mA trim and any accuracy or drift statement — these need a pressure standard and belong to the sensor maker or a calibration lab.
 - Ingress, burst and leak testing of the assembled housing, and the IP rating that comes from it.
 - Hazardous-area certification (ATEX, IECEx) and the documentation behind it.
@@ -1503,7 +1503,7 @@ Panelization matters more here than on a normal board: a rigid-flex panel with t
 #### Underfill is a design decision, never an assumption
 Underfill and staking on a wearable are agreed per design at DFM, with the material and the dispense pattern written into the process specification. They are not something to discover on the quotation, and they are not something we apply because a package type usually gets it.
 Where a design does need it, the reason is nearly always the same: a large die on a small board that flexes, or a drop requirement the housing cannot absorb. Say which of the two applies and the answer is a process choice rather than a preference.
-Potting and overmoulding are outside what this floor does. A wearable that expects the board to be encapsulated before it goes into the case is a program for a shop that runs that cell.
+Potting and overmolding are outside what this floor does. A wearable that expects the board to be encapsulated before it goes into the case is a program for a shop that runs that cell.
 
 #### The tests this family usually needs and will not find here
 There is no in-house in-circuit or functional test, so a wearable program that expects the assembler to prove the radio works has the wrong supplier. Bluetooth or antenna validation needs a shielded room and a test set; the firmware pass criteria belong to the brand anyway.
@@ -1517,7 +1517,7 @@ No shipment or market figure is used on this page. The fit is the order shape an
 
 Manufacturing limits and boundaries:
 - In-circuit and functional test at volume, plus any Bluetooth, antenna or RF validation of the finished device.
-- Potting, overmoulding, and any IP-rating, drop or tumble test of the assembled product.
+- Potting, overmolding, and any IP-rating, drop or tumble test of the assembled product.
 - Skin-contact biocompatibility, and battery-pack certification such as UN 38.3 or IEC 62133.
 - Batches in the tens of thousands, where test coverage and not placement decides the price.
 
@@ -1716,7 +1716,7 @@ That gap is worth stating plainly at the inquiry rather than discovering at the 
 
 #### What is not measured: watts, distortion, noise, efficiency
 There is no audio analyzer, no dummy load and no electronic load bank on this floor. Power output, total harmonic distortion, signal-to-noise, damping factor, efficiency and idle current are numbers that come from the customer’s own test setup or a test house — none of them is measured here.
-The same applies at the other end of the signal chain. There is no acoustic measurement, no DSP tuning and no verification of a crossover or equaliser curve; those are the brand’s voicing decisions and they live with whoever owns the sound.
+The same applies at the other end of the signal chain. There is no acoustic measurement, no DSP tuning and no verification of a crossover or equalizer curve; those are the brand’s voicing decisions and they live with whoever owns the sound.
 EMC is not measured either. A switching amplifier is an emitter, and the compliance work — conducted and radiated limits for a 12 V retail accessory — is a test-house activity with a report at the end. No pre-compliance scan happens here.
 
 #### Five hundred to five thousand pieces, and the variants are the trap
@@ -2223,7 +2223,7 @@ That last point is the whole subject of this note. Adding a second source is a r
 
 ### Why a reorder is cheap, in one line
 
-The fixed work is already done. Everything a first order pays for once — the stencil, the machine program, the feeder kitting, the first article, the AOI and X-ray recipes, the coating mask — is amortised across the first batch and then runs free on the next one, provided the revision does not move. The reorder note (/insights/why-the-second-run-costs-less.html) lists the four things that have to stay unchanged for that to hold.
+The fixed work is already done. Everything a first order pays for once — the stencil, the machine program, the feeder kitting, the first article, the AOI and X-ray recipes, the coating mask — is amortized across the first batch and then runs free on the next one, provided the revision does not move. The reorder note (/insights/why-the-second-run-costs-less.html) lists the four things that have to stay unchanged for that to hold.
 
 So when someone says a second source quoted "the same unit price", check what is inside it. If the second source quoted a unit price that already assumes the tooling exists, that price is a guess.
 
@@ -2675,7 +2675,7 @@ Source: https://tenmaypcba.com/insights/bess-bms-pcba-manufacturing-risks.html
 Published: 2026-11-26
 Summary: Industrial energy storage systems operate at 800V to 1500V DC. Three manufacturing details decide whether a BMS board survives field life: creepage spacing, thermal profile on heavy copper, and voiding under high-current MOSFETs.
 
-In industrial Battery Energy Storage Systems (BESS) and commercial containerised battery racks, system bus voltages operate between 800 V and 1500 V DC. At these voltage levels, a Battery Management System (BMS) board does not fail because of passive placement errors; it fails because of unmanaged electrical clearance, uneven reflow on heavy copper planes, or voiding under high-current power switches.
+In industrial Battery Energy Storage Systems (BESS) and commercial containerized battery racks, system bus voltages operate between 800 V and 1500 V DC. At these voltage levels, a Battery Management System (BMS) board does not fail because of passive placement errors; it fails because of unmanaged electrical clearance, uneven reflow on heavy copper planes, or voiding under high-current power switches.
 
 For hardware engineering leads specifying BMS manufacturing partners, three critical process controls decide field reliability.
 
@@ -2742,7 +2742,7 @@ Unit PCBA Price = (Bare PCB Cost / Panel Yield)
 Tenmay does not fabricate bare circuit boards in-house. Like most specialized SMT assembly houses in Shenzhen, bare boards are procured from audited, ISO-certified fabrication partner plants and inspected upon receipt.
 
 The bare board price quoted to you is governed by three physical drivers:
-- Panel utilization: Standard production panels are typically 400 × 500 mm or 500 × 600 mm. If your rectangular board or panel array leaves 30% waste margin at the rail edges, you pay for that unutilised FR4.
+- Panel utilization: Standard production panels are typically 400 × 500 mm or 500 × 600 mm. If your rectangular board or panel array leaves 30% waste margin at the rail edges, you pay for that unutilized FR4.
 - Layer count and laminate: A standard 4-layer FR-4 board with 1 oz copper (35 µm) sets the pricing baseline. High-Tg laminates (Tg 170°C+), Rogers high-frequency substrates, or heavy copper (2 oz / 3 oz) for power stages increase base laminate cost proportionally.
 - Surface finish: Lead-free HASL is the most economical finish; ENIG (electroless nickel immersion gold) adds roughly 10% to 15% to bare board fabrication costs, but is mandatory for 0.30 mm fine-pitch ICs, BGAs, and 01005 passives to maintain planar pad coplanarity.
 
@@ -3286,7 +3286,7 @@ At 1,000 to 10,000 pcs the family is in a genuine price fight, and it is worth u
 
 Two levers that are real at this volume:
 
-- Panel design and depanelisation. Long thin boards and heavy copper want a panel that carries them flat.
+- Panel design and depanelization. Long thin boards and heavy copper want a panel that carries them flat.
 - One stencil, one profile, held across the year. The cheapest way to lose the cent you saved is a re-tooled batch that fails at the appliance line.
 
 ### Where this floor stops
@@ -3317,7 +3317,7 @@ That combination — low volume, high scrutiny, constant revision — decides wh
 
 ### Small batches are the product
 
-Instrument makers sometimes apologise for ordering fifty. There is nothing to apologise for: fifty pieces with four revisions a year is a normal instrument program, and it is the shape this floor is built for. The cost structure is the one described in why fifty pieces cost more per board (/insights/fifty-piece-run-cost.html) — setup amortised over fifty.
+Instrument makers sometimes apologize for ordering fifty. There is nothing to apologize for: fifty pieces with four revisions a year is a normal instrument program, and it is the shape this floor is built for. The cost structure is the one described in why fifty pieces cost more per board (/insights/fifty-piece-run-cost.html) — setup amortized over fifty.
 
 What makes it work is that the revisions are cheap. A stencil change and a re-profile on a fifty-piece run is a few hundred dollars; the same change on a five-thousand-piece run with tooling and test fixtures is a different conversation. A supplier who cannot do a fifty-piece revision economically will make you live with the design you have, which is worse for the instrument than the unit price is good.
 
@@ -3417,7 +3417,7 @@ Source: https://tenmaypcba.com/insights/led-receiver-card-ribbon-headers.html
 Published: 2026-11-19
 Summary: A cabinet card is cheap, long, and covered in headers that get cycled during install. The connector and the through-hole fill decide the field failure; placement is the step everyone watches instead.
 
-An LED display is a wall of identical cabinets, each with one or more receiver cards and a sender card upstream. The receiver card is long and narrow, usually with eight or more ribbon headers along its edge feeding hub boards, and it is ordered in thousands because the wall is measured in square metres.
+An LED display is a wall of identical cabinets, each with one or more receiver cards and a sender card upstream. The receiver card is long and narrow, usually with eight or more ribbon headers along its edge feeding hub boards, and it is ordered in thousands because the wall is measured in square meters.
 
 The card is simple and cheap. That is exactly the problem: on a part this cheap, the only visible variable is price, and the only invisible variable is the process — which is why the failure this family produces is almost always the same one.
 
@@ -3435,7 +3435,7 @@ An AOI pass rate says nothing about any of those three. A pull test on the first
 
 At 1,000 to 10,000 pcs, the economics are dominated by material and yield. Which changes the honest advice: the lever here is not negotiation, it is the panel design and the process stability.
 
-- Panelization matters more than on any other family. Long boards with a high header count want a panel that carries them flat through reflow and depanelisation.
+- Panelization matters more than on any other family. Long boards with a high header count want a panel that carries them flat through reflow and depanelization.
 - One stencil revision, held. A card that is re-tooled between batches at this price point is a batch that will differ.
 - Coating, if specified, is a cost you should interrogate. Outdoor cabinets usually want it; indoor rental walls often do not. Coating eight headers correctly means masking eight headers, and that labor is real.
 
@@ -3694,7 +3694,7 @@ Between those two points, a high-mix floor is the right counterpart, and the thi
 ### Where this floor stops
 
 - Motor, gearbox and switch test under load. A dynamometer or torque rig belongs at the tool brand's end-of-line station.
-- Potting, overmoulding and closing the housing around the board.
+- Potting, overmolding and closing the housing around the board.
 - Tool-level safety or regulatory testing — the certification belongs to the finished tool.
 - Volumes above roughly 10,000 sets a month, where a dedicated line wins.
 
@@ -3797,7 +3797,7 @@ That is a different kind of question, and it is one an assembly floor can actual
 
 Repeatability on this family is produced by four things, none of which is exotic:
 
-- One panel, many boards. Circular joint boards are usually panelized with breakaway tabs or routed with v-cuts. How they are depanelised — and how much stress that puts on the parts nearest the edge — varies by operator unless the method is written down.
+- One panel, many boards. Circular joint boards are usually panelized with breakaway tabs or routed with v-cuts. How they are depanelized — and how much stress that puts on the parts nearest the edge — varies by operator unless the method is written down.
 - Same paste, same print. A single stencil revision, printed with the same parameters, lot to lot. A print that drifts changes the fillet on the bridge devices and the thermal path under them.
 - Same reflow, measured. The profile is developed per board and recorded, so that a reorder six months later starts from a number rather than from memory.
 - Same inspection criteria. A board that passes on a Tuesday and would fail on a Friday is not a board; it is an opinion.
@@ -3826,7 +3826,7 @@ One practical note for a prototype program: at these volumes, the cost of a revi
 
 ### What to send for a quote
 
-Gerber with the panelization, the stack-up, the BOM with the bridge devices named by package, the centroid, the motor and encoder connector drawing, the inspection callout for the bridge joints, and the quantity in boards and in sets. Also say how the boards will be depanelised if you have a preference, because otherwise it will be decided here.
+Gerber with the panelization, the stack-up, the BOM with the bridge devices named by package, the centroid, the motor and encoder connector drawing, the inspection callout for the bridge joints, and the quantity in boards and in sets. Also say how the boards will be depanelized if you have a preference, because otherwise it will be decided here.
 
 The family page is robot joint and actuator boards (/applications/humanoid.html). For why a first run and a reorder price differently, see why the second run costs less (/insights/why-the-second-run-costs-less.html), and for the shape of a small-run quote, why fifty pieces cost more per board (/insights/fifty-piece-run-cost.html).
 
@@ -3875,7 +3875,7 @@ These are drawing decisions. They get executed here, and if the drawing is silen
 - RF alignment, power calibration and waveform conformance. These need a shielded room and the OEM's service software.
 - Drop, vibration, IP-rating and salt-fog qualification. These run at an environmental test house against the finished device.
 - AS9100, NADCAP processing and ITAR-registered handling for defense programs. ISO 9001 is what is held, and a program that requires more should know that before the inquiry.
-- Potting, overmoulding and closing the housing. Coating is applied here; the box is not assembled here.
+- Potting, overmolding and closing the housing. Coating is applied here; the box is not assembled here.
 
 ### What to send for a quote
 
@@ -3910,7 +3910,7 @@ On the assembly side, the parts that matter are the connector-to-flex joints at 
 Requirement: What it changes on the line · What it does not
 01005 population: Stencil aperture, paste type, placement accuracy, inspection method · Whether the design needed 01005 at all
 Optical keep-out: Masking before coating, handling discipline, no-wash chemistry · Lens alignment, which is the optics partner's step
-Rigid-flex: Panel support, depanelisation method, connector handling · Hinge life, which is a design margin question
+Rigid-flex: Panel support, depanelization method, connector handling · Hinge life, which is a design margin question
 
 The honest observation about 01005 is that it is a yield cost paid for a space problem. Where the layout allows 0201, 0201 is cheaper and yields better; where it does not, the process has to be built for 01005 rather than borrowed from a 0201 job.
 
@@ -3925,7 +3925,7 @@ Two things are worth saying plainly to anyone building AI glasses:
 
 - Camera module alignment, image tuning and display calibration. These need the optics and the tuning rig.
 - Acoustic tuning, drop testing and IP-rating qualification for the finished frame.
-- Potting, overmoulding and final assembly of the temple. Coating is applied here; the frame is not assembled here.
+- Potting, overmolding and final assembly of the temple. Coating is applied here; the frame is not assembled here.
 - Any Bluetooth, antenna or RF measurement.
 
 ### What to send for a quote
@@ -3971,7 +3971,7 @@ A line that has built this family before asks about the can style and the press-
 
 ### Volume: a few hundred boards is the honest band
 
-Telecom programs here run 100 to 1,000 sets, and that is deliberate rather than a limitation to apologise for. Carrier-grade volumes in the tens of thousands belong with a dedicated-line EMS, where the test strategy and the automation are built around one product.
+Telecom programs here run 100 to 1,000 sets, and that is deliberate rather than a limitation to apologize for. Carrier-grade volumes in the tens of thousands belong with a dedicated-line EMS, where the test strategy and the automation are built around one product.
 
 What an assembly floor cannot do at this band is substitute for a test house. There is no in-circuit test, no functional test, and no RF alignment or calibration here. Carrier qualification, NEBS or operator approval testing is not performed here either. If your acceptance plan assumes the assembler proves a line card works, the plan is mis-assigned and the fix is cheaper before the purchase order than after.
 
@@ -4067,7 +4067,7 @@ The defect cost on this family is not the board. It is the labor to open a housi
 
 Three steps sit outside this building, and each of them is a place where a program can quietly fail:
 
-- Potting, encapsulation and any overmoulding of the assembled board. Not done here. A transmitter that depends on a potted cavity is a design that depends on a process this floor does not run, and the partner who does it needs to be in the plan from the first prototype.
+- Potting, encapsulation and any overmolding of the assembled board. Not done here. A transmitter that depends on a potted cavity is a design that depends on a process this floor does not run, and the partner who does it needs to be in the plan from the first prototype.
 - Pressure calibration, the 4–20 mA trim and any accuracy or drift statement. These need a pressure standard; they belong to the sensor maker or a calibration lab.
 - Ingress, burst and leak testing of the assembled housing, and the IP rating that comes out of it. Also hazardous-area certification such as ATEX or IECEx, and the documentation behind it.
 
@@ -4111,7 +4111,7 @@ Three things set the yield ceiling, and none of them is the placement head:
 
 - Stencil aperture for 01005. A paste deposit that is a little large bridges; a little small leaves an open. The window is narrow and it is a stencil decision.
 - Paste type and reflow. Fine-powder paste and a profile developed for that board. Reusing a profile from a 0402 product is the most common cause of a batch that "should have worked".
-- Support and depanelisation. Thin boards, often 0.6 mm or less, with a rigid-flex attached. Flexing during depanel is a cracked joint that passes inspection.
+- Support and depanelization. Thin boards, often 0.6 mm or less, with a rigid-flex attached. Flexing during depanel is a cracked joint that passes inspection.
 
 That is why the sensible question to ask an assembler is not "what is your placement accuracy" but "what is your 01005 process, and show me the last board you ran with it".
 
@@ -4127,7 +4127,7 @@ A wearable has an unusually test-hungry design and an unusually thin test story 
 
 - In-circuit and functional test at volume. There is no ICT and no FCT.
 - Bluetooth, antenna or RF validation of the finished device.
-- Potting, overmoulding, IP-rating, drop and tumble testing.
+- Potting, overmolding, IP-rating, drop and tumble testing.
 - Skin-contact biocompatibility, and battery-pack certification such as UN 38.3 or IEC 62133.
 
 What is available: assembly, SPI, AOI, X-ray where the design calls for it, coating with masking, and a lot record. For a program whose acceptance criteria lean on functional test, that gap has to be closed with a fixture you own — the arrangement in what to do when your assembler has no in-circuit test (/insights/in-circuit-test-outsourcing.html).
@@ -4140,7 +4140,7 @@ Knowing that crossover in advance is what stops a program from being moved mid-q
 
 ### What to send for a quote
 
-Gerber with the stack-up and the rigid-flex construction, the BOM with the 01005 parts and the fine-pitch device named, the centroid, the underfill and coating callouts with the mask list, the depanelisation method if you have one, and the quantity. At 500 to 5,000 sets a build is three working days from kitted parts.
+Gerber with the stack-up and the rigid-flex construction, the BOM with the 01005 parts and the fine-pitch device named, the centroid, the underfill and coating callouts with the mask list, the depanelization method if you have one, and the quantity. At 500 to 5,000 sets a build is three working days from kitted parts.
 
 The family page is wearables and hearables boards (/applications/wearables.html). For the package decision, 01005 vs 0201 (/insights/01005-vs-0201.html); for the process ceilings, what limits 01005 placement yield (/insights/01005-placement-what-limits-yield.html); and for the hinge-and-flex version of the same problem, AI glasses and the hinge (/insights/smart-glasses-hinge-yield.html).
 
@@ -4465,7 +4465,7 @@ Send in this order — it gets you a faster, more accurate answer:
 - Gerber (RS-274X or ODB++) — or the centroid first if you want panelization feedback early
 - Centroid / pick-and-place (csv)
 - Quantity, target date, and which order model you are leaning toward
-- Anything unusual: controlled impedance, press-fit, potting, retail packaging, serialisation
+- Anything unusual: controlled impedance, press-fit, potting, retail packaging, serialization
 
 A DFM answer and an itemized price should come back within one working day. If it does not, that is information about how the program will run.
 
@@ -4846,7 +4846,7 @@ The physical difficulty on this family is access. A board small enough to be hea
 Two practical consequences:
 
 - Test points are a DFM item. If they are not on the Gerber in accessible locations, the fixture discussion is over before it starts. Raise it with the layout.
-- Panellisation decides whether test is cheap or expensive. Testing in panel form is generally faster; testing after depanelisation means handling a small board with a connector on it. Ask which one the fixture assumes.
+- Panellisation decides whether test is cheap or expensive. Testing in panel form is generally faster; testing after depanelization means handling a small board with a connector on it. Ask which one the fixture assumes.
 
 ### Coating and potting are not the same decision
 
@@ -4854,7 +4854,7 @@ Buyers often use the two words interchangeably, and they should not.
 
 Method: Protects against · Cost · Reversible · Where it fits
 Conformal coating: Humidity, condensation, some contamination · Lower; a mask drawing and a spray or dip step · With effort · Boards that may need rework, larger boards
-Full potting: Immersion, vibration, thermal cycling, mechanical shock · Higher; compound, mould or housing, cure time · No · Small boards in harsh locations — this family
+Full potting: Immersion, vibration, thermal cycling, mechanical shock · Higher; compound, mold or housing, cure time · No · Small boards in harsh locations — this family
 
 On a bumper-mounted board the case for potting is strong. The cost is that you have moved the entire quality burden earlier in the process, and you cannot inspect your way out of it afterwards.
 
@@ -5136,7 +5136,7 @@ Robot vacuum is the densest family on this site: 01005 passives, 0.3 mm IC pitch
 
 ### What ICT actually measures
 
-An in-circuit test fixture lands probes on every net through a bed-of-nails interface. It measures connectivity, component presence, component value within tolerance, and orientation for polarised parts. It catches an open joint, a missing part, a wrong value, a reversed diode.
+An in-circuit test fixture lands probes on every net through a bed-of-nails interface. It measures connectivity, component presence, component value within tolerance, and orientation for polarized parts. It catches an open joint, a missing part, a wrong value, a reversed diode.
 
 What ICT does not do is prove the product works. It cannot see a firmware fault, a marginal sensor alignment, a motor driver that only fails under load, or a thermal problem. Those belong to functional test, which is a different fixture and a different specification.
 
@@ -5762,7 +5762,7 @@ Design for manufacture is usually described as a set of rules. In practice it is
 
 1. Aperture and pad geometry against the smallest part. A 01005 chip and a 0.3 mm-pitch IC do not share a paste strategy. Apertures that suit one starve or bridge the other. This is the check that most often produces a design change, because it is a drawing edit rather than a component change.
 
-2. Panelization and breakaway. How the board is arrayed decides how many fit through the line per pass, whether the assembly can be depanelised without stressing joints, and where the fiducials go. A board can be perfectly designed and panel badly: mouse-bites in the wrong place, no rail to clamp, tooling holes absent.
+2. Panelization and breakaway. How the board is arrayed decides how many fit through the line per pass, whether the assembly can be depanelized without stressing joints, and where the fiducials go. A board can be perfectly designed and panel badly: mouse-bites in the wrong place, no rail to clamp, tooling holes absent.
 
 3. Fiducials and local references. Global fiducials for the panel, local ones for fine-pitch parts. Missing references mean the machine places by board outline and the accuracy you paid for is not used.
 
@@ -5961,7 +5961,7 @@ Last reviewed: 2026-11-17 · Send the BOM and Gerber for a DFM read: WhatsApp (h
 
 Source: https://tenmaypcba.com/insights/what-is-hmlv-pcba.html
 Published: 2026-11-07
-Summary: HMLV is a production model that happens to be measured in batch size. The cost difference comes from setup amortisation and changeover time, and both can be measured.
+Summary: HMLV is a production model that happens to be measured in batch size. The cost difference comes from setup amortization and changeover time, and both can be measured.
 
 HMLV stands for high-mix, low-volume. It describes a production model where a factory runs many different products in small batches, rather than one product in large batches. The cost of HMLV comes from setup and changeover being repeated far more often; the benefit is that a small order can be built at all.
 
@@ -6228,7 +6228,7 @@ Line changeover: Previous product off, new one on: cleaning, setup verification,
 Kitting and material verification: Reels counted against the BOM, part markings checked, wrong reel caught before it runs · Partly
 Process documentation: The setup record — paste type, reflow profile, nozzle choice — that lets the job repeat · No
 
-Divide that list by fifty and the number looks alarming next to a five-thousand-piece unit price. Divide it by the same list over five thousand and it nearly disappears. On a high-mix floor, programming and changeover dominate the fixed side; on a single-product line they effectively vanish because they are paid once and amortised for years.
+Divide that list by fifty and the number looks alarming next to a five-thousand-piece unit price. Divide it by the same list over five thousand and it nearly disappears. On a high-mix floor, programming and changeover dominate the fixed side; on a single-product line they effectively vanish because they are paid once and amortized for years.
 
 ### How much of the gap is just division?
 
