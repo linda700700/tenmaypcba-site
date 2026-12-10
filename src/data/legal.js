@@ -4,7 +4,7 @@
  * search across three files.
  *
  * These pages describe what the site actually does today: a quote form that
- * posts to our inquiry intake, a one-time tokenised upload page for Gerber and
+ * posts to our inquiry intake, a one-time tokenized upload page for Gerber and
  * BOM, Google Analytics 4 behind a consent default of "denied", and no
  * advertising or cross-site tracking.
  * If any of that changes, this file and the cookie table are what to update.

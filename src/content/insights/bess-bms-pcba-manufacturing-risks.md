@@ -10,7 +10,7 @@ coverThumb: "/assets/images/scene-bess.webp"
 coverAlt: "Battery energy storage system (BESS) high-voltage battery management board assembly"
 ---
 
-In industrial Battery Energy Storage Systems (BESS) and commercial containerised battery racks, system bus voltages operate between 800 V and 1500 V DC. At these voltage levels, a Battery Management System (BMS) board does not fail because of passive placement errors; it fails because of unmanaged electrical clearance, uneven reflow on heavy copper planes, or voiding under high-current power switches.
+In industrial Battery Energy Storage Systems (BESS) and commercial containerized battery racks, system bus voltages operate between 800 V and 1500 V DC. At these voltage levels, a Battery Management System (BMS) board does not fail because of passive placement errors; it fails because of unmanaged electrical clearance, uneven reflow on heavy copper planes, or voiding under high-current power switches.
 
 For hardware engineering leads specifying BMS manufacturing partners, three critical process controls decide field reliability.
 

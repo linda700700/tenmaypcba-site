@@ -28,7 +28,7 @@ Unit PCBA Price = (Bare PCB Cost / Panel Yield)
 Tenmay does not fabricate bare circuit boards in-house. Like most specialized SMT assembly houses in Shenzhen, bare boards are procured from audited, ISO-certified fabrication partner plants and inspected upon receipt.
 
 The bare board price quoted to you is governed by three physical drivers:
-- **Panel utilization**: Standard production panels are typically 400 × 500 mm or 500 × 600 mm. If your rectangular board or panel array leaves 30% waste margin at the rail edges, you pay for that unutilised FR4.
+- **Panel utilization**: Standard production panels are typically 400 × 500 mm or 500 × 600 mm. If your rectangular board or panel array leaves 30% waste margin at the rail edges, you pay for that unutilized FR4.
 - **Layer count and laminate**: A standard 4-layer FR-4 board with 1 oz copper (35 µm) sets the pricing baseline. High-Tg laminates (Tg 170°C+), Rogers high-frequency substrates, or heavy copper (2 oz / 3 oz) for power stages increase base laminate cost proportionally.
 - **Surface finish**: Lead-free HASL is the most economical finish; ENIG (electroless nickel immersion gold) adds roughly 10% to 15% to bare board fabrication costs, but is mandatory for 0.30 mm fine-pitch ICs, BGAs, and 01005 passives to maintain planar pad coplanarity.
 

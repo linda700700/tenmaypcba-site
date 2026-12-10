@@ -20,7 +20,7 @@ Three things set the yield ceiling, and none of them is the placement head:
 
 1. **Stencil aperture for 01005.** A paste deposit that is a little large bridges; a little small leaves an open. The window is narrow and it is a stencil decision.
 2. **Paste type and reflow.** Fine-powder paste and a profile developed for that board. Reusing a profile from a 0402 product is the most common cause of a batch that "should have worked".
-3. **Support and depanelisation.** Thin boards, often 0.6 mm or less, with a rigid-flex attached. Flexing during depanel is a cracked joint that passes inspection.
+3. **Support and depanelization.** Thin boards, often 0.6 mm or less, with a rigid-flex attached. Flexing during depanel is a cracked joint that passes inspection.
 
 That is why the sensible question to ask an assembler is not "what is your placement accuracy" but "what is your 01005 process, and show me the last board you ran with it".
 
@@ -36,7 +36,7 @@ A wearable has an unusually test-hungry design and an unusually thin test story 
 
 - **In-circuit and functional test at volume.** There is no ICT and no FCT.
 - **Bluetooth, antenna or RF validation** of the finished device.
-- **Potting, overmoulding, IP-rating, drop and tumble testing.**
+- **Potting, overmolding, IP-rating, drop and tumble testing.**
 - **Skin-contact biocompatibility, and battery-pack certification such as UN 38.3 or IEC 62133.**
 
 What is available: assembly, SPI, AOI, X-ray where the design calls for it, coating with masking, and a lot record. For a program whose acceptance criteria lean on functional test, that gap has to be closed with a fixture you own — the arrangement in [what to do when your assembler has no in-circuit test](/insights/in-circuit-test-outsourcing.html).
@@ -49,6 +49,6 @@ Knowing that crossover in advance is what stops a program from being moved mid-q
 
 ## What to send for a quote
 
-Gerber with the stack-up and the rigid-flex construction, the BOM with the 01005 parts and the fine-pitch device named, the centroid, the underfill and coating callouts with the mask list, the depanelisation method if you have one, and the quantity. At 500 to 5,000 sets a build is three working days from kitted parts.
+Gerber with the stack-up and the rigid-flex construction, the BOM with the 01005 parts and the fine-pitch device named, the centroid, the underfill and coating callouts with the mask list, the depanelization method if you have one, and the quantity. At 500 to 5,000 sets a build is three working days from kitted parts.
 
 The family page is [wearables and hearables boards](/applications/wearables.html). For the package decision, [01005 vs 0201](/insights/01005-vs-0201.html); for the process ceilings, [what limits 01005 placement yield](/insights/01005-placement-what-limits-yield.html); and for the hinge-and-flex version of the same problem, [AI glasses and the hinge](/insights/smart-glasses-hinge-yield.html).

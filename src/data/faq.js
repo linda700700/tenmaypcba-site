@@ -8,7 +8,7 @@
 export const FAQS = [
   {
     q: 'What exactly do you make — boards, or assemblies?',
-    a: 'Assemblies. We are a PCBA contract manufacturer: bare boards come from qualified partner fabs, and everything after that happens in our Shenzhen plant — paste print, placement, reflow, through-hole, hand and post-solder, conformal coating, depanelising, programming and inspection. We do not fabricate bare boards, and we do not describe ourselves as a PCB house.',
+    a: 'Assemblies. We are a PCBA contract manufacturer: bare boards come from qualified partner fabs, and everything after that happens in our Shenzhen plant — paste print, placement, reflow, through-hole, hand and post-solder, conformal coating, depanelizing, programming and inspection. We do not fabricate bare boards, and we do not describe ourselves as a PCB house.',
   },
   {
     q: 'How long have you been running, and what is the smallest batch you will take?',

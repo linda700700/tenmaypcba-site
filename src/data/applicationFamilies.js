@@ -1083,7 +1083,7 @@ export const FAMILIES = {
       {
         heading: 'Coating here is a specification',
         paras: [
-          'On a consumer board coating is often optional. On a field terminal it is the difference between a unit that survives a wet shift and one that comes back with corrosion under a shield can. That turns the masking drawing into the central document of the job: connectors, test points, pogo pads, antenna feeds, acoustic ports and any pressure-equalisation vent are defined as keep-outs before the first board is coated.',
+          'On a consumer board coating is often optional. On a field terminal it is the difference between a unit that survives a wet shift and one that comes back with corrosion under a shield can. That turns the masking drawing into the central document of the job: connectors, test points, pogo pads, antenna feeds, acoustic ports and any pressure-equalization vent are defined as keep-outs before the first board is coated.',
           'The work itself is two passes over the field side with a cure between them for a specified thickness, then inspection under UV so a missed area is visible rather than assumed. It is hand labor with a mask, and it is quoted as its own line because a buyer comparing quotes across suppliers is usually comparing this line.',
           'What coating does not do is make the product waterproof. Water ingress is decided by the housing gasket, the keypad seal and the connector boots. Coating decides whether condensation and humidity kill the board that is already inside a sealed shell.',
         ],
@@ -1099,7 +1099,7 @@ export const FAMILIES = {
       {
         heading: 'What stays with the buyer, without exception',
         paras: [
-          'Radio alignment and calibration need a shielded room and the manufacturer’s service software. Protocol and waveform conformance need the network or the standard harness. Drop, vibration, ingress and salt-fog qualification need environmental chambers and a test house. Battery pack assembly, keypad overmoulding and housing sealing are mechanical work.',
+          'Radio alignment and calibration need a shielded room and the manufacturer’s service software. Protocol and waveform conformance need the network or the standard harness. Drop, vibration, ingress and salt-fog qualification need environmental chambers and a test house. Battery pack assembly, keypad overmolding and housing sealing are mechanical work.',
           'What this floor provides is the assembly, the coating to an agreed drawing, the inspection records and the first-article evidence those qualification submissions ask for. On a program with an audit trail, that record set is worth more than a lower piece price, because a missing record turns a short qualification into a long one.',
         ],
       },
@@ -1454,7 +1454,7 @@ export const FAMILIES = {
     scene: {
       image: '/assets/images/scene-bess.webp',
       imageAlt:
-        'Containerised battery energy storage system at a solar farm, doors open to show racked battery modules and orange high-voltage cabling',
+        'Containerized battery energy storage system at a solar farm, doors open to show racked battery modules and orange high-voltage cabling',
       caption:
         'In the finished product: the modules behind that door are a BMU per pack, a rack BMS and a cluster controller — boards that spend their life at high voltage and are expected never to need anyone to open the door.',
     },
@@ -1566,7 +1566,7 @@ export const FAMILIES = {
         heading: 'Coating, and the housing that is not ours',
         paras: [
           'Tools live in dust, rain and the back of a van, so coating is common on the controller: applied here after inspection, with the motor tabs, battery contacts, programming pads and any thermal area masked by hand. On a gasketed tool the coating is the primary protection; on a potted one it is belt-and-braces.',
-          'Potting, overmoulding and pressing the board into a housing are mechanical processes and sit outside this building, as does motor and gearbox assembly. If the design calls for the board encapsulated, that step belongs to whoever closes the tool.',
+          'Potting, overmolding and pressing the board into a housing are mechanical processes and sit outside this building, as does motor and gearbox assembly. If the design calls for the board encapsulated, that step belongs to whoever closes the tool.',
           'Masking is real labor and it appears on the quote rather than in the margin. A design that keeps the tabs and the heatsink area clear of the coating keep-out gets cheaper on every run without anyone renegotiating anything.',
         ],
       },
@@ -1583,7 +1583,7 @@ export const FAMILIES = {
       heading: 'Where this floor is the wrong shop for a tool controller',
       items: [
         'Motor, gearbox and switch test under load — a dynamometer or torque rig belongs at the tool brand’s end-of-line station.',
-        'Potting, overmoulding and closing the housing around the board.',
+        'Potting, overmolding and closing the housing around the board.',
         'Volumes above roughly 10,000 sets a month, where a dedicated high-volume line wins on unit price.',
       ],
     },
@@ -2187,7 +2187,7 @@ export const FAMILIES = {
     limits: {
       heading: 'Where this floor is the wrong shop for a transmitter program',
       items: [
-        'Potting, encapsulation and any overmoulding of the assembled board — not done here.',
+        'Potting, encapsulation and any overmolding of the assembled board — not done here.',
         'Pressure calibration, the 4–20 mA trim and any accuracy or drift statement — these need a pressure standard and belong to the sensor maker or a calibration lab.',
         'Ingress, burst and leak testing of the assembled housing, and the IP rating that comes from it.',
         'Hazardous-area certification (ATEX, IECEx) and the documentation behind it.',
@@ -2250,7 +2250,7 @@ export const FAMILIES = {
         paras: [
           'Underfill and staking on a wearable are agreed per design at DFM, with the material and the dispense pattern written into the process specification. They are not something to discover on the quotation, and they are not something we apply because a package type usually gets it.',
           'Where a design does need it, the reason is nearly always the same: a large die on a small board that flexes, or a drop requirement the housing cannot absorb. Say which of the two applies and the answer is a process choice rather than a preference.',
-          'Potting and overmoulding are outside what this floor does. A wearable that expects the board to be encapsulated before it goes into the case is a program for a shop that runs that cell.',
+          'Potting and overmolding are outside what this floor does. A wearable that expects the board to be encapsulated before it goes into the case is a program for a shop that runs that cell.',
         ],
       },
       {
@@ -2274,7 +2274,7 @@ export const FAMILIES = {
       heading: 'Where this floor is the wrong shop for a wearable program',
       items: [
         'In-circuit and functional test at volume, plus any Bluetooth, antenna or RF validation of the finished device.',
-        'Potting, overmoulding, and any IP-rating, drop or tumble test of the assembled product.',
+        'Potting, overmolding, and any IP-rating, drop or tumble test of the assembled product.',
         'Skin-contact biocompatibility, and battery-pack certification such as UN 38.3 or IEC 62133.',
         'Batches in the tens of thousands, where test coverage and not placement decides the price.',
       ],
@@ -2485,7 +2485,7 @@ export const FAMILIES = {
       imageAlt:
         'Front axle of a tractor with chevron tires in a stubble field, a sealed cast aluminum controller and heavy connector bolted to the frame',
       caption:
-        'In the finished product: that sealed aluminum box on the frame is the machine controller — potted, connectorised and vibration tested, and both of those steps happen elsewhere.',
+        'In the finished product: that sealed aluminum box on the frame is the machine controller — potted, connectorized and vibration tested, and both of those steps happen elsewhere.',
     },
     h1: 'An off-highway controller is judged in a field, six months after it left the line',
     lede:
@@ -2605,7 +2605,7 @@ export const FAMILIES = {
         heading: 'What is not measured: watts, distortion, noise, efficiency',
         paras: [
           'There is no audio analyzer, no dummy load and no electronic load bank on this floor. Power output, total harmonic distortion, signal-to-noise, damping factor, efficiency and idle current are numbers that come from the customer’s own test setup or a test house — none of them is measured here.',
-          'The same applies at the other end of the signal chain. There is no acoustic measurement, no DSP tuning and no verification of a crossover or equaliser curve; those are the brand’s voicing decisions and they live with whoever owns the sound.',
+          'The same applies at the other end of the signal chain. There is no acoustic measurement, no DSP tuning and no verification of a crossover or equalizer curve; those are the brand’s voicing decisions and they live with whoever owns the sound.',
           'EMC is not measured either. A switching amplifier is an emitter, and the compliance work — conducted and radiated limits for a 12 V retail accessory — is a test-house activity with a report at the end. No pre-compliance scan happens here.',
         ],
       },

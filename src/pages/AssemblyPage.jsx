@@ -70,7 +70,7 @@ const TABS = [
     id: 'coating',
     label: 'Coating & finishing',
     intro:
-      'Conformal coating, potting, depanelising and programming — the steps between a working board and a shippable unit.',
+      'Conformal coating, potting, depanelizing and programming — the steps between a working board and a shippable unit.',
     steps: [
       { icon: ClipboardList, title: 'Masking plan', detail: 'Connectors, test points and contacts agreed' },
       { icon: Layers, title: 'Coating', detail: 'Selective spray or dip, acrylic / silicone / urethane' },

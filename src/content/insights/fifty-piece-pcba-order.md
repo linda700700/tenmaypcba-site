@@ -50,7 +50,7 @@ Send in this order — it gets you a faster, more accurate answer:
 2. **Gerber** (RS-274X or ODB++) — or the centroid first if you want panelization feedback early
 3. **Centroid / pick-and-place** (csv)
 4. Quantity, target date, and which order model you are leaning toward
-5. Anything unusual: controlled impedance, press-fit, potting, retail packaging, serialisation
+5. Anything unusual: controlled impedance, press-fit, potting, retail packaging, serialization
 
 A DFM answer and an itemized price should come back within one working day. If it does not, that is information about how the program will run.
 

@@ -4,7 +4,7 @@ seoTitle: "What Is HMLV in PCBA? Definition and Cost Impact"
 description: "HMLV means high-mix, low-volume PCBA: many part numbers, small batches each. What it changes, when it costs more than volume builds, and when it does not."
 date: 2026-11-07
 tags: HMLV, Costing, Production
-summary: "HMLV is a production model that happens to be measured in batch size. The cost difference comes from setup amortisation and changeover time, and both can be measured."
+summary: "HMLV is a production model that happens to be measured in batch size. The cost difference comes from setup amortization and changeover time, and both can be measured."
 cover: "/assets/images/feeder-kitting.webp"
 coverThumb: "/assets/images/feeder-kitting-thumb.webp"
 coverAlt: "Operator loading a component reel onto an SMT feeder cart, with racks of reels behind"

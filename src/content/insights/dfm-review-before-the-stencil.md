@@ -16,7 +16,7 @@ Design for manufacture is usually described as a set of rules. In practice it is
 
 **1. Aperture and pad geometry against the smallest part.** A 01005 chip and a 0.3 mm-pitch IC do not share a paste strategy. Apertures that suit one starve or bridge the other. This is the check that most often produces a design change, because it is a drawing edit rather than a component change.
 
-**2. Panelization and breakaway.** How the board is arrayed decides how many fit through the line per pass, whether the assembly can be depanelised without stressing joints, and where the fiducials go. A board can be perfectly designed and panel badly: mouse-bites in the wrong place, no rail to clamp, tooling holes absent.
+**2. Panelization and breakaway.** How the board is arrayed decides how many fit through the line per pass, whether the assembly can be depanelized without stressing joints, and where the fiducials go. A board can be perfectly designed and panel badly: mouse-bites in the wrong place, no rail to clamp, tooling holes absent.
 
 **3. Fiducials and local references.** Global fiducials for the panel, local ones for fine-pitch parts. Missing references mean the machine places by board outline and the accuracy you paid for is not used.
 

@@ -47,7 +47,7 @@ These are drawing decisions. They get executed here, and if the drawing is silen
 - **RF alignment, power calibration and waveform conformance.** These need a shielded room and the OEM's service software.
 - **Drop, vibration, IP-rating and salt-fog qualification.** These run at an environmental test house against the finished device.
 - **AS9100, NADCAP processing and ITAR-registered handling** for defense programs. ISO 9001 is what is held, and a program that requires more should know that before the inquiry.
-- **Potting, overmoulding and closing the housing.** Coating is applied here; the box is not assembled here.
+- **Potting, overmolding and closing the housing.** Coating is applied here; the box is not assembled here.
 
 ## What to send for a quote
 

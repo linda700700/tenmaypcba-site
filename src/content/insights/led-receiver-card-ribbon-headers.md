@@ -10,7 +10,7 @@ coverThumb: "/assets/images/scene-led-display-700w.webp"
 coverAlt: "Indoor LED video wall filling a mall atrium, cabinet grid visible across a blue and amber gradient, shoppers in silhouette below"
 ---
 
-An LED display is a wall of identical cabinets, each with one or more receiver cards and a sender card upstream. The receiver card is long and narrow, usually with eight or more ribbon headers along its edge feeding hub boards, and it is ordered in thousands because the wall is measured in square metres.
+An LED display is a wall of identical cabinets, each with one or more receiver cards and a sender card upstream. The receiver card is long and narrow, usually with eight or more ribbon headers along its edge feeding hub boards, and it is ordered in thousands because the wall is measured in square meters.
 
 The card is simple and cheap. That is exactly the problem: on a part this cheap, the only visible variable is price, and the only invisible variable is the process — which is why the failure this family produces is almost always the same one.
 
@@ -28,7 +28,7 @@ An AOI pass rate says nothing about any of those three. A pull test on the first
 
 At 1,000 to 10,000 pcs, the economics are dominated by material and yield. Which changes the honest advice: the lever here is not negotiation, it is the panel design and the process stability.
 
-- **Panelization matters more than on any other family.** Long boards with a high header count want a panel that carries them flat through reflow and depanelisation.
+- **Panelization matters more than on any other family.** Long boards with a high header count want a panel that carries them flat through reflow and depanelization.
 - **One stencil revision, held.** A card that is re-tooled between batches at this price point is a batch that will differ.
 - **Coating, if specified, is a cost you should interrogate.** Outdoor cabinets usually want it; indoor rental walls often do not. Coating eight headers correctly means masking eight headers, and that labor is real.
 

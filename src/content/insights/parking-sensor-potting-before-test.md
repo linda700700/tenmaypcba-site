@@ -37,7 +37,7 @@ The physical difficulty on this family is access. A board small enough to be hea
 Two practical consequences:
 
 - **Test points are a DFM item.** If they are not on the Gerber in accessible locations, the fixture discussion is over before it starts. Raise it with the layout.
-- **Panellisation decides whether test is cheap or expensive.** Testing in panel form is generally faster; testing after depanelisation means handling a small board with a connector on it. Ask which one the fixture assumes.
+- **Panellisation decides whether test is cheap or expensive.** Testing in panel form is generally faster; testing after depanelization means handling a small board with a connector on it. Ask which one the fixture assumes.
 
 ## Coating and potting are not the same decision
 
@@ -46,7 +46,7 @@ Buyers often use the two words interchangeably, and they should not.
 | Method | Protects against | Cost | Reversible | Where it fits |
 | --- | --- | --- | --- | --- |
 | Conformal coating | Humidity, condensation, some contamination | Lower; a mask drawing and a spray or dip step | With effort | Boards that may need rework, larger boards |
-| Full potting | Immersion, vibration, thermal cycling, mechanical shock | Higher; compound, mould or housing, cure time | No | Small boards in harsh locations — this family |
+| Full potting | Immersion, vibration, thermal cycling, mechanical shock | Higher; compound, mold or housing, cure time | No | Small boards in harsh locations — this family |
 
 On a bumper-mounted board the case for potting is strong. The cost is that you have moved the entire quality burden earlier in the process, and you cannot inspect your way out of it afterwards.
 

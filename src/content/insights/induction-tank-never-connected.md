@@ -50,7 +50,7 @@ At 1,000 to 10,000 pcs the family is in a genuine price fight, and it is worth u
 
 Two levers that are real at this volume:
 
-- **Panel design and depanelisation.** Long thin boards and heavy copper want a panel that carries them flat.
+- **Panel design and depanelization.** Long thin boards and heavy copper want a panel that carries them flat.
 - **One stencil, one profile, held across the year.** The cheapest way to lose the cent you saved is a re-tooled batch that fails at the appliance line.
 
 ## Where this floor stops

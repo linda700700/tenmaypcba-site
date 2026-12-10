@@ -18,7 +18,7 @@ That is a different kind of question, and it is one an assembly floor can actual
 
 Repeatability on this family is produced by four things, none of which is exotic:
 
-- **One panel, many boards.** Circular joint boards are usually panelized with breakaway tabs or routed with v-cuts. How they are depanelised — and how much stress that puts on the parts nearest the edge — varies by operator unless the method is written down.
+- **One panel, many boards.** Circular joint boards are usually panelized with breakaway tabs or routed with v-cuts. How they are depanelized — and how much stress that puts on the parts nearest the edge — varies by operator unless the method is written down.
 - **Same paste, same print.** A single stencil revision, printed with the same parameters, lot to lot. A print that drifts changes the fillet on the bridge devices and the thermal path under them.
 - **Same reflow, measured.** The profile is developed per board and recorded, so that a reorder six months later starts from a number rather than from memory.
 - **Same inspection criteria.** A board that passes on a Tuesday and would fail on a Friday is not a board; it is an opinion.
@@ -47,6 +47,6 @@ One practical note for a prototype program: at these volumes, the cost of a revi
 
 ## What to send for a quote
 
-Gerber with the panelization, the stack-up, the BOM with the bridge devices named by package, the centroid, the motor and encoder connector drawing, the inspection callout for the bridge joints, and the quantity in boards and in sets. Also say how the boards will be depanelised if you have a preference, because otherwise it will be decided here.
+Gerber with the panelization, the stack-up, the BOM with the bridge devices named by package, the centroid, the motor and encoder connector drawing, the inspection callout for the bridge joints, and the quantity in boards and in sets. Also say how the boards will be depanelized if you have a preference, because otherwise it will be decided here.
 
 The family page is [robot joint and actuator boards](/applications/humanoid.html). For why a first run and a reorder price differently, see [why the second run costs less](/insights/why-the-second-run-costs-less.html), and for the shape of a small-run quote, [why fifty pieces cost more per board](/insights/fifty-piece-run-cost.html).

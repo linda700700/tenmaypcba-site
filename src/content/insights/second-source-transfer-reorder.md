@@ -16,7 +16,7 @@ That last point is the whole subject of this note. Adding a second source is a r
 
 ## Why a reorder is cheap, in one line
 
-The fixed work is already done. Everything a first order pays for once — the stencil, the machine program, the feeder kitting, the first article, the AOI and X-ray recipes, the coating mask — is amortised across the first batch and then runs free on the next one, provided the revision does not move. The [reorder note](/insights/why-the-second-run-costs-less.html) lists the four things that have to stay unchanged for that to hold.
+The fixed work is already done. Everything a first order pays for once — the stencil, the machine program, the feeder kitting, the first article, the AOI and X-ray recipes, the coating mask — is amortized across the first batch and then runs free on the next one, provided the revision does not move. The [reorder note](/insights/why-the-second-run-costs-less.html) lists the four things that have to stay unchanged for that to hold.
 
 So when someone says a second source quoted "the same unit price", check what is inside it. If the second source quoted a unit price that already assumes the tooling exists, that price is a guess.
 

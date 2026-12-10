@@ -49,7 +49,7 @@ Between those two points, a high-mix floor is the right counterpart, and the thi
 ## Where this floor stops
 
 - **Motor, gearbox and switch test under load.** A dynamometer or torque rig belongs at the tool brand's end-of-line station.
-- **Potting, overmoulding and closing the housing** around the board.
+- **Potting, overmolding and closing the housing** around the board.
 - **Tool-level safety or regulatory testing** — the certification belongs to the finished tool.
 - **Volumes above roughly 10,000 sets a month**, where a dedicated line wins.
 

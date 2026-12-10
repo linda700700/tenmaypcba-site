@@ -431,7 +431,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'What does in-circuit test actually measure?',
-      a: 'Connectivity, component presence, component value within tolerance, and orientation for polarised parts. It catches an open joint, a missing part, a wrong value and a reversed part; it does not test function.',
+      a: 'Connectivity, component presence, component value within tolerance, and orientation for polarized parts. It catches an open joint, a missing part, a wrong value and a reversed part; it does not test function.',
     },
     {
       q: 'Are board density and testability the same problem?',
@@ -645,7 +645,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'Is potting or housing assembly included on a rugged radio build?',
-      a: 'No. Coating is applied here; potting, overmoulding and closing the housing are not done on this floor, and the drop, vibration, IP and salt-fog qualification runs at an environmental test house.',
+      a: 'No. Coating is applied here; potting, overmolding and closing the housing are not done on this floor, and the drop, vibration, IP and salt-fog qualification runs at an environmental test house.',
     },
   ],
   'thermal-core-cleaning-and-masking': [
@@ -701,7 +701,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'Is potting or housing assembly part of the build?',
-      a: 'No. Coating is applied with masking; potting, overmoulding and closing the handle around the board are the tool brand\'s operations, and motor and gearbox testing under load belongs at their end-of-line station.',
+      a: 'No. Coating is applied with masking; potting, overmolding and closing the handle around the board are the tool brand\'s operations, and motor and gearbox testing under load belongs at their end-of-line station.',
     },
   ],
   'amr-connector-is-the-failure-point': [
@@ -777,7 +777,7 @@ export const ARTICLE_FAQ = {
   'transmitter-board-seal-not-opamp': [
     {
       q: 'Is potting included on a pressure transmitter board?',
-      a: 'No. Potting, encapsulation and overmoulding are not done here. A transmitter whose design depends on a potted cavity depends on a process this floor does not run, and that partner belongs in the plan from the first prototype.',
+      a: 'No. Potting, encapsulation and overmolding are not done here. A transmitter whose design depends on a potted cavity depends on a process this floor does not run, and that partner belongs in the plan from the first prototype.',
     },
     {
       q: 'Can drift be guaranteed by the assembler?',
@@ -795,7 +795,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'What sets the yield ceiling on 01005 wearables?',
-      a: 'Stencil aperture, paste type and reflow profile, plus support during depanelisation. The placement head is rarely the constraint, which is why the useful question is what 01005 process the line ran last.',
+      a: 'Stencil aperture, paste type and reflow profile, plus support during depanelization. The placement head is rarely the constraint, which is why the useful question is what 01005 process the line ran last.',
     },
     {
       q: 'Is underfill applied as standard?',
@@ -823,7 +823,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'Why does panelization matter more on this family?',
-      a: 'Long thin boards with eight or more headers want a panel that carries them flat through reflow and depanelisation. A card packed with the headers taking the load arrives pre-stressed.',
+      a: 'Long thin boards with eight or more headers want a panel that carries them flat through reflow and depanelization. A card packed with the headers taking the load arrives pre-stressed.',
     },
     {
       q: 'Is color or brightness calibrated before shipping?',

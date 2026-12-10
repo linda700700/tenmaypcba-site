@@ -5,7 +5,7 @@ import { LEGAL } from '../data/legal';
 /*
  * Written against what the site really does, not a template:
  *   - the quote form posts email, company, service, quantity and notes to our
- *     own intake; Gerber and BOM go through a one-time tokenised upload page
+ *     own intake; Gerber and BOM go through a one-time tokenized upload page
  *   - analytics is Google Analytics 4, and its consent default is "denied"
  *     until the visitor accepts on the banner
  *   - there is no advertising pixel, no remarketing and no social embed

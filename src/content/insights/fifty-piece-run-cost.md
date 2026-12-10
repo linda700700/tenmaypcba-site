@@ -25,7 +25,7 @@ These are incurred once, whether the run is fifty panels or five thousand:
 | Kitting and material verification | Reels counted against the BOM, part markings checked, wrong reel caught before it runs | Partly |
 | Process documentation | The setup record — paste type, reflow profile, nozzle choice — that lets the job repeat | No |
 
-Divide that list by fifty and the number looks alarming next to a five-thousand-piece unit price. Divide it by the same list over five thousand and it nearly disappears. On a high-mix floor, programming and changeover dominate the fixed side; on a single-product line they effectively vanish because they are paid once and amortised for years.
+Divide that list by fifty and the number looks alarming next to a five-thousand-piece unit price. Divide it by the same list over five thousand and it nearly disappears. On a high-mix floor, programming and changeover dominate the fixed side; on a single-product line they effectively vanish because they are paid once and amortized for years.
 
 ## How much of the gap is just division?
 

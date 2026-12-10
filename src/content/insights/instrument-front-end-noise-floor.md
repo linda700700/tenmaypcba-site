@@ -16,7 +16,7 @@ That combination — low volume, high scrutiny, constant revision — decides wh
 
 ## Small batches are the product
 
-Instrument makers sometimes apologise for ordering fifty. There is nothing to apologise for: fifty pieces with four revisions a year is a normal instrument program, and it is the shape this floor is built for. The cost structure is the one described in [why fifty pieces cost more per board](/insights/fifty-piece-run-cost.html) — setup amortised over fifty.
+Instrument makers sometimes apologize for ordering fifty. There is nothing to apologize for: fifty pieces with four revisions a year is a normal instrument program, and it is the shape this floor is built for. The cost structure is the one described in [why fifty pieces cost more per board](/insights/fifty-piece-run-cost.html) — setup amortized over fifty.
 
 What makes it work is that the revisions are cheap. A stencil change and a re-profile on a fifty-piece run is a few hundred dollars; the same change on a five-thousand-piece run with tooling and test fixtures is a different conversation. A supplier who cannot do a fifty-piece revision economically will make you live with the design you have, which is worse for the instrument than the unit price is good.
 

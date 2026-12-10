@@ -40,7 +40,7 @@ A line that has built this family before asks about the can style and the press-
 
 ## Volume: a few hundred boards is the honest band
 
-Telecom programs here run 100 to 1,000 sets, and that is deliberate rather than a limitation to apologise for. Carrier-grade volumes in the tens of thousands belong with a dedicated-line EMS, where the test strategy and the automation are built around one product.
+Telecom programs here run 100 to 1,000 sets, and that is deliberate rather than a limitation to apologize for. Carrier-grade volumes in the tens of thousands belong with a dedicated-line EMS, where the test strategy and the automation are built around one product.
 
 What an assembly floor cannot do at this band is substitute for a test house. **There is no in-circuit test, no functional test, and no RF alignment or calibration here.** Carrier qualification, NEBS or operator approval testing is not performed here either. If your acceptance plan assumes the assembler proves a line card works, the plan is mis-assigned and the fix is cheaper before the purchase order than after.
 

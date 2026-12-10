@@ -139,7 +139,7 @@ const FAQ = [
   },
   {
     q: 'Is conformal coating enough for a field or vehicle-mounted board?',
-    a: 'Coating is only as good as the masking drawing behind it. Connectors, test points, pogo pads, antenna feeds, acoustic ports and pressure-equalisation vents have to be defined as keep-outs before the first board is coated, and the coating type, thickness and cured area belong in the drawing rather than in a conversation. With that in place, two passes with a cure between them is the work; without it, coating is decoration.',
+    a: 'Coating is only as good as the masking drawing behind it. Connectors, test points, pogo pads, antenna feeds, acoustic ports and pressure-equalization vents have to be defined as keep-outs before the first board is coated, and the coating type, thickness and cured area belong in the drawing rather than in a conversation. With that in place, two passes with a cure between them is the work; without it, coating is decoration.',
   },
   {
     q: 'Who decides whether a design is export-controlled?',

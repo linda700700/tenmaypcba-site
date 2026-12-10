@@ -14,7 +14,7 @@ Robot vacuum is the densest family on this site: 01005 passives, 0.3 mm IC pitch
 
 ## What ICT actually measures
 
-An in-circuit test fixture lands probes on every net through a bed-of-nails interface. It measures connectivity, component presence, component value within tolerance, and orientation for polarised parts. It catches an open joint, a missing part, a wrong value, a reversed diode.
+An in-circuit test fixture lands probes on every net through a bed-of-nails interface. It measures connectivity, component presence, component value within tolerance, and orientation for polarized parts. It catches an open joint, a missing part, a wrong value, a reversed diode.
 
 What ICT does not do is prove the product works. It cannot see a firmware fault, a marginal sensor alignment, a motor driver that only fails under load, or a thermal problem. Those belong to functional test, which is a different fixture and a different specification.
 

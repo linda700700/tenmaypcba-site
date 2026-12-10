@@ -30,7 +30,7 @@ On the assembly side, the parts that matter are the connector-to-flex joints at 
 |---|---|---|
 | 01005 population | Stencil aperture, paste type, placement accuracy, inspection method | Whether the design needed 01005 at all |
 | Optical keep-out | Masking before coating, handling discipline, no-wash chemistry | Lens alignment, which is the optics partner's step |
-| Rigid-flex | Panel support, depanelisation method, connector handling | Hinge life, which is a design margin question |
+| Rigid-flex | Panel support, depanelization method, connector handling | Hinge life, which is a design margin question |
 
 The honest observation about 01005 is that it is a yield cost paid for a space problem. Where the layout allows 0201, 0201 is cheaper and yields better; where it does not, the process has to be built for 01005 rather than borrowed from a 0201 job.
 
@@ -45,7 +45,7 @@ Two things are worth saying plainly to anyone building AI glasses:
 
 - **Camera module alignment, image tuning and display calibration.** These need the optics and the tuning rig.
 - **Acoustic tuning, drop testing and IP-rating qualification** for the finished frame.
-- **Potting, overmoulding and final assembly** of the temple. Coating is applied here; the frame is not assembled here.
+- **Potting, overmolding and final assembly** of the temple. Coating is applied here; the frame is not assembled here.
 - **Any Bluetooth, antenna or RF measurement.**
 
 ## What to send for a quote

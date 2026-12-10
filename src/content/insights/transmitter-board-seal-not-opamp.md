@@ -26,7 +26,7 @@ The defect cost on this family is not the board. It is the labor to open a housi
 
 Three steps sit outside this building, and each of them is a place where a program can quietly fail:
 
-- **Potting, encapsulation and any overmoulding of the assembled board.** Not done here. A transmitter that depends on a potted cavity is a design that depends on a process this floor does not run, and the partner who does it needs to be in the plan from the first prototype.
+- **Potting, encapsulation and any overmolding of the assembled board.** Not done here. A transmitter that depends on a potted cavity is a design that depends on a process this floor does not run, and the partner who does it needs to be in the plan from the first prototype.
 - **Pressure calibration, the 4–20 mA trim and any accuracy or drift statement.** These need a pressure standard; they belong to the sensor maker or a calibration lab.
 - **Ingress, burst and leak testing of the assembled housing**, and the IP rating that comes out of it. Also **hazardous-area certification** such as ATEX or IECEx, and the documentation behind it.
 

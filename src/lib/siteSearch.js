@@ -4,7 +4,7 @@
  * Both halves of the search have to agree on what a word is. If the build
  * indexes "x-ray" as one token and the browser splits it into "x" and "ray",
  * every query for it silently fails — and nothing in a build log would say so.
- * So the tokeniser lives here, in one file: the build imports it to cut the
+ * So the tokenizer lives here, in one file: the build imports it to cut the
  * corpus, the header imports it to cut the query.
  */
 
