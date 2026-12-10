@@ -1,7 +1,7 @@
 ---
 title: "Ordering 50 pieces of PCBA — what is normal, what is not, and how to keep it cheap"
 seoTitle: "Ordering 50 Pieces of PCBA: Minimums and Cost"
-description: "Fifty pieces is a normal order, not a favour. The same minimum applies to turnkey, partial turnkey and consigned kit. What makes 50 expensive is setup."
+description: "Fifty pieces is a normal order, not a favor. The same minimum applies to turnkey, partial turnkey and consigned kit. What makes 50 expensive is setup."
 date: 2026-11-17
 tags: Buying, HMLV, Costing
 summary: "Below 50 the setup work dominates; above a few thousand a volume plant wins on rate. Inside that band a small-batch specialist makes sense — and the three order models all carry the same minimum."
@@ -10,7 +10,7 @@ coverThumb: "/assets/images/conformal-coating-thumb.webp"
 coverAlt: "Conformal coating booth with a board being masked before spraying"
 ---
 
-Fifty pieces is a normal order here, not a favour: the same 50-piece minimum applies to full turnkey, partial turnkey and consigned kit, and there is no tooling charge when the Gerber and BOM revision are unchanged. What makes 50 expensive is not the assembly — it is the stencil, the first article and the reel minimums behind the parts.
+Fifty pieces is a normal order here, not a favor: the same 50-piece minimum applies to full turnkey, partial turnkey and consigned kit, and there is no tooling charge when the Gerber and BOM revision are unchanged. What makes 50 expensive is not the assembly — it is the stencil, the first article and the reel minimums behind the parts.
 
 ## Why 50 is the number
 
@@ -47,12 +47,12 @@ If you are unsure, send the BOM. The reply should state which model is cheaper f
 Send in this order — it gets you a faster, more accurate answer:
 
 1. **BOM** with manufacturer part numbers (xlsx or csv) — this is where the delay lives
-2. **Gerber** (RS-274X or ODB++) — or the centroid first if you want panelisation feedback early
+2. **Gerber** (RS-274X or ODB++) — or the centroid first if you want panelization feedback early
 3. **Centroid / pick-and-place** (csv)
 4. Quantity, target date, and which order model you are leaning toward
 5. Anything unusual: controlled impedance, press-fit, potting, retail packaging, serialisation
 
-A DFM answer and an itemised price should come back within one working day. If it does not, that is information about how the programme will run.
+A DFM answer and an itemized price should come back within one working day. If it does not, that is information about how the program will run.
 
 ## The trade at 50 pieces
 
@@ -60,8 +60,8 @@ Three terms come with the band, and they are worth reading before you send files
 
 - **Unit price.** A volume plant quotes lower per board. What 50 pieces buys is setup attention: stencil, machine program, kitting and first article, each done once and inspected once.
 - **Electrical test.** Assembly happens on this floor. ICT and FCT fixtures are built and run by a qualified partner and quoted as their own line, so same-day electrical feedback needs a plant that owns a tester.
-- **Certificate scope.** Workmanship follows IPC-A-610 at the class agreed on the order. Where a programme requires IATF 16949, ISO 13485 or a third-party Class 3 certificate, that supplier has to be found elsewhere.
+- **Certificate scope.** Workmanship follows IPC-A-610 at the class agreed on the order. Where a program requires IATF 16949, ISO 13485 or a third-party Class 3 certificate, that supplier has to be found elsewhere.
 
-Saying this before you send files costs us enquiries. It saves the ones where 50 pieces, three days and no ICT is exactly right.
+Saying this before you send files costs us inquiries. It saves the ones where 50 pieces, three days and no ICT is exactly right.
 
 The cost mechanics behind these five points are set out in [what is inside a PCBA price](/insights/pcba-cost-per-board.html). If your worry is the parts rather than the assembly, [the BOM substitution checklist](/insights/bom-substitution-checklist.html) covers what an approved alternate has to record.

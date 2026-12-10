@@ -14,7 +14,7 @@ coverAlt: "Long aisle between SMT lines with feeder carts and reels of component
 
 ## Clock one — the build
 
-This is the short one. Once the parts are kitted, the stencil is cut, the programme is loaded and the first article has been approved, a standard run on this floor is three working days. Panel count sets the shape of that: a small board that panels up well is quick, a board near the 800 × 480 mm limit is fewer per pass and slower per unit.
+This is the short one. Once the parts are kitted, the stencil is cut, the program is loaded and the first article has been approved, a standard run on this floor is three working days. Panel count sets the shape of that: a small board that panels up well is quick, a board near the 800 × 480 mm limit is fewer per pass and slower per unit.
 
 The build clock is the one a supplier can control, and the one buyers tend to quote to their own customers. That is the mistake.
 
@@ -30,7 +30,7 @@ Practical rules:
 
 ## Clock three — the engineering
 
-Engineering is not a queue you wait in; it is a set of questions that must be answered before the line starts. Paste apertures on a fine-pitch part, panelisation and breakaway, fiducial position, polarity, coating mask. Each one is small. Each one, unanswered, stops the run.
+Engineering is not a queue you wait in; it is a set of questions that must be answered before the line starts. Paste apertures on a fine-pitch part, panelization and breakaway, fiducial position, polarity, coating mask. Each one is small. Each one, unanswered, stops the run.
 
 This clock is the most compressible, and the only way to compress it is to answer early. A DFM review returned before the parts are ordered costs a day. The same question discovered at setup costs a week and a stencil.
 
@@ -51,4 +51,4 @@ A realistic date is the longest of the first three plus the fourth. When someone
 
 ## Why the reorder is faster
 
-On a reorder with the same revision, clock two and clock three are already paid: parts are known, the stencil and programme exist, the first article is approved. What remains is material availability and the build. That is why the second order behaves differently from the first, and why a supplier who keeps your setup files is worth more than a supplier who is slightly cheaper on the first run.
+On a reorder with the same revision, clock two and clock three are already paid: parts are known, the stencil and program exist, the first article is approved. What remains is material availability and the build. That is why the second order behaves differently from the first, and why a supplier who keeps your setup files is worth more than a supplier who is slightly cheaper on the first run.

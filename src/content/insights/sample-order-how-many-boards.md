@@ -24,7 +24,7 @@ A sample run is usually bought for one of three reasons, and each one sets a dif
 
 **To hand units to a customer, an investor or a certification lab.** Now the number is set outside the factory: how many the lab needs to keep, how many the customer will burn, how many you must hold back. Sample orders that arrive as "ten pieces" and turn out to need fourteen are common, and the extra four are the expensive ones.
 
-A useful test before you send the enquiry: name the question the sample has to answer, then ask whether the number you chose could answer it. If the question is about defect rates, five boards is not a small order, it is a wasted one.
+A useful test before you send the inquiry: name the question the sample has to answer, then ask whether the number you chose could answer it. If the question is about defect rates, five boards is not a small order, it is a wasted one.
 
 ## What each quantity can and cannot tell you
 
@@ -61,7 +61,7 @@ A quote is only as specific as the package behind it. These four, settled first,
 
 Four things, and a supplier who cannot produce all four has not quoted the job:
 
-- **An itemised price**, with bare board, components, placement, tooling and test as separate lines, so you can see which line moves when you change the quantity.
+- **An itemized price**, with bare board, components, placement, tooling and test as separate lines, so you can see which line moves when you change the quantity.
 - **A stated minimum and lead time**, measured from a defined point. Here it is 50 pieces and three working days from a complete kit with the first article approved, and both halves of that sentence matter.
 - **A DFM note**, even a short one. If nothing in the package is worth commenting on, that itself is information.
 - **The revision the price was built on.** A quote without a revision on it is a number that will be re-litigated.

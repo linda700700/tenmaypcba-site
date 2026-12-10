@@ -36,7 +36,7 @@ const boot = (page, family) => {
  * is exactly the flash a fast first paint is supposed to avoid.
  *
  * So nothing mounts until they are in. The prerendered HTML stays on screen in the
- * meantime, and it is already the same page: the chunk adds behaviour, not
+ * meantime, and it is already the same page: the chunk adds behavior, not
  * content.
  *
  * A failed fetch does not boot at all. The prerendered page stays readable and

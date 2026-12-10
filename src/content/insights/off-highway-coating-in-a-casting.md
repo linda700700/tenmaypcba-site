@@ -7,10 +7,10 @@ tags: Sourcing, Off-Highway, Decision
 summary: "One or two boards per machine, coated, with valve drivers on the logic side and load dump on the power side. Where the build risk sits before the machine is ever driven."
 cover: "/assets/images/scene-off-highway.webp"
 coverThumb: "/assets/images/scene-off-highway-700w.webp"
-coverAlt: "Front axle of a tractor with chevron tyres in a stubble field, a sealed cast aluminium controller and heavy connector bolted to the frame"
+coverAlt: "Front axle of a tractor with chevron tires in a stubble field, a sealed cast aluminum controller and heavy connector bolted to the frame"
 ---
 
-A tractor or excavator controller is one or two boards inside a sealed cast aluminium housing bolted to a frame. It drives hydraulic valve solenoids, reads sensors, talks over CAN, and lives in dust, vibration, and a temperature range that a sealed casting makes worse rather than better.
+A tractor or excavator controller is one or two boards inside a sealed cast aluminum housing bolted to a frame. It drives hydraulic valve solenoids, reads sensors, talks over CAN, and lives in dust, vibration, and a temperature range that a sealed casting makes worse rather than better.
 
 It is also the family where the gap between what assembly can prove and what the machine will experience is widest. That gap is not a defect; it is a boundary, and buyers who know where it sits make better decisions about price.
 
@@ -50,7 +50,7 @@ The list is long and it is worth stating without softening:
 - **No hydraulic valve calibration or end-of-line actuator test.**
 - **No potting or encapsulation** of the board. Coating is what this floor does.
 
-A machine programme that needs any of those is not being badly served by this floor; it is being served by the wrong party for those steps, which is a different and more fixable problem.
+A machine program that needs any of those is not being badly served by this floor; it is being served by the wrong party for those steps, which is a different and more fixable problem.
 
 ## A hundred machines is a normal order, and it stays a hundred
 

@@ -45,7 +45,7 @@ Two of those items deserve a warning. Coating adds a cure that cannot be shorten
 
 **A part on a long lead.** Component time is its own clock, and it is usually the longest one. A part on a twelve-week lead makes the assembly window irrelevant, whatever the quotation says about the line. This is the single most common reason a "quick" order is not quick, and it is visible at the BOM review rather than at the machine.
 
-**Outsourced test with its own queue.** Electrical test on this floor is built and run by a qualified partner and quoted as its own line. That partner has a queue. A programme that needs ICT results before shipment is therefore scheduling two operations, and only one of them is on this site. The note on [in-circuit test and what outsourcing changes](/insights/in-circuit-test-outsourcing.html) covers what to agree before the first lot.
+**Outsourced test with its own queue.** Electrical test on this floor is built and run by a qualified partner and quoted as its own line. That partner has a queue. A program that needs ICT results before shipment is therefore scheduling two operations, and only one of them is on this site. The note on [in-circuit test and what outsourcing changes](/insights/in-circuit-test-outsourcing.html) covers what to agree before the first lot.
 
 ## The four clocks, and which one you are actually waiting on
 

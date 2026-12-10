@@ -7,16 +7,16 @@ tags: Sourcing, UAV, Decision
 summary: "The flight controller is a small board whose hardest requirement is a sensor alignment done somewhere else. What to specify here, and what belongs to the aircraft maker."
 cover: "/assets/images/scene-uav.webp"
 coverThumb: "/assets/images/scene-uav-700w.webp"
-coverAlt: "Quadcopter drone in flight over farmland, carbon fibre arms, rotors and a gimbal camera, flight controller visible under the centre plate"
+coverAlt: "Quadcopter drone in flight over farmland, carbon fiber arms, rotors and a gimbal camera, flight controller visible under the center plate"
 ---
 
-A drone programme usually arrives as three boards: a flight controller, an ESC or ESC-per-arm, and something for the payload. None of them is hard to place. What makes the flight controller different from every other fine-pitch board on this site is that its most important property — where the inertial sensor actually sits and which way it points — is fixed by a calibration step that happens in the airframe, long after the board was inspected and packed.
+A drone program usually arrives as three boards: a flight controller, an ESC or ESC-per-arm, and something for the payload. None of them is hard to place. What makes the flight controller different from every other fine-pitch board on this site is that its most important property — where the inertial sensor actually sits and which way it points — is fixed by a calibration step that happens in the airframe, long after the board was inspected and packed.
 
 That has a consequence buyers should hear before the order rather than after: this floor can build a board that calibrates cleanly, and cannot tell you whether it did.
 
 ## What a flight controller is, physically
 
-A small board, usually four to six layers, with a fine-pitch IMU at the centre, a barometer, a magnetometer if the design carries one, and a connector set that has to survive being plugged and unplugged by somebody with cold hands in a field.
+A small board, usually four to six layers, with a fine-pitch IMU at the center, a barometer, a magnetometer if the design carries one, and a connector set that has to survive being plugged and unplugged by somebody with cold hands in a field.
 
 Three things on it decide whether the build is repeatable:
 
@@ -26,11 +26,11 @@ Three things on it decide whether the build is repeatable:
 
 ## The ESC board is the opposite problem in the same airframe
 
-The ESC is heavy copper, big FETs, high current, and thermal management into an arm that is often carbon fibre with poor conductivity in the direction you need. It is a power board with a narrow margin in a very small volume.
+The ESC is heavy copper, big FETs, high current, and thermal management into an arm that is often carbon fiber with poor conductivity in the direction you need. It is a power board with a narrow margin in a very small volume.
 
 | Board | What decides it | What assembly controls | What it cannot |
 |---|---|---|---|
-| Flight controller | Sensor placement and firmware | Paste volume, reflow profile, strain around the IMU, connector integrity | Calibration, sensor fusion, flight behaviour |
+| Flight controller | Sensor placement and firmware | Paste volume, reflow profile, strain around the IMU, connector integrity | Calibration, sensor fusion, flight behavior |
 | ESC | Thermal path and current density | Voiding under the FETs, heavy-copper joint quality, coating if specified | Thrust, timing, motor compatibility |
 | Payload | Interface and power budget | The same as any mixed-signal board | Whatever the payload does |
 
@@ -48,7 +48,7 @@ This is also why a returned-board argument is worth settling in writing: if a dr
 
 - **Inertial calibration, sensor-fusion tuning and flight test.** These belong to the aircraft maker, who owns the fixture and the firmware.
 - **Radio, EMC, and any airworthiness or spectrum approval** for the finished aircraft.
-- **AS9100 process control, NADCAP special processes, ITAR-registered and export-controlled programme handling.** None of these are held here, and a defence or restricted programme should not start with this floor.
+- **AS9100 process control, NADCAP special processes, ITAR-registered and export-controlled program handling.** None of these are held here, and a defense or restricted program should not start with this floor.
 - **Potting or encapsulation** of a board. Coating is what happens here.
 
 ## What to send for a quote

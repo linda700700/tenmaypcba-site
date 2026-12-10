@@ -42,7 +42,7 @@ Two things coating is not: it is not potting, and it is not the housing seal. Po
 
 ## Batch size, and why the volume argument turns early
 
-A tool programme is usually 1,000 to 5,000 sets, and above roughly 10,000 sets a month a dedicated high-volume line wins on unit price honestly. The reason is not mystery: at that volume the line is set once and run, and changeover stops being a share of the unit cost.
+A tool program is usually 1,000 to 5,000 sets, and above roughly 10,000 sets a month a dedicated high-volume line wins on unit price honestly. The reason is not mystery: at that volume the line is set once and run, and changeover stops being a share of the unit cost.
 
 Between those two points, a high-mix floor is the right counterpart, and the thing that decides your price is not the placement count but how many variants you have. A single controller in three firmware variants is one build; three power levels with different bridges is three.
 

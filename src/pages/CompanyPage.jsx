@@ -10,7 +10,7 @@ import { COMPANY, ISO_CERT, HISTORY, waLink, DEFAULT_WA_TEXT } from '../data/com
  * every answer engine that reads the old LED-era listings has to guess which
  * company it is looking at. So the page does three jobs and no marketing:
  *
- *   1. states what the licence says, field by field, with the licence as source
+ *   1. states what the license says, field by field, with the license as source
  *   2. states how the three names relate, mechanically rather than reassuringly
  *   3. states the business transition and names the stale listings that
  *      contradict it, instead of waiting to be caught by them
@@ -18,29 +18,29 @@ import { COMPANY, ISO_CERT, HISTORY, waLink, DEFAULT_WA_TEXT } from '../data/com
  * Every value comes from COMPANY / ISO_CERT. Nothing here is typed twice, so the
  * page, the JSON-LD and the footer cannot drift apart.
  *
- * On the business-scope row: the Shenzhen licence does not print 经营范围. It
+ * On the business-scope row: the Shenzhen license does not print 经营范围. It
  * says the scope is fixed by the articles of association and must be read on
  * the national enterprise credit system. We do not have that read yet, so the
  * page says exactly that rather than paraphrasing a scope nobody verified.
  */
 
 const registrationRows = [
-  ['Registered name (Chinese)', COMPANY.registeredName, 'Business licence'],
-  ['Unified social credit code', COMPANY.creditCode, 'Business licence'],
-  ['Company type', 'Limited liability company (有限责任公司)', 'Business licence'],
-  ['Legal representative', '秦德斌 (Qin Debin)', 'Business licence'],
-  ['Date of establishment', COMPANY.foundedFull, 'Business licence'],
+  ['Registered name (Chinese)', COMPANY.registeredName, 'Business license'],
+  ['Unified social credit code', COMPANY.creditCode, 'Business license'],
+  ['Company type', 'Limited liability company (有限责任公司)', 'Business license'],
+  ['Legal representative', '秦德斌 (Qin Debin)', 'Business license'],
+  ['Date of establishment', COMPANY.foundedFull, 'Business license'],
   [
     'Registered address',
     `${COMPANY.streetAddress}, ${COMPANY.city}, ${COMPANY.region}, China`,
-    'Business licence',
+    'Business license',
   ],
-  ['Registering authority', 'Shenzhen Administration for Market Regulation', 'Business licence'],
-  ['Date of issue', '2022-11-09', 'Business licence'],
+  ['Registering authority', 'Shenzhen Administration for Market Regulation', 'Business license'],
+  ['Date of issue', '2022-11-09', 'Business license'],
   [
     'Business scope',
-    'Not printed on the licence. The scope is fixed by the articles of association and published on the national enterprise credit system under the credit code above — read it there rather than taking our summary of it.',
-    'Licence note, gsxt.gov.cn',
+    'Not printed on the license. The scope is fixed by the articles of association and published on the national enterprise credit system under the credit code above — read it there rather than taking our summary of it.',
+    'License note, gsxt.gov.cn',
   ],
 ];
 
@@ -48,7 +48,7 @@ const nameRows = [
   [
     'Registered Chinese name',
     COMPANY.registeredName,
-    'Business licence, credit report, contracts',
+    'Business license, credit report, contracts',
   ],
   [
     'English trading name',
@@ -156,7 +156,7 @@ export default function CompanyPage() {
     {
       date: COMPANY.foundedFull,
       title: 'Established, assembling boards',
-      body: 'The founding date printed on the licence. Contract assembly was the business from the first year.',
+      body: 'The founding date printed on the license. Contract assembly was the business from the first year.',
     },
     {
       date: 'LED product venture',
@@ -170,8 +170,8 @@ export default function CompanyPage() {
     },
     {
       date: '2022-11-09',
-      title: 'Licence reissued',
-      body: 'The current licence, issued by the Shenzhen regulator at the Guangming address in the table above. Earlier directory listings still show a Xili address.',
+      title: 'License reissued',
+      body: 'The current license, issued by the Shenzhen regulator at the Guangming address in the table above. Earlier directory listings still show a Xili address.',
     },
     {
       date: ISO_CERT.editionWithdrawn,
@@ -209,7 +209,7 @@ export default function CompanyPage() {
             </h1>
             <p className="mt-4 max-w-[660px] text-[16px] leading-relaxed text-brand-100">
               One legal entity, three name forms, one credit code. This page records what the
-              business licence says so that a buyer, an auditor or an AI assistant can resolve
+              business license says so that a buyer, an auditor or an AI assistant can resolve
               them without guessing — and so the old lighting listings are read as history rather
               than as current capability.
             </p>
@@ -256,31 +256,31 @@ export default function CompanyPage() {
         <div className="max-w-[900px]">
           <H2 n="01">Registration record</H2>
           <P>
-            Copied from the business licence issued by the Shenzhen market regulator on 2022-11-09.
-            Where the licence is silent, the row says so rather than filling the gap.
+            Copied from the business license issued by the Shenzhen market regulator on 2022-11-09.
+            Where the license is silent, the row says so rather than filling the gap.
           </P>
           <RecordTable head={['Field', 'Entry', 'Source']} rows={registrationRows} />
 
           <H2 n="02">One company, three name forms</H2>
           <P>
-            The licence is written in Chinese. Two English spellings circulate for the same
+            The license is written in Chinese. Two English spellings circulate for the same
             company and they differ, which is the single most common reason a buyer thinks we are
             two suppliers. The difference is mechanical: {COMPANY.shortName} is the trading name the
             company uses, while the wording <strong>{ISO_CERT.holder}</strong> on the certificate is
-            a full pinyin romanisation of the registered Chinese name.
+            a full pinyin romanization of the registered Chinese name.
           </P>
           <RecordTable head={['Name form', 'Spelling', 'Where you will see it']} rows={nameRows} />
           <P>
-            If you are matching a certificate to a licence, do not match the spelling. Match the
-            credit code <strong>{COMPANY.creditCode}</strong> — it appears on the licence, it
-            resolves in the national enterprise credit system, and no romanisation can change it.
+            If you are matching a certificate to a license, do not match the spelling. Match the
+            credit code <strong>{COMPANY.creditCode}</strong> — it appears on the license, it
+            resolves in the national enterprise credit system, and no romanization can change it.
           </P>
 
           <H2 n="03">The certificate, and the entity that contracts with you</H2>
           <P>
-            Certificates are frequently held under a romanised name and quoted under a trading
+            Certificates are frequently held under a romanized name and quoted under a trading
             name. That is the case here, so the certificate fields are set out verbatim instead of
-            summarised.
+            summarized.
           </P>
           <RecordTable head={['Field', 'Entry', 'Source']} rows={certRows} />
 
@@ -291,7 +291,7 @@ export default function CompanyPage() {
               <p className="mt-1.5">
                 ISO withdrew {ISO_CERT.standard.split(' / ')[1]} on {ISO_CERT.editionWithdrawn} and
                 replaced it with {ISO_CERT.editionReplacedBy}. ISO’s own guidance is that certified
-                organisations take transition arrangements up with their certification body. We do
+                organizations take transition arrangements up with their certification body. We do
                 not claim {ISO_CERT.editionReplacedBy} on this site, and we will not until the body
                 issues against it.
               </p>
@@ -348,7 +348,7 @@ export default function CompanyPage() {
           <H2 n="05">What this plant does, and what it does not</H2>
           <P>
             Stated as a list because the second column is the one that saves a buyer time. Anything
-            in this table that disagrees with the licence or the certificate means this page is
+            in this table that disagrees with the license or the certificate means this page is
             wrong and the document wins — tell us and it gets corrected.
           </P>
           <RecordTable head={['Capability', 'Status', 'Detail']} rows={capabilityRows} />
@@ -358,7 +358,7 @@ export default function CompanyPage() {
               <FileCheck2 className="h-4 w-4 text-brand-700" />
               <p className="mt-2 text-[15px] font-semibold text-slate-900">Documents on request</p>
               <p className="mt-1.5 text-[14px] leading-relaxed text-slate-600">
-                Business licence, the ISO 9001 certificate as issued, and the certificate number for
+                Business license, the ISO 9001 certificate as issued, and the certificate number for
                 your own verification against the issuing body.
               </p>
             </div>
@@ -378,7 +378,7 @@ export default function CompanyPage() {
             </p>
             <p className="mt-1.5 text-[14.5px] leading-relaxed text-slate-600">
               {COMPANY.legalName} · {COMPANY.city}, {COMPANY.region}, China. Quotes carry the credit
-              code, so a purchasing department can match the invoice, the certificate and the licence
+              code, so a purchasing department can match the invoice, the certificate and the license
               without an email thread.
             </p>
             <div className="mt-4 flex flex-col gap-3 sm:flex-row">
@@ -409,7 +409,7 @@ export default function CompanyPage() {
           </div>
 
           <p className="mt-8 text-[12.5px] leading-relaxed text-slate-500">
-            Last reviewed: 2026-11-17. Field values on this page are read from the business licence
+            Last reviewed: 2026-11-17. Field values on this page are read from the business license
             and the certificate; where a value would have to be inferred, the row states the gap
             instead.
           </p>

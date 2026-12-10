@@ -37,11 +37,11 @@ This boundary needs to be explicit, because buyers frequently assume more than a
 | Conformance to an assembly standard (IPC-A-610 class as specified) | Assembler |
 | X-ray of the MOSFET and high-current joints | Assembler, if specified |
 | Cell-level safety of the battery pack | Cell supplier and pack assembler |
-| Reverse-polarity and over-current behaviour of the product | Brand's design, verified by the brand's test |
+| Reverse-polarity and over-current behavior of the product | Brand's design, verified by the brand's test |
 | Product certification and market access | Brand owner |
 | Field liability | Whoever the contract says — so write it |
 
-None of that is evasive. It is simply that an assembly house builds a board to a drawing; it does not certify a product's safety behaviour. A supplier who implies otherwise is the one to be careful with.
+None of that is evasive. It is simply that an assembly house builds a board to a drawing; it does not certify a product's safety behavior. A supplier who implies otherwise is the one to be careful with.
 
 ## The high-current joints are the assembly-side control
 
@@ -58,7 +58,7 @@ Most jump starters include protection against connecting the clamps backwards. T
 
 Ask for the DFM note on that specific path. Not because the assembler designed it, but because if the protection depends on a part that is hard to solder or a thermal pad that needs voiding control, that has to be known before the stencil is cut rather than after a batch is built.
 
-## What to put in the enquiry
+## What to put in the inquiry
 
 1. **Gerber, BOM and centroid** for both boards, plus the stack-up for the main board.
 2. **The current rating and duration** of the jump path, since that sets the copper and the joint criteria.

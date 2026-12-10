@@ -16,7 +16,7 @@ Eight checks cover almost every substitution that stops a job: lifecycle status,
 
 A re-quote is what happens when procurement cannot buy the BOM as written. The part number exists, the quantity is right, the reference designators all match — and then the exact part turns out to be on a lead that runs to 90 days, sold only in reels of 5,000 pcs, or marked obsolete.
 
-At that point the job stops. Someone proposes an alternative, someone else approves it, and the price may move. Nearly all of it is avoidable with a pass through the BOM before the enquiry is sent.
+At that point the job stops. Someone proposes an alternative, someone else approves it, and the price may move. Nearly all of it is avoidable with a pass through the BOM before the inquiry is sent.
 
 ## The eight checks, on one page
 
@@ -89,9 +89,9 @@ A line needing 50 pcs of a part sold in reels of 5,000 pcs is a purchasing decis
 
 ## 8. Is the date code and provenance on record?
 
-For anything going into a product with a warranty, the age of the material matters. Ask what date-code policy applies and whether parts come from authorised distribution or the open market.
+For anything going into a product with a warranty, the age of the material matters. Ask what date-code policy applies and whether parts come from authorized distribution or the open market.
 
-Open-market sourcing is legitimate, and sometimes the only option for an obsolete part. It is not the same as authorised stock, and the difference belongs on the record rather than discovered later.
+Open-market sourcing is legitimate, and sometimes the only option for an obsolete part. It is not the same as authorized stock, and the difference belongs on the record rather than discovered later.
 
 ## What four columns make a BOM survive procurement?
 
@@ -110,6 +110,6 @@ Small work at design time, and it removes an entire class of delay at build time
 - No approval after the fact. If a substitution needs sign-off, the run waits for it rather than shipping and explaining.
 - No claim that an alternate is fully equivalent without the two or three critical parameters being named.
 
-For a first enquiry we need the Gerber, the BOM and the centroid. If the BOM carries alternates and substitution rules, the DFM note comes back faster because there is less to ask about. The [capabilities page](/capabilities.html) covers the component sourcing and CoC side — what we buy, what we verify on incoming material, and what we do not hold in-house.
+For a first inquiry we need the Gerber, the BOM and the centroid. If the BOM carries alternates and substitution rules, the DFM note comes back faster because there is less to ask about. The [capabilities page](/capabilities.html) covers the component sourcing and CoC side — what we buy, what we verify on incoming material, and what we do not hold in-house.
 
 *Last reviewed: 2026-11-17 · Send the BOM and Gerber for a DFM read: [WhatsApp](https://wa.me/8617361058693)*

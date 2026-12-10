@@ -39,7 +39,7 @@ function ArticleJsonLd({ article, topic }) {
       : { '@id': `${SITE_URL}/#website` },
     keywords: article.tags.length ? article.tags.join(', ') : undefined,
     /* A named person, not the company. An answer engine weighing whether to
-     * cite this page treats "written by an organisation" as no author at all;
+     * cite this page treats "written by an organization" as no author at all;
      * the Person @id is the same node the Organization declares as its founder. */
     author: FOUNDER,
     publisher: {
@@ -66,7 +66,7 @@ function ArticleJsonLd({ article, topic }) {
 
 export default function ArticlePage({ article }) {
   const topic = topicForArticle(article.slug);
-  /* Two neighbours, decided once at build time rather than here.
+  /* Two neighbors, decided once at build time rather than here.
    *
    * The version that lived here picked the first two notes sharing any tag. With
    * "Sourcing" on forty-two notes that was the same two notes on every URL, which

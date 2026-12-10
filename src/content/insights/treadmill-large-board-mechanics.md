@@ -51,7 +51,7 @@ The motor drive is a power board: heavy copper, through-hole terminals, thermal 
 
 They also move at different speeds, like the e-bike pair: the console changes when the brand wants a new look, the drive changes when the motor or the deck does. Quoting them on separate lines is what keeps a console restyle from reopening the drive approval — and at 200 sets to 2,000 sets, sharing one setup across both is worth asking about if they ship together anyway.
 
-## What to put in the enquiry
+## What to put in the inquiry
 
 1. **Gerber, BOM and centroid** for both boards, plus board dimensions stated explicitly so the panel fit can be confirmed.
 2. **The maximum board dimension** if the drive board is near the size limit — this decides line assignment.

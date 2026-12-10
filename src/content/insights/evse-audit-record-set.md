@@ -47,7 +47,7 @@ This family is normally built in 100 sets to 1,000 sets. The market is regulated
 
 That is a good shape for a mixed-production floor, and a poor shape for a plant optimized around a single high-volume product. The point worth being explicit about: on this family the sales argument is process discipline. A supplier who competes on unit price here has probably not understood what is being bought.
 
-## What to put in the enquiry
+## What to put in the inquiry
 
 1. **Gerber, BOM and centroid**, plus a drawing that marks the isolation barrier and the slot geometry.
 2. **The standard you are certifying to**, so the assembler knows what the record set has to support.

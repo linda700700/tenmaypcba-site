@@ -10,7 +10,7 @@ coverThumb: "/assets/images/hero-line-aisle-thumb.webp"
 coverAlt: "Aisle between SMT lines at the Shenzhen plant, with feeder carts parked alongside"
 ---
 
-IATF 16949 applies to sites that manufacture production, service or accessory parts for vehicle manufacturers. A 12 V accessory sold at retail — a jump starter, a dashcam, a parking sensor — is a consumer product and does not require it. For aftermarket 12 V work that absence costs nothing. It becomes a gap the moment your board carries a PPAP obligation inside a vehicle programme.
+IATF 16949 applies to sites that manufacture production, service or accessory parts for vehicle manufacturers. A 12 V accessory sold at retail — a jump starter, a dashcam, a parking sensor — is a consumer product and does not require it. For aftermarket 12 V work that absence costs nothing. It becomes a gap the moment your board carries a PPAP obligation inside a vehicle program.
 
 ## What IATF 16949 actually covers
 
@@ -33,7 +33,7 @@ The dividing line is not "car-related" or "not car-related". It is whether the p
 | Dashcam, parking sensor, LED headlight driver sold as accessories | No | No | No |
 | EVSE control board for a charging point | Depends on the buyer | Depends | Check with the buyer, not with us |
 
-**A note on aftermarket replacement parts.** The scheme rules moved. IATF's Rules 6th Edition, published in December 2024, confirmed that organisations producing parts that replace original parts on a vehicle are eligible for IATF 16949 certification, and certification-body guidance since then states that those aftermarket processes must be fully inside the certification scope by 1 January 2028. If your product is a **replacement part for vehicle repair** rather than a **retail accessory that never gets installed on a vehicle**, treat this as a live question and confirm the current position with your customer and your certification body. This page explains scope; it is not legal advice and it is not a substitute for the standard itself.
+**A note on aftermarket replacement parts.** The scheme rules moved. IATF's Rules 6th Edition, published in December 2024, confirmed that organizations producing parts that replace original parts on a vehicle are eligible for IATF 16949 certification, and certification-body guidance since then states that those aftermarket processes must be fully inside the certification scope by 1 January 2028. If your product is a **replacement part for vehicle repair** rather than a **retail accessory that never gets installed on a vehicle**, treat this as a live question and confirm the current position with your customer and your certification body. This page explains scope; it is not legal advice and it is not a substitute for the standard itself.
 
 ## Three questions that tell you which side you are on
 
@@ -48,13 +48,13 @@ Answer all three "no" and you are outside the scope that matters, whatever the p
 | Item | Status | What it means in practice |
 |---|---|---|
 | ISO 9001 | Held — certificate 38822Q00487R0S (38822Q00487R0S), scope: processing and assembly of digital electronics | Quality system audited at the plant |
-| IATF 16949 | **Not held** | We are not a Tier supplier inside a vehicle programme |
+| IATF 16949 | **Not held** | We are not a Tier supplier inside a vehicle program |
 | ISO 13485 | **Not held** | Medical device validation is not supported |
 | Third-party IPC Class 3 | **Not held** | Workmanship follows IPC-A-610 at the class agreed on the order |
 | In-house ICT / FCT | **Not available** | Fixtures and programs run through a qualified test partner |
 | Bare-board fabrication | **Not available** | Boards come from partner fabs, inspected on arrival |
 
-The ISO certificate is issued to Shenzhen Tengmei Technology Co., Ltd., which is the pinyin romanisation of the registered Chinese name of the entity trading as TENMAY. The unified social credit code 91440300670000384N resolves the link without relying on the spelling of the English name.
+The ISO certificate is issued to Shenzhen Tengmei Technology Co., Ltd., which is the pinyin romanization of the registered Chinese name of the entity trading as TENMAY. The unified social credit code 91440300670000384N resolves the link without relying on the spelling of the English name.
 
 ## What to ask a supplier who claims IATF 16949
 
@@ -65,13 +65,13 @@ Four questions, in this order, and ask for documents rather than assurances:
 - **Which site does it cover?** A group certificate and a plant address are not the same thing.
 - **Is it current, and who accredited the body?** Ask for the certificate PDF and check the expiry and the accreditation mark.
 
-A supplier who answers all four in writing within a day is either certified or well organised. A supplier who sends a photo of a framed certificate has told you nothing.
+A supplier who answers all four in writing within a day is either certified or well organized. A supplier who sends a photo of a framed certificate has told you nothing.
 
 ## When to walk away from us
 
 Say it plainly, because it saves both sides a month:
 
-- Your programme requires PPAP submission and a supplier registered to IATF 16949 → we are the wrong plant, and we will say so at quotation rather than after tooling.
+- Your program requires PPAP submission and a supplier registered to IATF 16949 → we are the wrong plant, and we will say so at quotation rather than after tooling.
 - Your device needs ISO 13485 validation → same answer.
 - Your board needs in-circuit and functional test at the assembler, with same-day feedback → we coordinate test through a partner; if you need it under one roof, choose a plant that runs it in-house.
 

@@ -12,7 +12,7 @@ coverAlt: "Payment terminal on a cafe counter with a contactless card at the rea
 
 A payment terminal is two to four boards: a main board, a keypad and reader board, a printer board, sometimes a display board. On the main board there is a tamper detection mesh — a fine, dense, deliberate pattern of traces whose whole purpose is to break in a way the secure element can detect.
 
-That mesh turns an ordinary assembly job into one with a single catastrophic failure mode that leaves no symptom at inspection. Which is why the security conversation belongs at the start of the programme rather than in the last week before certification.
+That mesh turns an ordinary assembly job into one with a single catastrophic failure mode that leaves no symptom at inspection. Which is why the security conversation belongs at the start of the program rather than in the last week before certification.
 
 ## Start with the audit, because the buyer will
 
@@ -23,7 +23,7 @@ Two things are true and both need saying early:
 - **This floor is not inside a payment-security certification.** No PCI PTS approval, no EMVCo test report, no scheme audit, no secure facility.
 - **This floor can build and record boards to a drawing**, including the mesh as an assembly feature, with per-lot traceability.
 
-A programme that needs its manufacturer inside the security scope needs a different counterpart. A programme that needs boards built and recorded, with security verification on your side, is a fit — provided that split is agreed in writing.
+A program that needs its manufacturer inside the security scope needs a different counterpart. A program that needs boards built and recorded, with security verification on your side, is a fit — provided that split is agreed in writing.
 
 ## The tamper mesh is an assembly feature before it is a security feature
 
@@ -39,7 +39,7 @@ Continuity testing of the mesh is yours. This floor can inspect it as a feature 
 
 ## Secure-element provisioning and key injection
 
-The question that stops programmes is who holds the key material. It is not a manufacturing preference; it is a security architecture decision with a certificate attached.
+The question that stops programs is who holds the key material. It is not a manufacturing preference; it is a security architecture decision with a certificate attached.
 
 The rule that works: **decide it in writing before the first build, never add it mid-run.** If key injection happens at a party that holds the key material, the boards ship uninjected and the process after that belongs to them. If it happens here, the process, the environment and the audit trail all have to be agreed first — and this floor does not provision secure elements as a standard build step.
 

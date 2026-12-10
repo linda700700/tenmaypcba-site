@@ -150,7 +150,7 @@ export default function QualitySystem() {
             <p className="mt-4 text-[13px] leading-relaxed text-slate-500">
               Boards needing automotive paperwork, medical device validation or full in-house test
               coverage are better placed with a plant that holds those approvals. Saying so costs
-              one enquiry and saves a programme.
+              one inquiry and saves a program.
             </p>
           </div>
         </div>

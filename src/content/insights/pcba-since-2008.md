@@ -16,9 +16,9 @@ This note is about the check. It ends with our own answer, stated plainly, inclu
 
 ## The date is a field on a document, and you can ask for the document
 
-Every legally registered Chinese company has a business licence (营业执照) carrying four things a buyer can use: the registered name, the unified social credit code, the date of establishment, and the registered address. The date of establishment is not a marketing claim. It is printed by the registry.
+Every legally registered Chinese company has a business license (营业执照) carrying four things a buyer can use: the registered name, the unified social credit code, the date of establishment, and the registered address. The date of establishment is not a marketing claim. It is printed by the registry.
 
-So the first move is not to read an About page. It is to ask for the licence, then compare it against everything else the supplier has told you:
+So the first move is not to read an About page. It is to ask for the license, then compare it against everything else the supplier has told you:
 
 - Does the registered name match the certificate holder name, the bank beneficiary, and the quotation header?
 - Does the registered address match the factory address you were given?
@@ -32,8 +32,8 @@ Here is the part suppliers would rather you did not think about: **an old compan
 
 Three ways the two diverge, all common:
 
-1. **The entity is older than the plant.** A trading company or a design house that existed for years, then added assembly capacity later. The licence date is honest and the assembly experience is five years old.
-2. **The owners restarted under a new entity.** The old company closed, the same people registered a new one, the website kept the original "since" year. You will find the year on the site and a recent establishment date on the licence.
+1. **The entity is older than the plant.** A trading company or a design house that existed for years, then added assembly capacity later. The license date is honest and the assembly experience is five years old.
+2. **The owners restarted under a new entity.** The old company closed, the same people registered a new one, the website kept the original "since" year. You will find the year on the site and a recent establishment date on the license.
 3. **The company changed product, correctly and openly.** A business that genuinely did something else first and moved into assembly. Nothing dishonest — but the years spent on the earlier product are not years of assembly experience, and a buyer counting them is counting the wrong thing.
 
 Our own case is the third one, and it is worth spelling out because an old profile of ours still causes exactly this misreading (see below).
@@ -73,18 +73,18 @@ What is still true today: LED *driver boards* are assembled here, as boards, for
 
 The useful half of a capability statement is the negative half.
 
-**Held:** ISO 9001:2015, certified under GB/T 19001-2016, certificate 38822Q00487R0S. Note the edition: the certificate is issued against the 2015 edition, which ISO withdrew on 2026-09-16 in favour of ISO 9001:2026. Transition status sits with the certification body, and we say so rather than implying the current edition.
+**Held:** ISO 9001:2015, certified under GB/T 19001-2016, certificate 38822Q00487R0S. Note the edition: the certificate is issued against the 2015 edition, which ISO withdrew on 2026-09-16 in favor of ISO 9001:2026. Transition status sits with the certification body, and we say so rather than implying the current edition.
 
-**Not held:** IATF 16949, ISO 13485, certified IPC Class 3 process, AS9100, AS9102 first-article reporting, NADCAP special processes, ITAR registration. Bare PCB fabrication is not done here — boards are bought from qualified partner fabs, and this is an assembly house. A programme that requires any of those is a programme we should decline early rather than quote and disappoint.
+**Not held:** IATF 16949, ISO 13485, certified IPC Class 3 process, AS9100, AS9102 first-article reporting, NADCAP special processes, ITAR registration. Bare PCB fabrication is not done here — boards are bought from qualified partner fabs, and this is an assembly house. A program that requires any of those is a program we should decline early rather than quote and disappoint.
 
 **Running today:** eight SMT lines, 5,000,000 placement points per day, from 01005 upward; through-hole and hand soldering; SPI, AOI and X-ray in line; conformal coating; device programming; minimum order 50 pieces, three working days standard once the kit is complete.
 
 ## One hour, in this order
 
-1. Ask for the business licence. Check establishment date, credit code, registered address, registered name against the quotation header.
-2. Ask for the ISO 9001 certificate as issued. Check the holder name against the licence and the scope against what you are buying.
+1. Ask for the business license. Check establishment date, credit code, registered address, registered name against the quotation header.
+2. Ask for the ISO 9001 certificate as issued. Check the holder name against the license and the scope against what you are buying.
 3. Name a year and ask for a first-article report from it.
 4. Ask one customer reference for a date and a part number.
-5. Ask what the supplier does *not* hold. A supplier with a written negative list has thought about which programmes it should refuse.
+5. Ask what the supplier does *not* hold. A supplier with a written negative list has thought about which programs it should refuse.
 
 None of that requires a flight, and it is the difference between buying years and buying a story. The date is worth exactly what your ability to check it is worth — so ask it of every supplier in the comparison.

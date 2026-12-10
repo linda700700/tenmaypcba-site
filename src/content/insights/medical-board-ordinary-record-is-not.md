@@ -1,7 +1,7 @@
 ---
 title: "On a medical device the board is ordinary and the record is not"
 seoTitle: "Medical Device PCBA: What ISO 13485 Changes"
-description: "A patient monitor board is buildable on any good line. What a medical programme needs instead is a lot record, and the certification behind it is not held here."
+description: "A patient monitor board is buildable on any good line. What a medical program needs instead is a lot record, and the certification behind it is not held here."
 date: 2026-11-19
 tags: Sourcing, Medical, Decision
 summary: "Acquisition, main and UI boards in a device that lives a decade. Why the assembly question is about documents and revisions rather than about placement."
@@ -12,7 +12,7 @@ coverAlt: "Patient monitor on a rolling stand beside a hospital bed with ECG and
 
 Of all the families on this site, medical is the one where the assembly is least interesting and the paperwork is most. A patient monitor or a diagnostic instrument carries two or three boards: an acquisition board with a guarded analogue front end, a main board, and a UI or panel board. Fine pitch, sometimes BGA, sometimes a guarded ring on the analogue side. Most competent lines can build it.
 
-What most lines cannot do is answer a question two years later about which lot a serial came from, and that is the question a medical programme is actually buying.
+What most lines cannot do is answer a question two years later about which lot a serial came from, and that is the question a medical program is actually buying.
 
 ## What this floor can be to a device maker
 
@@ -35,23 +35,23 @@ None of those shows up as a failure at inspection. They show up as a channel tha
 The record set worth agreeing in writing, because it is what a medical customer asks for:
 
 - First-article photographs and the drawing revision they were built to
-- SPI results before reflow and AOI results after, filed per lot rather than summarised
+- SPI results before reflow and AOI results after, filed per lot rather than summarized
 - X-ray images for BGA and any guarded-joint area, per lot
 - The coating record with the mask list used
 - Traceability from lot to the component date codes that went in
 
-A record that exists is worth a great deal in a complaint. A record that was summarised into a pass percentage is worth nothing, because it cannot answer the only question being asked.
+A record that exists is worth a great deal in a complaint. A record that was summarized into a pass percentage is worth nothing, because it cannot answer the only question being asked.
 
 ## A device lives for a decade; the BOM does not
 
-Medical instruments stay in service far longer than the parts inside them stay in production. The substitution question therefore arrives on every programme sooner or later, and it needs a written process rather than a phone call: who may propose an alternate, what evidence comes with it, who signs, and whether the change requires re-verification on your side.
+Medical instruments stay in service far longer than the parts inside them stay in production. The substitution question therefore arrives on every program sooner or later, and it needs a written process rather than a phone call: who may propose an alternate, what evidence comes with it, who signs, and whether the change requires re-verification on your side.
 
 That process is worth more than a lower unit price, and it is the point where a supplier who costs the lifecycle properly ends up cheaper than one who only costs the board.
 
 ## Where this floor stops
 
 - **ISO 13485 certification and any QMS audit trail under it.** Not held.
-- **Sterilisation, biocompatibility and packaging validation**, and the regulatory submission itself.
+- **Sterilization, biocompatibility and packaging validation**, and the regulatory submission itself.
 - **In-circuit or functional test of the finished device**, and any test that touches patient safety.
 - **Volumes in the tens of thousands a year**, where a medical-certified contract manufacturer is the right counterpart.
 

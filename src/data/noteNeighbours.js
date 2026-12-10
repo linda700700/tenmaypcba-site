@@ -16,7 +16,7 @@ import { ARTICLES } from '../lib/insights';
 const BY_SLUG = Object.fromEntries(ARTICLES.map((a) => [a.slug, a]));
 
 /* Article objects, not slugs, because the block prints a date and a title. A
- * neighbour whose note was deleted simply drops out rather than rendering a
+ * neighbor whose note was deleted simply drops out rather than rendering a
  * blank card. */
 export function noteNeighbours(slug) {
   const picked = NEIGHBOURS[slug] || [];

@@ -30,7 +30,7 @@ The sense lines that run from a 1000 V stack down to a 5 V ADC need spacing that
 
 We build to that drawing, and we will tell you when a spacing looks unbuildable on this floor — 0.30 mm is the finest IC pitch we place, and a coated high-voltage gap is a different constraint from a pitch. What we cannot do is certify the clearance. A certificate on a cabinet is issued against a design, by a body, and an assembler is not that body.
 
-This is the single most common misunderstanding in storage enquiries: the buyer asks whether we can build a board to IEC 62619, and the honest answer is that we can build a board that your certifier will accept, if the drawing already carries their numbers. Asking an assembler to supply the numbers is how a design gets to type test and comes back.
+This is the single most common misunderstanding in storage inquiries: the buyer asks whether we can build a board to IEC 62619, and the honest answer is that we can build a board that your certifier will accept, if the drawing already carries their numbers. Asking an assembler to supply the numbers is how a design gets to type test and comes back.
 
 ## The connector is where these cabinets actually fail
 
@@ -46,7 +46,7 @@ All three are process decisions that have to be written into the build.
 
 The contactor driver and the pre-charge path are through-hole and heavy copper. Reflow alone does not do this well; it is selective solder or hand solder with the thermal mass managed, and the joints are inspected visually and by pull on the first article.
 
-The reason it matters here rather than on a consumer board is that these joints carry the current that opens the cabinet under fault. A joint that is 80 % filled is a joint that heats. On this floor that work runs in-house — it is one of the reasons a storage board is a comfortable fit rather than a favour.
+The reason it matters here rather than on a consumer board is that these joints carry the current that opens the cabinet under fault. A joint that is 80 % filled is a joint that heats. On this floor that work runs in-house — it is one of the reasons a storage board is a comfortable fit rather than a favor.
 
 ## Coating: what it does, and what it does not
 
@@ -64,17 +64,17 @@ Their value is entirely in the year-three question. When a cabinet trips and the
 
 ## Where this floor stops
 
-Say it before the enquiry:
+Say it before the inquiry:
 
 - **No high-voltage functional test.** We do not have a test bench that takes a rack BMS to working voltage and exercises the contactor sequence. That belongs to the cabinet builder, whose firmware defines pass.
 - **No pack-level thermal or vibration qualification.** The chamber here takes boards, and it soaks rather than cycles.
-- **No BMS firmware validation.** Balancing behaviour and state-of-charge accuracy are software and cell chemistry questions.
+- **No BMS firmware validation.** Balancing behavior and state-of-charge accuracy are software and cell chemistry questions.
 - **No IEC 62619 or UL 1973 certification.** See above.
 
 ## What to send for a quote
 
 The BOM with the DNP and alternate parts marked, the board drawings with your creepage and clearance values on them, the stack-up if you have controlled impedance, the connector list with the mating half named, the coating callout including the mask list, and the quantity.
 
-The scope line on the quote says what is and is not done here. If you need the high-voltage test as part of the order, tell us at enquiry and we will say so plainly rather than at the tooling stage.
+The scope line on the quote says what is and is not done here. If you need the high-voltage test as part of the order, tell us at inquiry and we will say so plainly rather than at the tooling stage.
 
 For the cabinet-level companion board, the sensing head and trigger driver on the suppression panel, see [storage safety boards](/applications/storage-safety.html). The general question of what inspection actually proves is in [what AOI and X-ray still cannot catch](/insights/what-aoi-xray-cannot-catch.html), and the test-step decision is in [what to do when your assembler has no in-circuit test](/insights/in-circuit-test-outsourcing.html).

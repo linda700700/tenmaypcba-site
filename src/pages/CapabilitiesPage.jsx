@@ -11,7 +11,7 @@ const smtTable = [
   ['Fine-pitch leadframe (SOP/TSOP)', '0.4 mm', '0.3 mm', 'Lead coplanarity checked off-line'],
   ['Placement verification', '01005 passives', '0.3 mm minimum IC pitch', 'Verified on every first article by 3D AOI'],
   ['Placement throughput', '5,000,000 points per day', 'about 625,000 per line per day', 'Stated per day, because that is how jobs are scheduled'],
-  ['Maximum board size', '800 × 480 mm', 'Larger panels quoted on request', 'Panelisation agreed at DFM stage'],
+  ['Maximum board size', '800 × 480 mm', 'Larger panels quoted on request', 'Panelization agreed at DFM stage'],
   ['Minimum board size', '50 × 50 mm with breakaway', '10 × 10 mm single board', 'Carrier fixture for boards below 50 mm'],
   ['Board thickness range', '0.8 – 3.2 mm standard', 'Thinner stock run on a carrier', 'Confirmed against the stackup at DFM'],
   ['Board layer count', 'Set by the board fab', '1 – 32 layers typical', 'Layer count is a fab decision'],
@@ -70,7 +70,7 @@ const soakTiers = [
 ];
 
 const sourcingTable = [
-  ['Authorised channels', 'Franchised distributors and factory allocation', 'Second-source proposal in writing', 'No open-market brokers used'],
+  ['Authorized channels', 'Franchised distributors and factory allocation', 'Second-source proposal in writing', 'No open-market brokers used'],
   ['Certificate of conformance', 'Retained for all active parts', 'Batch traceability to board serial', 'Available for customer audit'],
   ['BOM review', 'Line-by-line MPN and lifecycle check', 'Second-source cross-reference proposal', 'Written report with the quote'],
   ['Obsolescence management', 'EOL warning at BOM review', 'PCN monitoring per part number', 'Last-time-buy planning'],
@@ -83,20 +83,20 @@ const sourcingTable = [
 
 const bareBoardTable = [
   ['Layer count', '1 – 14 layers', '16 – 32 layers (HDI)', 'Purchased from qualified partner fabs and inspected on arrival'],
-  ['Base material', 'FR-4, TG 150', 'High-Tg FR-4, Rogers, Isola, aluminium', 'Controlled per stackup drawing'],
+  ['Base material', 'FR-4, TG 150', 'High-Tg FR-4, Rogers, Isola, aluminum', 'Controlled per stackup drawing'],
   ['Surface finish', 'HASL, lead-free HASL, ENIG 1–3 µin', 'ENIG 4–8 µin, immersion silver / tin, hard gold', 'Finish matched to assembly process'],
   ['Minimum trace / space', '4 / 4 mil', '3 / 3 mil', 'Below 3 mil reviewed with the fab'],
   ['Board thickness', '0.8 – 3.2 mm', '0.4 – 6.0 mm', 'Thin boards need carrier at assembly'],
-  ['Maximum board size', '560 × 1150 mm', '650 × 1200 mm', 'Panel layout optimised for SMT rails'],
+  ['Maximum board size', '560 × 1150 mm', '650 × 1200 mm', 'Panel layout optimized for SMT rails'],
   ['Impedance control', '±10%', '±5%', 'Coupon test report on request'],
-  ['Solder mask colour', 'Green, black, blue, red, white', 'Matte black, matte green, custom', 'Non-stock colours add 2–3 days'],
+  ['Solder mask color', 'Green, black, blue, red, white', 'Matte black, matte green, custom', 'Non-stock colors add 2–3 days'],
   ['Electrical test', 'Flying probe', 'Fixture or 4-wire Kelvin', '100% tested against netlist'],
   ['Acceptance criteria', 'IPC-A-600 Class 2', 'IPC-6012 Class 3', 'Incoming inspection on arrival'],
 ];
 
 const processSteps = [
-  ['01', 'Pre-production engineering & DFM', 'Gerber, BOM and centroid files are checked against our assembly window before anything is released. Clearance, aperture ratio, panelisation, test-point access and component lifecycle come back as a written DFM report, normally inside one working day.', null],
-  ['02', 'BOM sourcing & allocation', 'Every line is matched to an authorised distributor or factory allocation. Long-lead and end-of-life parts are flagged before you commit, and alternates are proposed in writing rather than substituted silently.', null],
+  ['01', 'Pre-production engineering & DFM', 'Gerber, BOM and centroid files are checked against our assembly window before anything is released. Clearance, aperture ratio, panelization, test-point access and component lifecycle come back as a written DFM report, normally inside one working day.', null],
+  ['02', 'BOM sourcing & allocation', 'Every line is matched to an authorized distributor or factory allocation. Long-lead and end-of-life parts are flagged before you commit, and alternates are proposed in writing rather than substituted silently.', null],
   ['03', 'Incoming quality control (IQC)', 'Reels and trays are checked for part number, quantity, date code and packaging integrity against the BOM. Moisture-sensitive parts go directly into dry storage.', '/assets/images/tht-selective-solder.webp'],
   ['04', 'Bare-board incoming inspection', 'Boards are checked for thickness, warpage, surface finish, hole registration and mask alignment before they are allowed onto the line. Out-of-spec lots are quarantined and reported.', null],
   ['05', 'Stencil fabrication & line setup', 'A laser-cut, electropolished stencil is produced from the paste layer, and the machine program, feeder carts and nozzle set are prepared for the specific product.', '/assets/images/macro-joints.webp'],
@@ -118,7 +118,7 @@ const processSteps = [
 const customers = [
   { icon: Activity, title: 'Medical & life sciences', tag: 'No ISO 13485', text: 'Patient monitoring, diagnostic instruments and laboratory equipment where device history records and serial traceability are mandatory. Built to your drawings and records; the device file and its certification path stay with you.' },
   { icon: Cpu, title: 'Industrial automation', tag: 'IPC-A-610 per order', text: 'PLC modules, motion controllers and edge gateways built for continuous duty, vibration and wide temperature ranges. The workmanship class is quoted per order against IPC-A-610.' },
-  { icon: Zap, title: 'Automotive & EV', tag: 'No IATF 16949', text: 'Battery management sensing, charging control and telematics boards for the aftermarket — 12 V accessories sold as consumer products. Programme work requiring PPAP inside a vehicle supply chain is outside our scope.' },
+  { icon: Zap, title: 'Automotive & EV', tag: 'No IATF 16949', text: 'Battery management sensing, charging control and telematics boards for the aftermarket — 12 V accessories sold as consumer products. Program work requiring PPAP inside a vehicle supply chain is outside our scope.' },
   { icon: Radio, title: 'IoT & consumer devices', tag: 'Mixed volume', text: 'Connected sensors, metering nodes and smart hardware moving from pilot batch into repeat production.' },
 ];
 
@@ -275,7 +275,7 @@ export default function CapabilitiesPage() {
               <p className="text-[14px] text-slate-600 mt-3 leading-relaxed">
                 Two tiers are quoted separately because they run on different process controls. Standard covers the
                 overwhelming majority of production orders and is priced from the automated line. Advanced covers finer
-                pitch, tighter placement accuracy and specialised materials, which are routed through engineering review
+                pitch, tighter placement accuracy and specialized materials, which are routed through engineering review
                 and may extend lead time.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5">
@@ -371,7 +371,7 @@ export default function CapabilitiesPage() {
                   <div className="text-[14px] text-slate-600 leading-relaxed">
                     <p>
                       Assembly starts from three files: the BOM with manufacturer part numbers and reference designators,
-                      the centroid / pick-and-place file, and the Gerber set for panelisation and stencil design. A
+                      the centroid / pick-and-place file, and the Gerber set for panelization and stencil design. A
                       stackup drawing and impedance table are required for controlled-impedance boards.
                     </p>
                     <p className="mt-2">

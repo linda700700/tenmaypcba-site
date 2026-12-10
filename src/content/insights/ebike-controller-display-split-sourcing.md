@@ -50,9 +50,9 @@ Keep both boards in one place when most of these are true:
 
 Split them when the display is cosmetic and versioned independently, when the two boards would naturally land in different batch bands, or when you already hold the interconnect documentation.
 
-## What to put in the enquiry
+## What to put in the inquiry
 
-Whether you split or not, the enquiry needs the same five things, and all five change the price:
+Whether you split or not, the inquiry needs the same five things, and all five change the price:
 
 1. **Gerber, BOM and centroid** for each board, as separate files even if they share a purchase order.
 2. **The pack series range** the controller must support, from 6S to 13S. A 13S board has more sense channels and a different connector, so it is not the same quote as a 6S board.

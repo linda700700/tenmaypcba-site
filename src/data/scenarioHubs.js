@@ -3,13 +3,13 @@
  * family pages cannot answer alone.
  *
  * Why this file exists. /defence-robotics proved the shape: a buyer shopping a
- * whole programme asks a question that spans families — "what standard can you
+ * whole program asks a question that spans families — "what standard can you
  * hold" — and wants it answered once, in a form they can forward to whoever
  * signs off. Energy storage raises the same kind of question from the other end:
  * not "what certificate do you hold" but "where in this system is the safety
  * chain actually decided, and which link of it is a PCB".
  *
- * The rule every hub in this file follows, copied from the defence index:
+ * The rule every hub in this file follows, copied from the defense index:
  *
  *  1. The gap is stated before the fit. A standard that is not held is named,
  *     with no wording that softens it into "experience in the sector".
@@ -34,11 +34,11 @@ export const SCENARIO_HUBS = {
        middot is the label those two places print. */
     tagline:
       'Four board families inside one system: which link of the safety chain a PCB decides, and which approvals this floor does not hold.',
-    faqHeading: 'The questions a storage programme asks first',
+    faqHeading: 'The questions a storage program asks first',
     footerLine: 'four families, and where the safety chain is decided',
-    sidebarHeading: 'Programme questions, in order',
+    sidebarHeading: 'Program questions, in order',
     wrongShopCaption:
-      'Conditions a storage programme can be checked against before a quote is requested',
+      'Conditions a storage program can be checked against before a quote is requested',
     sendList: [
       'Gerber or ODB++ with the drill file',
       'BOM with manufacturer part numbers',
@@ -56,7 +56,7 @@ export const SCENARIO_HUBS = {
     lede:
       'A storage system is a safety argument with boards inside it. The cell, the pack, the rack, the cabinet and the grid connection each have a claim to make, and most of those claims are not an assembler’s to make. This page sorts the four board families by which link of the chain each one actually decides, states what is held here, and names the certificates that are not.',
 
-    /* The status panel. `held` drives the tick and the colour, nothing else. */
+    /* The status panel. `held` drives the tick and the color, nothing else. */
     standards: [
       {
         standard: 'ISO 9001:2015',
@@ -94,7 +94,7 @@ export const SCENARIO_HUBS = {
       heading: 'What is held, and what is not',
       paras: [
         'One line, before anything else: this floor holds ISO 9001:2015. It does not hold UL 9540A, does not issue a UL 1741 or grid-code approval, and holds no EN 54 or ATEX approval. None of those is a paperwork gap that a purchase order closes, and none is claimed anywhere on this site.',
-        'That sentence is worth saying first because the storage sector is the one where a certification question arrives before a technical one. A programme that discovers the gap after a tooling order has been placed loses more than an enquiry costs. Said early, it lets the majority of buyers who are not asking for those certificates move straight to the part that matters — whether the board is built the way the safety case assumes it is.',
+        'That sentence is worth saying first because the storage sector is the one where a certification question arrives before a technical one. A program that discovers the gap after a tooling order has been placed loses more than an inquiry costs. Said early, it lets the majority of buyers who are not asking for those certificates move straight to the part that matters — whether the board is built the way the safety case assumes it is.',
         'What ISO 9001 buys a storage buyer here is not a badge. It is the record: a defined build record per lot, inspection results traceable to a serial, coating and masking kept as a drawing rather than a habit, and non-conforming material that cannot quietly re-enter a kit. On this sector the record is the product, because the audit asks for it years later.',
       ],
     },
@@ -136,7 +136,7 @@ export const SCENARIO_HUBS = {
       },
     ],
 
-    /* Conditions, not refusals: a buyer can check their own programme against
+    /* Conditions, not refusals: a buyer can check their own program against
      * them in a minute and self-select out before a sample is paid for. */
     wrongShop: [
       {
@@ -177,9 +177,9 @@ export const SCENARIO_HUBS = {
     },
 
     closing: {
-      heading: 'What a storage programme asks for that other sectors do not',
+      heading: 'What a storage program asks for that other sectors do not',
       paras: [
-        'Two things, and both are about consistency rather than capability. The first is that a board which looks perfect can be two millivolts off on one cell, so the ask is not unit price but repeatability across a run: one stencil, one programme, one profile, and inspection data that proves the five-hundredth board was built like the first.',
+        'Two things, and both are about consistency rather than capability. The first is that a board which looks perfect can be two millivolts off on one cell, so the ask is not unit price but repeatability across a run: one stencil, one program, one profile, and inspection data that proves the five-hundredth board was built like the first.',
         'The second is that the record has to survive an audit two or three years later, when nobody who built the lot is still on the floor. That is why the masking drawing, the reflow profile and the per-lot inspection data matter more here than on a consumer board where a failure is a return rather than a recall.',
         'Neither of those is a claim about certification. They are claims about what a build record contains, and a buyer can check them on the first article rather than on a promise.',
       ],
@@ -188,7 +188,7 @@ export const SCENARIO_HUBS = {
     faq: [
       {
         q: 'Do you hold UL 9540A, UL 1741 or EN 54?',
-        a: 'No. This floor holds ISO 9001:2015 and nothing on that list. UL 9540A is a cell-level fire test run on a pack, UL 1741 is an interconnection approval, and EN 54 is a detection-product approval — none of the three is issued to an assembly floor, and none is claimed here. A programme that needs them still needs a board built to specification, and that is the part this floor can do.',
+        a: 'No. This floor holds ISO 9001:2015 and nothing on that list. UL 9540A is a cell-level fire test run on a pack, UL 1741 is an interconnection approval, and EN 54 is a detection-product approval — none of the three is issued to an assembly floor, and none is claimed here. A program that needs them still needs a board built to specification, and that is the part this floor can do.',
       },
       {
         q: 'How many BMU boards does one rack order actually become?',
@@ -196,7 +196,7 @@ export const SCENARIO_HUBS = {
       },
       {
         q: 'Which board in a storage system is the hardest to build, and why?',
-        a: 'The rack master, because it is an isolation board and not a computing board. Contactor drive with pre-charge, insulation monitoring and an isolated bus put creepage and clearance back at the centre of the layout, and assembly then has to respect the gap — no solder splash across it, no coating bridging a masked area, no flux residue tracking between the field side and the logic side. That is a process question.',
+        a: 'The rack master, because it is an isolation board and not a computing board. Contactor drive with pre-charge, insulation monitoring and an isolated bus put creepage and clearance back at the center of the layout, and assembly then has to respect the gap — no solder splash across it, no coating bridging a masked area, no flux residue tracking between the field side and the logic side. That is a process question.',
       },
       {
         q: 'Can you test a board against a real pack and a load bank?',
@@ -204,7 +204,7 @@ export const SCENARIO_HUBS = {
       },
       {
         q: 'How do you keep five hundred identical BMUs identical?',
-        a: 'By treating the run as one job rather than five hundred. One stencil, one machine programme and one reflow profile are fixed for the lot, paste-print data is trended per panel so drift appears before a board fails, and inspection results are kept per lot rather than summarised. A sensing error that shows up as a phantom balancing alarm in the container controller is usually a process drift that a trend line shows days earlier.',
+        a: 'By treating the run as one job rather than five hundred. One stencil, one machine program and one reflow profile are fixed for the lot, paste-print data is trended per panel so drift appears before a board fails, and inspection results are kept per lot rather than summarized. A sensing error that shows up as a phantom balancing alarm in the container controller is usually a process drift that a trend line shows days earlier.',
       },
       {
         q: 'What is the smallest batch you will take on a storage board?',
@@ -225,11 +225,11 @@ export const SCENARIO_HUBS = {
       ],
       [
         'pcba-supplier-audit-checklist',
-        'Five documents settle most audits before anyone visits: licence, certificate holder, bank beneficiary, address and the numbers on the certificate.',
+        'Five documents settle most audits before anyone visits: license, certificate holder, bank beneficiary, address and the numbers on the certificate.',
       ],
       [
         'four-clocks-in-a-pcba-lead-time',
-        'A three-day build is not a three-day delivery. On a programme with a commissioning date, the four clocks matter more than the average order.',
+        'A three-day build is not a three-day delivery. On a program with a commissioning date, the four clocks matter more than the average order.',
       ],
     ],
 
@@ -237,14 +237,14 @@ export const SCENARIO_HUBS = {
     up: [
       { label: 'All board families by application', href: '/applications.html' },
       { label: 'Line capabilities and equipment', href: '/capabilities.html' },
-      { label: 'Company record and licence', href: '/company.html' },
+      { label: 'Company record and license', href: '/company.html' },
     ],
   },
 
   /* ------------------------------------------------------------------------
    * Drives and motion. The second hub, and the test of whether the component
    * above is really data-driven: it asks a question from a third direction —
-   * not "what certificate do you hold" (defence) and not "which link of the
+   * not "what certificate do you hold" (defense) and not "which link of the
    * safety chain is a PCB" (storage), but "which acceptance test never happens
    * in this building". Every drive family on the site answers that the same
    * way: the load is somebody else's. */
@@ -258,11 +258,11 @@ export const SCENARIO_HUBS = {
       'A drive is accepted with a motor on it, a mobile robot with a chassis under it, and an induction board with a pan standing on it. None of those three loads exists on this floor, and no wording here should be read as a claim that it does. What this page does is sort the four families by where their acceptance test actually happens, state what is built and inspected here, and name the certificates and qualifications that are not.',
     tagline:
       'Four drive families, one shared gap: the motor, the chassis and the pan are the test bench, and none of the three is in this building.',
-    faqHeading: 'The questions a drive programme asks first',
+    faqHeading: 'The questions a drive program asks first',
     footerLine: 'four families, and the test none of them runs here',
     sidebarHeading: 'The acceptance question, in order',
     wrongShopCaption:
-      'Conditions that put a drive programme outside this floor, checkable before a quote is asked for',
+      'Conditions that put a drive program outside this floor, checkable before a quote is asked for',
     sendList: [
       'Gerber or ODB++ with the drill file',
       'BOM with manufacturer part numbers',
@@ -282,7 +282,7 @@ export const SCENARIO_HUBS = {
         standard: 'ISO 9001:2015',
         held: true,
         detail:
-          'Held, and it is what the build record rests on: one stencil, one programme and one profile fixed per lot, with paste-print and reflow data kept with the batch.',
+          'Held, and it is what the build record rests on: one stencil, one program and one profile fixed per lot, with paste-print and reflow data kept with the batch.',
       },
       {
         standard: 'IATF 16949',
@@ -300,7 +300,7 @@ export const SCENARIO_HUBS = {
         standard: 'EMC — pre-compliance or compliance',
         held: false,
         detail:
-          'Not tested. There is no chamber here and no pre-scan, so a programme that puts EMC on the critical path before the first batch is planning around a gap.',
+          'Not tested. There is no chamber here and no pre-scan, so a program that puts EMC on the critical path before the first batch is planning around a gap.',
       },
       {
         standard: 'CE / CCC / UL marks on the finished unit',
@@ -314,7 +314,7 @@ export const SCENARIO_HUBS = {
       heading: 'One gap is shared by all four, and it is a test bench',
       paras: [
         'Everything in this group is judged by what happens when current is pushed into something that moves, heats or resonates: a motor on a load bank, a chassis on a floor, a coil under a pan. That test is not run in this building on any of the four families, and no wording on this site should be read as a claim that it is.',
-        'That single gap shapes the quote more than any placement capability does. If the acceptance test lives at your plant, the board arrives as a sub-assembly with inspection evidence attached and the test is a line in your build. If a purchase order quietly assumes the assembler proves the drive, the gap surfaces after tooling, and both sides lose a month on a conversation that could have happened at the enquiry.',
+        'That single gap shapes the quote more than any placement capability does. If the acceptance test lives at your plant, the board arrives as a sub-assembly with inspection evidence attached and the test is a line in your build. If a purchase order quietly assumes the assembler proves the drive, the gap surfaces after tooling, and both sides lose a month on a conversation that could have happened at the inquiry.',
         'What is held is the part before the test: ISO 9001:2015, a defined build record per lot, heavy-copper power stages reflowed to a profile developed per board rather than reused, through-hole terminals and bus bars soldered in-house, and X-ray on the joints where voiding is invisible from the surface. That is the evidence the acceptance test is built on. It is not the test.',
       ],
     },
@@ -390,17 +390,17 @@ export const SCENARIO_HUBS = {
     },
 
     closing: {
-      heading: 'What a drive programme asks for that a board shop cannot answer alone',
+      heading: 'What a drive program asks for that a board shop cannot answer alone',
       paras: [
         'Three things, and all three are boundary questions rather than capability questions. The first is where the acceptance test sits, because a drive that has not seen a motor has not been accepted, only assembled. The second is who owns the declaration — the mark on the unit, the EMC report, the safety function — because none of those is issued to an assembler and a contract that assumes otherwise is a contract with a hole in it.',
-        'The third is the hand-soldered content. A power board is not a placement job: terminal blocks, bus bars, relays and the joints that carry the current are soldered by hand or selectively, and that labour is a real line on the quote rather than a rounding error. Asking for it to be broken out is the fastest way to compare two quotes that look different for a reason.',
+        'The third is the hand-soldered content. A power board is not a placement job: terminal blocks, bus bars, relays and the joints that carry the current are soldered by hand or selectively, and that labor is a real line on the quote rather than a rounding error. Asking for it to be broken out is the fastest way to compare two quotes that look different for a reason.',
         'None of that is a claim about capability. It is a description of where the boundary sits, and every line of it can be checked on a first article rather than taken on a promise.',
       ],
     },
 
     faq: [
       {
-        q: 'Which acceptance test in a drive programme can this floor not run?',
+        q: 'Which acceptance test in a drive program can this floor not run?',
         a: 'The one with a motor on it. There is no load bank, no running chassis and no resonant load here, so output power, efficiency, temperature rise under load and the commutation boundary are all unmeasured at this stage. What is provided instead is the evidence the acceptance test is built on: SPI before reflow, AOI after it, X-ray on the power joints where voiding is invisible from the surface, the reflow profile used, and material lot traceability for that build.',
       },
       {
@@ -447,7 +447,7 @@ export const SCENARIO_HUBS = {
     up: [
       { label: 'All board families by application', href: '/applications.html' },
       { label: 'Line capabilities and equipment', href: '/capabilities.html' },
-      { label: 'Company record and licence', href: '/company.html' },
+      { label: 'Company record and license', href: '/company.html' },
     ],
   },
 
@@ -468,11 +468,11 @@ export const SCENARIO_HUBS = {
       'A front end that sets a noise floor, an acquisition board that becomes a lot record, a line card that has to hold an impedance — three different boards, one shared boundary. On all three, the figure that ends up on a calibration certificate, a validation report or an operator approval is produced somewhere else. This page names that boundary first, then states what is built and inspected here.',
     tagline:
       'Three families whose certificate number is produced elsewhere: a front end, a lot record and a controlled stackup.',
-    faqHeading: 'The questions an instrument or device programme asks first',
+    faqHeading: 'The questions an instrument or device program asks first',
     footerLine: 'three families, and who produces the number on the certificate',
     sidebarHeading: 'What to settle before a sample is built',
     wrongShopCaption:
-      'Conditions that put an instrument, device or line-card programme outside this floor',
+      'Conditions that put an instrument, device or line-card program outside this floor',
     sendList: [
       'Gerber or ODB++ with the drill file',
       'BOM with manufacturer part numbers',
@@ -498,7 +498,7 @@ export const SCENARIO_HUBS = {
         standard: 'ISO 13485',
         held: false,
         detail:
-          'Not held. This floor holds ISO 9001 with a scope of processing and assembly of digital electronics, so a device programme that requires a certified medical QMS is outside what the certificate supports.',
+          'Not held. This floor holds ISO 9001 with a scope of processing and assembly of digital electronics, so a device program that requires a certified medical QMS is outside what the certificate supports.',
       },
       {
         standard: 'Calibration with an uncertainty statement',
@@ -523,8 +523,8 @@ export const SCENARIO_HUBS = {
     intro: {
       heading: 'Which figure is produced here, and which one is not',
       paras: [
-        'On these three families the question that decides a programme is not placement capability. It is who signs the number. A front end has a noise floor, an acquisition chain has an accuracy, a line card has an impedance and a return loss — and every one of those figures is measured after the board leaves this building, on equipment this floor does not own.',
-        'That is not a limitation to be talked around, because the two halves of the job are separable. Assembly decides whether the measurement will be repeatable: whether the guard ring is intact, whether the keep-out survived coating, whether the connector face stayed clean, whether the stackup was respected in reflow and handling rather than only in the fabrication order. Metrology decides what the number is. A programme that assigns both to one supplier is buying a promise; a programme that splits them correctly gets a board it can calibrate once and trust for a decade.',
+        'On these three families the question that decides a program is not placement capability. It is who signs the number. A front end has a noise floor, an acquisition chain has an accuracy, a line card has an impedance and a return loss — and every one of those figures is measured after the board leaves this building, on equipment this floor does not own.',
+        'That is not a limitation to be talked around, because the two halves of the job are separable. Assembly decides whether the measurement will be repeatable: whether the guard ring is intact, whether the keep-out survived coating, whether the connector face stayed clean, whether the stackup was respected in reflow and handling rather than only in the fabrication order. Metrology decides what the number is. A program that assigns both to one supplier is buying a promise; a program that splits them correctly gets a board it can calibrate once and trust for a decade.',
         'What is held here is the first half, with a record attached: ISO 9001:2015, per-lot inspection data traceable to a serial, cleanliness treated as a process step rather than a habit, and masking defined as a drawing before the first board is coated. None of that produces a certificate. All of it is what a certificate is later built on.',
       ],
     },
@@ -544,7 +544,7 @@ export const SCENARIO_HUBS = {
         here:
           'Per-lot inspection data kept with the batch and traceable to a serial, cleanliness controlled as a step, sensor faces and connectors masked before any coating',
         yours:
-          'ISO 13485 system and its audit trail, sterilisation and biocompatibility, packaging validation, the regulatory submission, any test that touches patient safety',
+          'ISO 13485 system and its audit trail, sterilization and biocompatibility, packaging validation, the regulatory submission, any test that touches patient safety',
       },
       {
         slug: 'telecom',
@@ -574,12 +574,12 @@ export const SCENARIO_HUBS = {
       },
       {
         condition: 'EMC, safety or NEBS approval is on the critical path before the first batch',
-        needs: 'A chamber, a test house, or an operator qualification programme',
+        needs: 'A chamber, a test house, or an operator qualification program',
         here: 'None of it is performed here. The declaration or the approval belongs to the brand owner.',
       },
       {
-        condition: 'Sterilisation, biocompatibility or packaging validation is part of the order',
-        needs: 'A validated sterilisation process and a packaging validation file',
+        condition: 'Sterilization, biocompatibility or packaging validation is part of the order',
+        needs: 'A validated sterilization process and a packaging validation file',
         here: 'Not held, and outside what this floor can sign. It sits with the device maker and their notified body.',
       },
     ],
@@ -594,16 +594,16 @@ export const SCENARIO_HUBS = {
     closing: {
       heading: 'What these three ask for that other sectors do not',
       paras: [
-        'The first is a record that outlives the people who built the lot. A device file or an instrument accuracy claim is examined years later, by somebody who was not on the floor, and the only defence is per-lot data traceable to a serial rather than a summary written afterwards. That is a real, checkable difference between two quotes that otherwise look alike.',
+        'The first is a record that outlives the people who built the lot. A device file or an instrument accuracy claim is examined years later, by somebody who was not on the floor, and the only defense is per-lot data traceable to a serial rather than a summary written afterwards. That is a real, checkable difference between two quotes that otherwise look alike.',
         'The second is that the measurements these boards exist for are made by somebody else, on purpose. Buyers who have run this before do not ask an assembler for a calibration certificate; they ask for the cleanliness, the masking and the handling that make their own calibration hold. A supplier that offers the certificate instead is usually describing a service it subcontracts and cannot control.',
-        'The third is revision churn. Fifty boards at revision C followed by a hundred at revision D is normal here, and it changes what a good quote looks like: stencil and programme reuse, a stated first-article step per revision, and a build time measured from kitted parts. Every one of those can be checked on a first article rather than accepted on a promise.',
+        'The third is revision churn. Fifty boards at revision C followed by a hundred at revision D is normal here, and it changes what a good quote looks like: stencil and program reuse, a stated first-article step per revision, and a build time measured from kitted parts. Every one of those can be checked on a first article rather than accepted on a promise.',
       ],
     },
 
     faq: [
       {
         q: 'Do you hold ISO 13485?',
-        a: 'No. This floor holds ISO 9001:2015 with a scope of processing and assembly of digital electronics, and a device programme that requires a certified medical QMS is outside what that supports. What a device maker can still use here is the part that is assembly: a per-lot record traceable to a serial, cleanliness controlled as a process step, masking held as a drawing, and non-conforming material that cannot re-enter a kit. The regulatory submission, the validation and anything touching patient safety stay with you.',
+        a: 'No. This floor holds ISO 9001:2015 with a scope of processing and assembly of digital electronics, and a device program that requires a certified medical QMS is outside what that supports. What a device maker can still use here is the part that is assembly: a per-lot record traceable to a serial, cleanliness controlled as a process step, masking held as a drawing, and non-conforming material that cannot re-enter a kit. The regulatory submission, the validation and anything touching patient safety stay with you.',
       },
       {
         q: 'Can a calibration certificate ship with the boards?',
@@ -619,7 +619,7 @@ export const SCENARIO_HUBS = {
       },
       {
         q: 'Can you run a functional test on the finished instrument or line card?',
-        a: 'No. There is no in-circuit or functional test on any of the three families, and no RF alignment. The board is proven by inspection and by process data, and the finished unit is tested by you or by a test house. That boundary is worth pricing explicitly: a programme that assumes the assembler finds a dead channel before shipment is buying a test step it has not ordered.',
+        a: 'No. There is no in-circuit or functional test on any of the three families, and no RF alignment. The board is proven by inspection and by process data, and the finished unit is tested by you or by a test house. That boundary is worth pricing explicitly: a program that assumes the assembler finds a dead channel before shipment is buying a test step it has not ordered.',
       },
       {
         q: 'What batch sizes are honest for these three families?',
@@ -634,7 +634,7 @@ export const SCENARIO_HUBS = {
       ],
       [
         'medical-board-ordinary-record-is-not',
-        'The board is an ordinary board. What a device programme is actually buying here is the lot record behind it.',
+        'The board is an ordinary board. What a device program is actually buying here is the lot record behind it.',
       ],
       [
         'telecom-impedance-and-shield-cans',
@@ -642,14 +642,14 @@ export const SCENARIO_HUBS = {
       ],
       [
         'in-circuit-test-outsourcing',
-        'Where the test step sits when it is not in this building, and how to price a programme that assumes it is.',
+        'Where the test step sits when it is not in this building, and how to price a program that assumes it is.',
       ],
     ],
 
     up: [
       { label: 'All board families by application', href: '/applications.html' },
       { label: 'Line capabilities and equipment', href: '/capabilities.html' },
-      { label: 'Company record and licence', href: '/company.html' },
+      { label: 'Company record and license', href: '/company.html' },
     ],
   },
 };

@@ -28,17 +28,17 @@ An AOI pass rate says nothing about any of those three. A pull test on the first
 
 At 1,000 to 10,000 pcs, the economics are dominated by material and yield. Which changes the honest advice: the lever here is not negotiation, it is the panel design and the process stability.
 
-- **Panelisation matters more than on any other family.** Long boards with a high header count want a panel that carries them flat through reflow and depanelisation.
+- **Panelization matters more than on any other family.** Long boards with a high header count want a panel that carries them flat through reflow and depanelisation.
 - **One stencil revision, held.** A card that is re-tooled between batches at this price point is a batch that will differ.
-- **Coating, if specified, is a cost you should interrogate.** Outdoor cabinets usually want it; indoor rental walls often do not. Coating eight headers correctly means masking eight headers, and that labour is real.
+- **Coating, if specified, is a cost you should interrogate.** Outdoor cabinets usually want it; indoor rental walls often do not. Coating eight headers correctly means masking eight headers, and that labor is real.
 
 The cent-per-board argument is worth reading before you buy on price: [how to tell whether an LED driver quote is real](/insights/led-driver-quote-reality-check.html) makes the same case one step upstream in the same industry.
 
-## What is not measured here: the colour, the wall, the EMC
+## What is not measured here: the color, the wall, the EMC
 
 Nothing on this floor produces a picture. Specifically not available:
 
-- **Colour, brightness, gamma or refresh calibration at cabinet level**, and any pixel-level or wall-level test.
+- **Color, brightness, gamma or refresh calibration at cabinet level**, and any pixel-level or wall-level test.
 - **EMC pre-compliance or compliance testing**, ingress (IP) testing, salt-fog and UV ageing of the cabinet.
 - **Cabinet mechanical assembly, power-supply integration, front-face lamination.**
 - **Any end-to-end proof that the finished screen works** before it ships.
@@ -51,6 +51,6 @@ A clean split looks like this: the card is assembled, inspected, and recorded he
 
 ## What to send for a quote
 
-Gerber with the panelisation, the stack-up, the BOM, the centroid, the header list with the seating and pull requirements, the coating and mask drawing if any, and the quantity with the variant count. At 1,000 to 10,000 pcs the build is three working days from kitted parts, and the through-hole operation is the rate limiter.
+Gerber with the panelization, the stack-up, the BOM, the centroid, the header list with the seating and pull requirements, the coating and mask drawing if any, and the quantity with the variant count. At 1,000 to 10,000 pcs the build is three working days from kitted parts, and the through-hole operation is the rate limiter.
 
 The family page is [LED display control and receiver cards](/applications/led-display.html). For the coating-versus-cost argument in this industry, [the LED driver quote reality check](/insights/led-driver-quote-reality-check.html); for where a cheap board stops being cheap, [what is inside a PCBA price](/insights/pcba-cost-per-board.html).

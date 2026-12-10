@@ -1,5 +1,5 @@
 /*
- * The hand-written "read next" reasoning between families: three neighbours per
+ * The hand-written "read next" reasoning between families: three neighbors per
  * family, each with the sentence explaining why a reader of this page would want
  * that one.
  *

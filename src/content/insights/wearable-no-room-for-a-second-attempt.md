@@ -28,7 +28,7 @@ That is why the sensible question to ask an assembler is not "what is your place
 
 Wearables often need underfill at the rigid-flex joint and around a flip-chip or a fine-pitch package that will see drop energy. Underfill is not a standard step on this floor: it is agreed per design at DFM, because it changes the rework story completely — a board that is underfilled is a board that cannot be repaired, only replaced.
 
-The corollary is worth stating: if your design needs underfill, say so at the enquiry, because that decision affects stencil, handling and inspection, well beyond one extra operation at the end.
+The corollary is worth stating: if your design needs underfill, say so at the inquiry, because that decision affects stencil, handling and inspection, well beyond one extra operation at the end.
 
 ## The tests this family usually needs and will not find here
 
@@ -39,13 +39,13 @@ A wearable has an unusually test-hungry design and an unusually thin test story 
 - **Potting, overmoulding, IP-rating, drop and tumble testing.**
 - **Skin-contact biocompatibility, and battery-pack certification such as UN 38.3 or IEC 62133.**
 
-What is available: assembly, SPI, AOI, X-ray where the design calls for it, coating with masking, and a lot record. For a programme whose acceptance criteria lean on functional test, that gap has to be closed with a fixture you own — the arrangement in [what to do when your assembler has no in-circuit test](/insights/in-circuit-test-outsourcing.html).
+What is available: assembly, SPI, AOI, X-ray where the design calls for it, coating with masking, and a lot record. For a program whose acceptance criteria lean on functional test, that gap has to be closed with a fixture you own — the arrangement in [what to do when your assembler has no in-circuit test](/insights/in-circuit-test-outsourcing.html).
 
 ## Where volume turns this family into somebody else's job
 
 At 500 to 5,000 sets, a high-mix floor is the right counterpart and the price is mostly process and inspection. In the tens of thousands, the equation flips: the cost is no longer placement, it is test coverage and handling automation, and a consumer-electronics EMS with a dedicated line will beat a high-mix floor honestly rather than by cutting corners.
 
-Knowing that crossover in advance is what stops a programme from being moved mid-qualification, which is the most expensive way to learn it.
+Knowing that crossover in advance is what stops a program from being moved mid-qualification, which is the most expensive way to learn it.
 
 ## What to send for a quote
 

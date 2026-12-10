@@ -113,13 +113,13 @@ function shareImage(path) {
   const m = /^\/applications\/([^/]+)$/.exec(path);
   const family = m && FAMILIES[m[1]];
   if (family) return { image: family.image, width: 1400, height: 933 };
-  // The defence index leads with the flight controller: it is the board most
-  // programme buyers recognise in a chat preview.
+  // The defense index leads with the flight controller: it is the board most
+  // program buyers recognise in a chat preview.
   if (path === '/defence-robotics') {
     return { image: '/assets/images/case-uav.webp', width: 1400, height: 933 };
   }
   /* A scenario hub leads with the photograph of the family it argues from, the
-   * same way the defence index leads with the flight controller. */
+   * same way the defense index leads with the flight controller. */
   const hub = hubFor(path);
   if (hub) {
     const lead = FAMILIES[hub.members[0]];

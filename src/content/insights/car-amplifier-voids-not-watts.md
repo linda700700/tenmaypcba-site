@@ -10,7 +10,7 @@ coverThumb: "/assets/images/scene-car-audio-700w.webp"
 coverAlt: "Car boot with an aftermarket class-D amplifier under its finned top cover, power and speaker terminals in a row, subwoofer beside it"
 ---
 
-An aftermarket car amplifier is a switching power supply feeding a Class-D output stage, in a box that lives in a boot, under a parcel shelf, in a car that gets to 60 °C in summer. The board is heavy copper, snap-in electrolytics, clamped power devices and a thermal path into a finned aluminium case.
+An aftermarket car amplifier is a switching power supply feeding a Class-D output stage, in a box that lives in a boot, under a parcel shelf, in a car that gets to 60 °C in summer. The board is heavy copper, snap-in electrolytics, clamped power devices and a thermal path into a finned aluminum case.
 
 Buyers describe it in watts and distortion. The board does not know about either. What it knows about is heat, and the part of the heat path that assembly controls is the part nobody can inspect afterwards.
 

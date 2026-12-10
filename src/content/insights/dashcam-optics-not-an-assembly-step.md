@@ -14,7 +14,7 @@ A dashcam is three boards — a sensor carrier, a mainboard, and a display board
 
 ## The sensor board is the product
 
-Everything the customer judges — sharpness, colour, low-light performance, whether the plate is readable at speed — comes from the sensor and the optics. The mainboard processes what the sensor delivers. If the sensor module is compromised, no amount of processing recovers it.
+Everything the customer judges — sharpness, color, low-light performance, whether the plate is readable at speed — comes from the sensor and the optics. The mainboard processes what the sensor delivers. If the sensor module is compromised, no amount of processing recovers it.
 
 That has a sourcing consequence: the sensor carrier is the one board where "we assembled it and it passed inspection" is not an answer. A board can be perfectly assembled and still produce a soft image, because the lens was focused against a target that does not match the real scene, or because the holder was seated with a tilt that only appears after the housing is clipped shut.
 
@@ -51,7 +51,7 @@ Split when you have an optics partner who already does alignment and validation,
 
 The rule is simple: split where the acceptance criteria live.
 
-## What to put in the enquiry
+## What to put in the inquiry
 
 1. **Gerber, BOM and centroid** for all three boards, plus the stack-up for the sensor carrier.
 2. **Whether the lens is pre-focused or aligned in your process.** If it is aligned, say who does it and what target is used.

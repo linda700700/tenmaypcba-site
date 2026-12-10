@@ -68,7 +68,7 @@ Because the failure modes are thermal and mechanical rather than electronic, the
 - First-article cross-section on the DC output lugs and the contactor joints
 - The selective-solder program revision and the nozzle set used
 - Coating record with the mask list, and where the mask was verified
-- SPI and AOI results per lot, filed rather than summarised
+- SPI and AOI results per lot, filed rather than summarized
 
 On a charger these are worth more than a functional pass count, because the board can pass at room temperature and fail at the output current it was designed for.
 

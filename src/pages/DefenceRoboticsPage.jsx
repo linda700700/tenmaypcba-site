@@ -17,18 +17,18 @@ import { articleBySlug } from '../lib/insights';
 import { imgAttrs } from '../lib/imageSize';
 
 /*
- * The defence and robotics index, /defence-robotics.
+ * The defense and robotics index, /defence-robotics.
  *
- * Why this page exists at all: a defence, space or robotics buyer asks a question
- * before price — what standard can you hold, and what happens to my programme if
+ * Why this page exists at all: a defense, space or robotics buyer asks a question
+ * before price — what standard can you hold, and what happens to my program if
  * you cannot hold it. The five family pages answer it board by board; a buyer
- * shopping a whole programme wants it answered once, up front, in a form they can
+ * shopping a whole program wants it answered once, up front, in a form they can
  * forward to whoever signs off. That is what this page is.
  *
  * The rule the copy follows: the gap is stated before the fit. ISO 9001 is held
  * and carries a certificate number. AS9100, NADCAP special processes and
  * ITAR-registered handling are not held, and no wording on this page softens
- * that into "aerospace experience". A programme that requires any of the three
+ * that into "aerospace experience". A program that requires any of the three
  * is told it is a wrong-shop condition here, so it self-selects out before a
  * sample is paid for.
  *
@@ -39,7 +39,7 @@ import { imgAttrs } from '../lib/imageSize';
 
 const MEMBERS = ['uav', 'rugged-radio', 'thermal-imaging', 'humanoid', 'gnss'];
 
-/* The status panel. `held` decides the tick and the colour; nothing else. */
+/* The status panel. `held` decides the tick and the color; nothing else. */
 const STANDARDS = [
   {
     standard: 'ISO 9001:2015',
@@ -56,7 +56,7 @@ const STANDARDS = [
     standard: 'NADCAP special processes',
     held: false,
     detail:
-      'Not held. Anodising, passivation and plating on flight hardware are not NADCAP-accredited processes here — they are bought in, and the accreditation stays with the shop that holds it.',
+      'Not held. Anodizing, passivation and plating on flight hardware are not NADCAP-accredited processes here — they are bought in, and the accreditation stays with the shop that holds it.',
   },
   {
     standard: 'ITAR-registered handling',
@@ -91,20 +91,20 @@ const DECIDING = [
   {
     slug: 'humanoid',
     deciding: 'Twelve to forty identical boards per robot, revised faster than the batch lasts',
-    here: 'One stencil, one programme and one profile per joint board; paste-print data trended per panel so drift shows before torque behaviour differs',
-    yours: 'Joint-level torque characterisation, encoder calibration, firmware and safety limits',
+    here: 'One stencil, one program and one profile per joint board; paste-print data trended per panel so drift shows before torque behavior differs',
+    yours: 'Joint-level torque characterization, encoder calibration, firmware and safety limits',
   },
   {
     slug: 'gnss',
     deciding: 'The RF section is a keep-out, and assembly decides whether the shield still shields',
     here: 'Shield frame seated flat with its land masked before coating, hand-soldered SMA or TNC pigtails on a stated iron time, X-ray on the shield perimeter and the module ground pads',
-    yours: 'Antenna and RF characterisation, RTK fix accuracy and time-to-first-fix, radio type approval',
+    yours: 'Antenna and RF characterization, RTK fix accuracy and time-to-first-fix, radio type approval',
   },
 ];
 
-/* The four conditions that put a programme outside this floor. Stated as
+/* The four conditions that put a program outside this floor. Stated as
  * conditions rather than as refusals, because a buyer can check their own
- * programme against them in a minute. */
+ * program against them in a minute. */
 const WRONG_SHOP = [
   {
     condition: 'The contract names AS9100',
@@ -113,11 +113,11 @@ const WRONG_SHOP = [
   },
   {
     condition: 'Special processes must be NADCAP-accredited on the same lot',
-    needs: 'Anodising, passivation or plating accredited and traceable with the boards',
+    needs: 'Anodizing, passivation or plating accredited and traceable with the boards',
     here: 'Bought in. The accreditation belongs to the finishing shop.',
   },
   {
-    condition: 'The drawings are ITAR-controlled, or the end user is a foreign military programme',
+    condition: 'The drawings are ITAR-controlled, or the end user is a foreign military program',
     needs: 'ITAR registration and controlled technical-data handling',
     here: 'Not registered, so the data cannot be received. Not something a purchase order fixes.',
   },
@@ -131,7 +131,7 @@ const WRONG_SHOP = [
 const FAQ = [
   {
     q: 'Do you build military boards?',
-    a: 'Commercial-standard boards for defence, aerospace and robotics companies, yes — flight controllers, rugged handhelds and radios, thermal and night-vision cores, robot joint boards. What is not held is AS9100, NADCAP special processes and ITAR registration. A programme that requires any of those three is better served by a shop that holds them, and saying so before a sample is cheaper for both sides.',
+    a: 'Commercial-standard boards for defense, aerospace and robotics companies, yes — flight controllers, rugged handhelds and radios, thermal and night-vision cores, robot joint boards. What is not held is AS9100, NADCAP special processes and ITAR registration. A program that requires any of those three is better served by a shop that holds them, and saying so before a sample is cheaper for both sides.',
   },
   {
     q: 'Can you sign an AS9102 first article report?',
@@ -159,13 +159,13 @@ function CollectionJsonLd() {
     '@type': 'CollectionPage',
     '@id': `${url}#collection`,
     url,
-    name: 'Defence, Aerospace and Robotics PCBA',
+    name: 'Defense, Aerospace and Robotics PCBA',
     description:
       'Flight controllers, rugged handhelds, thermal cores, robot joint boards and GNSS or telemetry modules: what this floor holds (ISO 9001) and what it does not (AS9100, NADCAP special processes, ITAR registration).',
     inLanguage: 'en',
     isPartOf: { '@id': `${SITE_URL}/#website` },
     publisher: { '@id': `${SITE_URL}/#organization` },
-    about: { '@type': 'Thing', name: 'Defence, aerospace and robotics board assembly' },
+    about: { '@type': 'Thing', name: 'Defense, aerospace and robotics board assembly' },
     hasPart: members.map((f) => ({
       '@type': 'WebPage',
       '@id': canonicalFor(`/applications/${f.slug}`),
@@ -226,21 +226,21 @@ export default function DefenceRoboticsPage() {
             <ChevronRight className="h-3.5 w-3.5 text-brand-400" />
             <a href="/applications.html" className="hover:text-white">Applications</a>
             <ChevronRight className="h-3.5 w-3.5 text-brand-400" />
-            <span className="text-white">Defence &amp; robotics</span>
+            <span className="text-white">Defense &amp; robotics</span>
           </nav>
 
           <div className="mt-5 grid grid-cols-1 items-start gap-8 lg:grid-cols-12">
             <div className="lg:col-span-7">
               <div className="font-mono text-[12.5px] uppercase tracking-[0.12em] text-brand-300">
-                Defence, aerospace &amp; robotics · five board families
+                Defense, aerospace &amp; robotics · five board families
               </div>
               <h1 className="mt-2 max-w-[760px] text-[30px] font-bold leading-[1.14] tracking-[-0.02em] text-white sm:text-[42px]">
-                Defence and robotics boards: the standard question, answered before the price
+                Defense and robotics boards: the standard question, answered before the price
               </h1>
               <p className="mt-4 max-w-[660px] text-[16px] leading-relaxed text-brand-100">
-                A programme buyer asks what standard a floor can hold before asking what a board
+                A program buyer asks what standard a floor can hold before asking what a board
                 costs, and rightly. This page answers it once for all five families: what is held,
-                what is not, which of the two decides whether your programme belongs here, and what
+                what is not, which of the two decides whether your program belongs here, and what
                 each family actually needs from the build.
               </p>
 
@@ -315,9 +315,9 @@ export default function DefenceRoboticsPage() {
                     is claimed anywhere on this site.
                   </p>
                   <p>
-                    That sentence costs a few enquiries a year, and it is still the right first
-                    sentence. A defence programme that discovers an accreditation gap after tooling
-                    has been ordered loses more than the enquiry costs. Stated first, the same
+                    That sentence costs a few inquiries a year, and it is still the right first
+                    sentence. A defense program that discovers an accreditation gap after tooling
+                    has been ordered loses more than the inquiry costs. Stated first, the same
                     sentence lets the majority of buyers who do not need those certificates move
                     straight on to the part of the conversation that matters — whether the process
                     fit is right for the board.
@@ -379,13 +379,13 @@ export default function DefenceRoboticsPage() {
               <figure>
                 <div className="flex items-center gap-2 text-[11.5px] font-bold uppercase tracking-[0.16em] text-amber-700">
                   <MinusCircle className="h-4 w-4" />
-                  Four conditions that put a programme outside this floor
+                  Four conditions that put a program outside this floor
                 </div>
                 <div className="-mx-4 mt-4 overflow-x-auto px-4 sm:mx-0 sm:px-0">
                   <table className="w-full min-w-[760px] border-collapse text-left text-[13.5px]">
                     <thead>
                       <tr className="border-b-2 border-amber-500/40">
-                        <th className="py-2.5 pr-4 font-bold text-slate-900">If your programme says…</th>
+                        <th className="py-2.5 pr-4 font-bold text-slate-900">If your program says…</th>
                         <th className="py-2.5 pr-4 font-bold text-slate-900">…it needs</th>
                         <th className="py-2.5 font-bold text-slate-900">Where that sits</th>
                       </tr>
@@ -421,10 +421,10 @@ export default function DefenceRoboticsPage() {
                     rather than during one.
                   </p>
                   <p>
-                    A related item, since it comes up on every defence enquiry: designs are built to
+                    A related item, since it comes up on every defense inquiry: designs are built to
                     the files supplied. Nothing here re-engineers a stack-up, changes a connector or
                     substitutes a part without a written approval, which is also the reason a build
-                    record stays defensible if the programme is audited later.
+                    record stays defensible if the program is audited later.
                   </p>
                 </div>
               </section>
@@ -483,19 +483,19 @@ export default function DefenceRoboticsPage() {
                   {[
                     [
                       'what-aoi-xray-cannot-catch',
-                      'Because a defence buyer reads an inspection claim as a specification. This note says exactly what each station proves, and what it still cannot.',
+                      'Because a defense buyer reads an inspection claim as a specification. This note says exactly what each station proves, and what it still cannot.',
                     ],
                     [
                       'no-iatf-16949',
-                      'The same question as AS9100, asked about the automotive side: which certificate a programme actually needs, and where the line sits.',
+                      'The same question as AS9100, asked about the automotive side: which certificate a program actually needs, and where the line sits.',
                     ],
                     [
                       'virtual-factory-audit',
-                      'Most overseas programmes cannot visit before a first order. What an unscripted live call can prove, and the five things to point the camera at.',
+                      'Most overseas programs cannot visit before a first order. What an unscripted live call can prove, and the five things to point the camera at.',
                     ],
                     [
                       'four-clocks-in-a-pcba-lead-time',
-                      'A three-day build is not a three-day delivery. On a long-service-life programme, the four clocks matter more than the average order.',
+                      'A three-day build is not a three-day delivery. On a long-service-life program, the four clocks matter more than the average order.',
                     ],
                   ].map(([slug, why]) => {
                     const a = articleBySlug(slug);
@@ -518,7 +518,7 @@ export default function DefenceRoboticsPage() {
             <aside className="lg:col-span-4">
               <div className="space-y-5 lg:sticky lg:top-[150px]">
                 <div className="rounded-xl border border-brand-200/60 bg-slate-50 p-5">
-                  <h2 className="text-[15px] font-bold text-slate-900">Programme questions, in order</h2>
+                  <h2 className="text-[15px] font-bold text-slate-900">Program questions, in order</h2>
                   <ol className="mt-3 space-y-3">
                     {[
                       'Does the contract name AS9100, NADCAP or ITAR? If yes, this floor is the wrong one and the page above says why.',
@@ -576,7 +576,7 @@ export default function DefenceRoboticsPage() {
       <section className="border-y border-brand-200/50 bg-slate-50/70 py-12">
         <div className="mx-auto max-w-[900px] px-4 sm:px-6 lg:px-8">
           <h2 className="text-[24px] font-bold tracking-tight text-slate-900 sm:text-[28px]">
-            The questions a programme buyer asks first
+            The questions a program buyer asks first
           </h2>
           <div className="mt-6 space-y-3">
             {FAQ.map((f) => (
@@ -609,7 +609,7 @@ export default function DefenceRoboticsPage() {
             </a>
             <span className="text-slate-300">·</span>
             <a href="/company.html" className="font-bold text-brand-700 hover:underline">
-              Company record and licence
+              Company record and license
             </a>
           </div>
         </div>

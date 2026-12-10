@@ -39,7 +39,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-slate-400 text-xs leading-relaxed">
-              <span translate="no" className="notranslate">{COMPANY.legalName}</span> — a PCBA contract manufacturer established in {COMPANY.founded}, running eight production lines in {COMPANY.city}, {COMPANY.region}. Price-competitive and quality-led, with flexible small-batch customisation.
+              <span translate="no" className="notranslate">{COMPANY.legalName}</span> — a PCBA contract manufacturer established in {COMPANY.founded}, running eight production lines in {COMPANY.city}, {COMPANY.region}. Price-competitive and quality-led, with flexible small-batch customization.
             </p>
             <div className="text-[12px] text-slate-300">
               <span className="text-emerald-400 font-semibold">● ISO 9001 certified</span>
@@ -150,7 +150,7 @@ export default function Footer() {
             build the whole product, what is actually inside a PCBA price, what the
             process can and cannot hold, and which step decides whether the board
             survives. They were reachable only from /insights.html, so the four pages
-            the site is organised around had 8 to 24 inbound links against 169 for the
+            the site is organized around had 8 to 24 inbound links against 169 for the
             capabilities page. Rendered from TOPICS, the same module the hub pages
             render from, so labels and destinations cannot drift. */}
         <div className="pt-8 pb-6">
@@ -176,7 +176,7 @@ export default function Footer() {
 
         {/* The vertical scenario hubs, on every page for the same reason the four
             guides above are: each one answers a question that spans several board
-            families, and a buyer shopping a whole programme enters there rather
+            families, and a buyer shopping a whole program enters there rather
             than on a single family page. Rendered from the same module the hub
             pages render from, so a new hub appears here without a second edit. */}
         <div className="pt-2 pb-6">
@@ -187,7 +187,7 @@ export default function Footer() {
             <li>
               <a href="/defence-robotics.html" className="block group">
                 <span className="block text-[13px] font-semibold text-slate-200 group-hover:text-white transition-colors">
-                  Defence, aerospace &amp; robotics
+                  Defense, aerospace &amp; robotics
                 </span>
                 <span className="block text-[11px] leading-snug text-slate-400 mt-0.5">
                   what standard this floor holds, and what it does not
@@ -201,7 +201,7 @@ export default function Footer() {
                     {hub.kicker.split('·')[0].trim()}
                   </span>
                   <span className="block text-[11px] leading-snug text-slate-400 mt-0.5">
-                     {hub.footerLine || `${hub.members.length} families in one programme`}
+                     {hub.footerLine || `${hub.members.length} families in one program`}
                   </span>
                 </a>
               </li>

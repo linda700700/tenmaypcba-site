@@ -4,7 +4,7 @@ seoTitle: "Robot Joint Actuator PCBA: Ten Boards Per Robot"
 description: "One drive board per joint, twelve to forty per robot, each in a 30 mm circle with a GaN or MOSFET bridge. What repeatability means at this shape and count."
 date: 2026-11-19
 tags: Sourcing, Humanoid, Decision
-summary: "The requirement on a joint board is not difficulty, it is sameness across dozens of units. Where panelisation, test coverage and heat decide whether a robot walks smoothly."
+summary: "The requirement on a joint board is not difficulty, it is sameness across dozens of units. Where panelization, test coverage and heat decide whether a robot walks smoothly."
 cover: "/assets/images/scene-humanoid.webp"
 coverThumb: "/assets/images/scene-humanoid-700w.webp"
 coverAlt: "Robot joint housing with the bearing and a drive board visible behind a clear cover, harness looping to a blurred gripper"
@@ -18,7 +18,7 @@ That is a different kind of question, and it is one an assembly floor can actual
 
 Repeatability on this family is produced by four things, none of which is exotic:
 
-- **One panel, many boards.** Circular joint boards are usually panelised with breakaway tabs or routed with v-cuts. How they are depanelised — and how much stress that puts on the parts nearest the edge — varies by operator unless the method is written down.
+- **One panel, many boards.** Circular joint boards are usually panelized with breakaway tabs or routed with v-cuts. How they are depanelised — and how much stress that puts on the parts nearest the edge — varies by operator unless the method is written down.
 - **Same paste, same print.** A single stencil revision, printed with the same parameters, lot to lot. A print that drifts changes the fillet on the bridge devices and the thermal path under them.
 - **Same reflow, measured.** The profile is developed per board and recorded, so that a reorder six months later starts from a number rather than from memory.
 - **Same inspection criteria.** A board that passes on a Tuesday and would fail on a Friday is not a board; it is an opinion.
@@ -37,16 +37,16 @@ X-ray on the bridge joints is the inspection that matters on this family, and it
 
 ## What is not done here, and why it matters at prototype speed
 
-A humanoid programme moves quickly, and the temptation is to treat the assembler as a source of everything. It is not:
+A humanoid program moves quickly, and the temptation is to treat the assembler as a source of everything. It is not:
 
 - **Joint calibration, torque-constant measurement and encoder alignment** need the actuator and the gearbox. They belong to you.
 - **Robot-level functional and safety testing** and certification of the finished machine are outside this building.
 - **Volumes above roughly 5,000 joint boards a month** are where a dedicated line beats a high-mix floor on unit price. Below that, changeover is a smaller cost than a dedicated line's idle time.
 
-One practical note for a prototype programme: at these volumes, the cost of a revision is close to the cost of the boards. Getting the DFM review right before the stencil is cut is worth more here than on almost any other family, for the simple reason that a mistake is multiplied by the joint count.
+One practical note for a prototype program: at these volumes, the cost of a revision is close to the cost of the boards. Getting the DFM review right before the stencil is cut is worth more here than on almost any other family, for the simple reason that a mistake is multiplied by the joint count.
 
 ## What to send for a quote
 
-Gerber with the panelisation, the stack-up, the BOM with the bridge devices named by package, the centroid, the motor and encoder connector drawing, the inspection callout for the bridge joints, and the quantity in boards and in sets. Also say how the boards will be depanelised if you have a preference, because otherwise it will be decided here.
+Gerber with the panelization, the stack-up, the BOM with the bridge devices named by package, the centroid, the motor and encoder connector drawing, the inspection callout for the bridge joints, and the quantity in boards and in sets. Also say how the boards will be depanelised if you have a preference, because otherwise it will be decided here.
 
 The family page is [robot joint and actuator boards](/applications/humanoid.html). For why a first run and a reorder price differently, see [why the second run costs less](/insights/why-the-second-run-costs-less.html), and for the shape of a small-run quote, [why fifty pieces cost more per board](/insights/fifty-piece-run-cost.html).

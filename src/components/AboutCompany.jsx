@@ -29,7 +29,7 @@ const VALUES = [
   {
     icon: Sprout,
     title: 'The long view',
-    text: `${yearsInBusiness()} years on one site in Shenzhen. We are not optimising for this quarter, which is why the same customers keep sending the next board.`,
+    text: `${yearsInBusiness()} years on one site in Shenzhen. We are not optimizing for this quarter, which is why the same customers keep sending the next board.`,
   },
 ];
 
@@ -97,7 +97,7 @@ export default function AboutCompany() {
               <p>
                 Quality is held at the line: in-line SPI, AOI and X-ray on every shift, with
                 first-article and per-lot records kept on file. High-mix work is the format we are
-                built around, so a fifty-piece run is ordinary business here rather than a favour
+                built around, so a fifty-piece run is ordinary business here rather than a favor
                 we grant.
               </p>
             </div>
@@ -135,7 +135,7 @@ export default function AboutCompany() {
           <div className="max-w-[640px]">
             <div className="text-[12px] font-bold uppercase tracking-[0.18em] text-brand-700">How we work</div>
             <h3 className="mt-2.5 text-xl font-bold tracking-tight text-slate-900 sm:text-[26px]">
-              Four things a catalogue cannot show you
+              Four things a catalog cannot show you
             </h3>
           </div>
           <div className="mt-7 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">

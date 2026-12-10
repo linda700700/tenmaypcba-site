@@ -16,7 +16,7 @@
  {
   "page": "/applications.html",
   "words": 7570,
-  "kb": 484.9,
+  "kb": 485.0,
   "depth": 1,
   "indeg": 117,
   "in_sitemap": true,
@@ -30,7 +30,7 @@
  {
   "page": "/applications/ai-power.html",
   "words": 1557,
-  "kb": 76.4,
+  "kb": 76.6,
   "depth": 1,
   "indeg": 38,
   "in_sitemap": true,
@@ -44,7 +44,7 @@
  {
   "page": "/applications/amr-agv.html",
   "words": 1687,
-  "kb": 78.4,
+  "kb": 78.6,
   "depth": 1,
   "indeg": 39,
   "in_sitemap": true,
@@ -58,7 +58,7 @@
  {
   "page": "/applications/bess.html",
   "words": 1525,
-  "kb": 78.7,
+  "kb": 78.9,
   "depth": 1,
   "indeg": 39,
   "in_sitemap": true,
@@ -72,7 +72,7 @@
  {
   "page": "/applications/car-audio.html",
   "words": 1859,
-  "kb": 79.7,
+  "kb": 79.8,
   "depth": 1,
   "indeg": 38,
   "in_sitemap": true,
@@ -86,7 +86,7 @@
  {
   "page": "/applications/dashcam.html",
   "words": 1494,
-  "kb": 77.7,
+  "kb": 77.8,
   "depth": 1,
   "indeg": 41,
   "in_sitemap": true,
@@ -100,7 +100,7 @@
  {
   "page": "/applications/dc-charger.html",
   "words": 1836,
-  "kb": 79.5,
+  "kb": 79.7,
   "depth": 1,
   "indeg": 38,
   "in_sitemap": true,
@@ -114,7 +114,7 @@
  {
   "page": "/applications/ebike.html",
   "words": 1621,
-  "kb": 78.6,
+  "kb": 78.7,
   "depth": 1,
   "indeg": 41,
   "in_sitemap": true,
@@ -128,7 +128,7 @@
  {
   "page": "/applications/evse.html",
   "words": 1481,
-  "kb": 79.2,
+  "kb": 79.3,
   "depth": 1,
   "indeg": 42,
   "in_sitemap": true,
@@ -142,7 +142,7 @@
  {
   "page": "/applications/gnss.html",
   "words": 1720,
-  "kb": 78.7,
+  "kb": 78.8,
   "depth": 1,
   "indeg": 39,
   "in_sitemap": true,
@@ -156,7 +156,7 @@
  {
   "page": "/applications/hmi.html",
   "words": 1476,
-  "kb": 78.5,
+  "kb": 78.7,
   "depth": 1,
   "indeg": 41,
   "in_sitemap": true,
@@ -170,7 +170,7 @@
  {
   "page": "/applications/humanoid.html",
   "words": 1596,
-  "kb": 78.0,
+  "kb": 78.1,
   "depth": 1,
   "indeg": 39,
   "in_sitemap": true,
@@ -184,7 +184,7 @@
  {
   "page": "/applications/induction-drive.html",
   "words": 1900,
-  "kb": 80.3,
+  "kb": 80.4,
   "depth": 1,
   "indeg": 39,
   "in_sitemap": true,
@@ -198,7 +198,7 @@
  {
   "page": "/applications/instruments.html",
   "words": 1616,
-  "kb": 78.2,
+  "kb": 78.4,
   "depth": 1,
   "indeg": 39,
   "in_sitemap": true,
@@ -212,7 +212,7 @@
  {
   "page": "/applications/ip-camera.html",
   "words": 1856,
-  "kb": 80.7,
+  "kb": 80.8,
   "depth": 1,
   "indeg": 38,
   "in_sitemap": true,
@@ -226,7 +226,7 @@
  {
   "page": "/applications/jump-starter.html",
   "words": 1602,
-  "kb": 77.0,
+  "kb": 77.1,
   "depth": 1,
   "indeg": 40,
   "in_sitemap": true,
@@ -240,13 +240,13 @@
  {
   "page": "/applications/led-display.html",
   "words": 1844,
-  "kb": 79.5,
+  "kb": 79.6,
   "depth": 1,
   "indeg": 38,
   "in_sitemap": true,
   "robots": "index, follow, max-image-preview:large",
   "title": "LED Display Receiver Card PCBA Assembly | TENMAY",
-  "desc": "Long narrow receiver and sending cards with eight ribbon headers, through-hole fill control and panel pricing. 1,000-10,000 pcs. Colour calibration not held.",
+  "desc": "Long narrow receiver and sending cards with eight ribbon headers, through-hole fill control and panel pricing. 1,000-10,000 pcs. Color calibration not held.",
   "canonical": "https://tenmaypcba.com/applications/led-display.html",
   "h1": "Receiver cards: the joint that fails is a connector, and it fails in year three on a wall ",
   "ld": 7
@@ -254,7 +254,7 @@
  {
   "page": "/applications/led-driver.html",
   "words": 1499,
-  "kb": 79.1,
+  "kb": 79.2,
   "depth": 1,
   "indeg": 41,
   "in_sitemap": true,
@@ -268,7 +268,7 @@
  {
   "page": "/applications/medical.html",
   "words": 1705,
-  "kb": 78.8,
+  "kb": 78.9,
   "depth": 1,
   "indeg": 39,
   "in_sitemap": true,
@@ -282,7 +282,7 @@
  {
   "page": "/applications/off-highway.html",
   "words": 1913,
-  "kb": 80.1,
+  "kb": 80.2,
   "depth": 1,
   "indeg": 38,
   "in_sitemap": true,
@@ -296,13 +296,13 @@
  {
   "page": "/applications/parking-sensor.html",
   "words": 1440,
-  "kb": 76.4,
+  "kb": 76.6,
   "depth": 1,
   "indeg": 41,
   "in_sitemap": true,
   "robots": "index, follow, max-image-preview:large",
   "title": "Parking Sensor and LED Headlight Driver PCBA | TENMAY",
-  "desc": "Ultrasonic front ends and constant-current LED drivers: small boards, heavy panelisation, potting in-house, 500 to 5,000 pieces per order.",
+  "desc": "Ultrasonic front ends and constant-current LED drivers: small boards, heavy panelization, potting in-house, 500 to 5,000 pieces per order.",
   "canonical": "https://tenmaypcba.com/applications/parking-sensor.html",
   "h1": "Parking sensor and headlight driver boards, small boards in volume",
   "ld": 7
@@ -310,7 +310,7 @@
  {
   "page": "/applications/pos-terminal.html",
   "words": 2063,
-  "kb": 81.4,
+  "kb": 81.5,
   "depth": 1,
   "indeg": 38,
   "in_sitemap": true,
@@ -324,7 +324,7 @@
  {
   "page": "/applications/power-station.html",
   "words": 1566,
-  "kb": 78.3,
+  "kb": 78.4,
   "depth": 1,
   "indeg": 42,
   "in_sitemap": true,
@@ -337,8 +337,8 @@
  },
  {
   "page": "/applications/power-tool.html",
-  "words": 1750,
-  "kb": 81.0,
+  "words": 1749,
+  "kb": 81.2,
   "depth": 1,
   "indeg": 38,
   "in_sitemap": true,
@@ -352,7 +352,7 @@
  {
   "page": "/applications/residential-storage.html",
   "words": 1955,
-  "kb": 80.9,
+  "kb": 81.1,
   "depth": 1,
   "indeg": 39,
   "in_sitemap": true,
@@ -366,7 +366,7 @@
  {
   "page": "/applications/robot-vacuum.html",
   "words": 1479,
-  "kb": 76.3,
+  "kb": 76.4,
   "depth": 1,
   "indeg": 40,
   "in_sitemap": true,
@@ -380,7 +380,7 @@
  {
   "page": "/applications/rugged-radio.html",
   "words": 1675,
-  "kb": 80.2,
+  "kb": 80.3,
   "depth": 1,
   "indeg": 39,
   "in_sitemap": true,
@@ -394,7 +394,7 @@
  {
   "page": "/applications/sensors.html",
   "words": 1733,
-  "kb": 79.8,
+  "kb": 80.0,
   "depth": 1,
   "indeg": 38,
   "in_sitemap": true,
@@ -408,7 +408,7 @@
  {
   "page": "/applications/servo.html",
   "words": 1550,
-  "kb": 78.2,
+  "kb": 78.3,
   "depth": 1,
   "indeg": 43,
   "in_sitemap": true,
@@ -422,7 +422,7 @@
  {
   "page": "/applications/smart-glasses.html",
   "words": 1506,
-  "kb": 77.4,
+  "kb": 77.6,
   "depth": 1,
   "indeg": 38,
   "in_sitemap": true,
@@ -436,7 +436,7 @@
  {
   "page": "/applications/storage-safety.html",
   "words": 1959,
-  "kb": 80.7,
+  "kb": 80.8,
   "depth": 1,
   "indeg": 39,
   "in_sitemap": true,
@@ -450,7 +450,7 @@
  {
   "page": "/applications/telecom.html",
   "words": 1613,
-  "kb": 78.0,
+  "kb": 78.1,
   "depth": 1,
   "indeg": 39,
   "in_sitemap": true,
@@ -464,7 +464,7 @@
  {
   "page": "/applications/thermal-imaging.html",
   "words": 1527,
-  "kb": 77.0,
+  "kb": 77.1,
   "depth": 1,
   "indeg": 39,
   "in_sitemap": true,
@@ -478,7 +478,7 @@
  {
   "page": "/applications/treadmill.html",
   "words": 1576,
-  "kb": 76.9,
+  "kb": 77.0,
   "depth": 1,
   "indeg": 41,
   "in_sitemap": true,
@@ -492,7 +492,7 @@
  {
   "page": "/applications/uav.html",
   "words": 1719,
-  "kb": 77.8,
+  "kb": 77.9,
   "depth": 1,
   "indeg": 39,
   "in_sitemap": true,
@@ -506,7 +506,7 @@
  {
   "page": "/applications/vfd.html",
   "words": 1703,
-  "kb": 80.2,
+  "kb": 80.3,
   "depth": 1,
   "indeg": 42,
   "in_sitemap": true,
@@ -520,7 +520,7 @@
  {
   "page": "/applications/wearables.html",
   "words": 1663,
-  "kb": 78.2,
+  "kb": 78.3,
   "depth": 1,
   "indeg": 38,
   "in_sitemap": true,
@@ -534,7 +534,7 @@
  {
   "page": "/assembly.html",
   "words": 1037,
-  "kb": 93.7,
+  "kb": 93.8,
   "depth": 1,
   "indeg": 118,
   "in_sitemap": true,
@@ -548,7 +548,7 @@
  {
   "page": "/capabilities.html",
   "words": 2945,
-  "kb": 126.2,
+  "kb": 126.3,
   "depth": 1,
   "indeg": 118,
   "in_sitemap": true,
@@ -562,7 +562,7 @@
  {
   "page": "/choose-a-pcba-supplier.html",
   "words": 1875,
-  "kb": 78.9,
+  "kb": 79.0,
   "depth": 1,
   "indeg": 118,
   "in_sitemap": true,
@@ -590,7 +590,7 @@
  {
   "page": "/cookies.html",
   "words": 883,
-  "kb": 55.6,
+  "kb": 55.7,
   "depth": 1,
   "indeg": 117,
   "in_sitemap": true,
@@ -604,15 +604,15 @@
  {
   "page": "/defence-robotics.html",
   "words": 2081,
-  "kb": 87.0,
+  "kb": 87.1,
   "depth": 1,
   "indeg": 117,
   "in_sitemap": true,
   "robots": "index, follow, max-image-preview:large",
-  "title": "Defence &amp; Robotics PCBA — Standards, In Writing | TENMAY",
+  "title": "Defense &amp; Robotics PCBA — Standards, In Writing | TENMAY",
   "desc": "Flight controllers, rugged radios, thermal cores, robot joint and GNSS boards. ISO 9001 held; AS9100, NADCAP and ITAR registration are not, and each is named.",
   "canonical": "https://tenmaypcba.com/defence-robotics.html",
-  "h1": "Defence and robotics boards: the standard question, answered before the price",
+  "h1": "Defense and robotics boards: the standard question, answered before the price",
   "ld": 6
  },
  {
@@ -631,8 +631,8 @@
  },
  {
   "page": "/first-orders.html",
-  "words": 993,
-  "kb": 57.2,
+  "words": 1019,
+  "kb": 58.2,
   "depth": 1,
   "indeg": 117,
   "in_sitemap": true,
@@ -660,7 +660,7 @@
  {
   "page": "/industrial-drives.html",
   "words": 2745,
-  "kb": 93.5,
+  "kb": 93.6,
   "depth": 1,
   "indeg": 117,
   "in_sitemap": true,
@@ -688,7 +688,7 @@
  {
   "page": "/insights/01005-placement-what-limits-yield.html",
   "words": 1677,
-  "kb": 66.1,
+  "kb": 66.2,
   "depth": 2,
   "indeg": 6,
   "in_sitemap": true,
@@ -702,9 +702,9 @@
  {
   "page": "/insights/01005-vs-0201.html",
   "words": 1233,
-  "kb": 61.2,
+  "kb": 61.3,
   "depth": 2,
-  "indeg": 6,
+  "indeg": 7,
   "in_sitemap": true,
   "robots": "index, follow, max-image-preview:large",
   "title": "01005 vs 0201: Which Package Should You Design In?",
@@ -716,7 +716,7 @@
  {
   "page": "/insights/1u-rectifier-thermal-joint.html",
   "words": 1755,
-  "kb": 63.6,
+  "kb": 63.7,
   "depth": 2,
   "indeg": 6,
   "in_sitemap": true,
@@ -730,13 +730,13 @@
  {
   "page": "/insights/amr-connector-is-the-failure-point.html",
   "words": 1351,
-  "kb": 61.6,
+  "kb": 61.7,
   "depth": 2,
   "indeg": 5,
   "in_sitemap": true,
   "robots": "index, follow, max-image-preview:large",
   "title": "AMR and AGV Board Assembly: Where Robots Fail First",
-  "desc": "Two to four boards per robot, a battery interface at 48 V and connectors that are unplugged during service. What an assembly floor decides on an AMR programme.",
+  "desc": "Two to four boards per robot, a battery interface at 48 V and connectors that are unplugged during service. What an assembly floor decides on an AMR program.",
   "canonical": "https://tenmaypcba.com/insights/amr-connector-is-the-failure-point.html",
   "h1": "On an AMR the connector fails before the solder joint does",
   "ld": 7
@@ -744,7 +744,7 @@
  {
   "page": "/insights/bess-bms-pcba-manufacturing-risks.html",
   "words": 1324,
-  "kb": 60.2,
+  "kb": 60.3,
   "depth": 2,
   "indeg": 4,
   "in_sitemap": true,
@@ -757,7 +757,7 @@
  },
  {
   "page": "/insights/bom-substitution-checklist.html",
-  "words": 1902,
+  "words": 1900,
   "kb": 69.3,
   "depth": 2,
   "indeg": 7,
@@ -772,7 +772,7 @@
  {
   "page": "/insights/car-amplifier-voids-not-watts.html",
   "words": 1421,
-  "kb": 61.8,
+  "kb": 61.9,
   "depth": 2,
   "indeg": 5,
   "in_sitemap": true,
@@ -786,7 +786,7 @@
  {
   "page": "/insights/consigned-vs-turnkey-pcba.html",
   "words": 1683,
-  "kb": 65.6,
+  "kb": 65.7,
   "depth": 2,
   "indeg": 4,
   "in_sitemap": true,
@@ -800,7 +800,7 @@
  {
   "page": "/insights/counterfeit-parts-and-cmrt.html",
   "words": 1848,
-  "kb": 66.3,
+  "kb": 66.4,
   "depth": 2,
   "indeg": 5,
   "in_sitemap": true,
@@ -814,7 +814,7 @@
  {
   "page": "/insights/dashcam-optics-not-an-assembly-step.html",
   "words": 1528,
-  "kb": 63.7,
+  "kb": 63.8,
   "depth": 2,
   "indeg": 8,
   "in_sitemap": true,
@@ -828,7 +828,7 @@
  {
   "page": "/insights/dc-charger-built-vs-bought.html",
   "words": 1731,
-  "kb": 65.2,
+  "kb": 65.3,
   "depth": 2,
   "indeg": 6,
   "in_sitemap": true,
@@ -841,8 +841,8 @@
  },
  {
   "page": "/insights/dfm-review-before-the-stencil.html",
-  "words": 1394,
-  "kb": 60.4,
+  "words": 1397,
+  "kb": 60.5,
   "depth": 2,
   "indeg": 4,
   "in_sitemap": true,
@@ -856,7 +856,7 @@
  {
   "page": "/insights/ebike-controller-display-split-sourcing.html",
   "words": 1593,
-  "kb": 64.1,
+  "kb": 64.2,
   "depth": 2,
   "indeg": 7,
   "in_sitemap": true,
@@ -870,7 +870,7 @@
  {
   "page": "/insights/ecn-cut-in-point-mid-build.html",
   "words": 2025,
-  "kb": 67.5,
+  "kb": 67.6,
   "depth": 2,
   "indeg": 7,
   "in_sitemap": true,
@@ -884,7 +884,7 @@
  {
   "page": "/insights/evse-audit-record-set.html",
   "words": 1526,
-  "kb": 63.8,
+  "kb": 63.9,
   "depth": 2,
   "indeg": 9,
   "in_sitemap": true,
@@ -898,13 +898,13 @@
  {
   "page": "/insights/fifty-piece-pcba-order.html",
   "words": 1459,
-  "kb": 63.0,
+  "kb": 63.1,
   "depth": 2,
   "indeg": 7,
   "in_sitemap": true,
   "robots": "index, follow, max-image-preview:large",
   "title": "Ordering 50 Pieces of PCBA: Minimums and Cost",
-  "desc": "Fifty pieces is a normal order, not a favour. The same minimum applies to turnkey, partial turnkey and consigned kit. What makes 50 expensive is setup.",
+  "desc": "Fifty pieces is a normal order, not a favor. The same minimum applies to turnkey, partial turnkey and consigned kit. What makes 50 expensive is setup.",
   "canonical": "https://tenmaypcba.com/insights/fifty-piece-pcba-order.html",
   "h1": "Ordering 50 pieces of PCBA — what is normal, what is not, and how to keep it cheap",
   "ld": 7
@@ -926,7 +926,7 @@
  {
   "page": "/insights/flight-controller-imu-calibration-boundary.html",
   "words": 1458,
-  "kb": 62.8,
+  "kb": 62.9,
   "depth": 2,
   "indeg": 5,
   "in_sitemap": true,
@@ -939,8 +939,8 @@
  },
  {
   "page": "/insights/four-clocks-in-a-pcba-lead-time.html",
-  "words": 1269,
-  "kb": 60.3,
+  "words": 1274,
+  "kb": 60.4,
   "depth": 2,
   "indeg": 8,
   "in_sitemap": true,
@@ -954,7 +954,7 @@
  {
   "page": "/insights/gnss-rf-section-keep-out.html",
   "words": 1451,
-  "kb": 61.7,
+  "kb": 61.8,
   "depth": 2,
   "indeg": 5,
   "in_sitemap": true,
@@ -968,7 +968,7 @@
  {
   "page": "/insights/hmi-module-or-bare-board.html",
   "words": 1567,
-  "kb": 64.1,
+  "kb": 64.2,
   "depth": 2,
   "indeg": 6,
   "in_sitemap": true,
@@ -982,7 +982,7 @@
  {
   "page": "/insights/home-battery-microamp-standby.html",
   "words": 1340,
-  "kb": 61.5,
+  "kb": 61.6,
   "depth": 2,
   "indeg": 5,
   "in_sitemap": true,
@@ -996,9 +996,9 @@
  {
   "page": "/insights/in-circuit-test-outsourcing.html",
   "words": 1454,
-  "kb": 62.4,
+  "kb": 62.5,
   "depth": 2,
-  "indeg": 13,
+  "indeg": 14,
   "in_sitemap": true,
   "robots": "index, follow, max-image-preview:large",
   "title": "PCBA Supplier Without In-House ICT: What to Do",
@@ -1010,7 +1010,7 @@
  {
   "page": "/insights/induction-tank-never-connected.html",
   "words": 1482,
-  "kb": 62.6,
+  "kb": 62.7,
   "depth": 2,
   "indeg": 6,
   "in_sitemap": true,
@@ -1024,7 +1024,7 @@
  {
   "page": "/insights/instrument-front-end-noise-floor.html",
   "words": 1390,
-  "kb": 61.6,
+  "kb": 61.7,
   "depth": 2,
   "indeg": 6,
   "in_sitemap": true,
@@ -1038,7 +1038,7 @@
  {
   "page": "/insights/ip-camera-proof-is-an-image.html",
   "words": 1398,
-  "kb": 61.1,
+  "kb": 61.2,
   "depth": 2,
   "indeg": 5,
   "in_sitemap": true,
@@ -1052,7 +1052,7 @@
  {
   "page": "/insights/jump-starter-safety-liability.html",
   "words": 1497,
-  "kb": 64.9,
+  "kb": 65.0,
   "depth": 2,
   "indeg": 6,
   "in_sitemap": true,
@@ -1066,7 +1066,7 @@
  {
   "page": "/insights/led-driver-quote-reality-check.html",
   "words": 1487,
-  "kb": 63.4,
+  "kb": 63.5,
   "depth": 2,
   "indeg": 9,
   "in_sitemap": true,
@@ -1080,7 +1080,7 @@
  {
   "page": "/insights/led-receiver-card-ribbon-headers.html",
   "words": 1359,
-  "kb": 61.5,
+  "kb": 61.6,
   "depth": 2,
   "indeg": 5,
   "in_sitemap": true,
@@ -1094,13 +1094,13 @@
  {
   "page": "/insights/medical-board-ordinary-record-is-not.html",
   "words": 1378,
-  "kb": 61.3,
+  "kb": 61.4,
   "depth": 2,
   "indeg": 6,
   "in_sitemap": true,
   "robots": "index, follow, max-image-preview:large",
   "title": "Medical Device PCBA: What ISO 13485 Changes",
-  "desc": "A patient monitor board is buildable on any good line. What a medical programme needs instead is a lot record, and the certification behind it is not held here.",
+  "desc": "A patient monitor board is buildable on any good line. What a medical program needs instead is a lot record, and the certification behind it is not held here.",
   "canonical": "https://tenmaypcba.com/insights/medical-board-ordinary-record-is-not.html",
   "h1": "On a medical device the board is ordinary and the record is not",
   "ld": 7
@@ -1122,7 +1122,7 @@
  {
   "page": "/insights/off-highway-coating-in-a-casting.html",
   "words": 1406,
-  "kb": 62.6,
+  "kb": 62.7,
   "depth": 2,
   "indeg": 5,
   "in_sitemap": true,
@@ -1136,7 +1136,7 @@
  {
   "page": "/insights/parking-sensor-potting-before-test.html",
   "words": 1504,
-  "kb": 65.2,
+  "kb": 65.3,
   "depth": 2,
   "indeg": 10,
   "in_sitemap": true,
@@ -1150,7 +1150,7 @@
  {
   "page": "/insights/payment-terminal-tamper-mesh.html",
   "words": 1506,
-  "kb": 62.6,
+  "kb": 62.7,
   "depth": 2,
   "indeg": 5,
   "in_sitemap": true,
@@ -1164,7 +1164,7 @@
  {
   "page": "/insights/pcba-cost-breakdown-open-book.html",
   "words": 1547,
-  "kb": 61.7,
+  "kb": 61.8,
   "depth": 2,
   "indeg": 39,
   "in_sitemap": true,
@@ -1192,7 +1192,7 @@
  {
   "page": "/insights/pcba-quote-what-it-should-contain.html",
   "words": 1299,
-  "kb": 61.0,
+  "kb": 61.1,
   "depth": 2,
   "indeg": 9,
   "in_sitemap": true,
@@ -1206,7 +1206,7 @@
  {
   "page": "/insights/pcba-since-2008.html",
   "words": 1962,
-  "kb": 65.9,
+  "kb": 66.0,
   "depth": 2,
   "indeg": 5,
   "in_sitemap": true,
@@ -1220,13 +1220,13 @@
  {
   "page": "/insights/pcba-supplier-audit-checklist.html",
   "words": 1433,
-  "kb": 63.9,
+  "kb": 64.0,
   "depth": 2,
   "indeg": 10,
   "in_sitemap": true,
   "robots": "index, follow, max-image-preview:large",
   "title": "How to Audit a PCBA Supplier in China Remotely",
-  "desc": "Five documents settle most supplier audits before anyone visits: the licence, the certificate holder name, the bank beneficiary, the address and the numbers.",
+  "desc": "Five documents settle most supplier audits before anyone visits: the license, the certificate holder name, the bank beneficiary, the address and the numbers.",
   "canonical": "https://tenmaypcba.com/insights/pcba-supplier-audit-checklist.html",
   "h1": "How to audit a PCBA supplier in China without visiting the factory",
   "ld": 7
@@ -1234,7 +1234,7 @@
  {
   "page": "/insights/pilot-run-before-mass-production.html",
   "words": 2157,
-  "kb": 69.7,
+  "kb": 69.8,
   "depth": 2,
   "indeg": 5,
   "in_sitemap": true,
@@ -1248,7 +1248,7 @@
  {
   "page": "/insights/power-station-three-board-supplier.html",
   "words": 1548,
-  "kb": 63.7,
+  "kb": 63.8,
   "depth": 2,
   "indeg": 8,
   "in_sitemap": true,
@@ -1262,7 +1262,7 @@
  {
   "page": "/insights/power-tool-motor-tabs-soldered.html",
   "words": 1484,
-  "kb": 61.8,
+  "kb": 61.9,
   "depth": 2,
   "indeg": 5,
   "in_sitemap": true,
@@ -1275,10 +1275,10 @@
  },
  {
   "page": "/insights/quick-turn-pcba-three-days.html",
-  "words": 1869,
-  "kb": 65.2,
+  "words": 1879,
+  "kb": 65.3,
   "depth": 2,
-  "indeg": 8,
+  "indeg": 5,
   "in_sitemap": true,
   "robots": "index, follow, max-image-preview:large",
   "title": "Quick-Turn PCBA: What Three Working Days Actually Covers",
@@ -1290,7 +1290,7 @@
  {
   "page": "/insights/rack-bms-high-voltage-build-risk.html",
   "words": 1888,
-  "kb": 65.0,
+  "kb": 65.1,
   "depth": 2,
   "indeg": 7,
   "in_sitemap": true,
@@ -1304,7 +1304,7 @@
  {
   "page": "/insights/robot-joint-many-identical-boards.html",
   "words": 1405,
-  "kb": 61.0,
+  "kb": 61.1,
   "depth": 2,
   "indeg": 5,
   "in_sitemap": true,
@@ -1318,7 +1318,7 @@
  {
   "page": "/insights/robot-vacuum-ict-decision.html",
   "words": 1584,
-  "kb": 64.1,
+  "kb": 64.2,
   "depth": 2,
   "indeg": 5,
   "in_sitemap": true,
@@ -1332,7 +1332,7 @@
  {
   "page": "/insights/rugged-radio-coating-is-the-product.html",
   "words": 1478,
-  "kb": 61.8,
+  "kb": 61.9,
   "depth": 2,
   "indeg": 7,
   "in_sitemap": true,
@@ -1346,7 +1346,7 @@
  {
   "page": "/insights/sample-order-how-many-boards.html",
   "words": 2092,
-  "kb": 68.1,
+  "kb": 68.2,
   "depth": 2,
   "indeg": 5,
   "in_sitemap": true,
@@ -1360,7 +1360,7 @@
  {
   "page": "/insights/second-source-transfer-reorder.html",
   "words": 2146,
-  "kb": 69.0,
+  "kb": 69.1,
   "depth": 2,
   "indeg": 5,
   "in_sitemap": true,
@@ -1374,7 +1374,7 @@
  {
   "page": "/insights/servo-drive-shared-stack-with-vfd.html",
   "words": 1592,
-  "kb": 64.9,
+  "kb": 65.0,
   "depth": 2,
   "indeg": 7,
   "in_sitemap": true,
@@ -1388,7 +1388,7 @@
  {
   "page": "/insights/shenzhen-pcba-factory-guide.html",
   "words": 1591,
-  "kb": 65.2,
+  "kb": 65.3,
   "depth": 2,
   "indeg": 4,
   "in_sitemap": true,
@@ -1402,7 +1402,7 @@
  {
   "page": "/insights/smart-glasses-hinge-yield.html",
   "words": 1345,
-  "kb": 61.6,
+  "kb": 61.7,
   "depth": 2,
   "indeg": 6,
   "in_sitemap": true,
@@ -1416,7 +1416,7 @@
  {
   "page": "/insights/telecom-impedance-and-shield-cans.html",
   "words": 1413,
-  "kb": 62.5,
+  "kb": 62.6,
   "depth": 2,
   "indeg": 6,
   "in_sitemap": true,
@@ -1430,7 +1430,7 @@
  {
   "page": "/insights/thermal-core-cleaning-and-masking.html",
   "words": 1327,
-  "kb": 60.9,
+  "kb": 61.0,
   "depth": 2,
   "indeg": 5,
   "in_sitemap": true,
@@ -1458,7 +1458,7 @@
  {
   "page": "/insights/treadmill-large-board-mechanics.html",
   "words": 1499,
-  "kb": 63.4,
+  "kb": 63.5,
   "depth": 2,
   "indeg": 8,
   "in_sitemap": true,
@@ -1472,7 +1472,7 @@
  {
   "page": "/insights/vfd-three-boards-one-quote.html",
   "words": 1550,
-  "kb": 63.4,
+  "kb": 63.5,
   "depth": 2,
   "indeg": 10,
   "in_sitemap": true,
@@ -1486,7 +1486,7 @@
  {
   "page": "/insights/virtual-factory-audit.html",
   "words": 1611,
-  "kb": 64.0,
+  "kb": 64.1,
   "depth": 2,
   "indeg": 6,
   "in_sitemap": true,
@@ -1500,7 +1500,7 @@
  {
   "page": "/insights/wearable-no-room-for-a-second-attempt.html",
   "words": 1354,
-  "kb": 61.2,
+  "kb": 61.3,
   "depth": 2,
   "indeg": 4,
   "in_sitemap": true,
@@ -1513,8 +1513,8 @@
  },
  {
   "page": "/insights/what-aoi-xray-cannot-catch.html",
-  "words": 1320,
-  "kb": 62.6,
+  "words": 1316,
+  "kb": 62.7,
   "depth": 2,
   "indeg": 22,
   "in_sitemap": true,
@@ -1542,7 +1542,7 @@
  {
   "page": "/insights/what-is-pcba.html",
   "words": 1383,
-  "kb": 63.1,
+  "kb": 63.2,
   "depth": 2,
   "indeg": 3,
   "in_sitemap": true,
@@ -1556,7 +1556,7 @@
  {
   "page": "/insights/why-the-second-run-costs-less.html",
   "words": 1264,
-  "kb": 60.7,
+  "kb": 60.8,
   "depth": 2,
   "indeg": 8,
   "in_sitemap": true,
@@ -1584,7 +1584,7 @@
  {
   "page": "/pcba-cost-and-quotes.html",
   "words": 1444,
-  "kb": 69.5,
+  "kb": 69.6,
   "depth": 1,
   "indeg": 118,
   "in_sitemap": true,
@@ -1597,8 +1597,8 @@
  },
  {
   "page": "/pcba-process-limits.html",
-  "words": 1461,
-  "kb": 70.1,
+  "words": 1435,
+  "kb": 69.3,
   "depth": 1,
   "indeg": 118,
   "in_sitemap": true,
@@ -1612,7 +1612,7 @@
  {
   "page": "/privacy.html",
   "words": 1728,
-  "kb": 57.5,
+  "kb": 57.6,
   "depth": 1,
   "indeg": 117,
   "in_sitemap": true,
@@ -1626,21 +1626,21 @@
  {
   "page": "/rfq.html",
   "words": 849,
-  "kb": 60.3,
+  "kb": 60.4,
   "depth": 1,
   "indeg": 118,
   "in_sitemap": true,
   "robots": "index, follow, max-image-preview:large",
   "title": "Request a PCBA Quote — Send Gerber and BOM | TENMAY",
-  "desc": "Send Gerber, BOM and centroid for an itemised PCBA price. Fifty pieces upward, three working days once the kit is complete, DFM note included.",
+  "desc": "Send Gerber, BOM and centroid for an itemized PCBA price. Fifty pieces upward, three working days once the kit is complete, DFM note included.",
   "canonical": "https://tenmaypcba.com/rfq.html",
-  "h1": "Send the files, get an itemised price",
+  "h1": "Send the files, get an itemized price",
   "ld": 5
  },
  {
   "page": "/terms.html",
   "words": 1190,
-  "kb": 53.7,
+  "kb": 53.8,
   "depth": 1,
   "indeg": 117,
   "in_sitemap": true,
@@ -1654,7 +1654,7 @@
  {
   "page": "/where-build-risk-sits.html",
   "words": 2657,
-  "kb": 94.2,
+  "kb": 94.3,
   "depth": 1,
   "indeg": 118,
   "in_sitemap": true,

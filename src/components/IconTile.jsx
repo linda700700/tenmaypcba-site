@@ -11,7 +11,7 @@ export default function IconTile({ icon: Icon, size = 'md', tone = 'brand', clas
   const ico = size === 'lg' ? 'h-[22px] w-[22px]' : size === 'sm' ? 'h-4 w-4' : 'h-5 w-5';
 
   // A shallow vertical gradient plus one hairline of top light is what a real
-  // moulded or anodised key looks like. Anything glossier reads as clip art.
+  // molded or anodized key looks like. Anything glossier reads as clip art.
   const tones = {
     brand:
       'text-white bg-[linear-gradient(180deg,#1B7A4B_0%,#126B3F_58%,#0E5C38_100%)] ring-1 ring-inset ring-brand-900/25 shadow-[0_5px_12px_-7px_rgba(10,61,38,0.62),inset_0_1px_0_rgba(255,255,255,0.22),inset_0_-1px_0_rgba(6,41,26,0.35)]',

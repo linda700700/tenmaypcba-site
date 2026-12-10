@@ -311,7 +311,7 @@ export default function TopicPage({ topic }) {
               Disagree with one of these calls?
             </h2>
             <p className="mt-1 max-w-[620px] text-[14.5px] leading-relaxed text-slate-700">
-              Send the Gerber, BOM and centroid. A DFM note and an itemised price come back in
+              Send the Gerber, BOM and centroid. A DFM note and an itemized price come back in
               writing, and the note will say where your board sits against these limits.
             </p>
           </div>

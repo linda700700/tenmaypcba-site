@@ -138,7 +138,7 @@ export default function SiteSearch({ variant = 'header', onNavigate, autoFocus =
     const pick = results[active] || results[0];
     if (pick) go(pick, Math.max(active, 0));
     else if (query.trim().length >= 2) {
-      /* A dead end is still an enquiry worth answering: say so, and give the
+      /* A dead end is still an inquiry worth answering: say so, and give the
        * visitor the one route that always works. */
       report('search', {
         search_term: query.trim(),

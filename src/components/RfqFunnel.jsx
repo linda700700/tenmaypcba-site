@@ -204,7 +204,7 @@ export default function RfqFunnel() {
             <span>NDA ON REQUEST · SUBMITTED OVER HTTPS</span>
           </div>
           <h2 className="text-2xl sm:text-4xl font-bold text-slate-900 tracking-tight">
-            {mode === 'dfm' ? 'Free 24h DFM Risk & Feasibility Review' : 'Request your itemised quote'}
+            {mode === 'dfm' ? 'Free 24h DFM Risk & Feasibility Review' : 'Request your itemized quote'}
           </h2>
           <p className="text-sm text-slate-600 mt-2.5 leading-relaxed">
             {mode === 'dfm'
@@ -224,7 +224,7 @@ export default function RfqFunnel() {
                 ]
               : [
                   ['1', 'You submit the requirement', 'About a minute. No files needed yet — no BOM, no Gerber.'],
-                  ['2', 'We reply within one working day', 'The itemised price plus any DFM questions, in one message.'],
+                  ['2', 'We reply within one working day', 'The itemized price plus any DFM questions, in one message.'],
                   ['3', 'You get an itemized quote', 'Per-line pricing, lead time, and the assumptions written down.'],
                 ]
             ).map(([n, title, body]) => (
@@ -265,7 +265,7 @@ export default function RfqFunnel() {
                 ) : (
                   <>
                     Your request is logged. An assembly engineer replies to{' '}
-                    <span className="font-semibold text-slate-800">{email}</span> within one working day, with an itemised price and any DFM questions. If it is urgent, write on{' '}
+                    <span className="font-semibold text-slate-800">{email}</span> within one working day, with an itemized price and any DFM questions. If it is urgent, write on{' '}
                     <span className="text-[#126B3F] font-bold">WhatsApp {COMPANY.whatsappDisplay}</span> and quote the reference above.
                   </>
                 )}
@@ -339,7 +339,7 @@ export default function RfqFunnel() {
                       </span>
                     </div>
                     <p className="text-[11.5px] text-slate-500 mt-1 leading-snug">
-                      Have or will upload Gerber & BOM. Need itemised pricing, lead times, and batch costs.
+                      Have or will upload Gerber & BOM. Need itemized pricing, lead times, and batch costs.
                     </p>
                   </div>
                 </button>
@@ -471,7 +471,7 @@ export default function RfqFunnel() {
                         <div className="text-xs text-slate-600 mt-1 leading-relaxed">
                           This form only captures your requirement — files are not uploaded here.
                           The moment you submit you get a one-time upload link, and an engineer replies
-                          within one working day with an itemised price.
+                          within one working day with an itemized price.
                         </div>
                         {/* What to have ready, and in what format. No size limit is
                             quoted because the upload link sets its own; a number

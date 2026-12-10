@@ -118,11 +118,11 @@ export const SECTORS = [
         keyword: 'LED display receiver card PCBA assembly',
         board:
           'A long narrow receiver card with eight ribbon headers down one edge and a power connector, plus a sending card with a video input and a ribbon output — one to three receiving cards per cabinet.',
-        fit: ['Long thin boards', '8 ribbon headers', 'Through-hole fill control', 'Panel utilisation'],
+        fit: ['Long thin boards', '8 ribbon headers', 'Through-hole fill control', 'Panel utilization'],
         batch: '1,000 – 10,000',
         heat: 'Volume, cent-level',
         basis:
-          'No market figure used. The band comes from the order shape: cabinets are built in thousands of identical cards, and the price is decided by panel utilisation rather than by placement speed.',
+          'No market figure used. The band comes from the order shape: cabinets are built in thousands of identical cards, and the price is decided by panel utilization rather than by placement speed.',
       },
       {
         id: 'ip-camera',
@@ -223,7 +223,7 @@ export const SECTORS = [
         batch: '1,000 – 10,000',
         heat: 'Price war',
         basis:
-          'Enormous volume, thin margins across the segment, and buyers who switch suppliers over fractions of a cent. The work goes to whichever line takes labour out of the run.',
+          'Enormous volume, thin margins across the segment, and buyers who switch suppliers over fractions of a cent. The work goes to whichever line takes labor out of the run.',
       },
       {
         id: 'ai-power',
@@ -325,7 +325,7 @@ export const SECTORS = [
           'Two or three heavy boards per module — PFC, isolated DC-DC and a control / driver board — with a laminated bus bar, power devices bolted to a cold plate and a stack of magnetics.',
         fit: ['Heavy copper', 'Busbar assembly', 'Cold-plate mounting', 'X-ray on power joints'],
         batch: '100 – 1,000',
-        heat: 'Programme-paced, slow to change',
+        heat: 'Program-paced, slow to change',
         basis:
           'No market figure used. Efficiency, thermals and harmonics are measured on a load this floor does not have, so the fit rests on the assembly content and on a charger maker building cabinets in tens or hundreds.',
       },
@@ -408,13 +408,13 @@ export const SECTORS = [
     ],
   },
   {
-    id: 'defence',
-    label: 'Defence, Aerospace & Robotics',
+    id: 'defense',
+    label: 'Defense, Aerospace & Robotics',
     image: '/assets/images/case-uav.webp',
-    imageAlt: 'Carbon-fibre quadcopter frame with the flight controller and its sensor stack exposed',
+    imageAlt: 'Carbon-fiber quadcopter frame with the flight controller and its sensor stack exposed',
     imageCase: 'uav',
     blurb:
-      'What these four share is not the customer — it is the order shape: low volume, high value, a long service life and a buyer who owns the final test and the calibration. What this floor holds is ISO 9001. AS9100, NADCAP special processes and ITAR-registered handling are not held, so a programme that requires them is the wrong fit here and saying so early is cheaper for both sides.',
+      'What these four share is not the customer — it is the order shape: low volume, high value, a long service life and a buyer who owns the final test and the calibration. What this floor holds is ISO 9001. AS9100, NADCAP special processes and ITAR-registered handling are not held, so a program that requires them is the wrong fit here and saying so early is cheaper for both sides.',
     cases: [
       {
         id: 'uav',
@@ -466,7 +466,7 @@ export const SECTORS = [
         batch: '100 – 1,000',
         heat: 'Iterating weekly',
         basis:
-          'No published shipment figure used here. The observation is about revision rhythm rather than market size: programmes change weekly, so fifty identical boards and a three-day repeat build are worth more than a lower unit price.',
+          'No published shipment figure used here. The observation is about revision rhythm rather than market size: programs change weekly, so fifty identical boards and a three-day repeat build are worth more than a lower unit price.',
       },
       {
         id: 'gnss',
@@ -489,7 +489,7 @@ export const SECTORS = [
     imageAlt: 'Patient monitor with the case opened, showing the acquisition board and its sensor connectors',
     imageCase: 'medical',
     blurb:
-      'What these three share is the order shape rather than the market: a few hundred boards, a documentation trail somebody may audit, and a buyer who owns the validation. ISO 9001 is held. ISO 13485 and any carrier qualification are not, so a programme that needs them is named here rather than discovered in an audit.',
+      'What these three share is the order shape rather than the market: a few hundred boards, a documentation trail somebody may audit, and a buyer who owns the validation. ISO 9001 is held. ISO 13485 and any carrier qualification are not, so a program that needs them is named here rather than discovered in an audit.',
     cases: [
       {
         id: 'medical',
@@ -528,7 +528,7 @@ export const SECTORS = [
         batch: '50 – 500',
         heat: 'Revision-heavy',
         basis:
-          'A judged fit rather than market data: instruments are the classic high-mix, low-volume board set, which is the shape this floor is organised around.',
+          'A judged fit rather than market data: instruments are the classic high-mix, low-volume board set, which is the shape this floor is organized around.',
       },
     ],
   },
@@ -557,7 +557,7 @@ export const SECTOR_SPECS = {
     qcProtocol: 'In-line solder paste inspection, AOI on all passive arrays, X-ray on high-surge MOSFET bridges',
     dfmFocus: 'Reverse polarity diode thermal dissipation, high vibration solder joint fillets, potting compound compatibility',
   },
-  defence: {
+  defense: {
     sweetSpot: '50 – 500 sets',
     typicalLayers: '6 – 12 layers (Controlled impedance, high-frequency Rogers/FR-4 hybrid, rigid-flex)',
     dominantProcess: '01005 passives, fine-pitch BGA/QFN, RF shield cans, aerospace-grade conformal coating (acrylic/polyurethane)',
@@ -581,11 +581,11 @@ export const USE_CASE_FAQ = [
   },
   {
     q: 'Do you need IATF 16949 to build automotive aftermarket PCBA?',
-    a: 'Aftermarket 12 V accessories such as jump starters and tyre inflators are sold as consumer products, so IATF 16949 is not a precondition. Tenmay holds ISO 9001. Work for vehicle manufacturers as a Tier supplier would require IATF 16949 and is outside the current scope.',
+    a: 'Aftermarket 12 V accessories such as jump starters and tire inflators are sold as consumer products, so IATF 16949 is not a precondition. Tenmay holds ISO 9001. Work for vehicle manufacturers as a Tier supplier would require IATF 16949 and is outside the current scope.',
   },
   {
     q: 'Which products are the best fit for a shop without in-house ICT or FCT?',
-    a: 'Products where the brand owner performs final test themselves: industrial drives, fitness equipment, power stations and aftermarket accessories. Consumer boards bought in tens of thousands usually specify in-circuit test at the assembler, so those enquiries tend to be a poor match.',
+    a: 'Products where the brand owner performs final test themselves: industrial drives, fitness equipment, power stations and aftermarket accessories. Consumer boards bought in tens of thousands usually specify in-circuit test at the assembler, so those inquiries tend to be a poor match.',
   },
   {
     q: 'What are Tenmay’s technical SMT limits across different application families?',

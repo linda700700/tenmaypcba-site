@@ -13,7 +13,7 @@ const TABS = [
       'Paste print, placement and reflow, run as one continuous line with SPI before placement and AOI straight after reflow.',
     steps: [
       { icon: FileCheck2, title: 'Files received', detail: 'Gerber, BOM, centroid checked for completeness' },
-      { icon: ClipboardList, title: 'DFM review', detail: 'Aperture ratio, panelisation, test-point access' },
+      { icon: ClipboardList, title: 'DFM review', detail: 'Aperture ratio, panelization, test-point access' },
       { icon: PackageCheck, title: 'Kit and stencil', detail: 'Reels kitted to the program, laser stencil cut' },
       { icon: Cpu, title: 'Print and place', detail: 'SPI, then Yamaha YSM20 / YSM10 placement' },
       { icon: Flame, title: 'Reflow', detail: 'Profile run on a coupon each shift, archived' },
@@ -33,7 +33,7 @@ const TABS = [
         'Component spacing for nozzle clearance and reflow shadowing',
         'Any part outside 01005 / 0.3 mm pitch goes to an engineer',
       ],
-      output: 'Itemised quote, written DFM note, first-article photographs, per-lot AOI record.',
+      output: 'Itemized quote, written DFM note, first-article photographs, per-lot AOI record.',
     },
   },
   {
@@ -58,7 +58,7 @@ const TABS = [
         'Test specification, or the fixture if you already have one',
       ],
       checks: [
-        'Connector clearance to neighbouring SMT parts',
+        'Connector clearance to neighboring SMT parts',
         'Whether selective soldering is cheaper than wave for this volume',
         'Masking areas before conformal coating',
         'Packing method if the unit ships retail',
@@ -265,7 +265,7 @@ export default function AssemblyPage() {
                     href="/rfq.html"
                     className="mt-4 flex w-full items-center justify-center gap-2 rounded-lg bg-brand-600 px-4 py-3 text-[14px] font-bold text-white transition-colors hover:bg-brand-700"
                   >
-                    Get an itemised quote
+                    Get an itemized quote
                     <ArrowRight className="h-4 w-4" />
                   </a>
                   <a

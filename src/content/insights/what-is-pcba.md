@@ -28,7 +28,7 @@ Assembly starts from three files. Everything else is a refinement:
 
 | File | What it tells the factory |
 |---|---|
-| **Gerber** (RS-274X or ODB++) | The physical board — copper, mask, paste layers, panelisation |
+| **Gerber** (RS-274X or ODB++) | The physical board — copper, mask, paste layers, panelization |
 | **BOM** with manufacturer part numbers | What to buy, in what package, per reference designator |
 | **Centroid / pick-and-place** | Where each part goes, at what rotation, on which side |
 

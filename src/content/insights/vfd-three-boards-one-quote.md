@@ -19,7 +19,7 @@ A variable frequency drive is three boards with three different process profiles
 | One set price | What a drive costs to build and ship | It hides an expensive board inside a blended number |
 | Both, with the set as the commercial unit | Everything above | Nothing much — it just takes more paper |
 
-Buyers usually ask for one or the other. The useful enquiry asks for both, because they support different decisions: the line breakdown is what you need to redesign cost out, and the set price is what you need to plan a purchase order.
+Buyers usually ask for one or the other. The useful inquiry asks for both, because they support different decisions: the line breakdown is what you need to redesign cost out, and the set price is what you need to plan a purchase order.
 
 ## Why the set is the real unit
 
@@ -33,7 +33,7 @@ Three boards, three very different cost drivers, one shipment. If a supplier quo
 
 On drives, the demand shape is not consumer growth. It is spare-board and maintenance orders arriving in tens and hundreds rather than thousands, and a build measured in days rather than weeks. The buyer's real question is "how fast can I restock a drive", not "what is the cheapest board".
 
-Which is why the first-order quote and the reorder quote should be separated in the paperwork. The band here is 50 sets to 500 sets. The first order pays for stencil, programme, profile development and first-article approval. The reorder, on an unchanged revision, does not. A supplier who keeps the programme and the approval on file can quote a reorder against that same revision, and the number drops for a reason that is visible rather than negotiated.
+Which is why the first-order quote and the reorder quote should be separated in the paperwork. The band here is 50 sets to 500 sets. The first order pays for stencil, program, profile development and first-article approval. The reorder, on an unchanged revision, does not. A supplier who keeps the program and the approval on file can quote a reorder against that same revision, and the number drops for a reason that is visible rather than negotiated.
 
 ## What the through-hole content does to the price
 
@@ -42,7 +42,7 @@ Drives carry terminal blocks, relays and bus connections that have to be hand or
 Two questions expose this quickly:
 
 - **Is the through-hole work done in-house, or subcontracted?** If subcontracted, the schedule has a second party in it.
-- **Is conformal coating done in-house?** Drives usually specify it; masking connectors and test points by hand is real labour, not a rounding error.
+- **Is conformal coating done in-house?** Drives usually specify it; masking connectors and test points by hand is real labor, not a rounding error.
 
 ## What inspection proves here, and what it does not
 
@@ -50,7 +50,7 @@ SPI runs before reflow on the fine-pitch side, AOI after reflow, and X-ray on th
 
 What none of it proves is that the drive works. In-circuit and functional test with a load bank are not assembly operations — the pass criteria belong to the firmware and the motor. If your process requires full functional test at the assembler, that is a different supplier category, and saying so early saves both sides a month.
 
-## What to put in the enquiry
+## What to put in the inquiry
 
 1. **Gerber, BOM and centroid** for all three boards, plus the stack-up for the power board.
 2. **Which board runs to the largest panel size**, so the line assignment can be confirmed against the size limit.

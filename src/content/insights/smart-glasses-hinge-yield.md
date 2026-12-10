@@ -10,7 +10,7 @@ coverThumb: "/assets/images/scene-smart-glasses-700w.webp"
 coverAlt: "Black AR smart glasses on a concrete surface, electronics in the temples, front camera and a waveguide lens"
 ---
 
-AI glasses are a small electronics problem inside a hard mechanical one. A main board in the temple, a flex that crosses the hinge to the front, a camera board behind the lens, a 01005-populated layout in a space measured in millimetres. Every one of those is buildable. What kills the product programme is the flex at the hinge, and that is decided on a drawing long before it reaches a line.
+AI glasses are a small electronics problem inside a hard mechanical one. A main board in the temple, a flex that crosses the hinge to the front, a camera board behind the lens, a 01005-populated layout in a space measured in millimetres. Every one of those is buildable. What kills the product program is the flex at the hinge, and that is decided on a drawing long before it reaches a line.
 
 ## The hinge is a fatigue part with traces in it
 

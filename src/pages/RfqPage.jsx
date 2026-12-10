@@ -25,7 +25,7 @@ const STEPS = [
   {
     icon: ClipboardCheck,
     title: 'Get a DFM note and a price',
-    text: 'An assembly engineer reads the files before quoting, so the price already accounts for the process route, panelisation and any part we would flag. The DFM note and the price come back inside one working day — by the end of the next Shenzhen working day, GMT+8, Monday to Friday.',
+    text: 'An assembly engineer reads the files before quoting, so the price already accounts for the process route, panelization and any part we would flag. The DFM note and the price come back inside one working day — by the end of the next Shenzhen working day, GMT+8, Monday to Friday.',
   },
   {
     icon: Truck,
@@ -43,11 +43,11 @@ export default function RfqPage() {
             Request a quote
           </div>
           <h1 className="mt-3 max-w-[760px] text-[32px] font-bold leading-[1.15] text-[#0A2A1C] sm:text-[40px] lg:text-[46px]">
-            Send the files, get an itemised price
+            Send the files, get an itemized price
           </h1>
           <p className="mt-4 max-w-[680px] text-[15.5px] leading-relaxed text-slate-700">
             One form, one engineer, one price. Fifty pieces upward is normal business here, so a small
-            first build is not a favour and is not priced as one.
+            first build is not a favor and is not priced as one.
           </p>
 
           <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3">

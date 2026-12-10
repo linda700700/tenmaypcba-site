@@ -29,7 +29,7 @@ The voltage and current sense chain is a low-drift analogue problem, and the ass
 
 - **Cleanliness.** Leakage across residue shows up as drift.
 - **Thermal symmetry.** Two sense paths in different thermal environments read differently, and the layout decides that.
-- **Coating, with the sense area treated deliberately.** Coating protects; coating over a humidity-sensitive divider without thought changes its behaviour.
+- **Coating, with the sense area treated deliberately.** Coating protects; coating over a humidity-sensitive divider without thought changes its behavior.
 
 What assembly cannot do is calibrate. The trim and the accuracy statement belong to you or to a calibration lab, because both need references this floor does not hold.
 

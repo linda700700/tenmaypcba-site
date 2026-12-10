@@ -10,11 +10,11 @@ coverThumb: "/assets/images/case-parking-sensor-700w.webp"
 coverAlt: "Parking sensor kit laid out with the display unit, control board, four ultrasonic sensors and cable harness"
 ---
 
-A parking sensor control board is small, heavily panelised, and almost always conformally coated or potted, because it lives behind a bumper and sees water, salt and stone chips. Nothing about the board is difficult. The decision that matters is the order of the last two operations.
+A parking sensor control board is small, heavily panelized, and almost always conformally coated or potted, because it lives behind a bumper and sees water, salt and stone chips. Nothing about the board is difficult. The decision that matters is the order of the last two operations.
 
 ## The irreversible step
 
-Coating is reversible in principle — it can be stripped, with effort and some risk to the board. Potting is not. Once the compound cures, the board inside it is past inspection, past rework and past repair. A defect that would have been a two-minute rework becomes a scrapped unit with the compound, the housing and the labour already spent.
+Coating is reversible in principle — it can be stripped, with effort and some risk to the board. Potting is not. Once the compound cures, the board inside it is past inspection, past rework and past repair. A defect that would have been a two-minute rework becomes a scrapped unit with the compound, the housing and the labor already spent.
 
 That means the test coverage question is not "how much testing do we want". It is "what must be proven before the point of no return".
 
@@ -32,7 +32,7 @@ Read that table as a deadline. Everything above the potting line has to be settl
 
 ## Where the small board creates the test problem
 
-The physical difficulty on this family is access. A board small enough to be heavily panelised has little room for test points, and if the design put the test pads under where the housing sits, they may be unreachable once assembled.
+The physical difficulty on this family is access. A board small enough to be heavily panelized has little room for test points, and if the design put the test pads under where the housing sits, they may be unreachable once assembled.
 
 Two practical consequences:
 
@@ -60,7 +60,7 @@ On a bumper-mounted board the case for potting is strong. The cost is that you h
 
 ## Where this floor's limits show
 
-Small, heavily panelised boards are ordinary work here, and coating and potting both run in-house. What is not in-house is in-circuit and functional test — the fixture is product-specific and belongs with whoever owns the design. So the sequence question has a specific answer on this family: the electrical and functional proof needs to happen at your end or at a fixture you control, and it needs to happen before the board is encapsulated.
+Small, heavily panelized boards are ordinary work here, and coating and potting both run in-house. What is not in-house is in-circuit and functional test — the fixture is product-specific and belongs with whoever owns the design. So the sequence question has a specific answer on this family: the electrical and functional proof needs to happen at your end or at a fixture you control, and it needs to happen before the board is encapsulated.
 
 That is not a gap in the assembly. It is the natural consequence of a board that is cheap to build and expensive to scrap.
 

@@ -18,7 +18,7 @@ export default function CaseStudies() {
       challenge:
         'Three separate Gerbers, three stackups, one shipping date. Power boards need heavier copper than the control board and cannot share a paste profile with it.',
       action:
-        'All three files are reviewed together, so panelisation, tooling and the coating fixture are agreed once. Power and control boards run on separate profiles; keypad boards are coated selectively rather than dipped.',
+        'All three files are reviewed together, so panelization, tooling and the coating fixture are agreed once. Power and control boards run on separate profiles; keypad boards are coated selectively rather than dipped.',
       outcome:
         'A single PO covers the set, and the three boards leave on one schedule. Fifty sets upward is the volume this layout is built for.',
       specs: 'THT power stage / selective conformal coating / 50 sets upward',

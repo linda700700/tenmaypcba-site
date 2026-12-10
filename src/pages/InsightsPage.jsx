@@ -167,7 +167,7 @@ export default function InsightsPage() {
               Have a board that does not fit the general case?
             </h2>
             <p className="mt-1 text-[14.5px] text-slate-700">
-              Send the Gerber, BOM and centroid. A DFM note and an itemised price come back in
+              Send the Gerber, BOM and centroid. A DFM note and an itemized price come back in
               writing.
             </p>
           </div>

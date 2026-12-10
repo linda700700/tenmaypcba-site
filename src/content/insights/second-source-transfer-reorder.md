@@ -12,7 +12,7 @@ coverAlt: "Feeder carts kitted for a job, waiting to be loaded onto a placement 
 
 A reorder is the cheapest order a buyer ever places, and the reason is boring: the stencil is cut, the program exists, the feeder positions are known, the first article is signed, and the inspection recipes have already been tuned to that board. Two of the four things that make a reorder cheap are tooling and process knowledge, and neither of them travels with you.
 
-That last point is the whole subject of this note. Adding a second source is a risk decision that most programmes should make at some volume, and it is priced by what has to be rebuilt rather than by what the new supplier charges per board.
+That last point is the whole subject of this note. Adding a second source is a risk decision that most programs should make at some volume, and it is priced by what has to be rebuilt rather than by what the new supplier charges per board.
 
 ## Why a reorder is cheap, in one line
 
@@ -27,7 +27,7 @@ This distinction causes more friction than any other part of a dual-source proje
 | Item | Whose it is | Does it transfer? |
 |---|---|---|
 | Gerber, BOM, centroid, stack-up | Yours | Yes, immediately |
-| Panelisation and aperture set | Agreed with the first supplier, derived from your files | Yes as a decision, and it has to be re-cut |
+| Panelization and aperture set | Agreed with the first supplier, derived from your files | Yes as a decision, and it has to be re-cut |
 | Stencil, test fixture, programming jig | Paid as per-job tooling | Stays where it was made |
 | Machine program and feeder positions | Built by the first supplier from your centroid | Stays, and is rebuilt in a different format |
 | AOI library, SPI limits, X-ray recipe | Tuned to your board on that line | Stays |
@@ -51,7 +51,7 @@ Each item below is a real step with a real cost, and none of them can be skipped
 
 On an unchanged revision with the first article approved, a production run is three working days from a complete kit. What that number does not include is any of the work above, which is why the first order at a new source is scheduled as a first order.
 
-## Qualifying the second source without splitting the programme
+## Qualifying the second source without splitting the program
 
 The failure mode in dual sourcing is not a bad second supplier. It is an undefined acceptance test: two suppliers building the same board to two slightly different readings of the same drawing, and nobody able to say which one drifted.
 
@@ -62,13 +62,13 @@ Four things, agreed before the first lot rather than after:
 3. **Acceptance criteria in numbers.** Voiding against IPC-7095, first-pass yield, a defined set of cosmetic criteria, and the specific parameters you consider functional. Written down as a number rather than a description.
 4. **A parallel window.** Run both for two or three lots before moving volume. One lot proves the second source can build the board; three lots prove it can build it repeatedly, which is the thing you are buying.
 
-A useful discipline for the comparison: define what would make you reject the second source *before* it builds anything. A programme that only discovers its rejection criteria after seeing the first lot will accept whatever arrives.
+A useful discipline for the comparison: define what would make you reject the second source *before* it builds anything. A program that only discovers its rejection criteria after seeing the first lot will accept whatever arrives.
 
 ## When a second source is not worth it
 
 Dual sourcing has a fixed overhead of its own — a second first article, a second record set, two inspection regimes to keep current, and a revision that now has to be released twice. On a board that runs at 200 pieces a year with a stable revision, that overhead is usually larger than the risk it removes. The right answer in that case is one source, a documented last-time-buy position on the long-lead parts, and a habit of keeping your own drawing package current.
 
-The case for a second source is strongest in three situations: a part or process with a single point of failure, a programme where a line stoppage costs more than the qualification, and a buyer whose own customer requires demonstrated dual sourcing. All three are about consequence.
+The case for a second source is strongest in three situations: a part or process with a single point of failure, a program where a line stoppage costs more than the qualification, and a buyer whose own customer requires demonstrated dual sourcing. All three are about consequence.
 
 ## Four questions buyers ask when switching
 

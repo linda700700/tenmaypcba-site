@@ -1,7 +1,7 @@
 ---
 title: "How to audit a PCBA supplier in China without visiting the factory"
 seoTitle: "How to Audit a PCBA Supplier in China Remotely"
-description: "Five documents settle most supplier audits before anyone visits: the licence, the certificate holder name, the bank beneficiary, the address and the numbers."
+description: "Five documents settle most supplier audits before anyone visits: the license, the certificate holder name, the bank beneficiary, the address and the numbers."
 date: 2026-11-17
 tags: Sourcing, Audit, Buying
 summary: "If the ISO certificate holder and the bank beneficiary are different companies, you are talking to a trading company. That single mismatch settles more cases than any site visit."
@@ -10,13 +10,13 @@ coverThumb: "/assets/images/aoi-inspection-thumb.webp"
 coverAlt: "AOI inspection station with a board under the camera and results on screen"
 ---
 
-Audit five documents before you audit the building: the business licence, the ISO certificate holder name, the bank beneficiary on the proforma invoice, the facility address and the process limits stated as numbers. If the certificate holder and the bank beneficiary are different companies, you are talking to a trading company — that single mismatch settles more cases than any site visit.
+Audit five documents before you audit the building: the business license, the ISO certificate holder name, the bank beneficiary on the proforma invoice, the facility address and the process limits stated as numbers. If the certificate holder and the bank beneficiary are different companies, you are talking to a trading company — that single mismatch settles more cases than any site visit.
 
-## Check 1 — The licence, then the beneficiary
+## Check 1 — The license, then the beneficiary
 
 Two documents, one question: does the company you are paying own the plant you are buying from?
 
-Ask for the business licence (营业执照) and read the **统一社会信用代码** — the unified social credit code — along with the registered name and the registered address. Then look at the beneficiary on the proforma invoice. If the beneficiary is a Hong Kong or offshore entity nobody mentioned, stop before any payment and ask why. Payment to a personal account, to a different Chinese company, or to an offshore entity introduced at the last minute is the most common way buyers lose deposits.
+Ask for the business license (营业执照) and read the **统一社会信用代码** — the unified social credit code — along with the registered name and the registered address. Then look at the beneficiary on the proforma invoice. If the beneficiary is a Hong Kong or offshore entity nobody mentioned, stop before any payment and ask why. Payment to a personal account, to a different Chinese company, or to an offshore entity introduced at the last minute is the most common way buyers lose deposits.
 
 Legitimate structures exist: separate trading arms, HK collection entities, group invoicing. But a legitimate structure is explained **before** you ask, in writing, with the relationship documented.
 
@@ -29,7 +29,7 @@ A framed ISO 9001 on the factory wall proves nothing. Four things make a certifi
 - **Which site does it cover?** A group certificate and a plant address are not the same thing.
 - **Is it current, and who accredited the body?** Ask for the PDF; check expiry and the accreditation mark.
 
-**A worked example, from our own file.** The ISO 9001 certificate 38822Q00487R0S is held by *Shenzhen Tengmei Technology Co., Ltd.* Our registered name is 深圳腾镁科技有限公司 and our English trading name is *Shenzhen Tenmay Technology Co., Ltd.* Three spellings, one entity — the certificate name is the pinyin romanisation of the registered Chinese name. The unified social credit code **91440300670000384N** is what resolves it. Any auditor who cannot explain a name mismatch should be treated as a finding.
+**A worked example, from our own file.** The ISO 9001 certificate 38822Q00487R0S is held by *Shenzhen Tengmei Technology Co., Ltd.* Our registered name is 深圳腾镁科技有限公司 and our English trading name is *Shenzhen Tenmay Technology Co., Ltd.* Three spellings, one entity — the certificate name is the pinyin romanization of the registered Chinese name. The unified social credit code **91440300670000384N** is what resolves it. Any auditor who cannot explain a name mismatch should be treated as a finding.
 
 ## Check 3 — Process limits stated as numbers
 
@@ -60,7 +60,7 @@ A supplier who can answer the second table as precisely as the first is either h
 
 These four have no scripted answer, because the answer depends on your files:
 
-1. **"Open my Gerber and tell me what will not run on your line."** A real process engineer names a specific aperture, clearance or panelisation issue within a day. A salesperson says "no problem".
+1. **"Open my Gerber and tell me what will not run on your line."** A real process engineer names a specific aperture, clearance or panelization issue within a day. A salesperson says "no problem".
 2. **"What is the first article process for a board at my pitch, and who signs it off?"** Look for a role, a document and a photo.
 3. **"Show me the last lot record you shipped."** Redacted is fine. Nothing to show is not.
 4. **"What did you turn down last month, and why?"** If the answer is "nothing", the supplier is either new or not paying attention.

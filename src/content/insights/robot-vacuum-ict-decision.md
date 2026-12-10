@@ -40,7 +40,7 @@ It is worth keeping these two apart, because buyers often conflate them. A board
 
 On this family the density is real: 01005 passives and 0.3 mm pitch on both sides means the paste print and the reflow profile carry the yield, and hand rework on a 01005 is usually a scrap decision rather than a repair. That is a process argument for using an assembler who does fine pitch routinely.
 
-The test argument is different. On a dense double-sided board, the risk you cannot see is under the packages: the SoC, the memory, the thermal pads on the driver side. X-ray covers those. Everything above the board is covered by AOI. What remains uncovered is the electrical behaviour of the assembled unit, and no amount of AOI substitutes for a powered test.
+The test argument is different. On a dense double-sided board, the risk you cannot see is under the packages: the SoC, the memory, the thermal pads on the driver side. X-ray covers those. Everything above the board is covered by AOI. What remains uncovered is the electrical behavior of the assembled unit, and no amount of AOI substitutes for a powered test.
 
 ## How to decide, in practice
 
@@ -53,7 +53,7 @@ Ask these four questions in this order:
 
 A useful middle path on this family: X-ray on every SoC and memory joint, AOI on both sides, and a functional test at the brand's own end-of-line where the firmware already lives. That covers the joints optically and electrically where the pass criteria actually exist.
 
-## What to put in the enquiry
+## What to put in the inquiry
 
 - **Gerber, BOM and centroid**, plus the layer stack, because double-sided 01005 with a dense SoC is a different profile from a single-sided board.
 - **Your test specification, verbatim.** Not "standard testing" — the actual list. A supplier who receives it can tell you what they run and what they do not, which is the answer you need.

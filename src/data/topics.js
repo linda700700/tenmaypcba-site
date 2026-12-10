@@ -36,7 +36,7 @@ export const TOPICS = [
     blurb: "whether one assembler should build the whole product",
     h1: "How to choose a PCBA supplier, board by board",
     lede:
-      "Seventeen notes on the decision that actually costs money: whether one assembler builds the whole product or the build splits. Eleven of them take one board family and ask that question again, because the answer changes with the board rather than with the price list. The other six cover the checks that decide whether a quote is worth reading at all — what you are buying, whether the seller is the plant, which certificate your programme actually requires, and whether the founding date means what it looks like.",
+      "Seventeen notes on the decision that actually costs money: whether one assembler builds the whole product or the build splits. Eleven of them take one board family and ask that question again, because the answer changes with the board rather than with the price list. The other six cover the checks that decide whether a quote is worth reading at all — what you are buying, whether the seller is the plant, which certificate your program actually requires, and whether the founding date means what it looks like.",
     title: "How to Choose a PCBA Supplier: 11 Board Families",
     description:
       "One assembler or two? Eleven board families, the split that is safe on each, what splitting costs you, and the note that settles the decision on each one.",
@@ -220,9 +220,9 @@ export const TOPICS = [
         ],
       },
       {
-        heading: "And before all of it — is this a factory, and can it carry your programme?",
+        heading: "And before all of it — is this a factory, and can it carry your program?",
         intro:
-          "Six notes that come before a quote is worth comparing. One settles which half of the job you are even buying, two settle whether the seller is the plant, one says how to prove it without flying there, one settles which certificate your programme requires, and one takes the founding date apart.",
+          "Six notes that come before a quote is worth comparing. One settles which half of the job you are even buying, two settle whether the seller is the plant, one says how to prove it without flying there, one settles which certificate your program requires, and one takes the founding date apart.",
         items: [
           {
             slug: "pcba-since-2008",
@@ -238,7 +238,7 @@ export const TOPICS = [
           },
           {
             slug: "pcba-supplier-audit-checklist",
-            why: "Five documents settle most audits before anyone visits: licence, certificate holder, bank beneficiary, address, numbers.",
+            why: "Five documents settle most audits before anyone visits: license, certificate holder, bank beneficiary, address, numbers.",
           },
           {
             slug: "virtual-factory-audit",
@@ -246,7 +246,7 @@ export const TOPICS = [
           },
           {
             slug: "no-iatf-16949",
-            why: "Where the certification line actually sits between a vehicle programme and a retail accessory.",
+            why: "Where the certification line actually sits between a vehicle program and a retail accessory.",
           },
         ],
       },
@@ -271,11 +271,11 @@ export const TOPICS = [
       "Which PCBA quote lines move with quantity, which are recomputed on a design change, and which change with the supplier — plus where consigning flips.",
     ogTitle: "PCBA Cost and Quoting — Nine Notes",
     ogDescription:
-      "A quote is not a number, it is eight line items with different behaviour. Read the behaviour before comparing the total.",
+      "A quote is not a number, it is eight line items with different behavior. Read the behavior before comparing the total.",
     quick: [
       "Two quotes for the same board are rarely the same offer. The difference is what each one leaves unsaid: test, yield, material ownership, and what happens when a part is short.",
       "Fixed cost divided by quantity is most of the small-batch answer. Changeover, kitting and material minimums are the rest.",
-      "Consigning is cheaper only when you already own the parts. The flip point is driven by purchasing labour and shortage risk; the assembly unit price is the smaller term.",
+      "Consigning is cheaper only when you already own the parts. The flip point is driven by purchasing labor and shortage risk; the assembly unit price is the smaller term.",
       "A reorder is cheaper because the fixed work is already done — and only while four things stay unchanged.",
       "On a board everyone can quote, the price is the only visible variable, which is exactly why the invisible process steps decide who is cheaper in year two.",
     ],
@@ -298,7 +298,7 @@ export const TOPICS = [
           {
             cells: [
               "Bare board, bought from the fab",
-              "Yes — priced per panel, so utilisation sets the step",
+              "Yes — priced per panel, so utilization sets the step",
               "Yes — new Gerber, new panel",
               "Yes — different fab, different panel price",
             ],
@@ -356,7 +356,7 @@ export const TOPICS = [
               "Packaging and box build",
               "Yes — per unit",
               "Yes — new label, insert or enclosure",
-              "Yes — new labour rate",
+              "Yes — new labor rate",
             ],
           },
         ],
@@ -377,7 +377,7 @@ export const TOPICS = [
             cells: [
               "Around 500 pieces",
               "Close call — decide on who is holding the reel minimums",
-              "Purchasing labour starts to matter at this size",
+              "Purchasing labor starts to matter at this size",
             ],
           },
           {
@@ -425,7 +425,7 @@ export const TOPICS = [
           },
           {
             slug: "fifty-piece-pcba-order",
-            why: "Fifty pieces is a normal order rather than a favour, and setup is the line that makes it look expensive.",
+            why: "Fifty pieces is a normal order rather than a favor, and setup is the line that makes it look expensive.",
           },
           {
             slug: "what-is-hmlv-pcba",
@@ -440,7 +440,7 @@ export const TOPICS = [
         items: [
           {
             slug: "consigned-vs-turnkey-pcba",
-            why: "Where the answer flips between 500 and a few thousand pieces, and why it flips on labour rather than unit price.",
+            why: "Where the answer flips between 500 and a few thousand pieces, and why it flips on labor rather than unit price.",
           },
         ],
       },
@@ -470,7 +470,7 @@ export const TOPICS = [
     blurb: "what the process proves and what it only appears to prove",
     h1: "What the process can do, and what it only appears to do",
     lede:
-      "Nine notes for the engineer still choosing footprints, panelisation, inspection, the revision that lands mid-build, and the parts themselves. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.",
+      "Nine notes for the engineer still choosing footprints, panelization, inspection, the revision that lands mid-build, and the parts themselves. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.",
     title: "PCBA Process Limits: Yield, Inspection, DFM, Lead Time",
     description:
       "What SPI, AOI and X-ray each prove and still cannot prove, what limits 01005 yield, which limits are worth paying for, and the four clocks inside a lead time.",
@@ -837,7 +837,7 @@ export const TOPICS = [
           {
             cells: [
               "Humanoid robot joint",
-              "Sameness across dozens of units: panelisation, test coverage and heat",
+              "Sameness across dozens of units: panelization, test coverage and heat",
             ],
             slug: "robot-joint-many-identical-boards",
           },
@@ -982,7 +982,7 @@ export const TOPICS = [
         items: [
           {
             slug: "robot-joint-many-identical-boards",
-            why: "A joint board is built twelve to forty times per unit; panelisation and test coverage decide whether the robot walks smoothly.",
+            why: "A joint board is built twelve to forty times per unit; panelization and test coverage decide whether the robot walks smoothly.",
           },
           {
             slug: "wearable-no-room-for-a-second-attempt",
@@ -1120,7 +1120,7 @@ export const HUB_SOURCES = {
   'pcba-process-limits': [
     {
       label: 'EOS/ESD Association standards — ANSI/ESD S20.20 and the IEC 61340 series',
-      note: 'what an ESD control programme is audited against',
+      note: 'what an ESD control program is audited against',
       href: 'https://www.esda.org/standards/',
     },
   ],

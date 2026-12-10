@@ -47,7 +47,7 @@ export default function ApplicationFamilyPage({ slug, family }) {
     throw new Error(`ApplicationFamilyPage rendered without the body for "${slug}"`);
   }
 
-  // Three reasoned neighbours first, then the rest as plain chips: eleven equal
+  // Three reasoned neighbors first, then the rest as plain chips: eleven equal
   // cards help nobody and bury the link a reader would actually follow.
   const reads = (RELATED[family.slug] || []).map(([slug, why]) => ({ ...FAMILIES[slug], why }));
   const siblings = FAMILY_SLUGS.filter(
@@ -364,7 +364,7 @@ export default function ApplicationFamilyPage({ slug, family }) {
                 {/* On these four, the standards question outranks the process
                     question, so the index sits next to the capability link. */}
                 <a href="/defence-robotics.html" className="font-bold text-brand-700 hover:underline">
-                  Defence &amp; robotics: the standards question
+                  Defense &amp; robotics: the standards question
                 </a>
               </>
             ) : null}

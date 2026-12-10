@@ -17,16 +17,16 @@ export const HERO_VIDEO = '';
 
 export const COMPANY = {
   /*
-   * Name as printed on the business licence, reissued 2022-11-09 by the
+   * Name as printed on the business license, reissued 2022-11-09 by the
    * Shenzhen market regulator. No 市 prefix, and 镁 not 美 — both differences are
    * invisible in English and load-bearing for any registry lookup, so the Chinese
    * name lives here rather than in copy.
    */
   registeredName: '深圳腾镁科技有限公司',
-  /* Unified social credit code, copied from the licence: 440300 is Shenzhen. */
+  /* Unified social credit code, copied from the license: 440300 is Shenzhen. */
   creditCode: '91440300670000384N',
   /* English name used on quotes, invoices and this site. The certification body
-   * romanised the Chinese name as "Tengmei" instead; see ISO_CERT.holder. */
+   * romanized the Chinese name as "Tengmei" instead; see ISO_CERT.holder. */
   legalName: 'Shenzhen Tenmay Technology Co., Ltd.',
   shortName: 'TENMAY',
   founded: '2008',
@@ -35,7 +35,7 @@ export const COMPANY = {
   region: 'Guangdong',
   postalCode: '518106',
   country: 'CN',
-  /* Registered address on the licence. The LED-era directory listings still
+  /* Registered address on the license. The LED-era directory listings still
    * carry the old Xili address, which is one reason they need retiring. */
   streetAddress:
     'Unit 501, Building 47, Seventh Industrial Zone, Tianliao Community, Yutang Subdistrict, Guangming District',
@@ -83,7 +83,7 @@ export const ISO_CERT = {
    * and what goes on a quote. */
   holder: 'Shenzhen Tenmay Technology Co., Ltd.',
   /*
-   * How the issuing body romanised 腾镁 when this certificate was written, from
+   * How the issuing body romanized 腾镁 when this certificate was written, from
    * before Tenmay was filed. Shown beside the filed name, not instead of it: a
    * buyer who looks 38822Q00487R0S up in the register will see this string, and
    * without the bridge the difference reads as a swapped document. Drop this
@@ -96,7 +96,7 @@ export const ISO_CERT = {
   /*
    * ISO 9001:2015 was withdrawn on 2026-09-16 and replaced by ISO 9001:2026
    * (iso.org/standard/62085). ISO's own guidance is that certified
-   * organisations consult their certification body about transition. Until the
+   * organizations consult their certification body about transition. Until the
    * body answers, the site states the edition the certificate was issued under
    * and does not claim the current one.
    */
@@ -117,7 +117,7 @@ export const ISO_CERT = {
  * reading is both false and the weaker claim.
  *
  * Source for the sequence: the owner's own account, 2026-11-17. Source for the
- * founding date: the business licence. No document has been produced for when
+ * founding date: the business license. No document has been produced for when
  * the LED venture started or ended, so both years stay blank and the company
  * page renders it without a date rather than inferring one from "about ten
  * years ago".
@@ -126,7 +126,7 @@ export const HISTORY = {
   ledBrand: 'ledsztm.com',
   /* Same year as founding, and deliberately derived from it: "PCBA since 2008"
    * is the claim a buyer checks, so it must not be able to drift away from the
-   * licence date it rests on. */
+   * license date it rests on. */
   pcbaSince: COMPANY.founded,
   ledFrom: '', // year the LED product venture started — not documented
   ledTo: '',   // year it was wound down — not documented

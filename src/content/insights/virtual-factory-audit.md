@@ -26,7 +26,7 @@ A remote audit works if it is unscripted: you schedule the call, you name the st
 - That the lot on the line is your lot
 - That the process on that particular shift is the process on every shift
 - That the yield figure someone quotes you is real
-- That the plant will still be running your programme in eighteen months
+- That the plant will still be running your program in eighteen months
 
 Be honest with yourself about the boundary: a remote audit reduces risk, it does not certify a supplier. It is far better than nothing and considerably weaker than standing on the floor.
 
@@ -54,7 +54,7 @@ Ask for these to be sent while you are still on the line — it tests responsive
 4. **Component incoming check** — part number, quantity, date code, packaging integrity
 5. **Certificate of conformance** as issued with a shipment
 
-If the answer is "we will send it after the call", note how many days it takes. That turnaround is a preview of how the programme will run.
+If the answer is "we will send it after the call", note how many days it takes. That turnaround is a preview of how the program will run.
 
 ## Red flags on a prepared tour
 
@@ -79,6 +79,6 @@ You pick the targets, we walk. No route is sent in advance and no station is pre
 
 Also on camera if you ask: a first-article photo from a past lot, the incoming bare-board check, and the machine program bound to a revision.
 
-What we will say on the call, before you ask: in-circuit and functional test are not in the building, bare boards are bought rather than fabricated, and IATF 16949 / ISO 13485 / third-party IPC Class 3 are not held. If any of those is a requirement for your programme, the call has still been worth it — you found out in twenty minutes instead of at tooling.
+What we will say on the call, before you ask: in-circuit and functional test are not in the building, bare boards are bought rather than fabricated, and IATF 16949 / ISO 13485 / third-party IPC Class 3 are not held. If any of those is a requirement for your program, the call has still been worth it — you found out in twenty minutes instead of at tooling.
 
 The document half of the audit is on [the supplier audit checklist](/insights/pcba-supplier-audit-checklist.html); the question of whether the supplier is a factory at all is on [finding a real PCBA factory in Shenzhen](/insights/shenzhen-pcba-factory-guide.html). The "not held" list we read out on these calls is published on [company.html](/company.html).

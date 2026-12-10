@@ -33,7 +33,7 @@ This is the fastest test and the one most often skipped.
 
 Take the ISO certificate and the proforma invoice, and read the holder name and the beneficiary name side by side. Same name, same entity — good. Different names, ask why **in writing**, before payment.
 
-Legitimate reasons exist: a Hong Kong collection entity, a group structure, a name romanised differently on the certificate. We are an example of the last one: our certificate is issued to *Shenzhen Tengmei Technology Co., Ltd.*, our registered name is 深圳腾镁科技有限公司, and our English trading name is *Shenzhen Tenmay Technology Co., Ltd.* The unified social credit code **91440300670000384N** is what links all three — and we publish the mapping so nobody has to take it on faith.
+Legitimate reasons exist: a Hong Kong collection entity, a group structure, a name romanized differently on the certificate. We are an example of the last one: our certificate is issued to *Shenzhen Tengmei Technology Co., Ltd.*, our registered name is 深圳腾镁科技有限公司, and our English trading name is *Shenzhen Tenmay Technology Co., Ltd.* The unified social credit code **91440300670000384N** is what links all three — and we publish the mapping so nobody has to take it on faith.
 
 The illegitimate version is a beneficiary that appears at the last minute, is offshore, or is a personal account. That is where deposits disappear.
 
@@ -66,7 +66,7 @@ None of these can be improvised in five minutes in an office. All of them can be
 Say the limits out loud, because geography is not a capability:
 
 - **Certification is not implied by location.** Shenzhen has plants at every level, from one manual bench to fully automated. The address tells you nothing about the certificate.
-- **Not every board should be built here.** If your programme needs IATF 16949 inside a vehicle chain, ISO 13485 for a medical device, or in-circuit test under the assembly roof, choose a plant that holds those — including if that plant is not us.
+- **Not every board should be built here.** If your program needs IATF 16949 inside a vehicle chain, ISO 13485 for a medical device, or in-circuit test under the assembly roof, choose a plant that holds those — including if that plant is not us.
 - **Cheap quotes at high volume are a different business.** Above a few thousand pieces a month, a larger plant's hourly rate usually beats a small-batch specialist. That is arithmetic, not loyalty.
 
 ## What we publish, so you can check it against the list above

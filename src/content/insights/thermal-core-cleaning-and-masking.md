@@ -44,7 +44,7 @@ They do not prove the image. Nothing on this floor produces an image.
 
 - **Non-uniformity correction, radiometric calibration and NETD measurement.** These need a black-body source and the detector vendor's software.
 - **Image tuning, lens focusing, optical alignment of the core.** Optics partner work.
-- **Airborne, space or defence qualification and export-controlled programme handling.** Commercial workmanship only here.
+- **Airborne, space or defense qualification and export-controlled program handling.** Commercial workmanship only here.
 - **Potting or full encapsulation.** Coating is the only protection applied on this floor.
 
 ## What to send for a quote

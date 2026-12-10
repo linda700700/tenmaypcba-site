@@ -23,7 +23,7 @@ Two power stages and a control section, usually on one board:
 - **Auxiliary supply.** The small converter that keeps the control alive when the main stage is off. Cheap, hot, and the usual cause of a unit that will not start.
 - **Control and telemetry.** The MCU, the PMBus or CAN interface, and the fan and hot-swap logic that makes a shelf of these behave.
 
-Dense, double-sided, heavy copper on the power side, and fine-pitch on the control side. Both extremes on one panel is what makes the stencil and the reflow profile a compromise rather than an optimisation.
+Dense, double-sided, heavy copper on the power side, and fine-pitch on the control side. Both extremes on one panel is what makes the stencil and the reflow profile a compromise rather than an optimization.
 
 ## The void you cannot see
 
@@ -59,9 +59,9 @@ Potting is not done here, and on this family that is rarely a loss — the enclo
 
 ## What an assembler cannot measure for you
 
-The number on the datasheet is efficiency at a defined load, and it is measured on a load bank with power analysers, at temperature, over time. That measurement happens at the module designer.
+The number on the datasheet is efficiency at a defined load, and it is measured on a load bank with power analyzers, at temperature, over time. That measurement happens at the module designer.
 
-So the honest scope line on a rectifier enquiry is: placed, reflowed, X-rayed on the thermal joints, inspected, recorded. Not characterised. If your qualification plan needs the efficiency curve from the build lot rather than the design, that is a test house or your own bench, and it is worth saying so before the order rather than after.
+So the honest scope line on a rectifier inquiry is: placed, reflowed, X-rayed on the thermal joints, inspected, recorded. Not characterized. If your qualification plan needs the efficiency curve from the build lot rather than the design, that is a test house or your own bench, and it is worth saying so before the order rather than after.
 
 The same applies to hold-up time, inrush, conducted emissions and transient response. All of them are properties of the design, exercised on equipment this floor does not have.
 
@@ -76,4 +76,4 @@ The same applies to hold-up time, inrush, conducted emissions and transient resp
 
 The BOM with the power devices named by package and not just by part number, the copper weights per layer, the stack-up, the drawing showing the thermal interface and the mounting torque, the connector and busbar list, and the quantity per variant.
 
-The family page for this product is [AI and data centre power boards](/applications/ai-power.html). For the inspection question in general, [what AOI and X-ray still cannot catch](/insights/what-aoi-xray-cannot-catch.html) is the companion note, and [what a PCBA quote should contain](/insights/pcba-quote-what-it-should-contain.html) covers the scope lines worth agreeing before this kind of order is placed.
+The family page for this product is [AI and data center power boards](/applications/ai-power.html). For the inspection question in general, [what AOI and X-ray still cannot catch](/insights/what-aoi-xray-cannot-catch.html) is the companion note, and [what a PCBA quote should contain](/insights/pcba-quote-what-it-should-contain.html) covers the scope lines worth agreeing before this kind of order is placed.

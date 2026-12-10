@@ -43,12 +43,12 @@ If the boards come from three shops, you need three record sets that agree with 
 ## When one assembler is the better answer
 
 - **The batch is small.** At 100 sets to 500 sets, three separate setups with three separate first-article approvals is a large share of the total. One set of files, one changeover, one approval is materially cheaper.
-- **You are still tuning the product.** A first or second revision moves between BMS limits and inverter behaviour. One supplier shortens that loop.
+- **You are still tuning the product.** A first or second revision moves between BMS limits and inverter behavior. One supplier shortens that loop.
 - **Nobody on your side owns the DC-bus interface.** If the interface document only exists in two suppliers' heads, you are one resignation away from losing it.
 
 Split when the display is the only thing changing, when your volumes have outgrown one shop's capacity, or when you have an engineering team that already maintains the interface documentation.
 
-## What to put in the enquiry
+## What to put in the inquiry
 
 1. **Gerber, BOM and centroid** for all three boards, as three sets.
 2. **The output specification**: continuous and peak rating, and whether the output must be pure sine. The control stage is not the same board for both.

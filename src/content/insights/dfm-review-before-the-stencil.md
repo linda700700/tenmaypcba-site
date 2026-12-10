@@ -16,7 +16,7 @@ Design for manufacture is usually described as a set of rules. In practice it is
 
 **1. Aperture and pad geometry against the smallest part.** A 01005 chip and a 0.3 mm-pitch IC do not share a paste strategy. Apertures that suit one starve or bridge the other. This is the check that most often produces a design change, because it is a drawing edit rather than a component change.
 
-**2. Panelisation and breakaway.** How the board is arrayed decides how many fit through the line per pass, whether the assembly can be depanelised without stressing joints, and where the fiducials go. A board can be perfectly designed and panel badly: mouse-bites in the wrong place, no rail to clamp, tooling holes absent.
+**2. Panelization and breakaway.** How the board is arrayed decides how many fit through the line per pass, whether the assembly can be depanelised without stressing joints, and where the fiducials go. A board can be perfectly designed and panel badly: mouse-bites in the wrong place, no rail to clamp, tooling holes absent.
 
 **3. Fiducials and local references.** Global fiducials for the panel, local ones for fine-pitch parts. Missing references mean the machine places by board outline and the accuracy you paid for is not used.
 
@@ -28,7 +28,7 @@ Design for manufacture is usually described as a set of rules. In practice it is
 
 **7. Through-hole and mixed technology.** Which side the through-hole parts sit on decides whether the process is pin-in-paste, selective solder or hand. Each is a different line and a different price, and the choice is usually fixable in the layout.
 
-**8. Coating and masking.** If conformal coating is specified, connectors, test points, optical surfaces and any press-fit area need to be maskable. Masking is hand labour; a design that scatters unmaskable features across the board turns a cheap step into an expensive one.
+**8. Coating and masking.** If conformal coating is specified, connectors, test points, optical surfaces and any press-fit area need to be maskable. Masking is hand labor; a design that scatters unmaskable features across the board turns a cheap step into an expensive one.
 
 **9. Test access.** Test points large enough and reachable, with the plane under them clear. If functional test happens at your end, the fixture needs access that the layout must provide.
 
@@ -36,7 +36,7 @@ Design for manufacture is usually described as a set of rules. In practice it is
 
 ## Which of these change the price
 
-Three do, directly: panelisation (units per pass), through-hole method (line and labour), and coating masking (hand labour). The rest change the *risk* rather than the price, which is harder to see on a quote and easier to see on the third delivery.
+Three do, directly: panelization (units per pass), through-hole method (line and labor), and coating masking (hand labor). The rest change the *risk* rather than the price, which is harder to see on a quote and easier to see on the third delivery.
 
 ## What a review cannot do
 

@@ -23,12 +23,12 @@ Unit PCBA Price = (Bare PCB Cost / Panel Yield)
                 + In-line QA Inspection & Packaging
 ```
 
-## 1. Bare PCB fabrication: panel utilisation and copper weight
+## 1. Bare PCB fabrication: panel utilization and copper weight
 
-Tenmay does not fabricate bare circuit boards in-house. Like most specialised SMT assembly houses in Shenzhen, bare boards are procured from audited, ISO-certified fabrication partner plants and inspected upon receipt.
+Tenmay does not fabricate bare circuit boards in-house. Like most specialized SMT assembly houses in Shenzhen, bare boards are procured from audited, ISO-certified fabrication partner plants and inspected upon receipt.
 
 The bare board price quoted to you is governed by three physical drivers:
-- **Panel utilisation**: Standard production panels are typically 400 × 500 mm or 500 × 600 mm. If your rectangular board or panel array leaves 30% waste margin at the rail edges, you pay for that unutilised FR4.
+- **Panel utilization**: Standard production panels are typically 400 × 500 mm or 500 × 600 mm. If your rectangular board or panel array leaves 30% waste margin at the rail edges, you pay for that unutilised FR4.
 - **Layer count and laminate**: A standard 4-layer FR-4 board with 1 oz copper (35 µm) sets the pricing baseline. High-Tg laminates (Tg 170°C+), Rogers high-frequency substrates, or heavy copper (2 oz / 3 oz) for power stages increase base laminate cost proportionally.
 - **Surface finish**: Lead-free HASL is the most economical finish; ENIG (electroless nickel immersion gold) adds roughly 10% to 15% to bare board fabrication costs, but is mandatory for 0.30 mm fine-pitch ICs, BGAs, and 01005 passives to maintain planar pad coplanarity.
 
@@ -37,7 +37,7 @@ The bare board price quoted to you is governed by three physical drivers:
 In a full-turnkey model, component procurement makes up between 65% and 85% of the total finished assembly cost. 
 
 An open-book quotation breaks BOM procurement into:
-- **Direct authorised distributor pass-through**: Components sourced from franchised distributors (such as Digi-Key, Mouser, Element14, or domestic primary agents) are priced at actual invoice cost.
+- **Direct authorized distributor pass-through**: Components sourced from franchised distributors (such as Digi-Key, Mouser, Element14, or domestic primary agents) are priced at actual invoice cost.
 - **Procurement & handling overhead**: Standard industry margins for sourcing, warehousing, incoming component verification, and inventory financing range between 5% and 10% depending on order volume.
 - **Attrition and scrap allowance**: High-speed pick-and-place feeders require leader tape and component clearance. For passives in 0402 or 0201 packages, an attrition buffer (typically 1% to 3%, with minimum excess counts for cut tape) must be factored in so your line run does not starve mid-batch.
 
@@ -60,7 +60,7 @@ For a first build (NRE - Non-Recurring Engineering), fixed setup charges appear 
 - **SMT feeder and vision setup**: Covers line programming, CAD centroid data import, optical fiducial registration, and solder paste printer squeegee tuning.
 - **Wave / selective soldering pallets**: If your board features heavy through-hole connectors mixed with bottom-side SMT, a custom titanium or composite solder pallet is billed once on the first build.
 
-Because these costs are fixed per production batch, spreading $200 in tooling over 50 pieces adds $4.00 per unit; spreading that same $200 over 1,000 pieces adds only $0.20 per unit. This arithmetic—and not assembly labour—is why small batches carry a higher unit price.
+Because these costs are fixed per production batch, spreading $200 in tooling over 50 pieces adds $4.00 per unit; spreading that same $200 over 1,000 pieces adds only $0.20 per unit. This arithmetic—and not assembly labor—is why small batches carry a higher unit price.
 
 ## 5. Inspection and quality verification
 
@@ -75,9 +75,9 @@ What is not included in the standard assembly quote is specialized electrical In
 
 Before confirming a purchase order with any Chinese PCBA manufacturer, check whether the quote answers these four questions:
 
-1. Are bare board costs and component BOM costs separated from the assembly labour?
+1. Are bare board costs and component BOM costs separated from the assembly labor?
 2. Are stencil and programming NRE charges explicitly one-off, or are they baked into recurring unit costs?
 3. What is the attrition percentage added to cut-tape reels?
 4. Are 3D SPI, post-reflow AOI, and X-ray verification included in the assembly price, or billed as separate inspection add-ons?
 
-For a line-by-line open-book quote on your current revision, submit your BOM and Gerber files through our [RFQ intake page](/rfq.html). You will receive an engineering review and itemised quotation within one business day.
+For a line-by-line open-book quote on your current revision, submit your BOM and Gerber files through our [RFQ intake page](/rfq.html). You will receive an engineering review and itemized quotation within one business day.

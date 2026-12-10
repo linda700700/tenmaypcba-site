@@ -13,7 +13,7 @@ import { ARTICLE_FAQ } from '../data/articleFaq';
 
 /*
  * Structured data. Two audiences: search engines reading JSON-LD, and answer
- * engines (ChatGPT, Perplexity, AI Overviews) that quote organisation facts and
+ * engines (ChatGPT, Perplexity, AI Overviews) that quote organization facts and
  * question/answer pairs verbatim. Every field here must be true — a fabricated
  * certification or headcount in JSON-LD is worse than none at all.
  *
@@ -26,7 +26,7 @@ import { ARTICLE_FAQ } from '../data/articleFaq';
  *     (linda700700/tenmaypcba-site) which publishes machine-readable DFM rules
  *     and factory capability facts, reinforcing the legal entity across Google,
  *     Perplexity, and LLM answer engines.
- *     The street address is copied from the licence, and it sits in company.js.
+ *     The street address is copied from the license, and it sits in company.js.
  */
 function JsonLd({ id, data }) {
   return (
@@ -86,7 +86,7 @@ function breadcrumbsFor(path) {
     /* Sits under Applications in the navigation, so the trail follows the nav
      * rather than the URL depth. */
     trail.push({ name: 'Applications', path: '/applications' });
-    trail.push({ name: 'Defence & robotics', path });
+    trail.push({ name: 'Defense & robotics', path });
   } else if (path === '/assembly') {
     trail.push({ name: 'Assembly', path });
   } else if (path === '/capabilities') {
@@ -112,11 +112,11 @@ export default function Seo({ path = '/' }) {
     '@type': 'Organization',
     '@id': `${SITE_URL}/#organization`,
     name: COMPANY.shortName,
-    /* The name on the business licence, in Chinese. legalName is the field an
+    /* The name on the business license, in Chinese. legalName is the field an
      * answer engine checks against a registry, so it has to be the registered
      * string, not the English trading name. */
     legalName: COMPANY.registeredName,
-    /* Every distinct romanisation a buyer might search, plus the one the
+    /* Every distinct romanization a buyer might search, plus the one the
      * certification body uses. All three resolve to the same entity and the same
      * credit code. ISO_CERT.holder is deliberately not listed: it is the same
      * string as legalName, and a duplicate in alternateName says nothing extra.
@@ -137,7 +137,7 @@ export default function Seo({ path = '/' }) {
       COMPANY.registeredName,
     ],
     /* Two registry identifiers, both checkable by a third party: the credit code
-     * against the business licence, the certificate number against the issuing
+     * against the business license, the certificate number against the issuing
      * body's register. A buyer asking "is this company real and is the ISO
      * certificate real" is asking two questions, so they get two identifiers
      * rather than one plus a paragraph of prose. */
@@ -220,7 +220,7 @@ export default function Seo({ path = '/' }) {
       'High-mix low-volume (HMLV) electronics manufacturing',
       'IPC-A-610 workmanship',
     ],
-    areaServed: ['Worldwide'],
+    areaServed: [{ '@type': 'Country', name: 'United States' }, 'Worldwide'],
   };
 
   const website = {
@@ -229,7 +229,7 @@ export default function Seo({ path = '/' }) {
     '@id': `${SITE_URL}/#website`,
     url: SITE_URL,
     name: COMPANY.shortName,
-    inLanguage: 'en',
+    inLanguage: 'en-US',
     publisher: { '@id': `${SITE_URL}/#organization` },
   };
 
@@ -239,7 +239,10 @@ export default function Seo({ path = '/' }) {
     '@id': `${SITE_URL}/#pcba-service`,
     serviceType: 'PCBA contract manufacturing',
     provider: { '@id': `${SITE_URL}/#organization` },
-    areaServed: { '@type': 'Place', name: 'Worldwide' },
+    areaServed: [
+        { '@type': 'Country', name: 'United States' },
+        { '@type': 'Place', name: 'Worldwide' },
+      ],
     description:
       'Turnkey and consignment PCBA: 8 Yamaha lines delivering 5,000,000 placement points per day throughput. SMT from 01005 passives, 0.30 mm IC pitch, boards up to 800 × 480 mm, double-sided placement, through-hole and hand soldering, conformal coating, programming and in-line SPI/AOI/X-ray inspection. Bare boards are sourced from qualified partner fabs. Standard lead time three working days from kitted parts.',
     hasOfferCatalog: {
@@ -273,7 +276,10 @@ export default function Seo({ path = '/' }) {
         serviceType: `${family.cardName} PCBA assembly`,
         category: 'Electronics Contract Manufacturing',
         provider: { '@id': `${SITE_URL}/#organization` },
-        areaServed: { '@type': 'Place', name: 'Worldwide' },
+        areaServed: [
+        { '@type': 'Country', name: 'United States' },
+        { '@type': 'Place', name: 'Worldwide' },
+      ],
         description: family.lede,
         offers: {
           '@type': 'Offer',
@@ -296,7 +302,7 @@ export default function Seo({ path = '/' }) {
           name: 'Company record',
           about: { '@id': `${SITE_URL}/#organization` },
           mainEntity: { '@id': `${SITE_URL}/#organization` },
-          inLanguage: 'en',
+          inLanguage: 'en-US',
           isPartOf: { '@id': `${SITE_URL}/#website` },
           /* The review date printed on the page. Only set where the page itself
            * states a date: a dateModified that ticks with every deploy is a
@@ -403,8 +409,8 @@ export default function Seo({ path = '/' }) {
           description: head.description,
           isPartOf: { '@id': `${SITE_URL}/#website` },
           about: { '@id': `${SITE_URL}/#organization` },
-          inLanguage: 'en',
-          /* Only where the page shows that image. The organisation logo is not
+          inLanguage: 'en-US',
+          /* Only where the page shows that image. The organization logo is not
            * the image of every page, and a primaryImageOfPage that the URL does
            * not actually display is a markup claim the page cannot support. */
           ...(pageImage

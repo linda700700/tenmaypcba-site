@@ -332,7 +332,7 @@ export default function SolutionsSection() {
             ))}
 
             <p className="text-[11.5px] text-slate-400 mt-3 leading-relaxed px-1">
-              Each figure is a production limit held on the shop floor. Catalogue targets sit higher and mean
+              Each figure is a production limit held on the shop floor. Catalog targets sit higher and mean
               less. Anything outside these limits is reviewed by an assembly engineer before quotation.
             </p>
           </div>

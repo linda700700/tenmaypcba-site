@@ -20,7 +20,7 @@ Industrial safety certifications—such as **IEC 62619** for industrial stationa
 
 In high-voltage BMS and High-Voltage Unit (HVU) controller designs:
 - **Creepage and clearance dimensions**: Over-the-surface creepage distances and line-of-sight clearances between high-voltage sensing rails and low-voltage isolation microcontrollers must be designed into the PCB layout. An assembly partner cannot "add" clearance that was omitted in the Gerber files.
-- **Milled isolation slots**: Where PCB real estate is constrained, physical air slots routed between high-potential traces are necessary to prevent tracking failure in humid environments. During assembly intake, DFM reviews must ensure isolation slots maintain proper edge clearance from neighbouring surface-mount pads (minimum 0.5 mm) to avoid solder paste migration into the slots.
+- **Milled isolation slots**: Where PCB real estate is constrained, physical air slots routed between high-potential traces are necessary to prevent tracking failure in humid environments. During assembly intake, DFM reviews must ensure isolation slots maintain proper edge clearance from neighboring surface-mount pads (minimum 0.5 mm) to avoid solder paste migration into the slots.
 - **Selective conformal coating**: Conformal coating (such as IPC-CC-830 acrylic or polyurethane) upgrades the effective micro-environment from Pollution Degree 3 to Pollution Degree 2, reducing the required creepage distance. However, coating must be kept off connector contacts, test pads, and sensor vents. On our floor, automated selective coating is executed to documented masking drawings and inspected under ultraviolet (UV) illumination to verify boundary sharpness.
 
 ## 2. Heavy copper thermal profiles: 2 oz to 4 oz planes
@@ -29,7 +29,7 @@ High-voltage battery junction boxes and battery pack balancing boards frequently
 
 Heavy copper creates a severe thermal challenge during convection reflow:
 - **Thermal sink effect**: Massive copper planes draw heat away from solder joints far faster than standard 1 oz FR-4 substrates. If a reflow oven profile is calibrated only for small signal ICs, high-current connectors and power MOSFET thermal tabs will suffer cold solder joints and insufficient wetting.
-- **Component shadowing**: Heavy inductive chokes and busbar terminal lugs shield neighbouring small passives (such as 0402 or 0603 decoupling caps) from convective airflow.
+- **Component shadowing**: Heavy inductive chokes and busbar terminal lugs shield neighboring small passives (such as 0402 or 0603 decoupling caps) from convective airflow.
 - **Profile tuning**: To ensure complete intermetallic compound (IMC) formation without overheating temperature-sensitive digital controllers, our 10-zone reflow ovens use calibrated thermal profiling thermocouples attached directly to the heaviest thermal mass points on the first article board.
 
 ## 3. Power MOSFET and shunt voiding: IPC-7095 Class 2 vs Class 3

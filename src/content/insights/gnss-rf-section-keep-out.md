@@ -36,7 +36,7 @@ A board with a coax pigtail has a joint that is both electrical and mechanical, 
 
 Nothing on this floor measures the RF chain. Specifically:
 
-- **No RF alignment, antenna characterisation, or position accuracy and time-to-first-fix measurement.**
+- **No RF alignment, antenna characterization, or position accuracy and time-to-first-fix measurement.**
 - **No EMC pre-compliance, no environmental qualification** such as MIL-STD-810 or IP ratings, and no certified test report.
 - **No ITAR-registered handling, classified work, or cryptography approval / Type-1 requirements.**
 - **No functional test of any kind**, including a simple "does it acquire satellites" check.
@@ -45,15 +45,15 @@ For a buyer, the practical consequence is that the acceptance plan has to run so
 
 ## Fifty to five hundred a year, and that is the point
 
-This band is not a stepping stone for most GNSS programmes; it is the steady state, because the products are specialised instruments with long lives and few variants. The right supplier is one set up for a reorder that looks exactly like the previous one, with the records to prove it.
+This band is not a stepping stone for most GNSS programs; it is the steady state, because the products are specialized instruments with long lives and few variants. The right supplier is one set up for a reorder that looks exactly like the previous one, with the records to prove it.
 
 At that cadence, the most valuable thing an assembler provides is continuity: the same stencil, the same profile, the same coating mask set, documented, so board nineteen matches board one.
 
 ## Where this floor stops
 
-- **RF characterisation in all its forms** — alignment, antenna, accuracy, TTFF.
+- **RF characterization in all its forms** — alignment, antenna, accuracy, TTFF.
 - **EMC, environmental and certified testing.**
-- **ITAR, classified and export-controlled programme handling.**
+- **ITAR, classified and export-controlled program handling.**
 - **Volumes above a few thousand a year** where the assembler is expected to run functional test.
 
 ## What to send for a quote

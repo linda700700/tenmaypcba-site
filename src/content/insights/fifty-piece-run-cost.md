@@ -86,7 +86,7 @@ Four things move the number, in order of effect:
 1. **Send complete data the first time.** Gerber, BOM and centroid in the formats the assembler asked for. A re-quote after a data gap costs a second setup review.
 2. **Use approved alternates in the BOM.** Every proposed substitution needs a check; an approved-alternates column removes most of that work. The [BOM substitution checklist](/insights/bom-substitution-checklist.html) lists what actually forces a re-quote.
 3. **Consolidate part numbers.** Two values that could be one reduces feeder positions, which is the dominant setup cost on a high-mix line.
-4. **Say whether a repeat is coming.** A supplier who knows a second build is likely may set up once and keep the programme on file, so the next run does not pay full setup again.
+4. **Say whether a repeat is coming.** A supplier who knows a second build is likely may set up once and keep the program on file, so the next run does not pay full setup again.
 
 For the wider picture — when a mixed-production model costs more than volume, and when it does not — read [what HMLV means in PCBA](/insights/what-is-hmlv-pcba.html). The [capabilities page](/capabilities.html) states the volume and timing window this floor runs today, including the fifty-piece minimum and three-day standard lead time.
 

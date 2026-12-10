@@ -1,7 +1,7 @@
 ---
 title: "On an AMR the connector fails before the solder joint does"
 seoTitle: "AMR and AGV Board Assembly: Where Robots Fail First"
-description: "Two to four boards per robot, a battery interface at 48 V and connectors that are unplugged during service. What an assembly floor decides on an AMR programme."
+description: "Two to four boards per robot, a battery interface at 48 V and connectors that are unplugged during service. What an assembly floor decides on an AMR program."
 date: 2026-11-19
 tags: Sourcing, AMR, Decision
 summary: "Drive, battery and sensor boards in a vehicle that gets serviced. The failure that matters is mechanical, and connector choice and coating decide it while placement barely enters the argument."
@@ -40,9 +40,9 @@ Coating enters the same argument: it buys tolerance to dust and condensation, an
 
 ## Prototype to fleet: what changes with volume
 
-At 100 to 1,000 sets, small-volume habits carry a programme a long way. What changes as the fleet grows is not the placement difficulty but the amount of information you need per unit — and that is where an assembler without in-circuit test becomes a problem you have to plan around rather than discover.
+At 100 to 1,000 sets, small-volume habits carry a program a long way. What changes as the fleet grows is not the placement difficulty but the amount of information you need per unit — and that is where an assembler without in-circuit test becomes a problem you have to plan around rather than discover.
 
-There is no in-circuit test and no functional test on this floor. If the fleet needs per-serial electrical proof, the fixture and the programme are yours to specify, and the arrangement has to be in writing before the first build. That is a workable arrangement; an unstated one is not.
+There is no in-circuit test and no functional test on this floor. If the fleet needs per-serial electrical proof, the fixture and the program are yours to specify, and the arrangement has to be in writing before the first build. That is a workable arrangement; an unstated one is not.
 
 ## Where this floor stops
 

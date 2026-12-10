@@ -28,11 +28,11 @@ export const FAQS = [
   },
   {
     q: 'Which quality system and workmanship standard apply?',
-    a: 'ISO 9001 for the quality system, and IPC-A-610 as the workmanship reference for assembly and inspection. We do not hold IATF 16949, ISO 13485 or a certified IPC Class 3 process, so we do not claim them — if your programme requires one of those, say so early and we will tell you honestly whether we are the right supplier.',
+    a: 'ISO 9001 for the quality system, and IPC-A-610 as the workmanship reference for assembly and inspection. We do not hold IATF 16949, ISO 13485 or a certified IPC Class 3 process, so we do not claim them — if your program requires one of those, say so early and we will tell you honestly whether we are the right supplier.',
   },
   {
     q: 'What files do you need for a quote?',
-    a: 'Three files: Gerber (RS-274X or ODB++), the centroid / pick-and-place file, and a BOM with manufacturer part numbers, reference designators and quantities. Send them and an assembly engineer replies with a DFM note and an itemised price, normally within one working day.',
+    a: 'Three files: Gerber (RS-274X or ODB++), the centroid / pick-and-place file, and a BOM with manufacturer part numbers, reference designators and quantities. Send them and an assembly engineer replies with a DFM note and an itemized price, normally within one working day.',
   },
   {
     q: 'How is design data handled?',

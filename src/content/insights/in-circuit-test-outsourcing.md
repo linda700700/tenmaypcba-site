@@ -54,7 +54,7 @@ ICT is not a virtue in itself. It is worth its cost when a fault is expensive to
 - **Skip it** when your product's real pass criteria live in firmware and mechanics. A VFD is the clearest case: the drive's load test belongs with the drive builder, whose firmware defines pass and fail.
 - **Never skip it** when the board is dense, double-sided, 01005 with 0.3 mm pitch, and the failure mode is an intermittent that only shows up in the field. On a robot vacuum mainboard, ICT is usually the requirement that decides which assemblers can quote at all.
 
-That last point is why our own capability page states plainly that in-circuit and functional test are not run in-house. It costs us enquiries from buyers who need one roof. It saves the ones who would have found out at the tooling stage.
+That last point is why our own capability page states plainly that in-circuit and functional test are not run in-house. It costs us inquiries from buyers who need one roof. It saves the ones who would have found out at the tooling stage.
 
 ## What we do instead, here
 

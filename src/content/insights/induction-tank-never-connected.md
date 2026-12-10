@@ -20,7 +20,7 @@ The board's job is to switch an IGBT into a resonant circuit at the right moment
 
 - **Commutation.** If the switch is not soft at turn-on, losses and EMI spike together. That is a firmware and tank design problem, exercised at the pan.
 - **Resonant capacitors.** They carry high ripple current and they are the parts that age. Where they sit, how their joints are formed, and how hot they run are all assembly-relevant.
-- **The IGBT's thermal path.** Heavy copper, a heatsink or an aluminium substrate, and a joint whose voiding decides whether the device reaches its rated life.
+- **The IGBT's thermal path.** Heavy copper, a heatsink or an aluminum substrate, and a joint whose voiding decides whether the device reaches its rated life.
 
 So the honest position is: assembly controls the joints and the thermal path, the design controls the boundary, and only the appliance with a coil verifies the result. Which is why "we can build it, we cannot prove the tank" is the sentence to keep in mind at quotation time.
 

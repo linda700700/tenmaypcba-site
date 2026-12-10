@@ -37,7 +37,7 @@ There is one part of the sealing story that is easy to misread: the gland seals 
 
 Stated plainly, because this is the part buyers most often assume is included:
 
-- **No image tuning, lens focusing, IR-cut alignment, or any low-light, resolution or colour measurement.**
+- **No image tuning, lens focusing, IR-cut alignment, or any low-light, resolution or color measurement.**
 - **No functional test of any kind** — no in-circuit test, no functional test, and no ONVIF or RTSP conformance work.
 - **No IP or IK testing, no salt-fog testing, no EMC pre-compliance or compliance testing.**
 - **No potting of the camera module.**

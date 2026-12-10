@@ -122,7 +122,7 @@ export const ROUTE_HEADS = {
   '/applications/parking-sensor': {
     title: 'Parking Sensor and LED Headlight Driver PCBA | TENMAY',
     description:
-      'Ultrasonic front ends and constant-current LED drivers: small boards, heavy panelisation, potting in-house, 500 to 5,000 pieces per order.',
+      'Ultrasonic front ends and constant-current LED drivers: small boards, heavy panelization, potting in-house, 500 to 5,000 pieces per order.',
     ogTitle: 'Parking Sensor and Headlight Driver PCBA — TENMAY',
     ogDescription:
       'The long-tail family: many buyers, small boards, frequent model changes. Why the potting sequence and the panel decide the outcome.',
@@ -165,7 +165,7 @@ export const ROUTE_HEADS = {
       'One driver board per robot joint, twelve to forty per unit: circular boards, GaN or MOSFET bridges, 0.3 mm pitch, per-panel paste data, 100 to 1,000 boards.',
     ogTitle: 'Humanoid and Service Robot Joint PCBA — TENMAY',
     ogDescription:
-      'Small in sets and large in identical pieces. Why repeatability, not placement density, is the requirement a robot programme is buying.',
+      'Small in sets and large in identical pieces. Why repeatability, not placement density, is the requirement a robot program is buying.',
   },
   '/applications/smart-glasses': {
     title: 'AI and AR Smart Glasses Board Assembly | TENMAY',
@@ -229,7 +229,7 @@ export const ROUTE_HEADS = {
       'Acquisition, main and panel boards for patient monitors and diagnostic instruments: guarded analog front ends, lot device records. 100-1,000 sets.',
     ogTitle: 'Medical Device Board Assembly — TENMAY',
     ogDescription:
-      'The board is ordinary; the record is not. What this floor can be inside a medical programme, and the certification it does not hold.',
+      'The board is ordinary; the record is not. What this floor can be inside a medical program, and the certification it does not hold.',
   },
   '/applications/telecom': {
     title: 'Telecom and 5G Edge Board Assembly | TENMAY',
@@ -274,7 +274,7 @@ export const ROUTE_HEADS = {
   '/applications/led-display': {
     title: 'LED Display Receiver Card PCBA Assembly | TENMAY',
     description:
-      'Long narrow receiver and sending cards with eight ribbon headers, through-hole fill control and panel pricing. 1,000-10,000 pcs. Colour calibration not held.',
+      'Long narrow receiver and sending cards with eight ribbon headers, through-hole fill control and panel pricing. 1,000-10,000 pcs. Color calibration not held.',
     ogTitle: 'LED Display and Receiver Card Assembly — TENMAY',
     ogDescription:
       'The joint that fails is a connector, three years in, on a wall nobody can reach. What this floor controls, and the calibration it never does.',
@@ -338,10 +338,10 @@ export const ROUTE_HEADS = {
   '/rfq': {
     title: 'Request a PCBA Quote — Send Gerber and BOM | TENMAY',
     description:
-      'Send Gerber, BOM and centroid for an itemised PCBA price. Fifty pieces upward, three working days once the kit is complete, DFM note included.',
+      'Send Gerber, BOM and centroid for an itemized PCBA price. Fifty pieces upward, three working days once the kit is complete, DFM note included.',
     ogTitle: 'Request a PCBA Quote — TENMAY',
     ogDescription:
-      'One form to an assembly engineer: DFM note plus itemised price, with component lead time stated rather than hidden.',
+      'One form to an assembly engineer: DFM note plus itemized price, with component lead time stated rather than hidden.',
   },
   '/company': {
     title: 'Company Record — Registration and Certificates | TENMAY',
@@ -349,7 +349,7 @@ export const ROUTE_HEADS = {
       'Who TENMAY is in law: the registered Chinese name, unified social credit code, ISO 9001 certificate holder, founding date and what this plant does not do.',
     ogTitle: 'Company Record — TENMAY',
     ogDescription:
-      'Licence fields, the three name forms of one entity, the certificate edition status and the listings we are retiring.',
+      'License fields, the three name forms of one entity, the certificate edition status and the listings we are retiring.',
   },
   '/privacy': {
     title: 'Privacy Policy — What We Collect and Why | TENMAY',
@@ -375,16 +375,16 @@ export const ROUTE_HEADS = {
     ogDescription:
       'One analytics tool, denied by default, no remarketing and no cross-site tracking. Change your choice at any time from this page.',
   },
-  /* A hub over four defence, aerospace and robotics families. Its head lives
+  /* A hub over four defense, aerospace and robotics families. Its head lives
    * here rather than in data/topics.js because its members are family pages,
    * not notes; the copy still sits with the page it describes. */
   '/defence-robotics': {
-    title: 'Defence & Robotics PCBA — Standards, In Writing | TENMAY',
+    title: 'Defense & Robotics PCBA — Standards, In Writing | TENMAY',
     description:
       'Flight controllers, rugged radios, thermal cores, robot joint and GNSS boards. ISO 9001 held; AS9100, NADCAP and ITAR registration are not, and each is named.',
-    ogTitle: 'Defence, Aerospace and Robotics PCBA',
+    ogTitle: 'Defense, Aerospace and Robotics PCBA',
     ogDescription:
-      'What this floor holds, what it does not, and the four conditions that put a programme outside it — stated before the price.',
+      'What this floor holds, what it does not, and the four conditions that put a program outside it — stated before the price.',
   },
   /* Vertical scenario hub: energy storage. Its members are family pages, not
    * notes, so the copy lives in data/scenarioHubs.js and only the head is here.
@@ -395,7 +395,7 @@ export const ROUTE_HEADS = {
       'BESS BMU, rack master, home storage and detection boards: what a storage build record needs, and the UL, grid-code and EN 54 approvals this floor does not hold.',
     ogTitle: 'Energy Storage PCBA — Where the Safety Chain Is Decided',
     ogDescription:
-      'Four board families, four deciding steps, and the five programme conditions that put a storage build outside this floor — stated before the price.',
+      'Four board families, four deciding steps, and the five program conditions that put a storage build outside this floor — stated before the price.',
   },
   '/industrial-drives': {
     title: 'Drive & Motion PCBA: VFD, Servo, AMR, Induction | TENMAY',

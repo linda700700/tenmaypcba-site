@@ -21,12 +21,12 @@ Ask for these as separate lines. A supplier who can produce them has quoted the 
 | Quantity and revision | A price without the Gerber and BOM revision it belongs to cannot be re-ordered at the same number |
 | Board specification | Layers, thickness, surface finish, copper weight. A quote that does not state it is quoting a default you have not seen |
 | Component cost and ownership | Turnkey (supplier buys), consigned (you ship in), or mixed. This is the largest single variable and the one most often hidden |
-| Component sourcing basis | Authorised distribution, or broker. Same part number, different traceability and different failure rate |
+| Component sourcing basis | Authorized distribution, or broker. Same part number, different traceability and different failure rate |
 | Assembly charge | Placement and soldering, split by side if the board is double-sided |
 | Setup and one-time charges | Stencil, programming, first-article. Whether they recur on a reorder matters more than the amount |
 | Test and inspection | Which of SPI, AOI, X-ray, ICT, FCT are included, and which are extra |
 | Yield and rework policy | Who pays for boards that fail inspection, and at what point a board becomes your loss |
-| Coating, potting, conformal | Masking labour is real labour; the quote should say whether it is in or out |
+| Coating, potting, conformal | Masking labor is real labor; the quote should say whether it is in or out |
 | Packaging and documentation | Tray, ESD bag, desiccant, lot labels, first-article report |
 | Validity and lead time | Component prices move; a quote with no validity date is not a commitment |
 

@@ -7,7 +7,7 @@ tags: Sourcing, LED Driver, Costing, Decision
 summary: "On a simple board everyone can quote, the price is the only visible variable — which is exactly why the invisible process steps decide who is cheaper in year two."
 cover: "/assets/images/case-led-driver.webp"
 coverThumb: "/assets/images/case-led-driver-700w.webp"
-coverAlt: "LED driver board beside its aluminium housing, showing the through-hole transformer, electrolytic capacitors and mains terminal block"
+coverAlt: "LED driver board beside its aluminum housing, showing the through-hole transformer, electrolytic capacitors and mains terminal block"
 ---
 
 An LED driver and a USB-C fast charger are the same board in different clothes: an AC-DC front end, a power-factor stage and a regulated output, inside a sealed enclosure nobody opens. The board is simple enough that a dozen shops can quote it, the volume is enormous, and buyers switch over fractions of a cent. That makes it the family where quote quality matters most and is checked least.
@@ -46,7 +46,7 @@ Be clear about the commercial shape. A thousand to ten thousand pieces, enormous
 
 If the decision is purely unit price at high monthly volume, a dedicated high-volume plant beats a mixed-production floor, and it is fairer to say so than to win the order and lose it at the next re-quote. The reason to build it on a high-mix floor is different: small batches of several SKUs, long-tail variants, or a driver that ships inside a bigger product and has to match its change cadence.
 
-## What to put in the enquiry
+## What to put in the inquiry
 
 1. **Gerber, BOM and centroid**, plus the isolation slot geometry marked on the drawing.
 2. **The soldering method expected for the magnetics** — this one question separates most of the field.

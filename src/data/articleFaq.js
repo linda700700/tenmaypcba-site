@@ -25,7 +25,7 @@ export const ARTICLE_FAQ = {
   '01005-placement-what-limits-yield': [
     {
       q: 'Is the placement machine the limit on 01005 yield?',
-      a: 'No. Every current placer can position a 0.4 × 0.2 mm part. What caps yield is how much solder the stencil releases, which paste carries it, whether the pads hold it centred, and whether inspection can see the joint at all.',
+      a: 'No. Every current placer can position a 0.4 × 0.2 mm part. What caps yield is how much solder the stencil releases, which paste carries it, whether the pads hold it centerd, and whether inspection can see the joint at all.',
     },
     {
       q: 'Which solder paste type does 01005 need?',
@@ -71,11 +71,11 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'Where does the consigned-versus-turnkey flip point sit?',
-      a: 'Usually between 500 and a few thousand pieces. It is driven by purchasing labour, shortage risk and the carrying cost of stock; the assembly unit price is the smaller term.',
+      a: 'Usually between 500 and a few thousand pieces. It is driven by purchasing labor, shortage risk and the carrying cost of stock; the assembly unit price is the smaller term.',
     },
     {
       q: 'What is the most expensive mistake in this comparison?',
-      a: 'Comparing the two models on unit price only. Turnkey margin and consigning labour are both visible; shortage risk, incoming inspection and carrying cost are not, so a build a few percent cheaper can lose that advantage.',
+      a: 'Comparing the two models on unit price only. Turnkey margin and consigning labor are both visible; shortage risk, incoming inspection and carrying cost are not, so a build a few percent cheaper can lose that advantage.',
     },
   ],
   'dashcam-optics-not-an-assembly-step': [
@@ -85,7 +85,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'Which dashcam board actually carries the risk?',
-      a: 'The sensor carrier. Everything the customer judges — sharpness, colour, low-light performance, whether a plate is readable at speed — comes from the sensor and the optics.',
+      a: 'The sensor carrier. Everything the customer judges — sharpness, color, low-light performance, whether a plate is readable at speed — comes from the sensor and the optics.',
     },
     {
       q: 'When should the sensor module be split from the other boards?',
@@ -99,7 +99,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'Which DFM findings change the price?',
-      a: 'Three do, directly: panelisation, the through-hole method, and coating masking. The rest change risk rather than price, which is harder to see on a quote and easier to see on the third delivery.',
+      a: 'Three do, directly: panelization, the through-hole method, and coating masking. The rest change risk rather than price, which is harder to see on a quote and easier to see on the third delivery.',
     },
     {
       q: 'What should you send to get a useful DFM review?',
@@ -173,7 +173,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'Why is a reorder faster than a first order?',
-      a: 'On a reorder at the same revision the engineering clock is already paid: parts are known, the stencil and programme exist, and the first article is approved. What remains is material availability and the build.',
+      a: 'On a reorder at the same revision the engineering clock is already paid: parts are known, the stencil and program exist, and the first article is approved. What remains is material availability and the build.',
     },
   ],
   'hmi-module-or-bare-board': [
@@ -193,11 +193,11 @@ export const ARTICLE_FAQ = {
   'in-circuit-test-outsourcing': [
     {
       q: 'What do you do if your PCBA supplier does not run in-circuit test?',
-      a: 'The fixture still has to exist somewhere. The workable arrangement is a test partner who builds the fixture, runs the programme and reports per serial number, managed by the assembler as one line on the quote.',
+      a: 'The fixture still has to exist somewhere. The workable arrangement is a test partner who builds the fixture, runs the program and reports per serial number, managed by the assembler as one line on the quote.',
     },
     {
       q: 'What do you lose when in-circuit test is outsourced?',
-      a: 'Same-day feedback. What you keep is a documented electrical record per serial number — provided the fixture, the programme and the record are all specified in writing.',
+      a: 'Same-day feedback. What you keep is a documented electrical record per serial number — provided the fixture, the program and the record are all specified in writing.',
     },
     {
       q: 'Can a visual check replace in-circuit test?',
@@ -247,7 +247,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'What should an RFQ say about component sourcing?',
-      a: 'Authorised channel required for named line items, no brokered stock without written approval, a date-code window, and certificates of conformance retained and retrievable by lot. A general request to use genuine parts cannot be audited; these four can.',
+      a: 'Authorized channel required for named line items, no brokered stock without written approval, a date-code window, and certificates of conformance retained and retrievable by lot. A general request to use genuine parts cannot be audited; these four can.',
     },
   ],
   'second-source-transfer-reorder': [
@@ -275,7 +275,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'Why is the minimum fifty pieces here?',
-      a: 'Below fifty, the per-job work does not fit into the price: stencil, machine program, feeder kitting, first article and the panel are spread over too few boards to price sensibly. A buyer who genuinely needs five boards is better served by a prototype service, and is told so before the enquiry.',
+      a: 'Below fifty, the per-job work does not fit into the price: stencil, machine program, feeder kitting, first article and the panel are spread over too few boards to price sensibly. A buyer who genuinely needs five boards is better served by a prototype service, and is told so before the inquiry.',
     },
     {
       q: 'What should a PCBA sample quote request contain?',
@@ -297,7 +297,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'What has to be frozen before a pilot run starts?',
-      a: 'Four things with a named owner each: one Gerber and BOM revision with a person who can authorise a change, the panel and break-away layout, the coating mask drawing where the board is coated, and the test specification with its limits and its signatory.',
+      a: 'Four things with a named owner each: one Gerber and BOM revision with a person who can authorize a change, the panel and break-away layout, the coating mask drawing where the board is coated, and the test specification with its limits and its signatory.',
     },
     {
       q: 'What should a pilot run leave behind?',
@@ -351,7 +351,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'Which quality certificate does this supplier hold?',
-      a: 'ISO 9001, certificate 38822Q00487R0S, issued to Shenzhen Tengmei Technology Co., Ltd. — the pinyin romanisation of the registered Chinese name of the entity trading as TENMAY. The unified social credit code 91440300670000384N resolves the link.',
+      a: 'ISO 9001, certificate 38822Q00487R0S, issued to Shenzhen Tengmei Technology Co., Ltd. — the pinyin romanization of the registered Chinese name of the entity trading as TENMAY. The unified social credit code 91440300670000384N resolves the link.',
     },
   ],
   'parking-sensor-potting-before-test': [
@@ -365,7 +365,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'What makes a small potted board hard to test?',
-      a: 'Access. A board small enough to be heavily panelised has little room for test points, and if the design put the test pads under where the housing sits, they may be unreachable once assembled.',
+      a: 'Access. A board small enough to be heavily panelized has little room for test points, and if the design put the test pads under where the housing sits, they may be unreachable once assembled.',
     },
   ],
   'pcba-cost-per-board': [
@@ -379,7 +379,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'Which costs are charged once regardless of batch size?',
-      a: 'Four: the stencil, the machine programme, first-article approval and changeover. Dividing them across fifty boards instead of five thousand is most of why a small run costs more per board.',
+      a: 'Four: the stencil, the machine program, first-article approval and changeover. Dividing them across fifty boards instead of five thousand is most of why a small run costs more per board.',
     },
   ],
   'pcba-quote-what-it-should-contain': [
@@ -399,7 +399,7 @@ export const ARTICLE_FAQ = {
   'pcba-supplier-audit-checklist': [
     {
       q: 'How do you audit a PCBA supplier without visiting the factory?',
-      a: 'Audit five documents before the building: the business licence, the ISO certificate holder name, the bank beneficiary on the proforma invoice, the facility address, and process limits stated as numbers.',
+      a: 'Audit five documents before the building: the business license, the ISO certificate holder name, the bank beneficiary on the proforma invoice, the facility address, and process limits stated as numbers.',
     },
     {
       q: 'What single mismatch identifies a trading company?',
@@ -427,7 +427,7 @@ export const ARTICLE_FAQ = {
   'robot-vacuum-ict-decision': [
     {
       q: 'Do you need in-circuit test on a robot vacuum mainboard?',
-      a: 'Only if you need electrical proof per board. ICT proves connectivity, component presence, value and orientation — not that the robot works — and specifying it puts most high-mix floors out of the enquiry.',
+      a: 'Only if you need electrical proof per board. ICT proves connectivity, component presence, value and orientation — not that the robot works — and specifying it puts most high-mix floors out of the inquiry.',
     },
     {
       q: 'What does in-circuit test actually measure?',
@@ -445,7 +445,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'What is the risk of consolidating both product lines?',
-      a: 'Structural. If one assembler holds the stencil, programme, profile, coating mask and first-article history for both lines, moving the build means re-creating all of it somewhere else.',
+      a: 'Structural. If one assembler holds the stencil, program, profile, coating mask and first-article history for both lines, moving the build means re-creating all of it somewhere else.',
     },
     {
       q: 'What is servo-specific rather than shared with a VFD?',
@@ -533,7 +533,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'When does HMLV not cost more?',
-      a: 'When the fixed work carries over. A factory set up for mixed production keeps the programme and the stencil, so a repeat order should not pay the full setup again.',
+      a: 'When the fixed work carries over. A factory set up for mixed production keeps the program and the stencil, so a repeat order should not pay the full setup again.',
     },
   ],
   'what-is-pcba': [
@@ -543,7 +543,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'What does an actual PCBA order start from?',
-      a: 'Three files: the Gerber, the BOM and the centroid. Everything else in the enquiry is a refinement of those.',
+      a: 'Three files: the Gerber, the BOM and the centroid. Everything else in the inquiry is a refinement of those.',
     },
     {
       q: 'How do you tell an assembly house from a PCB house?',
@@ -553,7 +553,7 @@ export const ARTICLE_FAQ = {
   'why-the-second-run-costs-less': [
     {
       q: 'Why does a second run cost less than the first?',
-      a: 'Because the one-time work is already paid. The stencil, the programme, the profile development and the first-article approval do not have to be repeated — the engineering carries over, the changeover does not.',
+      a: 'Because the one-time work is already paid. The stencil, the program, the profile development and the first-article approval do not have to be repeated — the engineering carries over, the changeover does not.',
     },
     {
       q: 'What does not disappear on a reorder?',
@@ -561,13 +561,13 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'What should you ask for on a reorder quote?',
-      a: 'Three things in writing: whether the stencil is still in usable condition, whether the programme and profile are the current revision, and whether any line on the BOM has moved to allocation since the last run.',
+      a: 'Three things in writing: whether the stencil is still in usable condition, whether the program and profile are the current revision, and whether any line on the BOM has moved to allocation since the last run.',
     },
   ],
   'pcba-since-2008': [
     {
       q: 'What does a founding date actually prove about a PCBA supplier?',
-      a: 'That the legal entity has existed since that date, and nothing more. It is printed on the business licence by the registry, so it is checkable — but no registry records when a particular SMT line was installed, and an old company can be a young assembler.',
+      a: 'That the legal entity has existed since that date, and nothing more. It is printed on the business license by the registry, so it is checkable — but no registry records when a particular SMT line was installed, and an old company can be a young assembler.',
     },
     {
       q: 'What is the single check that separates an old company from a long-running assembler?',
@@ -617,7 +617,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'Can the assembler supply the efficiency figures for the build lot?',
-      a: 'No. Efficiency, hold-up time, inrush and emissions are measured on a load bank with power analysers at temperature. The build scope is placed, reflowed, X-rayed on the thermal joints, inspected and recorded — characterised is a different party.',
+      a: 'No. Efficiency, hold-up time, inrush and emissions are measured on a load bank with power analyzers at temperature. The build scope is placed, reflowed, X-rayed on the thermal joints, inspected and recorded — characterized is a different party.',
     },
   ],
   'flight-controller-imu-calibration-boundary': [
@@ -672,7 +672,7 @@ export const ARTICLE_FAQ = {
       a: 'The joint under a GaN or MOSFET bridge is both the electrical path and the thermal path, in a 30 mm circle with nowhere to put a heatsink. X-ray on those joints is the inspection that decides shipment.',
     },
     {
-      q: 'When does a robot programme outgrow a high-mix floor?',
+      q: 'When does a robot program outgrow a high-mix floor?',
       a: 'Above roughly 5,000 joint boards a month, where a dedicated line wins on unit price. Below that, changeover costs less than a dedicated line\'s idle time.',
     },
   ],
@@ -715,7 +715,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'Can per-serial electrical test be included?',
-      a: 'Not as standard — there is no in-circuit test and no functional test on this floor. If the fleet needs per-serial proof, the fixture and the programme are yours to specify, and the arrangement has to be agreed before the first build.',
+      a: 'Not as standard — there is no in-circuit test and no functional test on this floor. If the fleet needs per-serial proof, the fixture and the program are yours to specify, and the arrangement has to be agreed before the first build.',
     },
   ],
   'home-battery-microamp-standby': [
@@ -738,7 +738,7 @@ export const ARTICLE_FAQ = {
       a: 'No. ISO 9001 is held. A device that needs its contract manufacturer inside a medical quality system needs a different counterpart, and finding that out during an audit is expensive.',
     },
     {
-      q: 'What does a medical programme actually buy from an assembler?',
+      q: 'What does a medical program actually buy from an assembler?',
       a: 'A per-lot record that survives a question two years later: first-article photographs with the drawing revision, SPI and AOI results, X-ray images, the coating mask list, and traceability to component date codes.',
     },
     {
@@ -763,7 +763,7 @@ export const ARTICLE_FAQ = {
   'instrument-front-end-noise-floor': [
     {
       q: 'Why is a fifty-piece instrument order normal rather than small?',
-      a: 'An instrument programme is low volume, revision-heavy and long-lived, which is the shape a high-mix floor is built for. Fifty pieces with four revisions a year costs less than living with a design you cannot afford to change.',
+      a: 'An instrument program is low volume, revision-heavy and long-lived, which is the shape a high-mix floor is built for. Fifty pieces with four revisions a year costs less than living with a design you cannot afford to change.',
     },
     {
       q: 'What decides the noise floor on an instrument front end?',
@@ -813,7 +813,7 @@ export const ARTICLE_FAQ = {
     },
     {
       q: 'Can position accuracy or time-to-first-fix be measured here?',
-      a: 'No. RF alignment, antenna characterisation, accuracy and TTFF need a test range or a surveyed site, and there is no functional test of any kind on this floor — EMC and environmental qualification are also outside.',
+      a: 'No. RF alignment, antenna characterization, accuracy and TTFF need a test range or a surveyed site, and there is no functional test of any kind on this floor — EMC and environmental qualification are also outside.',
     },
   ],
   'led-receiver-card-ribbon-headers': [
@@ -822,12 +822,12 @@ export const ARTICLE_FAQ = {
       a: 'A ribbon header, years later. It is through-hole on a thin long board, it gets mated and re-mated during installation, and insufficient fill or a header seated off-square puts tension on the joints at both ends.',
     },
     {
-      q: 'Why does panelisation matter more on this family?',
+      q: 'Why does panelization matter more on this family?',
       a: 'Long thin boards with eight or more headers want a panel that carries them flat through reflow and depanelisation. A card packed with the headers taking the load arrives pre-stressed.',
     },
     {
-      q: 'Is colour or brightness calibrated before shipping?',
-      a: 'No. Colour, brightness, gamma and refresh calibration at cabinet level, wall-level tests and EMC or IP testing are all outside this build. The assembler is bought for consistency; the picture is proved elsewhere.',
+      q: 'Is color or brightness calibrated before shipping?',
+      a: 'No. Color, brightness, gamma and refresh calibration at cabinet level, wall-level tests and EMC or IP testing are all outside this build. The assembler is bought for consistency; the picture is proved elsewhere.',
     },
   ],
   'off-highway-coating-in-a-casting': [

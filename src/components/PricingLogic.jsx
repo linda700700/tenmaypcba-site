@@ -7,12 +7,12 @@ export default function PricingLogic() {
       title: '1. Bare PCB Fabrication',
       costType: 'Raw Material',
       logic: 'Based purely on layer count, substrate material (FR-4/Rogers), copper weight, board size, and surface finish (ENIG/OSP).',
-      transparency: 'Fabrication is priced from panel utilisation and shown as its own line, so the charge can be checked against board size, layer count and surface finish.'
+      transparency: 'Fabrication is priced from panel utilization and shown as its own line, so the charge can be checked against board size, layer count and surface finish.'
     },
     {
       title: '2. Component BOM Pass-Through',
       costType: 'Active & Passive Parts',
-      logic: 'Parts are bought from authorised franchised channels (Digi-Key, Mouser, Arrow, Avnet) or from the manufacturer on allocation where the part requires it.',
+      logic: 'Parts are bought from authorized franchised channels (Digi-Key, Mouser, Arrow, Avnet) or from the manufacturer on allocation where the part requires it.',
       transparency: 'Every BOM line names the distributor and the unit price used on the quoting date, so the parts total can be re-checked line by line.'
     },
     {
@@ -48,7 +48,7 @@ export default function PricingLogic() {
             How We Price Your Turnkey PCBA Projects
           </h2>
           <p className="text-sm text-slate-600 mt-2 leading-relaxed">
-            No unexplained lines. Every quotation is itemised against the same five-part formula, so each number traces back to a quantity, a rate or a supplier price.
+            No unexplained lines. Every quotation is itemized against the same five-part formula, so each number traces back to a quantity, a rate or a supplier price.
           </p>
         </div>
 
@@ -105,7 +105,7 @@ export default function PricingLogic() {
               href="#rfq"
               className="mt-6 inline-flex items-center gap-2 bg-white hover:bg-slate-100 text-[#126B3F] px-5 py-3 rounded text-xs font-bold uppercase tracking-wider transition-colors justify-center shadow-sm"
             >
-              <span>Get an itemised quote</span>
+              <span>Get an itemized quote</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </a>
           </div>

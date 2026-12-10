@@ -10,7 +10,7 @@ coverThumb: "/assets/images/aoi-inspection-thumb.webp"
 coverAlt: "Operator in a blue gown and hair net seated at an AOI machine, a green PCB with highlighted placements on the monitor, board magazine at the right"
 ---
 
-The placement head is almost never the limit. A 01005 part is about 0.4 × 0.2 mm, and every current placer can position it. What caps yield is how much solder the stencil releases, which paste carries it, whether the pads hold it centred, and whether inspection can see the joint at all.
+The placement head is almost never the limit. A 01005 part is about 0.4 × 0.2 mm, and every current placer can position it. What caps yield is how much solder the stencil releases, which paste carries it, whether the pads hold it centerd, and whether inspection can see the joint at all.
 
 ## Is the placement machine the limit?
 
@@ -28,7 +28,7 @@ When that ratio falls too low, paste stays in the aperture and releases unevenly
 | --- | --- | --- |
 | Thinner stencil foil | Better area ratio at the same aperture | Less paste volume for the larger parts sharing the panel |
 | Laser-cut or electroformed apertures | Cleaner wall finish, more consistent release | Higher stencil cost per revision |
-| Aperture geometry adjusted to the land | A centred deposit | Time at the DFM stage |
+| Aperture geometry adjusted to the land | A centerd deposit | Time at the DFM stage |
 | Nano-coating on the foil | Release when a thin foil is not an option | Consumable cost per stencil |
 
 ## Which paste type does 01005 need?
@@ -57,7 +57,7 @@ The third one is survivable at 0402 and a tombstone at 01005. It is a layout fix
 
 ## Where does the placer still matter?
 
-Placement force and nozzle choice are where the machine earns its place. Too much force embeds the part in the paste and squeezes it sideways; too little leaves it sitting on top, and reflow pulls it off-centre. Vacuum nozzles sized to the part, with force set low, are the normal configuration.
+Placement force and nozzle choice are where the machine earns its place. Too much force embeds the part in the paste and squeezes it sideways; too little leaves it sitting on top, and reflow pulls it off-center. Vacuum nozzles sized to the part, with force set low, are the normal configuration.
 
 Vision also needs clean contrast between part and background. Black parts on dark tape, or parts with a mirror finish, occasionally need a different lighting recipe. That is a per-part setup item, which is exactly why high-mix work carries setup cost a single-product line never sees.
 
@@ -65,9 +65,9 @@ Vision also needs clean contrast between part and background. Black parts on dar
 
 This is the part most capability tables skip. A line can place 01005 and still not be able to verify it.
 
-Optical inspection at this scale depends on resolution and on how much shadow the neighbouring components cast. A board with tall electrolytics beside 01005 passives has blind angles. X-ray helps with joints under area-array parts, but it is not a substitute for optical inspection of passives — the solder volume is small and the contrast is poor.
+Optical inspection at this scale depends on resolution and on how much shadow the neighboring components cast. A board with tall electrolytics beside 01005 passives has blind angles. X-ray helps with joints under area-array parts, but it is not a substitute for optical inspection of passives — the solder volume is small and the contrast is poor.
 
-So the accurate claim is narrower than "we place 01005". It is: we place 01005, we inspect it optically where the neighbouring geometry allows, and we tell you which areas of your board fall outside that.
+So the accurate claim is narrower than "we place 01005". It is: we place 01005, we inspect it optically where the neighboring geometry allows, and we tell you which areas of your board fall outside that.
 
 ## What we will not claim
 
@@ -75,7 +75,7 @@ So the accurate claim is narrower than "we place 01005". It is: we place 01005, 
 - No blanket "100% inspected" statement: optical coverage depends on component height around the part.
 - No quoting a 01005 build from a BOM alone. The stencil drawing and the land pattern decide whether the job is routine or engineering-reviewed.
 
-## What to send with a 01005 enquiry
+## What to send with a 01005 inquiry
 
 Three things decide whether the quote is realistic:
 

@@ -51,7 +51,7 @@ On a board where isolation is the selling point, process evidence is the product
 
 Note that none of this is a certification. The assembler builds and inspects to an assembly standard; the isolation certificate on the finished product is issued against the product, by whoever's name is on it. Any supplier who implies otherwise is worth a second look.
 
-## What to put in the enquiry
+## What to put in the inquiry
 
 - **Gerber, BOM and centroid**, plus a marked-up drawing showing the barrier.
 - **The isolation requirement stated as a number** — working voltage and the pollution degree it must hold at.

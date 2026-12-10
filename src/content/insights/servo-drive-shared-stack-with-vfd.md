@@ -36,7 +36,7 @@ At 50 sets to 500 sets per build, those three items are not a rounding error. Th
 
 ## Where the consolidation turns against you
 
-The risk is not commercial, it is structural. If one assembler holds the stencil, the programme, the profile, the coating mask and the first-article history for both product lines, then moving the build means re-creating all of it somewhere else. That is a real barrier, and a supplier who understands it may price accordingly.
+The risk is not commercial, it is structural. If one assembler holds the stencil, the program, the profile, the coating mask and the first-article history for both product lines, then moving the build means re-creating all of it somewhere else. That is a real barrier, and a supplier who understands it may price accordingly.
 
 Three symptoms worth watching for:
 
@@ -48,7 +48,7 @@ Three symptoms worth watching for:
 
 Everything else in a servo drive is a VFD problem with tighter timing. The encoder interface is not. Differential pairs at high rate, a shield that has to be terminated at one end and not the other, and a connector that must survive a cable being pulled — that is a four-layer fine-pitch board with a specific routing requirement, and it is where a servo build fails first.
 
-Practical consequences for the enquiry: ask for the encoder board's differential pair routing rules and the stack-up, alongside the Gerber. If an assembler treats it as a digital board and routes it like one, the drive will run and then lose position under noise. That failure appears in the field, and it is expensive to attribute.
+Practical consequences for the inquiry: ask for the encoder board's differential pair routing rules and the stack-up, alongside the Gerber. If an assembler treats it as a digital board and routes it like one, the drive will run and then lose position under noise. That failure appears in the field, and it is expensive to attribute.
 
 ## When to split
 
@@ -56,7 +56,7 @@ Practical consequences for the enquiry: ask for the encoder board's differential
 - **Different customer segments with different audit needs.** A machine-tool buyer and a pump buyer do not ask for the same records.
 - **You need a second source for supply security**, and it will only take one of the two products.
 
-## What to put in the enquiry
+## What to put in the inquiry
 
 - **Gerber, BOM, centroid and the stack-up** for each board.
 - **Whether the servo power board is a variant of an existing design** — if it is, say what changed, because the profile development may be partially reusable.

@@ -7,7 +7,7 @@ tags: Sourcing, Telecom, Decision
 summary: "A line card is a controlled-impedance board with heavy ground copper, shield cans and coax launched at the edge. The two places the assembly step can undo the design."
 cover: "/assets/images/scene-telecom.webp"
 coverThumb: "/assets/images/scene-telecom-700w.webp"
-coverAlt: "Open telecom equipment shelf with dense shielded line cards, coaxial pigtails, SFP cages and fibre jumpers"
+coverAlt: "Open telecom equipment shelf with dense shielded line cards, coaxial pigtails, SFP cages and fiber jumpers"
 ---
 
 A telecom line card arrives with the hard problems already solved. The impedance is designed, the stackup is specified, the ground is heavy, the shield fences are drawn. What is left at assembly is execution: build the stackup that was specified, put the cans on without cooking what is underneath, and get the coax and press-fit interfaces landed so they behave.
@@ -40,7 +40,7 @@ A line that has built this family before asks about the can style and the press-
 
 ## Volume: a few hundred boards is the honest band
 
-Telecom programmes here run 100 to 1,000 sets, and that is deliberate rather than a limitation to apologise for. Carrier-grade volumes in the tens of thousands belong with a dedicated-line EMS, where the test strategy and the automation are built around one product.
+Telecom programs here run 100 to 1,000 sets, and that is deliberate rather than a limitation to apologise for. Carrier-grade volumes in the tens of thousands belong with a dedicated-line EMS, where the test strategy and the automation are built around one product.
 
 What an assembly floor cannot do at this band is substitute for a test house. **There is no in-circuit test, no functional test, and no RF alignment or calibration here.** Carrier qualification, NEBS or operator approval testing is not performed here either. If your acceptance plan assumes the assembler proves a line card works, the plan is mis-assigned and the fix is cheaper before the purchase order than after.
 

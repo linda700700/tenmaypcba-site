@@ -142,14 +142,14 @@ const NAV = [
         ],
       },
       {
-        title: 'Defence & robotics',
+        title: 'Defense & robotics',
         items: [
           { label: 'UAV & flight controllers', href: '/applications/uav.html', kw: 'drone uav flight controller esc imu' },
           { label: 'Rugged handhelds & radios', href: '/applications/rugged-radio.html', kw: 'rugged handheld radio field terminal coating shielding' },
           { label: 'Thermal & night-vision cores', href: '/applications/thermal-imaging.html', kw: 'thermal imaging night vision detector core' },
           { label: 'Robot joint & actuator boards', href: '/applications/humanoid.html', kw: 'humanoid robot joint actuator servo drive' },
           { label: 'GNSS & telemetry modules', href: '/applications/gnss.html', kw: 'gnss rtk receiver telemetry ground station shield coax' },
-          { label: 'The standards question', href: '/defence-robotics.html', kw: 'as9100 nadcap itar defence aerospace standards' },
+          { label: 'The standards question', href: '/defence-robotics.html', kw: 'as9100 nadcap itar defense aerospace standards' },
         ],
       },
       {
@@ -157,7 +157,7 @@ const NAV = [
         items: [
           { label: 'Medical device boards', href: '/applications/medical.html', kw: 'medical device monitor diagnostic 13485 acquisition' },
           { label: 'Telecom & 5G edge boards', href: '/applications/telecom.html', kw: 'telecom 5g line card edge impedance shielding coax' },
-          { label: 'Test & measurement boards', href: '/applications/instruments.html', kw: 'instrument oscilloscope analyser bnc relay front end' },
+          { label: 'Test & measurement boards', href: '/applications/instruments.html', kw: 'instrument oscilloscope analyzer bnc relay front end' },
           { label: 'Quality records & traceability', href: '/#quality', kw: 'device history record lot traceability coc fai' },
           { label: 'Who signs the calibration number', href: '/medical-instruments.html', kw: 'iso 13485 calibration uncertainty nebs controlled impedance instrument front end' },
         ],
@@ -236,7 +236,7 @@ const NAV = [
         title: 'Company',
         items: [
           { label: 'About Tenmay', href: '/#about', kw: 'about company 2008 shenzhen' },
-          { label: 'Company record', href: '/company.html', kw: 'licence credit code registration iso certificate entity' },
+          { label: 'Company record', href: '/company.html', kw: 'license credit code registration iso certificate entity' },
           { label: 'Factory floor', href: '/#facility', kw: 'factory equipment lines' },
           { label: 'How we work', href: '/#about', kw: 'values service patience honesty' },
           { label: 'Contact', href: '/#rfq', kw: 'contact email whatsapp phone' },
@@ -246,7 +246,7 @@ const NAV = [
     promo: {
       image: '/assets/images/aoi-inspection.webp',
       title: 'Start with three files',
-      body: 'Gerber, BOM and centroid. A DFM note and an itemised price come back in writing, normally within one working day.',
+      body: 'Gerber, BOM and centroid. A DFM note and an itemized price come back in writing, normally within one working day.',
       cta: 'Send the files',
       href: '/#rfq',
     },
@@ -418,7 +418,7 @@ export default function Navbar({ currentPath = '/' }) {
           </a>
 
           {/* Search. The field and its results live in their own component: the
-              mobile drawer needs the same behaviour, and two copies of a query
+              mobile drawer needs the same behavior, and two copies of a query
               that must agree on scoring is two chances to disagree. */}
           <SiteSearch variant="header" />
 

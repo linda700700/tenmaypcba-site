@@ -36,7 +36,7 @@ import { imgAttrs } from '../lib/imageSize';
  * specific is typed into this file, so a second hub cannot inherit a sentence
  * that belongs to the first.
  *
- * Two rules the markup follows, both inherited from the defence index:
+ * Two rules the markup follows, both inherited from the defense index:
  *
  *  1. The batch band and boards-per-unit cells are read from familyFacts(), not
  *     retyped. A hub that disagrees with the page it links to is worse than no
@@ -234,7 +234,7 @@ export default function ScenarioHubPage({ hub }) {
                   <span className="font-mono text-slate-700">{ISO_CERT.number}</span>
                   <span className="text-slate-300">·</span>
                   <a href="/company.html" className="font-semibold text-brand-700 hover:underline">
-                    Company record and licence
+                    Company record and license
                   </a>
                 </p>
               </section>
@@ -297,21 +297,21 @@ export default function ScenarioHubPage({ hub }) {
               {/* table 2 — wrong shop, as conditions */}
               <figure>
                 <h2 className="sr-only">
-                  {`${hub.wrongShop.length} programme conditions that put a build outside this floor`}
+                  {`${hub.wrongShop.length} program conditions that put a build outside this floor`}
                 </h2>
                 <div className="flex items-center gap-2 text-[11.5px] font-bold uppercase tracking-[0.16em] text-amber-700">
                   <MinusCircle className="h-4 w-4" />
-                  {`${hub.wrongShop.length} conditions that put a programme outside this floor`}
+                  {`${hub.wrongShop.length} conditions that put a program outside this floor`}
                 </div>
                 <div className="-mx-4 mt-4 overflow-x-auto px-4 sm:mx-0 sm:px-0">
                   <table className="w-full min-w-[760px] border-collapse text-left text-[13.5px]">
                      <caption className="sr-only">
                        {hub.wrongShopCaption ||
-                         'Conditions a programme can be checked against before a quote is requested'}
+                         'Conditions a program can be checked against before a quote is requested'}
                      </caption>
                     <thead>
                       <tr className="border-b-2 border-amber-500/40">
-                        <th scope="col" className="py-2.5 pr-4 font-bold text-slate-900">If your programme says…</th>
+                        <th scope="col" className="py-2.5 pr-4 font-bold text-slate-900">If your program says…</th>
                         <th scope="col" className="py-2.5 pr-4 font-bold text-slate-900">…it needs</th>
                         <th scope="col" className="py-2.5 font-bold text-slate-900">Where that sits</th>
                       </tr>
@@ -474,7 +474,7 @@ export default function ScenarioHubPage({ hub }) {
               <div className="space-y-5 lg:sticky lg:top-[150px]">
                 <div className="rounded-xl border border-brand-200/60 bg-slate-50 p-5">
                   <h2 className="text-[15px] font-bold text-slate-900">
-                    {hub.sidebarHeading || 'Programme questions, in order'}
+                    {hub.sidebarHeading || 'Program questions, in order'}
                   </h2>
                   <ol className="mt-3 space-y-3">
                     {hub.questions.map((q, i) => (
@@ -522,7 +522,7 @@ export default function ScenarioHubPage({ hub }) {
       <section className="border-y border-brand-200/50 bg-slate-50/70 py-12">
         <div className="mx-auto max-w-[900px] px-4 sm:px-6 lg:px-8">
           <h2 className="text-[24px] font-bold tracking-tight text-slate-900 sm:text-[28px]">
-            {hub.faqHeading || 'The questions this programme asks first'}
+            {hub.faqHeading || 'The questions this program asks first'}
           </h2>
           <div className="mt-6 space-y-3">
             {hub.faq.map((f) => (

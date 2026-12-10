@@ -16,7 +16,7 @@ That combination — low volume, high scrutiny, constant revision — decides wh
 
 ## Small batches are the product
 
-Instrument makers sometimes apologise for ordering fifty. There is nothing to apologise for: fifty pieces with four revisions a year is a normal instrument programme, and it is the shape this floor is built for. The cost structure is the one described in [why fifty pieces cost more per board](/insights/fifty-piece-run-cost.html) — setup amortised over fifty.
+Instrument makers sometimes apologise for ordering fifty. There is nothing to apologise for: fifty pieces with four revisions a year is a normal instrument program, and it is the shape this floor is built for. The cost structure is the one described in [why fifty pieces cost more per board](/insights/fifty-piece-run-cost.html) — setup amortised over fifty.
 
 What makes it work is that the revisions are cheap. A stencil change and a re-profile on a fifty-piece run is a few hundred dollars; the same change on a five-thousand-piece run with tooling and test fixtures is a different conversation. A supplier who cannot do a fifty-piece revision economically will make you live with the design you have, which is worse for the instrument than the unit price is good.
 
@@ -26,7 +26,7 @@ The analogue front end is a guarded, high-impedance, low-noise circuit, and the 
 
 - **Cleanliness.** Residue across a guard ring is leakage, leakage is offset drift, and drift is a calibration failure six months later.
 - **Thermal symmetry.** Two halves of a differential front end in different thermal environments read differently; the layout decides, but the reflow and the coating can make it worse.
-- **Coating callout.** Coating over a sensitive divider changes its behaviour with humidity, sometimes for the better and sometimes for the worse — but never by accident.
+- **Coating callout.** Coating over a sensitive divider changes its behavior with humidity, sometimes for the better and sometimes for the worse — but never by accident.
 - **Relay and switch joints.** Range switching relays and BNC sockets are through-hole and mechanically loaded, and they are the parts that get replaced in a service life measured in decades.
 
 None of that appears on a placement report. All of it appears in a specification that says what is masked, what is washed, and how the joint is made.

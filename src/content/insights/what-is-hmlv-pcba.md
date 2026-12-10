@@ -41,7 +41,7 @@ That is the entire mechanic. The percentage uplift depends on how much assembly 
 
 Three cases:
 
-1. **When the product never changes.** If the same assembly repeats every month, the stencil and programme are already on file, and only the kitting repeats. The fixed cost has effectively been paid.
+1. **When the product never changes.** If the same assembly repeats every month, the stencil and program are already on file, and only the kitting repeats. The fixed cost has effectively been paid.
 2. **When volume would create inventory you cannot sell.** A ten-thousand-piece run halves the unit price and doubles the capital tied up in finished goods. For a product with uncertain demand, the cheaper unit price is the more expensive decision.
 3. **When the design is still moving.** Re-running a large batch after an engineering change is the most expensive outcome in this business. Small batches absorb revisions.
 
@@ -51,11 +51,11 @@ Three cases:
 - Is there a price break, and at what quantity does it start?
 - If the same assembly is reordered next quarter, what does the second run cost compared with the first?
 
-That last question separates a genuine HMLV operation from one that simply tolerates small orders at a penalty. A factory set up for mixed production keeps the programme and the stencil, so a repeat order should not pay the full setup again.
+That last question separates a genuine HMLV operation from one that simply tolerates small orders at a penalty. A factory set up for mixed production keeps the program and the stencil, so a repeat order should not pay the full setup again.
 
 ## What this looks like on a real line
 
-At the Shenzhen facility of Shenzhen Tenmay Technology, high-mix work is the normal case: eight Yamaha YSM20/YSM10 lines, batches from 50 pcs, and feeder carts loaded per order. The visible cost of HMLV is the kitting bench, where the reels in the photograph above get loaded, because that is where changeover becomes labour.
+At the Shenzhen facility of Shenzhen Tenmay Technology, high-mix work is the normal case: eight Yamaha YSM20/YSM10 lines, batches from 50 pcs, and feeder carts loaded per order. The visible cost of HMLV is the kitting bench, where the reels in the photograph above get loaded, because that is where changeover becomes labor.
 
 If you want the process side of this rather than the commercial side, the [assembly](/assembly.html) page covers what runs in line, and [capabilities](/capabilities.html) lists the placement limits that decide whether your design fits a small-batch line at all.
 

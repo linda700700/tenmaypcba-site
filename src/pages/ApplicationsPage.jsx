@@ -17,7 +17,7 @@ import FamilyMatrix from '../components/FamilyMatrix';
  * Applications landing page. One page, one anchor target per product family —
  * every family in the mega menu lands on its own card (#vfd, #uav, …) instead of
  * a generic section anchor. Sector ids match data/useCases.js: consumer,
- * industrial, aftermarket, defence, medical-tech.
+ * industrial, aftermarket, defense, medical-tech.
  *
  * Only the active sector is in the layout, so a deep link has to switch the tab
  * before the browser can scroll: 24 of the 27 cards live in a sector that is not
@@ -354,7 +354,7 @@ export default function ApplicationsPage({ initialHash = '' }) {
                     {s.blurb}
                   </p>
                 ))}
-                {/* Kept visible on every sector rather than only on the defence
+                {/* Kept visible on every sector rather than only on the defense
                     tab: the standards answer applies to the whole floor, and a
                     link that exists only after hydration is a link a crawler
                     never sees. */}
@@ -364,11 +364,11 @@ export default function ApplicationsPage({ initialHash = '' }) {
                 >
                   <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-brand-700" />
                   <span>
-                    Building for defence, aerospace or robotics? The standard question — ISO 9001
+                    Building for defense, aerospace or robotics? The standard question — ISO 9001
                     held, AS9100 / NADCAP / ITAR not — answered once, with the four conditions that
-                    put a programme outside this floor.
+                    put a program outside this floor.
                     <span className="mt-1 flex items-center gap-1 text-[12.5px] font-bold text-brand-700">
-                      Defence &amp; robotics index
+                      Defense &amp; robotics index
                       <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
                     </span>
                   </span>

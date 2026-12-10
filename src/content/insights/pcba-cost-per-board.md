@@ -16,10 +16,10 @@ A PCBA price has five parts: bare-board fabrication, component pass-through, pla
 
 | # | Line | Driven by | Scales with quantity? |
 |---|---|---|---|
-| 1 | Bare-board fabrication | Layer count, material, copper weight, board size, surface finish | Partly — panel utilisation improves, but fab has its own minimums |
+| 1 | Bare-board fabrication | Layer count, material, copper weight, board size, surface finish | Partly — panel utilization improves, but fab has its own minimums |
 | 2 | Component pass-through | Your BOM, at distributor prices on the quoting date | Weakly — reel and order-multiple minimums dominate small batches |
 | 3 | Placement points × rate | Number of placements, fine-pitch content, through-hole content | Yes — rate steps down as batch volume rises |
-| 4 | Tooling and NRE | Stencil, machine program, fixture, panelisation | No — fixed per job, per revision |
+| 4 | Tooling and NRE | Stencil, machine program, fixture, panelization | No — fixed per job, per revision |
 | 5 | Testing and QA | Inspection coverage, programming cycles, fixture-based test | Partly — test time per board is roughly constant |
 
 A quote that collapses these into one number cannot be audited. You cannot tell whether a difference came from the board, the parts, the placement rate or the setup — and those four have completely different negotiating dynamics.
@@ -31,7 +31,7 @@ Four things are charged once, whatever the batch size:
 - **Stencil** — laser-cut, per revision. Changes when the paste layer changes.
 - **Machine program and feeder setup** — per product, per revision.
 - **First-article inspection** — a real cost in engineering time.
-- **Panelisation and tooling** — agreed at DFM, fixed for the revision.
+- **Panelization and tooling** — agreed at DFM, fixed for the revision.
 
 Divide four fixed costs by 50 and each board carries a hundred times the setup of a 5,000-piece run. Divide them by 5,000 and they almost disappear. Nothing about the assembly itself changed.
 
@@ -61,7 +61,7 @@ The last one is the one buyers skip, and it is the one that causes the argument 
 
 ## How we quote, as a worked example of the structure
 
-Every quotation we send is itemised against those five lines, with the BOM showing the distributor and the unit price used on the day of quoting. Parts are bought through franchised channels or factory allocation where the part requires it. Shortage lists go out within one working day, and no substitution happens without written approval.
+Every quotation we send is itemized against those five lines, with the BOM showing the distributor and the unit price used on the day of quoting. Parts are bought through franchised channels or factory allocation where the part requires it. Shortage lists go out within one working day, and no substitution happens without written approval.
 
 Reorders with an unchanged Gerber and BOM revision carry no repeat NRE. Lead time is stated as three working days from kitted parts, with component lead time called out separately, because that is usually what sets the real shipping date.
 
