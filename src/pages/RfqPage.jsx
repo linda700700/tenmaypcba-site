@@ -25,7 +25,7 @@ const STEPS = [
   {
     icon: ClipboardCheck,
     title: 'Get a DFM note and a price',
-    text: 'An assembly engineer reads the files before quoting, so the price already accounts for the process route, panelisation and any part we would flag. The DFM note and the price come back inside one working day — by the end of the next Shenzhen working day, GMT+8, Monday to Friday.',
+    text: 'An assembly engineer reads the files before quoting, so the price already accounts for the process route, panelisation and any part we would flag. The DFM note and the price come back within one working day, counted as the end of the next Shenzhen working day, GMT+8, Monday to Friday.',
   },
   {
     icon: Truck,
@@ -46,8 +46,8 @@ export default function RfqPage() {
             Send the files, get an itemised price
           </h1>
           <p className="mt-4 max-w-[680px] text-[15.5px] leading-relaxed text-slate-700">
-            One form, one engineer, one price. Fifty pieces upward is normal business here, so a small
-            first build is not a favour and is not priced as one.
+            One form, one engineer, one price. Fifty pieces upward is normal business here, so a small first
+            build gets the same line, the same inspection and the same record as a large one.
           </p>
 
           <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
@@ -63,6 +63,39 @@ export default function RfqPage() {
                 <p className="mt-1.5 text-[13.5px] leading-relaxed text-slate-600">{text}</p>
               </div>
             ))}
+          </div>
+
+          <div className="mt-10 grid grid-cols-1 gap-6 border-t border-brand-200/60 pt-8 lg:grid-cols-2">
+            <div>
+              <h2 className="text-[17px] font-bold text-slate-900">What is inside the quote</h2>
+              <ul className="mt-3 space-y-2">
+                {[
+                  'Components at the quantity you name, priced per line against reference and MPN',
+                  'Stencil and programming shown as their own lines, setup separated from placement',
+                  'SMT placement priced per point at the band your quantity falls in',
+                  'Through-hole, hand solder, coating and box build, each a line if the drawing calls for it',
+                  'Test: what is done here, and what stays on your side',
+                  'Lead time with a date against each component line',
+                ].map((x) => (
+                  <li key={x} className="flex items-start gap-2 text-[14px] leading-snug text-slate-700">
+                    <span className="mt-[7px] h-1 w-1 shrink-0 rounded-full bg-brand-600" />
+                    {x}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h2 className="text-[17px] font-bold text-slate-900">If the files are still moving</h2>
+              <p className="mt-3 text-[14px] leading-relaxed text-slate-700">
+                A BOM and a board outline are enough for a banded figure. Send those, name the quantity and
+                the target date, and the answer comes back with the assumptions written down so you can see
+                what would change it. A revision that lands mid-quote gets re-priced rather than absorbed.
+              </p>
+              <p className="mt-3 text-[14px] leading-relaxed text-slate-700">
+                Every quote carries the DFM note that came out of reading the files, so the process route
+                behind the number is visible on the page you forward internally.
+              </p>
+            </div>
           </div>
 
           <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-[13px] text-slate-600">

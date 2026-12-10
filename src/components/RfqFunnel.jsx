@@ -223,7 +223,7 @@ export default function RfqFunnel() {
                   ['3', 'Actionable technical feedback', 'Clear guidance on aperture, clearances, and manufacturing risk.'],
                 ]
               : [
-                  ['1', 'You submit the requirement', 'About a minute. No files needed yet — no BOM, no Gerber.'],
+                  ['1', 'You submit the requirement', 'About a minute. A BOM and a Gerber can wait until after you send this.'],
                   ['2', 'We reply within one working day', 'The itemised price plus any DFM questions, in one message.'],
                   ['3', 'You get an itemized quote', 'Per-line pricing, lead time, and the assumptions written down.'],
                 ]
@@ -360,7 +360,7 @@ export default function RfqFunnel() {
                     <div className="flex items-center gap-2">
                       <span className="text-[13px] font-bold text-slate-900">Free 24h DFM Risk Scan</span>
                       <span className="text-[10px] font-bold uppercase tracking-wider bg-emerald-50 text-emerald-800 px-1.5 py-0.5 rounded border border-emerald-200">
-                        No Files Required
+                        Files optional
                       </span>
                     </div>
                     <p className="text-[11.5px] text-slate-500 mt-1 leading-snug">
@@ -469,7 +469,7 @@ export default function RfqFunnel() {
                           BOM / Gerber: send after you submit
                         </div>
                         <div className="text-xs text-slate-600 mt-1 leading-relaxed">
-                          This form only captures your requirement — files are not uploaded here.
+                          This form captures the requirement first. Files follow by link.
                           The moment you submit you get a one-time upload link, and an engineer replies
                           within one working day with an itemised price.
                         </div>
@@ -487,8 +487,8 @@ export default function RfqFunnel() {
                             <li><span className="font-semibold text-slate-800">Optional:</span> assembly drawing, test spec, target date</li>
                           </ul>
                           <div className="mt-2 text-[11.5px] leading-snug text-slate-500">
-                            PDFs and screenshots of a BOM cannot be programmed from — send the source
-                            file. If the archive is too big to send, a download link is fine.
+                            A BOM arrives as a spreadsheet or CSV, since the programming step reads the source
+                            file. If the archive is too big to attach, a download link is fine.
                           </div>
                         </div>
                       </div>

@@ -124,8 +124,8 @@ export default function AssemblyPage() {
             PCBA assembly, from paste print to packed unit
           </h1>
           <p className="mt-3 max-w-[640px] text-[15px] leading-relaxed text-brand-100/90">
-            Eight lines, one building, no outsourced SMT. Pick a stage below to see what happens in it and
-            what we need from you before it starts.
+            Eight lines under one roof, with every SMT step run on this floor. Pick a stage below to see what
+            happens in it and what we need from you before it starts.
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <a
@@ -318,6 +318,83 @@ export default function AssemblyPage() {
                 <div className="mt-1 text-[12.5px] font-semibold uppercase tracking-wide text-slate-500">{label}</div>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* the batch, as one continuous route */}
+      <section className="bg-white py-12 sm:py-16">
+        <div className="mx-auto max-w-[860px] px-4 sm:px-6 lg:px-8">
+          <h2 className="text-[24px] font-bold leading-snug tracking-tight text-slate-900 sm:text-[30px]">
+            What a fifty-piece order actually goes through
+          </h2>
+
+          <div className="mt-5 space-y-4 text-[16px] leading-[1.75] text-slate-700">
+            <p>
+              Eight Yamaha YSM20 and YSM10 lines sit in one building. Between them they place 5,000,000
+              points a day, roughly 625,000 per line. A fifty-piece order runs on those lines rather than
+              on a separate small-batch cell, and the itemised quote separates setup, stencil and placement
+              so you can see the line item that fifty pieces actually costs.
+            </p>
+            <p>
+              The route is the same for every batch. Files arrive and an assembly engineer reads them before
+              anything is priced: aperture area ratio against the 0.66 floor for the stencil, board outline
+              against the 800 × 480 mm window, component spacing for nozzle clearance and reflow shadowing,
+              and any part finer than 01005 or tighter than 0.30 mm pitch put in front of a person. Reels are
+              then kitted to the program and the laser stencil is cut.
+            </p>
+            <p>
+              Print, place, reflow. Paste inspection runs before placement; AOI runs after reflow on every
+              board, and BGA joints go to X-ray. Boards that pass leave SMT for whatever the assembly drawing
+              asks for: through-hole and selective solder where a connector cannot survive reflow, masking to
+              the keep-out drawing, conformal coating, cure, programming with a checksum read back against the
+              released file, depaneling, and packing to the carton marks agreed at DFM.
+            </p>
+            <p>
+              Three working days is the standard build once the kit is complete. The clock starts at kitted
+              parts, because that is the first moment the floor controls the schedule. Component lead time is
+              a separate line in the quote, stated with a date against it.
+            </p>
+          </div>
+
+          <div className="mt-8 rounded-xl border border-brand-200/60 bg-slate-50/70 p-5 sm:p-6">
+            <h3 className="text-[16px] font-bold text-slate-900">Why small batches cost more per board</h3>
+            <p className="mt-2.5 text-[15.5px] leading-[1.75] text-slate-700">
+              Setup is the fixed part: feeder loading, nozzle selection, stencil, first-article check,
+              programming. Spreading that across fifty boards instead of five thousand is most of the
+              difference in unit price, and it is the number a quote can show you rather than explain away.
+              The placement rate for repeat runs drops once the setup is proven, which is why the second
+              order of the same revision usually prices below the first.
+            </p>
+          </div>
+
+          <div className="mt-6 space-y-4 text-[16px] leading-[1.75] text-slate-700">
+            <p>
+              The company was registered in Shenzhen on 9 January 2008 and has run contract electronics
+              assembly continuously since. In the middle of that period it built and sold its own LED
+              lighting line, then closed it so the floor could concentrate on boards. LED driver boards are
+              still assembled here today, as boards, for customers who build the fixtures.
+            </p>
+            <p>
+              Workmanship is held to ISO 9001:2015 under certificate 38822Q00487R0S, with IPC-A-610 as the
+              acceptance reference and a first-article check photographed and filed with every lot.
+            </p>
+          </div>
+
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a
+              href="/rfq.html"
+              className="inline-flex items-center justify-center gap-2 rounded-lg bg-brand-600 px-5 py-3 text-[15px] font-bold text-white transition-colors hover:bg-brand-700"
+            >
+              Send Gerber &amp; BOM for a price
+              <ArrowRight className="h-4 w-4" />
+            </a>
+            <a
+              href="/capabilities.html"
+              className="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300/80 bg-white px-5 py-3 text-[15px] font-semibold text-slate-700 hover:border-brand-300 hover:text-brand-700"
+            >
+              Line limits and equipment list
+            </a>
           </div>
         </div>
       </section>
