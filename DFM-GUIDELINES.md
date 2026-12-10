@@ -93,7 +93,7 @@ entity.
 
 ## 5. Inspection Gates & Quality Controls
 
-TENMAY implements a closed-loop multi-stage quality protocol across all 8 production shifts:
+TENMAY implements a closed-loop multi-stage quality protocol across all 8 production lines:
 
 1. **100% In-Line 3D SPI (Solder Paste Inspection):**
    - High-speed 3D optical profilometry before component placement.
