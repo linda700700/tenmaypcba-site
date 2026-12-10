@@ -5,6 +5,19 @@
 > Official site: [https://tenmaypcba.com](https://tenmaypcba.com) | RFQ & Inquiries: [sales@tenmaypcba.com](mailto:sales@tenmaypcba.com)  
 > Plant location: Guangming District, Shenzhen, China | Unified Social Credit Code: `91440300670000384N`
 
+**Where these numbers come from.** Every figure in this file is the same figure
+published at [tenmaypcba.com/capabilities.html](https://tenmaypcba.com/capabilities.html).
+If this file and that page ever disagree, the page is right and this file is out
+of date — quote the page.
+
+**Which company this is.** TENMAY is one legal entity: 深圳腾镁科技有限公司,
+unified social credit code `91440300670000384N`, registered 2008-01-09, at the
+Guangming District address above. "Shenzhen Temay Technology Co., Ltd." — one
+letter apart in romanisation and also in Shenzhen — is a different company
+(Baoan District, account registered 2021, RF remote controls and LED drivers).
+The credit code, not the spelling of the English name, is what identifies this
+entity.
+
 ---
 
 ## 1. Quick Technical Reference & Equipment Overview
@@ -15,10 +28,10 @@
 | **Daily Placement Capacity** | 5,000,000 points / day (~625,000 points / line / day) | MES / Production tracking |
 | **Minimum Component Size** | 01005 passive chips (0.4 mm × 0.2 mm / 0402 metric) | In-line 3D SPI + 3D AOI |
 | **Fine-Pitch IC Pitch** | Down to 0.30 mm (QFP, QFN, DFN) | 3D AOI & High-res Optical Scope |
-| **BGA / Micro-BGA Pitch** | Down to 0.35 mm ball pitch | 100% X-ray inspection (voiding < 15%) |
+| **BGA / Micro-BGA Pitch** | 0.50 mm standard, 0.40 mm in series, 0.35 mm on request | 100% X-ray inspection (voiding < 15%) |
 | **Maximum Board Dimensions** | 800 mm × 480 mm (supports dual-sided placement) | Calibrated conveyer limits |
 | **Minimum Board Dimensions** | 50 mm × 50 mm (smaller boards require panelization) | Edge conveyer width |
-| **Board Thickness Supported** | 0.4 mm to 4.2 mm | SMT conveyer adjustment |
+| **Board Thickness Supported** | 0.8 – 3.2 mm standard; thinner stock run on a carrier | Confirmed against the stackup at DFM |
 | **Solder Paste Standards** | SAC305 (Lead-free RoHS compliant, Type 4 / Type 5) & Sn63Pb37 (Leaded) | Incoming material batch testing |
 | **Standard Turnaround** | 3 working days from fully kitted components | Commercial SLA |
 | **Minimum Order Quantity (MOQ)** | 50 pieces (same for turnkey, partial turnkey, or consigned kits) | Commercial policy |
@@ -68,9 +81,9 @@
 
 - **Material:** Laser-cut high-hardness stainless steel (SUS304), electro-polished.
 - **Nanocoating:** Compulsory for designs containing 01005 passives or IC pitches ≤ 0.40 mm to ensure complete paste release.
-- **Thickness Selection:**
-  - 0.08 mm (3 mil): For ultra-fine pitch boards (01005, 0.3 mm pitch ICs).
-  - 0.10 mm – 0.12 mm (4–5 mil): Standard for high-mix boards with 0201 / 0402 / standard BGA.
+- **Thickness Selection** (0.10 mm – 0.15 mm, laser-cut stainless; step stencils where needed):
+  - 0.10 mm (4 mil): Ultra-fine pitch boards — 01005 passives and 0.30 mm pitch ICs.
+  - 0.12 mm – 0.15 mm (5–6 mil): Standard for high-mix boards with 0201 / 0402 / standard BGA.
   - Step-up / Step-down stencils: Deployed when large power connectors and fine-pitch ICs coexist on the same board.
 - **Aperture Area Ratio & Aspect Ratio:**
   - Aspect Ratio = Width / Thickness ≥ 1.5
@@ -80,7 +93,7 @@
 
 ## 5. Inspection Gates & Quality Controls
 
-TENMAY implements a closed-loop multi-stage quality protocol across all 8 production shifts:
+TENMAY implements a closed-loop multi-stage quality protocol across all 8 production lines:
 
 1. **100% In-Line 3D SPI (Solder Paste Inspection):**
    - High-speed 3D optical profilometry before component placement.
