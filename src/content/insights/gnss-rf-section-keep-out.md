@@ -60,4 +60,4 @@ At that cadence, the most valuable thing an assembler provides is continuity: th
 
 Gerber with the stack-up and the RF region marked, the BOM with the front end and module named, the centroid, the can and ground-pad drawing, the coax pigtail and connector list, the coating and mask drawing with the keep-out areas explicit, and the quantity. At 50 to 500 sets a build is three working days from kitted parts.
 
-The family page is [GNSS, telemetry and ground station boards](/applications/gnss.html). For the shield-can rework path in a rugged device, [where the coating is the product](/insights/rugged-radio-coating-is-the-product.html); for the inspection order of operations, [what AOI and X-ray can and cannot catch](/insights/what-aoi-xray-cannot-catch.html).
+The family page is [GNSS, telemetry and ground station boards](/applications/gnss.html). For the shield-can rework path in a [rugged handheld or radio](/applications/rugged-radio.html), [where the coating is the product](/insights/rugged-radio-coating-is-the-product.html); for the inspection order of operations, [what AOI and X-ray can and cannot catch](/insights/what-aoi-xray-cannot-catch.html).
