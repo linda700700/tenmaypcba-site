@@ -2,6 +2,7 @@ import React from 'react';
 import { ArrowRight, ChevronRight, MessageCircle, AlertTriangle, CheckCircle2, ArrowLeftRight } from 'lucide-react';
 import { FAMILIES, FAMILY_SLUGS, FAMILY_COUNT } from '../data/applicationFamilyIndex';
 import { RELATED } from '../data/familyRelated';
+import { SCENARIO_HUBS } from '../data/scenarioHubs';
 import { waLink, DEFAULT_WA_TEXT } from '../data/company';
 import { imgAttrs } from '../lib/imageSize';
 import ARTICLE_FAMILIES from '../data/article-families.json';
@@ -15,6 +16,24 @@ import ARTICLE_FAMILIES from '../data/article-families.json';
  */
 
 const DEFENCE_FAMILIES = ['uav', 'rugged-radio', 'thermal-imaging', 'humanoid', 'gnss'];
+
+/* Which scenario hub a family belongs to, if any.
+ *
+ * Three hubs each gather four or three families and link down to them; until now
+ * nothing linked back up. A buyer who landed on /applications/vfd.html from a
+ * search had no path to the drive-and-motion page that answers the bigger
+ * question — the acceptance test that is not run in this building — and a crawler
+ * saw the hierarchy as one-way. The defence group already had this link, wired
+ * by hand; this derives it from the hub data so it cannot drift from it.
+ *
+ * `label` prints the part of the kicker before the middot, which is the same
+ * string the index card and the footer column use for the hub. */
+const HUB_OF_FAMILY = Object.entries(SCENARIO_HUBS).reduce((map, [path, hub]) => {
+  hub.members.forEach((slug) => {
+    map[slug] = { path: `${path}.html`, label: hub.kicker.split('·')[0].trim() };
+  });
+  return map;
+}, {});
 
 function Section({ heading, paras }) {
   return (
@@ -358,6 +377,17 @@ export default function ApplicationFamilyPage({ slug, family }) {
             <a href="/capabilities.html" className="font-bold text-brand-700 hover:underline">
               Line capabilities and equipment
             </a>
+            {HUB_OF_FAMILY[family.slug] && !DEFENCE_FAMILIES.includes(family.slug) ? (
+              <>
+                <span className="text-slate-300">·</span>
+                {/* The hub this family is argued from. The defence group keeps its
+                    own hand-written line below, because on those five the
+                    standards question is what the reader needs next. */}
+                <a href={HUB_OF_FAMILY[family.slug].path} className="font-bold text-brand-700 hover:underline">
+                  {HUB_OF_FAMILY[family.slug].label}
+                </a>
+              </>
+            ) : null}
             {DEFENCE_FAMILIES.includes(family.slug) ? (
               <>
                 <span className="text-slate-300">·</span>
