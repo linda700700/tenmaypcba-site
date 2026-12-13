@@ -327,6 +327,86 @@ export const ROUTE_HEADS = {
     ogDescription:
       'Easy to assemble and hard to prove, because the proof is an image. SoC reflow, board flatness and the parts installers pull — and the tuning that is not done here.',
   },
+  '/applications/pv-inverter': {
+    title: 'Solar Inverter and Microinverter PCBA Assembly | TENMAY',
+    description:
+      'String and microinverter boards: HV isolation held by spacing, slots and coating, heavy copper, X-ray on power joints. 100-1,000 sets. No hipot test here.',
+    ogTitle: 'Solar Inverter and Microinverter Board Assembly — TENMAY',
+    ogDescription:
+      'The isolation barrier is drawn into the board and the array is never connected here. What assembly controls, and the grid-code file that belongs to a laboratory.',
+  },
+  '/applications/heat-pump': {
+    title: 'Heat Pump and Inverter HVAC Control Board PCBA | TENMAY',
+    description:
+      'Compressor drive, control and display boards for outdoor units: heavy copper, selective solder, coating to a masking drawing. 500-5,000 sets. No EMC scan.',
+    ogTitle: 'Heat Pump and Inverter HVAC Board Assembly — TENMAY',
+    ogDescription:
+      'An appliance drive at a higher current, in a box expected to last fifteen years outdoors. Coating, connector seating and the refrigerant circuit that is not here.',
+  },
+  '/applications/robot-mower': {
+    title: 'Robot Lawn Mower PCBA — Main, Blade and Dock | TENMAY',
+    description:
+      'Main, blade-drive and dock boards for sealed outdoor robots: coating to a masking drawing, three motor bridges, X-ray on the power joints. 500-5,000 sets.',
+    ogTitle: 'Robot Lawn Mower Board Assembly — TENMAY',
+    ogDescription:
+      'A sealed robot is not a dry robot. Coating and connector masking, the current path under the blade drive, and the IP testing that belongs to the enclosure.',
+  },
+  '/applications/smart-lock': {
+    title: 'Smart Lock and Access Control Board PCBA | TENMAY',
+    description:
+      'Battery lock boards with BLE or NFC antennas, keypad boards and reader boards. Antenna keep-outs held at coating, 01005 assembly. 1,000-10,000 pcs.',
+    ogTitle: 'Smart Lock and Access Control Board Assembly — TENMAY',
+    ogDescription:
+      'Microamp standby and radio range are both partly decided at assembly and neither is measured here. Residue, keep-outs and the key injection that is not included.',
+  },
+  '/applications/poe-switch': {
+    title: 'PoE Switch Board PCBA — 48 V Port Isolation | TENMAY',
+    description:
+      'Switch and PoE boards: magnetics and creepage repeated per port, controlled-impedance digital sections, heavy-copper power side. 100-1,000 pcs. No traffic test.',
+    ogTitle: 'Network Switch and PoE Board Assembly — TENMAY',
+    ogDescription:
+      'A barrier repeated once per port makes this a drawing-control family. Plus the 48 V thermal path, and the EMC gate that needs a laboratory rather than a bench.',
+  },
+  '/applications/optical-module': {
+    title: 'Optical Transceiver Module PCBA Assembly | TENMAY',
+    description:
+      'Transceiver boards with gold-finger edges, fine-pitch DSP and shield cans. Finger zone held clear of paste, panels supported against bow. 500-5,000 pcs.',
+    ogTitle: 'Optical Transceiver Module Board Assembly — TENMAY',
+    ogDescription:
+      'The connector is a gold finger on the board edge. Edge discipline, thin-board reflow and the honest answer on 800G, wire bonding and bit-error-rate testing.',
+  },
+  '/applications/lidar': {
+    title: 'LiDAR and Depth Sensing Module PCBA Assembly | TENMAY',
+    description:
+      'Ranging boards with a microamp receive chain and a pulsed laser driver: controlled cleaning, masked detector window, X-ray on the driver joints. 100-1,000 sets.',
+    ogTitle: 'LiDAR and Depth Sensing Board Assembly — TENMAY',
+    ogDescription:
+      'A receive chain that works in nanoamps and a driver that switches in nanoseconds, on one assembly. Contamination, voiding and the bench that is not in this building.',
+  },
+  '/applications/smart-meter': {
+    title: 'Smart Meter and Utility Metering Board PCBA | TENMAY',
+    description:
+      'Metrology and comms boards for sealed meters: Kelvin shunt geometry, mains isolation by slot and coating, selective solder on current paths. 1,000-10,000 pcs.',
+    ogTitle: 'Smart Meter and Utility Metering Board Assembly — TENMAY',
+    ogDescription:
+      'A shunt front end that must not drift over fifteen years, in a box nobody opens. Layout held here, accuracy class and MID approval held by the meter maker.',
+  },
+  '/applications/edge-gateway': {
+    title: 'Industrial Edge Gateway Carrier Board PCBA | TENMAY',
+    description:
+      'Carrier boards for computing modules, with board-to-board connectors and isolated IO. Coplanarity held at reflow. 100-1,000 pcs. No functional test.',
+    ogTitle: 'Industrial Edge Gateway Board Assembly — TENMAY',
+    ogDescription:
+      'A carrier for a module designed elsewhere: coplanarity, wide-temperature joints and coating. Why the connector, not the silicon, is the assembly risk on this family.',
+  },
+  '/applications/power-bank': {
+    title: 'Power Bank and USB-C PD Board Assembly | TENMAY',
+    description:
+      'Protection chain, boost converter and USB-C receptacles: anchored shells, controlled fill on the current path, small panels. 1,000-10,000 pcs. No cell testing.',
+    ogTitle: 'Power Bank and USB-C PD Board Assembly — TENMAY',
+    ogDescription:
+      'The simplest board on this site and the one where a joint matters most. Protection-chain joints, flexed USB-C shells and the safety file that is not held here.',
+  },
   '/insights': {
     title: 'PCBA Process Notes and Engineering Insights | TENMAY',
     description:

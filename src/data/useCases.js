@@ -163,6 +163,45 @@ export const SECTORS = [
         basis:
           'No market figure used. The band comes from the order shape and from the BOM: the IGBT, the resonant capacitors and the heatsink decide the cost, and assembly content per board is small.',
       },
+      {
+        id: 'robot-mower',
+        image: '/assets/images/conformal-coating.webp',
+        name: 'Robot Lawn Mower Boards',
+        keyword: 'robot lawn mower PCBA manufacturer',
+        board:
+          'A main board carrying wheel and blade bridges with the navigation electronics, a separate blade-drive board on larger decks, and a dock board with charge contacts and, on many designs, the only mains section in the product.',
+        fit: ['Outdoor coating', 'Three motor bridges', 'Mains section on the dock', 'Sealed connectors'],
+        batch: '500 – 5,000',
+        heat: 'Coating decides, not placement',
+        basis:
+          'No market figure used. The fit rests on the assembly content: a coated board with three current paths and a dock that carries mains, with the IP testing and the cutting test staying with the robot maker.',
+      },
+      {
+        id: 'smart-lock',
+        image: '/assets/images/aoi-inspection.webp',
+        name: 'Smart Lock & Access Control Boards',
+        keyword: 'smart lock PCBA manufacturer',
+        board:
+          'A battery-powered main board with a motor and clutch drive, a secure element under a shield, a BLE or NFC antenna, and a keypad or reader board that has to sit at a fixed distance behind the housing window.',
+        fit: ['Microamp standby', 'Antenna keep-out', '01005 assembly', 'Secure element'],
+        batch: '1,000 – 10,000',
+        heat: 'Small boards, high repetition',
+        basis:
+          'A judged fit rather than market data: a small board that panelises well and repeats in thousands, where the two properties the brand cares about are measured on the brand bench rather than here.',
+      },
+      {
+        id: 'power-bank',
+        image: '/assets/images/final-check-packing.webp',
+        name: 'Power Bank & USB-C PD Boards',
+        keyword: 'power bank PCBA manufacturer',
+        board:
+          'A small board with the protection chain and its MOSFETs, a boost or buck-boost converter, a fuel gauge and one or two USB-C receptacles with through-hole shell anchors.',
+        fit: ['Protection chain', 'USB-C shell anchors', 'Small panels', 'High repetition'],
+        batch: '1,000 – 10,000',
+        heat: 'Most price-compressed family',
+        basis:
+          'No market figure used. The band comes from the order shape: a small board with a handful of high-current parts, where the piece price is set by panel utilization and by how little hand work is left after reflow.',
+      },
     ],
   },
   {
@@ -329,6 +368,84 @@ export const SECTORS = [
         basis:
           'No market figure used. Efficiency, thermals and harmonics are measured on a load this floor does not have, so the fit rests on the assembly content and on a charger maker building cabinets in tens or hundreds.',
       },
+      {
+        id: 'pv-inverter',
+        image: '/assets/images/xray-inspection.webp',
+        name: 'Solar Inverter & Microinverter Boards',
+        keyword: 'solar inverter PCBA manufacturer',
+        board:
+          'Power, control and communications boards for string inverters, or one compressed board in a microinverter: heavy copper with the switching devices on it, a DC bus, current sensing, and an isolation barrier between the string side and everything a hand can reach.',
+        fit: ['HV creepage & slots', 'Heavy copper', 'X-ray on power joints', 'Masked coating'],
+        batch: '100 – 1,000',
+        heat: 'Isolation is the product',
+        basis:
+          'No market figure used. The fit rests on the assembly content and on the honest gap: the barrier is held here by spacing and coating but never hipot-tested, and grid-code approval belongs to a laboratory.',
+      },
+      {
+        id: 'heat-pump',
+        image: '/assets/images/tht-selective-solder.webp',
+        name: 'Heat Pump & Inverter HVAC Boards',
+        keyword: 'heat pump control board PCBA manufacturer',
+        board:
+          'A compressor drive board with a three-phase bridge, DC bus and gate drive, a control board with the sensor front end for thermistors and pressure transducers on long harnesses, and a display board the homeowner touches.',
+        fit: ['Compressor bridge', 'Selective THT solder', 'Outdoor coating', 'Long-harness front end'],
+        batch: '500 – 5,000',
+        heat: 'Appliance drive, larger current',
+        basis:
+          'No market figure used. Electrically this is the appliance drive already on this floor; the fit is judged on the assembly and on the fact that the refrigerant side and the EMC gate are not here.',
+      },
+      {
+        id: 'poe-switch',
+        image: '/assets/images/hero-line-aisle.webp',
+        name: 'Network Switch & PoE Boards',
+        keyword: 'network switch PoE PCBA manufacturer',
+        board:
+          'A controlled-impedance switch board with a PHY, magnetics and clamp parts repeated once per port, a hot-swap controller and sense resistor per port, and a 48 V bus that has to stay clear of anything a hand can touch.',
+        fit: ['Per-port isolation', 'Controlled impedance', 'Heavy copper power side', 'Shield cans'],
+        batch: '100 – 1,000',
+        heat: 'Repetition is the risk',
+        basis:
+          'A judged fit rather than market data: the board is ordinary high-speed work with a power supply beside it, and the barrier is a drawing-control problem repeated per port rather than a fine-pitch one.',
+      },
+      {
+        id: 'smart-meter',
+        image: '/assets/images/feeder-kitting.webp',
+        name: 'Smart Meter & Utility Metering Boards',
+        keyword: 'smart meter PCBA manufacturer',
+        board:
+          'A metrology board with a shunt or current transformer and a Kelvin connection to it, an isolated supply, a metering IC and a real-time clock, plus a communications board carrying whichever PLC, radio or cellular module the utility specified.',
+        fit: ['Kelvin shunt geometry', 'Mains isolation slot', 'Selective solder', 'Long-life coating'],
+        batch: '1,000 – 10,000',
+        heat: 'Long runs, sealed boxes',
+        basis:
+          'No market figure used. The band follows the order shape of a utility program, and the fit stops at the board: the accuracy class, the MID file and the protocol conformance are held by the meter maker.',
+      },
+      {
+        id: 'edge-gateway',
+        image: '/assets/images/aoi-inspection.webp',
+        name: 'Industrial Edge Gateway Carrier Boards',
+        keyword: 'industrial edge gateway PCBA manufacturer',
+        board:
+          'A carrier board for a computing module on fine-pitch board-to-board connectors, with a power tree, isolated inputs and outputs, and a row of terminal blocks or a cage, mounted on DIN rail in a metal or polycarbonate housing.',
+        fit: ['Module coplanarity', 'Isolated IO', 'Wide-temperature joints', 'DIN-rail builds'],
+        batch: '100 – 1,000',
+        heat: 'Pilot then slow ramp',
+        basis:
+          'A judged fit rather than market data: low component density, a connector that decides the product, and an order shape of a hundred-unit pilot followed by a slow installed-base ramp.',
+      },
+      {
+        id: 'lidar',
+        image: '/assets/images/xray-inspection.webp',
+        name: 'LiDAR & Depth-Sensing Boards',
+        keyword: 'lidar module PCBA manufacturer',
+        board:
+          'A receive board carrying the photodiode, its transimpedance amplifier and comparator, a laser-driver board switching in nanoseconds, and a main board with the processing and the interface.',
+        fit: ['Microamp receive chain', 'Controlled cleaning', 'Masked detector window', 'X-ray on driver joints'],
+        batch: '100 – 1,000',
+        heat: 'Noise floor is the yield',
+        basis:
+          'A judged fit rather than market data: two opposite electrical problems on one assembly, where contamination and voiding decide the outcome and every optical measurement happens elsewhere.',
+      },
     ],
   },
   {
@@ -489,7 +606,7 @@ export const SECTORS = [
     imageAlt: 'Patient monitor with the case opened, showing the acquisition board and its sensor connectors',
     imageCase: 'medical',
     blurb:
-      'What these three share is the order shape rather than the market: a few hundred boards, a documentation trail somebody may audit, and a buyer who owns the validation. ISO 9001 is held. ISO 13485 and any carrier qualification are not, so a program that needs them is named here rather than discovered in an audit.',
+      'What these four share is the order shape rather than the market: a few hundred boards, a documentation trail somebody may audit, and a buyer who owns the validation. ISO 9001 is held. ISO 13485 and any carrier qualification are not, so a program that needs them is named here rather than discovered in an audit.',
     cases: [
       {
         id: 'medical',
@@ -529,6 +646,19 @@ export const SECTORS = [
         heat: 'Revision-heavy',
         basis:
           'A judged fit rather than market data: instruments are the classic high-mix, low-volume board set, which is the shape this floor is organized around.',
+      },
+      {
+        id: 'optical-module',
+        image: '/assets/images/aoi-inspection.webp',
+        name: 'Optical Transceiver Module Boards',
+        keyword: 'optical transceiver module PCBA manufacturer',
+        board:
+          'A small rigid board with a gold-finger edge at one end, a DSP or clock-recovery device on a fine-pitch BGA with 01005 support parts, and a flex or pad interface where the optical sub-assembly attaches.',
+        fit: ['Gold-finger edge', 'Fine-pitch DSP', 'Shield cans', 'Thin-board reflow'],
+        batch: '500 – 5,000',
+        heat: 'Edge discipline, not density',
+        basis:
+          'No market figure used. The fit rests on the board work and on the honest boundary: no optics, no wire bond and no bit-error-rate test, so module yield stays with the module maker.',
       },
     ],
   },

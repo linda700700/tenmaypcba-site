@@ -3000,6 +3000,795 @@ export const FAMILIES = {
     ],
   },
 
+  /* The demand group. Ten families added for the segments that arrive with a
+   * specification already written and a search already typed: solar inverters,
+   * heat pumps, outdoor robots, locks, network hardware, optics, ranging,
+   * metering, gateways and battery packs. Each one is a board shape this floor
+   * already builds for a different end product, so the honest page here is the
+   * process answer and the list of everything the segment needs that is not in
+   * this building. No growth number is used on any of them: none is cited from a
+   * published source, and the site does not carry market figures it has not read. */
+
+  'pv-inverter': {
+    slug: 'pv-inverter',
+    name: 'Solar Inverter and Microinverter',
+    cardName: 'Solar Inverter',
+    keyword: 'solar inverter PCBA manufacturer',
+    image: '/assets/images/xray-inspection.webp',
+    imageAlt: 'Grey X-ray image of a BGA array on the inspection workstation',
+    scene: {
+      image: '/assets/images/hero-line-aisle.webp',
+      imageAlt: 'Aisle view down three inline SMT placement machines with feeder carts',
+      caption:
+        'On this floor: an inverter power board runs on the same lines as drive and storage work, and the station that matters most for it is the X-ray bench, where the joint under a switching device is read as a void percentage rather than a pass or fail. The array and the grid are never connected here.',
+    },
+    h1: 'Solar inverter boards: the isolation barrier is drawn into the board, and the array is never connected here',
+    lede:
+      'A string inverter is a power board with a control board bolted beside it, and a microinverter compresses both into a housing the size of a paperback. What decides whether either survives is not the placement: it is the creepage distance between the DC side and everything a hand can reach, and the voiding under the switching devices that the heat has to cross. Both are decided on this floor, and neither is proven here.',
+    facts: [
+      ['Boards per unit', '2 – 4 (power, control, comms)'],
+      ['Typical batch', '100 – 1,000 sets'],
+      ['Characteristic', 'High-voltage isolation, heavy copper'],
+      ['Standard build', '3 working days from kitted parts'],
+    ],
+    sections: [
+      {
+        heading: 'The isolation barrier is a spacing rule before it is a component',
+        paras: [
+          'A grid-tied inverter puts a PV string at up to a thousand volts on one side, and a person, a housing and a communications port on the other. The barrier between them is built from three things: distance through air, distance across the board surface, and the slot or cut-out that replaces surface distance when the layout runs out of room. All three are physical properties of the assembly, so the drawing that specifies them and the assembler that holds them are the same requirement.',
+          'The failure mode is quiet. Coating sprayed across a surface gap raises what that gap can hold, but a coating that does not wet a sharp copper edge, or that pulls back from a fillet, leaves the gap as it was while the drawing says otherwise. That is why coating on this family is sprayed to a masking drawing agreed at DFM, with the masked areas named, rather than applied as a blanket protection step.',
+          'None of it is measured here. There is no hipot and no insulation-resistance station on this floor, so the barrier leaves as a process that was held rather than a barrier that was proven. If your qualification plan calls for a dielectric test on every unit, that station belongs in your end-of-line, not in the assembly quote.',
+        ],
+      },
+      {
+        heading: 'Heavy copper on a large board is a thermal problem before it is a placement problem',
+        paras: [
+          'The power section is heavy copper, sparse, and carries devices that have to be soldered with as little voiding as the paste and the profile can produce. Voiding under a MOSFET or an IGBT is not a cosmetic finding: it is a thermal resistance added in series with the one the heatsink was chosen for, and it shows up as a hot device in year two rather than a failed board at the station.',
+          'The other half of the same problem is the board itself. An inverter power board is large and asymmetric in copper, so it bows through reflow, and a board that bows does not sit flat on a cold plate or a heatsink. The panel drawing carries more of that outcome than the placement program does: where copper is added for balance, where the board is supported through the oven, where the break-away tabs sit.',
+          'Where a design mixes surface-mount devices with through-hole terminals and bus bars, the order of operations decides the result. Reflow first, then selective or hand solder on the terminals, then coating. Doing the through-hole work before the paste print is how a heavy board ends up reworked at the end of the line instead of at the start of it.',
+        ],
+      },
+      {
+        heading: 'What is not measured: the array, the grid, the efficiency, the standard',
+        paras: [
+          'There is no PV source and no grid simulator in this building. Maximum power point tracking, anti-islanding behavior, total harmonic distortion, efficiency at part load and the response to a grid fault are all established on your bench with a real array or an emulator. The board that leaves here is a verified assembly with a lot record.',
+          'The standards that decide whether an inverter may be connected are not held here either: no UL 1741 or IEEE 1547 for North America, no EN 50549 or VDE-AR-N 4105 for Europe, no IEC 62109 safety certification, and no EMC pre-compliance scan. Those are laboratory results on the finished product, and nothing on this page should be read as a claim to them.',
+          'A microinverter housing brings a further set that belongs to the enclosure: ingress protection, a potted or encapsulated assembly, thermal soak under a roof, salt fog and UV ageing of a unit that lives outdoors for twenty years. This floor coats and does not pot, and it runs none of those tests.',
+        ],
+      },
+    ],
+    limits: {
+      heading: 'Where this floor is the wrong shop for a solar program',
+      items: [
+        'Any dielectric-strength, insulation-resistance or hipot test on the finished board — there is no such station here.',
+        'Potting, encapsulation or a fully sealed microinverter assembly; conformal coating is the only protection applied on this floor.',
+        'Grid-code, safety or EMC certification, and the efficiency or harmonic measurements those standards are written around.',
+        'Programs well above a few thousand sets a year, where the buyer already has a line with in-circuit test at every station.',
+        'Any expectation that the assembler proves the inverter works with a string or a grid connected to it.',
+      ],
+    },
+    faq: [
+      {
+        q: 'Can you hipot or insulation-test the boards?',
+        a: 'No. There is no dielectric-strength or insulation-resistance station on this floor, so the isolation barrier leaves as a held process rather than a tested one. If your plan needs that test on every unit, it belongs in your end-of-line.',
+      },
+      {
+        q: 'Do you pot or encapsulate a microinverter board?',
+        a: 'No. Conformal coating is applied in-house to an agreed masking drawing. Potting and encapsulation are done on the enclosure side, and a design that needs them is a different process from the one on this floor.',
+      },
+      {
+        q: 'Which boards in an inverter can you build?',
+        a: 'The power board, the control board and the communications board, as separate part numbers or as one set. Boards run to 800 × 480 mm, heavy copper is routine, and the line holds 0.30 mm pitch and 01005 where the control section needs them.',
+      },
+      {
+        q: 'What batch size fits?',
+        a: 'One hundred to one thousand sets, with fifty as the minimum. Below that the setup and the stencil dominate the piece price; above it, the buyer is usually comparing against a plant that tests electrically on the line, which this floor does not do.',
+      },
+    ],
+  },
+
+  'heat-pump': {
+    slug: 'heat-pump',
+    name: 'Heat Pump and Inverter HVAC',
+    cardName: 'Heat Pump & Inverter HVAC',
+    keyword: 'heat pump control board PCBA manufacturer',
+    image: '/assets/images/tht-selective-solder.webp',
+    imageAlt: 'Through-hole and selective soldering bench with boards waiting',
+    scene: {
+      image: '/assets/images/conformal-coating.webp',
+      imageAlt: 'Conformal coating bench with a board on a tilting fixture and spray gun',
+      caption:
+        'On this floor: the compressor drive board and the control board are coated here before they go into an outdoor unit, and the masking drawing is agreed at DFM rather than decided at the bench. The refrigerant circuit that the board is meant to control does not exist in this building.',
+    },
+    h1: 'Heat pump boards: an appliance drive at a higher current, in a box expected to last fifteen years outdoors',
+    lede:
+      'A heat pump is a compressor drive, a control board that manages a refrigerant circuit, and a display the homeowner touches. The drive has the same electrical shape as the appliance inverters this floor already builds; what changes is the current per device, the ambient the board sits in, and the length of time the unit is expected to last. The refrigerant side is not on this floor and no page here suggests it is.',
+    facts: [
+      ['Boards per unit', '3 – 4 (drive, control, display)'],
+      ['Typical batch', '500 – 5,000 sets'],
+      ['Characteristic', 'Compressor drive, wide ambient range'],
+      ['Standard build', '3 working days from kitted parts'],
+    ],
+    sections: [
+      {
+        heading: 'The drive board is an appliance inverter at a different current',
+        paras: [
+          'An inverter compressor is driven by a three-phase bridge, a DC bus, a shunt or a current sensor, and a gate driver with its own isolated supply. Electrically that is the appliance drive this floor already builds for induction and fan work. The difference is current per device and the size of the heatsink, and both move the yield question away from placement and onto the joint under the device and the flatness of the board against the heatsink.',
+          'Gate drive is where a design gets fragile in assembly. The driver and its resistors sit close to the bridge, often on a narrow neck of copper, and a little solder wicking or a shifted part changes switching behavior without changing how the joint looks under AOI. That is a DFM conversation about spacing and stencil apertures, not an inspection catch.',
+          'Where a design puts bridge and control on one board, the split still matters for the quote: the power section wants heavy copper and selective solder on the terminals, the control section wants fine pitch and 01005. One board carrying both is quoted as one build with two profiles, and the process order is agreed at DFM rather than discovered in the first lot.',
+        ],
+      },
+      {
+        heading: 'A board in an outdoor unit is a coating and connector decision',
+        paras: [
+          'A board in an outdoor unit sees condensation, an ambient range that runs from a cold night to a hot afternoon, and vibration from a compressor. Coating is the usual answer and it is applied here to a masking drawing: connectors, pressure ports and any test pad that has to stay clean are named before the spray rather than masked afterwards.',
+          'The connectors are the other half. A harness that leaves the board for a fan, a reversing valve or a thermistor is a mechanical load on a solder joint, and a connector that is not seated on its locating pegs during reflow sits at an angle and loads its pins for the life of the unit. Assembly controls that by seating and by inspection at the station, and it is one of the few things a buyer can ask to see in the lot record.',
+          'Long harness runs also make the analog front end a layout problem rather than a component problem. An NTC or a pressure transducer on a two-metre cable brings noise and surge onto the board, so the divider, the filter and any transient device have to survive the routing rather than the datasheet. Assembly holds the spacing those parts specify; proving them needs the real transducer on a bench.',
+        ],
+      },
+      {
+        heading: 'What is not measured: the refrigerant circuit, the COP, the EMC, the safety file',
+        paras: [
+          'There is no refrigerant loop, no compressor and no calorimeter in this building. Capacity, coefficient of performance, defrost behavior, the superheat control loop and the low-ambient heating curve are established on your bench and at the test house. Nothing here runs a compressor.',
+          'No EMC pre-compliance or compliance scan is performed. A compressor drive is one of the harder EMC subjects there is — a variable-frequency source, a long motor cable, and a metal cabinet that has to behave as a shield — and it is not something an assembler can clear for the unit maker.',
+          'The safety route belongs to the appliance: no CE, UL, IEC 60335 or refrigerant-safety approval is held here, and there is no IP, leak or housing test on this floor. Where a program needs those, they sit with the unit maker and the test laboratory.',
+        ],
+      },
+    ],
+    limits: {
+      heading: 'Where this floor is the wrong shop for a heat pump program',
+      items: [
+        'Any test with a compressor, a refrigerant circuit or a calorimeter attached.',
+        'EMC pre-compliance or compliance testing; there is no scan of any kind on this floor.',
+        'Potting or full encapsulation of an outdoor board — coating is applied here, potting is not.',
+        'IP, leak, salt-fog or long-term humidity testing of the unit or the housing.',
+        'Programs that need the assembler to hold CE, UL or IEC 60335 approval on the appliance.',
+      ],
+    },
+    faq: [
+      {
+        q: 'Can you test the board with a compressor?',
+        a: 'No. There is no compressor, no refrigerant circuit and no load bank here. The drive leaves as a verified assembly, and capacity, coefficient of performance and defrost behavior are established on your bench.',
+      },
+      {
+        q: 'Is the outdoor board potted?',
+        a: 'Coated, not potted. Conformal coating is applied in-house to an agreed masking drawing with the connectors and sensor ports named; potting and encapsulation belong to the enclosure side.',
+      },
+      {
+        q: 'Which boards do you build for a heat pump?',
+        a: 'The compressor drive board, the control board with the sensor front end, and the display board. Boards to 800 × 480 mm, heavy copper and selective solder on the terminals, 01005 and 0.30 mm pitch where the control section needs them.',
+      },
+      {
+        q: 'What batch size fits?',
+        a: 'Five hundred to five thousand sets, with fifty as the minimum. A program usually starts at a few hundred units for a field trial, and the same stencil and program carry the ramp without a new setup.',
+      },
+    ],
+  },
+
+  'robot-mower': {
+    slug: 'robot-mower',
+    name: 'Robot Lawn Mower',
+    cardName: 'Robot Mower',
+    keyword: 'robot lawn mower PCBA manufacturer',
+    image: '/assets/images/conformal-coating.webp',
+    imageAlt: 'Conformal coating bench with a board on a tilting fixture and spray gun',
+    scene: {
+      image: '/assets/images/final-check-packing.webp',
+      imageAlt: 'Assembled units and boards being packed at the final check bench',
+      caption:
+        'On this floor: the main board and the deck board are coated here and checked against the drawing before packing, which is the last point at which anyone can see the coating. Whether the robot survives a season in a garden is decided later, by the housing and the gaskets, not by this bench.',
+    },
+    h1: 'Robot mower boards: a sealed box that still gets damp inside, with three motor bridges in it',
+    lede:
+      'An outdoor robot carries a main board with the compute and the sensors, one or two blade drives, and a charging board in the dock. Every one of them lives in a housing expected to keep water out for years, and every one of them is judged by what happens after a season in a garden rather than by what happens at the station.',
+    facts: [
+      ['Boards per unit', '3 – 5 (main, blade drive, dock)'],
+      ['Typical batch', '500 – 5,000 sets'],
+      ['Characteristic', 'Sealed outdoor unit, three motor bridges'],
+      ['Standard build', '3 working days from kitted parts'],
+    ],
+    sections: [
+      {
+        heading: 'The housing keeps water out; the board has to survive the air that gets in anyway',
+        paras: [
+          'A sealed robot is not a dry robot. Temperature swings pull moist air past a gasket or through a breathable vent, and the condensation lands on the coldest surface, which is often the board. That is why coating is specified on this family even where the enclosure is rated, and it is applied here to a masking drawing that names the connectors, the pressure port and any antenna keep-out.',
+          'Water is not the only ingress. Grass, dust and the fine grit that comes off a blade are abrasive, and slightly conductive once wet, and they collect around connector bodies and under shields. A coating that does not reach the base of a connector leaves a path, and that path is the one that corrodes first.',
+          'The dependency is worth stating plainly: the board can be coated correctly and the robot can still fail on a connector seal or a housing joint. Those belong to the enclosure maker, and no amount of process control on this floor substitutes for them.',
+        ],
+      },
+      {
+        heading: 'Three motor bridges and a dock: the current path is the assembly problem',
+        paras: [
+          'A mower drives two wheels and at least one blade, so the main board may carry two small bridges plus a larger blade drive, or the blade drive is a board of its own. Blade motors pull the largest current in the product and they pull it intermittently, which is a thermal-cycling load on the joints under the power devices rather than a steady one.',
+          'The dock is a second board with its own problem: charge contacts, a current-limited supply, and often the only place in the product where mains is present. The distance between the mains side and the low-voltage side is set on that board, and it is held here by spacing and slot design as on any power supply. No hipot or insulation test is run here.',
+          'Battery contact sets and blade connectors are through-hole or press-in parts carrying the full current. Selective solder and hand solder are both used on this floor, the fill is specified on the drawing, and X-ray is available where voiding matters. That is a process commitment, not a proof about the finished robot.',
+        ],
+      },
+      {
+        heading: 'What is not measured: cutting, navigation, position, ingress',
+        paras: [
+          'Nothing here cuts grass. Blade torque, cutting behavior on wet grass, the acoustic signature and the vibration signature of a running machine are product-level measurements made on a lawn with the real deck attached.',
+          'Navigation is not measured either. RTK position accuracy, the behavior of a vision or ranging stack, the boundary wire or the virtual map are established by the robot maker with the sensors and firmware in place. Device programming from your image is done here; the function of that image is not exercised.',
+          'The standards that matter for an outdoor robot are outside this floor as well: no IP testing, no drop or tumbling test, no EMC scan, no IEC 60335 or UL 1447 approval, and no functional-safety assessment of the blade stop. A board that passed inspection has been through none of them.',
+        ],
+      },
+    ],
+    limits: {
+      heading: 'Where this floor is the wrong shop for a robot mower program',
+      items: [
+        'IP, water-jet, immersion or long-term humidity testing of the robot, the deck or the dock.',
+        'Potting or full encapsulation; conformal coating is the only protection applied on this floor.',
+        'Cutting, torque, acoustic or vibration testing with a blade and a motor attached.',
+        'Navigation, RTK position accuracy, or any test of the sensor stack and its firmware.',
+        'EMC, safety or functional-safety certification of the appliance, including the blade-stop assessment.',
+      ],
+    },
+    faq: [
+      {
+        q: 'Can you test the robot with a blade running?',
+        a: 'No. There is no blade, no motor and no lawn here. Blade torque, cutting behavior and vibration are measured by the robot maker on the finished machine.',
+      },
+      {
+        q: 'Do you pot the main board?',
+        a: 'No. Coating only, applied in-house to an agreed masking drawing, with the connectors, the pressure port and any antenna keep-out masked before the spray.',
+      },
+      {
+        q: 'The dock board carries mains — can you hipot it?',
+        a: 'The isolation distance is held here by spacing, slots and coating, but there is no hipot or insulation-resistance station on this floor. That test belongs in your end-of-line on the finished dock.',
+      },
+      {
+        q: 'What batch size fits?',
+        a: 'Five hundred to five thousand sets, with fifty as the minimum. A field-trial batch of a few hundred units and the production ramp run on the same stencil and program.',
+      },
+    ],
+  },
+
+  'smart-lock': {
+    slug: 'smart-lock',
+    name: 'Smart Locks and Access Control',
+    cardName: 'Smart Locks & Access Control',
+    keyword: 'smart lock PCBA manufacturer',
+    image: '/assets/images/aoi-inspection.webp',
+    imageAlt: 'Operator reviewing an AOI result on screen at the inspection bench',
+    scene: {
+      image: '/assets/images/feeder-kitting.webp',
+      imageAlt: 'Hands loading a reel of 0402 resistors into a feeder cart',
+      caption:
+        'On this floor: a lock board is a small, ordinary surface-mount build, and the parts that decide it are the ones nobody photographs — a reel of 0402s loaded correctly, a board cleaned rather than left, a coating masked where the antenna sits. Standby current and radio range are both decided partly here and measured somewhere else.',
+    },
+    h1: 'Smart lock boards: a board that has to draw almost nothing while it sleeps, in a product that must open first time',
+    lede:
+      'A smart lock is a battery, a motor with a clutch, a keypad, a radio and a secure element, and it has to sit for a year on four cells and then work first time in the rain. The board is small and the process is ordinary; what makes this family difficult is that the two properties the buyer cares about, standby current and radio range, are both influenced by assembly and neither is measured on this floor.',
+    facts: [
+      ['Boards per unit', '1 – 2 (main, keypad)'],
+      ['Typical batch', '1,000 – 10,000 pcs'],
+      ['Characteristic', 'Battery powered, microamp standby'],
+      ['Standard build', '3 working days from kitted parts'],
+    ],
+    sections: [
+      {
+        heading: 'Standby current is set by what is left on the board, not only by the firmware',
+        paras: [
+          'A lock spends almost all of its life asleep, so the current that matters is measured in microamps, and the part that fails is rarely the obvious one. Flux residue, a coating that is thin enough to conduct slightly, a solder ball under a shield, moisture along a connector body: each is a parallel path that did not exist in the schematic, and each is either created or prevented at assembly.',
+          'That makes the cleaning and coating decisions matter more here than on a board that runs from mains. A no-clean process is normal on this floor, and it depends on the paste and the profile behaving as specified. Where a design has high-impedance nodes or a battery-life claim to defend, the answer is an agreed cleaning step and a coated board rather than an assumption about what no-clean leaves behind.',
+          'None of it is verified here. Microamp sleep current is measured on your bench with the firmware in place, over temperature, over weeks. This floor can hold a process that gives you a board without residue; it cannot tell you what the lock draws in month nine.',
+        ],
+      },
+      {
+        heading: 'The antenna is on the board, and the housing detunes it',
+        paras: [
+          'A BLE or NFC antenna in a metal lock is a printed trace on the board, a flex, or a chip antenna, and all three are sensitive to what sits next to them. The board has to arrive with the keep-out respected: no coating, no shield, no added copper pour for balance. That is a DFM item and a masking item, not a layout opinion expressed after the first lot.',
+          'The second wireless part is the reader, and its problem is mechanical. A capacitive keypad under a plastic window is a board-to-housing spacing question, and an NFC coil expected to read a phone at two centimetres needs the distance to the housing controlled the same way. Assembly holds flatness and spacing; the tuning is done with the real housing in front of it.',
+          'Shielding, where a design uses it, adds its own risk: a can that is clipped over a radio section can sit 0.2 mm high and still look placed, and the failure shows up as reduced range rather than as a fault. Seating is checked at the station by eye and by fixture. There is no RF test here that would catch it electrically.',
+        ],
+      },
+      {
+        heading: 'What is not measured: battery life, cycles, ingress, the security file',
+        paras: [
+          'There is no battery-life test, no cycle rig and no environmental chamber. Years of standby, thousands of lock and unlock cycles, motor stall against a stiff deadbolt, and operation at minus twenty degrees are all established by the lock maker with the finished product in hand.',
+          'No security evaluation is performed or implied. A secure element is placed and soldered; key injection, key storage, tamper response and the attack testing that goes with them are outside a standard build and are agreed per program in writing. No ANSI/BHMA, EN 15684, SKG or equivalent approval is held here, and no penetration test is done.',
+          'Ingress is the enclosure job as well: no IP testing, no salt fog, no UV ageing, no drop test. A coated board inside a housing that leaks is a coated board that will corrode, and the two halves of that sentence belong to two different suppliers.',
+        ],
+      },
+    ],
+    limits: {
+      heading: 'Where this floor is the wrong shop for a lock or access-control program',
+      items: [
+        'Battery-life measurement, sleep-current characterisation over temperature, or any long-term standby test.',
+        'Motor, clutch or deadbolt cycle testing, and stall or jam behavior against a real mechanism.',
+        'Secure-element key injection, key management, tamper-response validation and any security certification or penetration test.',
+        'RF characterisation, antenna tuning, range testing, or certification of the radio module in the housing.',
+        'IP, salt-fog, UV and drop testing of the lock body, and any potting or overmoulding of the board.',
+      ],
+    },
+    faq: [
+      {
+        q: 'Do you inject keys or program the secure element?',
+        a: 'Not as part of a standard build. Device programming from your image is done here, but key injection, key storage and tamper-response validation are agreed per program in writing and are not implied by a quote for assembly.',
+      },
+      {
+        q: 'Can you measure how long the battery lasts?',
+        a: 'No. Sleep current, wake behavior and battery life are measured by the lock maker with the firmware running over weeks at temperature. This floor can commit to a residue-free, coated board and to the keep-outs your antenna needs.',
+      },
+      {
+        q: 'Will the radio still work once it is in the housing?',
+        a: 'That is established with the real housing. What is held here is the antenna keep-out, the absence of coating or shield over the antenna, and the board flatness that sets the spacing to the window.',
+      },
+      {
+        q: 'What batch size fits?',
+        a: 'One thousand to ten thousand pieces, with fifty as the minimum. Small boards panelise well here, so the setup cost per piece drops quickly once the panel is agreed.',
+      },
+    ],
+  },
+
+  'poe-switch': {
+    slug: 'poe-switch',
+    name: 'Network Switch and PoE Boards',
+    cardName: 'Network Switch & PoE',
+    keyword: 'network switch PoE PCBA manufacturer',
+    image: '/assets/images/hero-line-aisle.webp',
+    imageAlt: 'Aisle view down three inline SMT placement machines with feeder carts',
+    scene: {
+      image: '/assets/images/xray-inspection.webp',
+      imageAlt: 'Grey X-ray image of a BGA array on the inspection workstation',
+      caption:
+        'On this floor: a switch board runs the same lines as telecom and industrial work, and the joints that get radiographed are the ones under the PHY, the hot-swap devices and the magnetics. No port on this floor ever carries a packet, and no cable is ever plugged into a board built here.',
+    },
+    h1: 'Switch and PoE boards: forty-eight volts on every port, and an isolation barrier repeated once per port',
+    lede:
+      'A PoE switch board is a controlled-impedance digital board with a power supply bolted onto it: magnetics per port, a hot-swap controller and a sense resistor per port, and a 48 V bus that has to stay away from everything a hand can reach. The board is not exotic. It is repetitive, and repetition is what makes a layout or a stencil error expensive here.',
+    facts: [
+      ['Boards per unit', '1 – 2 (switch, PoE)'],
+      ['Typical batch', '100 – 1,000 pcs'],
+      ['Characteristic', '48 V isolation, controlled impedance'],
+      ['Standard build', '3 working days from kitted parts'],
+    ],
+    sections: [
+      {
+        heading: 'The isolation barrier is repeated once per port',
+        paras: [
+          'Every port has its own transformer, its own creepage gap beneath it, and its own pair of clamp components, so a mistake in the barrier is not one defect but as many defects as there are ports. Slots under the magnetics, the distance from the RJ45 shield to the PHY side, and the treatment of the cable shield have to be identical across the board, which makes this a drawing-control family rather than a fine-pitch one.',
+          'Where the design puts PoE power and data on the same connector, the shield and the center taps are the parts that get touched during assembly. A hand-soldered or reworked joint there is a barrier weakness that passes every appearance check, which is why selective solder and a documented fill are preferred to touch-up on this board.',
+          'No dielectric test is run here. Isolation is held as geometry and process, and the proof, where proof is needed, is a hipot at your end-of-line on every unit or on a sample agreed with the laboratory.',
+        ],
+      },
+      {
+        heading: 'Controlled impedance and forty-eight volts on the same board',
+        paras: [
+          'The digital side is ordinary high-speed work: differential pairs to the PHY, a reference plane that has to stay continuous beneath them, and a stackup that the bare-board house builds to a stated impedance. Assembly does not create that impedance and can destroy it — coating over a pair, a shield can grounding where the drawing did not intend, a rework patch that cuts a return path.',
+          'The power side is a thermal question. A hot-swap MOSFET and a sense resistor per port dissipate in a small area, and the copper carrying that current has to be wide enough and continuous enough to move heat into the board rather than into the joint. Heavy copper, thermal reliefs that are too generous and vias that are too few are the same failure seen late.',
+          'Cooling in a desktop or rack switch is forced air across a case, so board temperature depends on the enclosure and the fan curve. That makes the thermal design a joint decision between board copper and airflow, and nothing on this floor measures either. What this floor holds is the copper, the voiding under the power devices and the fill in the joints that the design assumes.',
+        ],
+      },
+      {
+        heading: 'What is not measured: traffic, PoE load, EMC, carrier qualification',
+        paras: [
+          'There is no traffic test and no PoE load. Throughput, packet loss, latency, the behavior of the magnetics at the end of a long cable, and the negotiation between a controller and a powered device are established with real ports and a real PD. Device programming from your image is done here; the function of that image is not exercised.',
+          'No EMC pre-compliance or compliance scan is performed, and no surge, burst or ESD test. For a product with twenty-four external cables attached, that is the gate that decides whether it ships, and it needs a laboratory rather than a bench.',
+          'No carrier, NEBS or safety approval is held: no UL 62368 file, no NEBS level, no operator acceptance. Those belong to the equipment maker, and nothing on this page should be read as a claim to them.',
+        ],
+      },
+    ],
+    limits: {
+      heading: 'Where this floor is the wrong shop for a switch or PoE program',
+      items: [
+        'Dielectric-strength, insulation-resistance or hipot testing of the port barriers; there is no such station here.',
+        'Traffic, throughput, latency or PoE load and negotiation testing with real ports and powered devices.',
+        'EMC, surge, burst and ESD testing, and any compliance report for the finished unit.',
+        'NEBS, carrier or UL 62368 qualification, and interoperability work in a live switch port.',
+        'Programs that need the assembler to qualify the magnetics or the cable behavior, which is a component and system question.',
+      ],
+    },
+    faq: [
+      {
+        q: 'Can you hipot the port isolation?',
+        a: 'No. Isolation is held here by spacing, slots and process control, but there is no dielectric-strength or insulation-resistance station on this floor. That test belongs in your end-of-line or at the laboratory.',
+      },
+      {
+        q: 'Do you test the ports with real traffic?',
+        a: 'No. There is no traffic generator, no PoE load and no powered device here. Programming from your image is done; the function of the image and the behavior of the ports are verified on your bench.',
+      },
+      {
+        q: 'Can you build a board with heavy copper and controlled impedance together?',
+        a: 'Yes, within the process envelope: boards to 800 × 480 mm, heavy copper on the power section, controlled-impedance digital sections to the bare-board house stackup, and 01005 with 0.30 mm pitch where the PHY periphery needs it.',
+      },
+      {
+        q: 'What batch size fits?',
+        a: 'One hundred to one thousand pieces, with fifty as the minimum. Networking programs usually start at a pilot of a few hundred units, and the same stencil and program carry the ramp.',
+      },
+    ],
+  },
+
+  'optical-module': {
+    slug: 'optical-module',
+    name: 'Optical Transceiver Modules',
+    cardName: 'Optical Transceivers',
+    keyword: 'optical transceiver module PCBA manufacturer',
+    image: '/assets/images/aoi-inspection.webp',
+    imageAlt: 'Operator reviewing an AOI result on screen at the inspection bench',
+    scene: {
+      image: '/assets/images/tht-selective-solder.webp',
+      imageAlt: 'Through-hole and selective soldering bench with boards waiting',
+      caption:
+        'On this floor: a module board leaves as a small, dense assembly with a gold-finger edge and, in most designs, a can over the digital section. Nothing on this floor couples light into it, and no bit error rate is ever measured here.',
+    },
+    h1: 'Optical module boards: the connector is a gold finger on the board edge, and no bit error rate is measured here',
+    lede:
+      'A pluggable optical module is a small rigid board with a gold-finger edge at one end, a DSP and its support in the middle, and a flex or a set of pads at the other end where the optical sub-assembly attaches. The assembly is dense and the tolerances are tight, but the step that decides whether the module works — aligning an optical path and measuring what comes out of it — happens somewhere else entirely.',
+    facts: [
+      ['Boards per unit', '1 – 2 boards, plus flex'],
+      ['Typical batch', '500 – 5,000 pcs'],
+      ['Characteristic', 'Gold-finger edge, fine pitch, shield cans'],
+      ['Standard build', '3 working days from kitted parts'],
+    ],
+    sections: [
+      {
+        heading: 'The gold finger is the connector, and it is made at the board edge',
+        paras: [
+          'The edge of the module is the mating interface: plated fingers at a defined pitch, a chamfer that lets the module seat in a cage without lifting a finger, and a mask and copper arrangement that keeps the fingers coplanar. Reflow, routing and depanelling all put stress on that edge, and a finger that is nicked, lifted or bridged is a module that fails in a port rather than on a bench.',
+          'Wicking is the specific risk. Paste that runs onto the finger area during reflow cannot be cleaned off without damaging the plating, so the stencil and the mask have to keep that zone clear and the edge cut has to be clean. That is a drawing and panel decision taken before anything is built, and it is the first thing worth agreeing on this family.',
+          'The module body is metal and the board is screwed or clipped into it, so flatness matters beyond the usual. A board that bows does not sit flat in a cage, and contact pressure becomes uneven across the row of fingers. Panel support through the oven and copper balance carry that, not inspection.',
+        ],
+      },
+      {
+        heading: 'Dense digital work on a small board, with a can on top of it',
+        paras: [
+          'The DSP or the clock and data recovery device sits on a fine-pitch BGA with a small number of support parts around it, often 01005, and that section may sit under a can. The board is small and the copper is thin, so the thermal mass is low and the reflow window is narrow: a profile that suits a large power board will cook a module.',
+          'Shield cans are placed or clipped after reflow, and their seating is a mechanical and visual check rather than an electrical one. Where a can is soldered, the joint is small and has to be read on X-ray if it matters. No electrical test on this floor would tell you a can is open.',
+          'High-speed laminate is a bare-board choice. Low-loss material, layer count and impedance control are bought from the board house and inherited at assembly. Where a program targets 400G or 800G signalling, the honest question is not whether this floor can place the parts but whether the whole stack — laminate, stackup, edge connector and test — is available, and the limits below answer that for this floor.',
+        ],
+      },
+      {
+        heading: 'What is not measured: the light, the bits, the standard',
+        paras: [
+          'There is no optical bench, no reference transmitter, no variable attenuator and no bit-error-rate tester in this building. Coupling efficiency, extinction ratio, sensitivity, the eye diagram and the wavelength all belong to the module maker once the optics are attached.',
+          'No Telcordia GR-468, no MSA compliance test and no interoperability test in a real switch port. Those are qualification programs run by the module maker and the customer, and they are the reason a module can take a year to qualify even when the board itself is straightforward.',
+          'And no die attach or wire bond, which is exactly where the highest-value modules differ from a surface-mount build. A program that needs an in-package assembly is not a surface-mount program, and it should be quoted where that equipment exists rather than here.',
+        ],
+      },
+    ],
+    limits: {
+      heading: 'Where this floor is the wrong shop for an optical module program',
+      items: [
+        'Optical alignment, active coupling, or the attachment of a TOSA or ROSA beyond the flex and pad interface.',
+        'Die attach, wire bonding, or any in-package optical assembly.',
+        'Bit-error-rate, eye-diagram, sensitivity or wavelength measurement of any kind.',
+        'Telcordia GR-468, MSA compliance, and interoperability or conformance testing in a live port.',
+        'Programs whose value sits in the optics rather than in the board, and where the assembler is expected to own module yield.',
+      ],
+    },
+    faq: [
+      {
+        q: 'Do you attach the optical sub-assembly?',
+        a: 'No. The board arrives with the flex or the pad interface your design specifies, and the sub-assembly, its alignment and its curing belong to the module maker. This floor builds and inspects the board.',
+      },
+      {
+        q: 'Can you measure optical performance?',
+        a: 'No. There is no optical bench and no bit-error-rate tester here, so coupling, extinction ratio, sensitivity and the eye diagram are measured by the module maker with the optics attached.',
+      },
+      {
+        q: 'Is there any wire bonding on this floor?',
+        a: 'No. Assembly is surface-mount and through-hole, with X-ray on BGA and QFN joints. A design that needs die attach or wire bond is quoted where that equipment exists.',
+      },
+      {
+        q: 'What batch size fits?',
+        a: 'Five hundred to five thousand pieces, with fifty as the minimum. Small panels mean the setup is absorbed quickly, but the finger-edge agreement and the stencil are front-loaded work that happens before the first lot.',
+      },
+    ],
+  },
+
+  lidar: {
+    slug: 'lidar',
+    name: 'LiDAR and Depth Sensing',
+    cardName: 'LiDAR & Depth Sensing',
+    keyword: 'lidar module PCBA manufacturer',
+    image: '/assets/images/xray-inspection.webp',
+    imageAlt: 'Grey X-ray image of a BGA array on the inspection workstation',
+    scene: {
+      image: '/assets/images/aoi-inspection.webp',
+      imageAlt: 'Operator reviewing an AOI result on screen at the inspection bench',
+      caption:
+        'On this floor: a ranging board is built as an ordinary mixed assembly, and the part that decides its noise floor is the part nobody inspects — what the cleaning step left behind, and whether the coating reached the base of the detector. Nothing here points the beam at anything.',
+    },
+    h1: 'LiDAR boards: a receive chain that works in nanoamps, and a laser driver that switches in nanoseconds',
+    lede:
+      'A ranging module carries two opposite problems on one board. The receive side is a photodiode, a transimpedance amplifier and a comparator working with almost no current, where leakage and contamination set the noise floor. The transmit side is a laser driver switching in nanoseconds, where loop inductance and the joint under the switch decide the shape of the pulse. Neither is measured here.',
+    facts: [
+      ['Boards per unit', '2 – 3 (receive, driver, main)'],
+      ['Typical batch', '100 – 1,000 sets'],
+      ['Characteristic', 'Microamp receive chain, fast laser edges'],
+      ['Standard build', '3 working days from kitted parts'],
+    ],
+    sections: [
+      {
+        heading: 'The receive side is decided by what is not left on the board',
+        paras: [
+          'A photodiode feeding a transimpedance amplifier is a high-impedance node with a very small signal on it, and everything that conducts a little adds to the noise floor the module has to work against. Flux residue, ionic contamination, moisture drawn into a coating that did not cure evenly, and solder mask that was not fully processed all show up in the same place: as range that is shorter than the design predicted.',
+          'That makes cleanliness a specification rather than a habit on this family. Where a design has a bias network and a detector on the same board as a switching supply, the process answer is an agreed cleaning step, a controlled bake before coating, and a masking drawing that names the detector window, the bias test point and any optical reference surface.',
+          'The detector itself is a mechanical problem as well. A window or a lens sits over it, so the area around it cannot be coated, and the part cannot be cleaned with a solvent that attacks the window or the die coating. Assembly holds the keep-out and the handling rule; the alignment of anything in front of the detector is done where the optics are.',
+        ],
+      },
+      {
+        heading: 'The laser driver is a fast, hot, tiny loop',
+        paras: [
+          'A pulsed laser driver is a switch, a capacitor and a loop of copper, and at nanosecond edges the loop is the circuit. A joint with a void under it, a via that adds a millimetre of path, or a ground return that is one connection too few all change the pulse shape without changing how the board looks under AOI.',
+          'The same devices dissipate real power in a small area, so the copper under them and the voiding beneath them are thermal questions at the same time. X-ray is read here as a void percentage on those joints rather than as a pass or fail, because the number is what the thermal design assumed.',
+          'Where the design puts the driver and the receive chain on the same board, the process order matters: the fine-pitch digital and the receive section want one profile, the heavy power section another. That is agreed at DFM, and it is the reason this family is quoted as a set rather than as a single board.',
+        ],
+      },
+      {
+        heading: 'What is not measured: the range, the point cloud, the eye safety',
+        paras: [
+          'There is no optical bench, no target rail and no time-of-flight reference here. Ranging accuracy, the point cloud, the angular resolution, the behavior in sunlight and the cross-talk between channels are established by the module maker with the optics and the firmware in place.',
+          'Eye safety is a product-level argument. No IEC 60825 assessment, no laser-class measurement and no interlock validation is performed here, and nothing on this page should be read as a claim about the safety of a finished device.',
+          'There is also no functional test: no in-circuit and no functional test on this floor, so a board leaves as a verified assembly. Device programming from your supplied image is done in-house; the function of that image is not exercised, and no calibration data is written or verified here.',
+        ],
+      },
+    ],
+    limits: {
+      heading: 'Where this floor is the wrong shop for a ranging program',
+      items: [
+        'Optical alignment, collimation, detector or lens attachment, and any work inside the optical cavity.',
+        'Ranging accuracy, point-cloud, angular-resolution or sunlight-immunity measurement.',
+        'IEC 60825 laser-safety assessment, class measurement and interlock validation.',
+        'In-circuit or functional test, and any calibration written to the board.',
+        'Coatings that must cover the detector window, and any cleaning step a window or die coating cannot survive.',
+      ],
+    },
+    faq: [
+      {
+        q: 'Can you align the optics or attach the lens?',
+        a: 'No. The board leaves with the detector and its keep-out in place, and the optics, their alignment and their cure belong to the module maker. Alignment is not an assembly step here.',
+      },
+      {
+        q: 'How do you handle the detector during cleaning and coating?',
+        a: 'The detector window and the bias test point are named in the masking drawing agreed at DFM, so coating never reaches them. Cleaning is an agreed step rather than a default, because the solvent and the window have to be compatible.',
+      },
+      {
+        q: 'Do you test ranging or point-cloud performance?',
+        a: 'No. There is no optical bench and no target rail here. Ranging, angular resolution and behavior in sunlight are measured by the module maker with the finished assembly.',
+      },
+      {
+        q: 'What batch size fits?',
+        a: 'One hundred to one thousand sets, with fifty as the minimum. These programs are usually a pilot of a few hundred modules followed by a slow ramp, which is the order shape this floor is built around.',
+      },
+    ],
+  },
+
+  'smart-meter': {
+    slug: 'smart-meter',
+    name: 'Smart Meters and Utility Metering',
+    cardName: 'Smart Meters & Metering',
+    keyword: 'smart meter PCBA manufacturer',
+    image: '/assets/images/feeder-kitting.webp',
+    imageAlt: 'Hands loading a reel of 0402 resistors into a feeder cart',
+    scene: {
+      image: '/assets/images/conformal-coating.webp',
+      imageAlt: 'Conformal coating bench with a board on a tilting fixture and spray gun',
+      caption:
+        'On this floor: a metering board is coated here after inspection, and the masking drawing is the document that matters most for it, because the shunt, the reference and the isolation slot all have to survive twenty years of a sealed box. No meter built here is ever compared against a reference standard.',
+    },
+    h1: 'Smart meter boards: a shunt front end that must not drift, in a sealed box nobody opens for fifteen years',
+    lede:
+      'A meter is two boards in a sealed housing: a metrology board with a shunt or a current transformer, a metering IC, an isolated supply and a real-time clock, and a communications board carrying whatever the utility asked for. The assembly is not difficult. What makes it a different family is that the board is expected to hold its accuracy for the life of the installation, and that the accuracy itself is never established here.',
+    facts: [
+      ['Boards per unit', '2 (metrology, comms)'],
+      ['Typical batch', '1,000 – 10,000 pcs'],
+      ['Characteristic', 'Mains isolation, shunt front end, long life'],
+      ['Standard build', '3 working days from kitted parts'],
+    ],
+    sections: [
+      {
+        heading: 'Metrology is a front-end layout, and the calibration is somewhere else',
+        paras: [
+          'A shunt-based meter measures a millivolt drop across a piece of metal, so the connection to that shunt is a Kelvin connection with a defined geometry, and the trace from it to the metering IC is the measurement. Solder volume in those joints, the symmetry of the two sense traces, and where they run relative to the current path all affect the reading before any calibration is applied.',
+          'The voltage reference and the crystal sit on the same board and are just as exposed. A reference that sees a thermal gradient from the supply reads differently from one that does not, and a crystal that sits near a switching node starts at the wrong frequency. Those are placement and copper decisions, held here by the drawing rather than measured here.',
+          'Nothing on this floor tells you what the meter reads. Accuracy-class calibration against a reference standard, the adjustment of the metering constants, and the sealing of the result are done by the meter maker under whatever approval the utility requires.',
+        ],
+      },
+      {
+        heading: 'A meter is expected to last fifteen years inside a box that is never opened',
+        paras: [
+          'A sealed meter sees a mains environment, a wide temperature range and, in some installations, humidity that no enclosure fully excludes. Coating is why the board survives that, and on this family the masking drawing matters more than the coating: the shunt, the terminal pads, the isolation slot and any battery holder are named, and the slot stays open rather than being bridged by a film.',
+          'Isolation is a geometry question repeated between the mains side, the metering side and the communications port. In a meter that also carries a PLC or a radio module, that barrier appears more than once, and each instance has to hold. No hipot or insulation-resistance test is run here, so the barrier is a held process rather than a proven one.',
+          'The through-hole content is high — terminal blocks, current paths, sometimes a transformer — and selective solder is used with the fill specified on the drawing. A current path that is under-filled runs warm, and a joint that runs warm for fifteen years is the failure mode this family is designed around.',
+        ],
+      },
+      {
+        heading: 'What is not measured: the accuracy class, the standard, the protocol',
+        paras: [
+          'There is no reference standard, no calibration bench and no accuracy-class test here: no IEC 62053 measurement, no MID or EN 50470 assessment, and no certificate of any kind. A board that leaves this floor has not been compared against anything.',
+          'Communications conformance is not tested either. Whether a PLC, a mesh radio or a cellular module actually talks to a head-end system is established with the utility and the module vendor. Device programming from your image is done here, but no protocol behavior and no security provisioning is exercised.',
+          'Utility approvals are outside this floor entirely: no MID certification, no utility type approval, no tamper-evidence validation, and no long-term drift study. Those belong to the meter maker, and no page here should be read as a claim to them.',
+        ],
+      },
+    ],
+    limits: {
+      heading: 'Where this floor is the wrong shop for a metering program',
+      items: [
+        'Accuracy-class calibration, comparison against a reference standard, and any certificate of measurement.',
+        'MID, EN 50470 or IEC 62053 assessment, and utility type approval.',
+        'Dielectric-strength, insulation-resistance or hipot testing of the mains barrier.',
+        'PLC, radio or cellular conformance and head-end interoperability testing.',
+        'Tamper-evidence validation, sealing, and any long-term drift or accelerated-life study.',
+      ],
+    },
+    faq: [
+      {
+        q: 'Can you calibrate the meter?',
+        a: 'No. There is no reference standard or calibration bench here. The metering constants, the accuracy-class test and the certificate all belong to the meter maker under the approval the utility requires.',
+      },
+      {
+        q: 'Do you hipot the mains barrier?',
+        a: 'No. Isolation is held by spacing, slots and coating to your drawing, but there is no dielectric-strength or insulation-resistance station here. That test belongs in your end-of-line.',
+      },
+      {
+        q: 'How is the shunt connection handled?',
+        a: 'As a Kelvin connection to the geometry your drawing specifies, with the fill controlled at selective solder and the sense traces held symmetric. What that connection reads is established by your calibration, not here.',
+      },
+      {
+        q: 'What batch size fits?',
+        a: 'One thousand to ten thousand pieces, with fifty as the minimum. Metering programs are usually a long run of identical boards, which is the shape this floor handles best after the first article is agreed.',
+      },
+    ],
+  },
+
+  'edge-gateway': {
+    slug: 'edge-gateway',
+    name: 'Industrial Edge Gateways',
+    cardName: 'Edge Gateways & IoT',
+    keyword: 'industrial edge gateway PCBA manufacturer',
+    image: '/assets/images/hero-line-aisle.webp',
+    imageAlt: 'Aisle view down three inline SMT placement machines with feeder carts',
+    scene: {
+      image: '/assets/images/final-check-packing.webp',
+      imageAlt: 'Assembled units and boards being packed at the final check bench',
+      caption:
+        'On this floor: a gateway carrier board is a connector-and-spacing build rather than a dense one, and it is packed after a visual and dimensional check rather than after a functional one. No gateway built here is ever powered up with a network attached.',
+    },
+    h1: 'Edge gateway boards: a carrier for a module designed elsewhere, in a box that runs from minus forty to seventy',
+    lede:
+      'An industrial gateway is usually a carrier board with a computing module on top of it, a cellular or Ethernet front end, a set of isolated inputs and outputs, and a DIN-rail housing. Almost none of the intelligence is on the carrier, and almost all of the failures are: connectors, spacing, and joints that have to survive a temperature range a consumer board never sees.',
+    facts: [
+      ['Boards per unit', '2 (carrier, IO)'],
+      ['Typical batch', '100 – 1,000 pcs'],
+      ['Characteristic', 'Module carrier, wide temperature, DIN rail'],
+      ['Standard build', '3 working days from kitted parts'],
+    ],
+    sections: [
+      {
+        heading: 'A carrier board is a connector problem wearing a circuit',
+        paras: [
+          'The computing module lands on two or four fine-pitch board-to-board connectors, and the whole product depends on those mating correctly every time. Coplanarity is the property that decides it: a connector that is 0.1 mm out of plane across its length will mate on one side and stress the other, and the failure appears months later as an intermittent that nobody can reproduce.',
+          'That makes the carrier a flatness and reflow family. Panel support, copper balance, the placement of the connectors last in the reflow order, and a seating check at the station are what hold it. Where a design allows it, a connector with locating pegs is worth asking for at DFM, because a peg turns coplanarity into something the process can see.',
+          'The rest of the carrier is ordinary: memory, a power tree, some level shifting, and a row of terminal blocks or a cage. The density is low. The consequence of getting it wrong is high, because a gateway that needs a return is a gateway that has to be diagnosed in a customer cabinet.',
+        ],
+      },
+      {
+        heading: 'Wide temperature is a solder-joint and coating decision',
+        paras: [
+          'A gateway rated from minus forty to seventy cycles through a range that consumer electronics never sees, and the parts that move are the joints, not the silicon. A leadless package on a board with a different expansion coefficient accumulates damage at the corner joints, and a large connector body pulls on its pins every cycle. Both are design questions, and both are only as good as the assembly that made them.',
+          'Underfill is the usual answer where a design expects that cycling, and on this floor it is agreed per design at DFM rather than applied by default, because it makes rework on that device impossible. Where a design does not call for it, the honest statement is that the joint is as the process made it and the cycling behavior is established in your chamber.',
+          'Coating is the second answer, and it is applied here to a masking drawing that names the connectors, the module keep-out, the antenna and any pressure-equalisation vent. There is no thermal cycling, no damp heat and no vibration test on this floor, so the range a gateway claims is a design claim rather than a result from here.',
+        ],
+      },
+      {
+        heading: 'What is not measured: power-up, protocols, EMC, shock',
+        paras: [
+          'There is no functional test. A carrier board leaves with a verified assembly and a lot record, not a booted gateway: no in-circuit test, no power-up, no firmware load verification beyond programming from your image, and no run-in.',
+          'No EMC pre-compliance or compliance scan is performed, and no surge, burst, ESD or conducted-immunity test. For a device that terminates field wiring in an industrial cabinet, that is the gate that decides whether it may be installed, and it needs a laboratory.',
+          'No shock, vibration, damp-heat or thermal-cycling test either, and no UL 62368 or IEC 61010 file. Those belong to the gateway maker and the test house, and nothing on this page should be read as a claim to them.',
+        ],
+      },
+    ],
+    limits: {
+      heading: 'Where this floor is the wrong shop for a gateway program',
+      items: [
+        'In-circuit or functional test, power-up, firmware validation and run-in of the finished unit.',
+        'Thermal cycling, damp heat, vibration, shock or drop testing across the claimed temperature range.',
+        'EMC, surge, burst, ESD and conducted-immunity testing, and any compliance report.',
+        'UL 62368, IEC 61010 or hazardous-area approval, and protocol or interoperability conformance.',
+        'Programs where the assembler is expected to own the module supply, its firmware or its yield.',
+      ],
+    },
+    faq: [
+      {
+        q: 'Do you power up and test the gateway?',
+        a: 'No. There is no in-circuit and no functional test here, so a carrier board leaves as a verified assembly. Programming from your image is done in-house; booting it, loading firmware and proving the protocols happen on your bench.',
+      },
+      {
+        q: 'Can you build for minus forty to seventy?',
+        a: 'The board is built to that specification and the parts you specify, with underfill agreed per design at DFM and coating to a masking drawing. The cycling behavior itself is verified in your chamber, because there is no thermal chamber here.',
+      },
+      {
+        q: 'How do you control connector coplanarity?',
+        a: 'By panel support and copper balance through reflow, by placing the board-to-board connectors in a defined order, and by a seating check at the station. Where the design allows locating pegs, they turn coplanarity into something the process can see.',
+      },
+      {
+        q: 'What batch size fits?',
+        a: 'One hundred to one thousand pieces, with fifty as the minimum. Gateway programs usually run a pilot of a hundred units to a few hundred, then a slow ramp as the installed base grows.',
+      },
+    ],
+  },
+
+  'power-bank': {
+    slug: 'power-bank',
+    name: 'Power Banks and USB-C PD',
+    cardName: 'Power Banks & USB-C PD',
+    keyword: 'power bank PCBA manufacturer',
+    image: '/assets/images/final-check-packing.webp',
+    imageAlt: 'Assembled units and boards being packed at the final check bench',
+    scene: {
+      image: '/assets/images/tht-selective-solder.webp',
+      imageAlt: 'Through-hole and selective soldering bench with boards waiting',
+      caption:
+        'On this floor: a power bank board is a small, high-volume build whose value is in the protection chain and the USB-C joints, and it is packed after a visual check rather than after a charge test. No cell is ever connected to a board built here.',
+    },
+    h1: 'Power bank boards: the protection chain is the product, and the USB-C joint is what gets flexed',
+    lede:
+      'A power bank board is a small board with a protection chain, a boost or a buck-boost converter, a fuel gauge and one or two USB-C receptacles. On paper it is the simplest family on this site. It is also the one where a single wrong joint can turn a compliant product into a fire, and where the price is set by people who build millions of them.',
+    facts: [
+      ['Boards per unit', '1 – 2 (protection, PD)'],
+      ['Typical batch', '1,000 – 10,000 pcs'],
+      ['Characteristic', 'Fail-safe protection, fine-pitch USB-C'],
+      ['Standard build', '3 working days from kitted parts'],
+    ],
+    sections: [
+      {
+        heading: 'The protection chain is the product, and it has to work when a cell is abused',
+        paras: [
+          'The parts that matter on this board are the protection IC, the back-to-back MOSFETs, the sense resistor and the thermistor input. Everything else is a converter doing routine work. The protection chain is what stands between a shorted cell and a housing full of hot chemistry, and it is assembled like any other small board, which is exactly why it deserves its own drawing review.',
+          'Two assembly details decide whether that chain means anything. The sense resistor and the MOSFETs carry the whole current, so the copper and the joint fill under them are part of the protection path rather than a thermal nicety. And the thermistor has to be attached where the cell is, not left on the board, so its interface is a connector or a pad that has to survive the assembly of the pack afterwards.',
+          'None of that is verified here. Protection thresholds, over-current and short-circuit response, and behavior with a cell that is already damaged are established in a laboratory with a real cell. This floor builds the chain and never energises it.',
+        ],
+      },
+      {
+        heading: 'The USB-C receptacle is the joint that gets flexed for a living',
+        paras: [
+          'A USB-C receptacle on a power bank is inserted hundreds of times, often at an angle, often by someone holding the cable with one hand. The shell tabs and the through-hole anchors take that load, and the signal pins are fine pitch on a board that has to stay flat. It is the single most mechanically loaded joint in the product and the one most likely to be treated as routine.',
+          'Assembly answers it with the drawing: anchor holes specified and filled, selective or hand solder on the shell with a defined volume, and the receptacle seated flat before reflow so the pins are not pre-loaded. Where a design gives the receptacle no through-hole anchors, that is worth raising at DFM rather than discovering in a field return.',
+          'Small boards also mean panels with many pieces, and depanelling stress lands on whatever is nearest the break-away. Keeping the receptacle away from the tab, or routing the tab where the shell cannot take the snap, is a panel decision that costs nothing at design time.',
+        ],
+      },
+      {
+        heading: 'What is not measured: cycles, thermal, safety, transport',
+        paras: [
+          'There is no cell, no load and no cycle rig here. Charge and discharge cycling, efficiency, temperature rise under load, and the behavior of the protection chain at the edge of its window are measured by the brand with real cells and real cables.',
+          'No safety or transport approval is held or tested: no IEC 62133, no UL 2054 or UL 2743, no UN 38.3 transport test, no CE or UKCA file for the pack. Those are cell-level and pack-level programs, and they belong to the brand and the laboratory.',
+          'And no functional test: a board leaves as a verified assembly. For a product whose failure mode is thermal, that is worth stating plainly rather than leaving to a footnote — the electrical proof of a power bank happens after this floor, not on it.',
+        ],
+      },
+    ],
+    limits: {
+      heading: 'Where this floor is the wrong shop for a power bank program',
+      items: [
+        'Any test with a cell, a load or a thermal chamber attached, including charge and discharge cycling.',
+        'IEC 62133, UL 2054, UL 2743, UN 38.3 or CE and UKCA work on the pack or the cell.',
+        'In-circuit or functional test, and any protection-threshold verification.',
+        'Cell tab welding, pack assembly and the housing build, which sit with the pack maker.',
+        'Programs priced in fractions of a cent above ten thousand pieces a month, where a dedicated high-volume line wins on rate alone.',
+      ],
+    },
+    faq: [
+      {
+        q: 'Do you weld the cell tabs or assemble the pack?',
+        a: 'No. Board-level assembly only. Cell tab welding, the pack build and the housing belong to the pack maker, and the thermistor interface is handed over as a connector or a pad on the board.',
+      },
+      {
+        q: 'Can you test the protection circuit?',
+        a: 'No. There is no cell, no electronic load and no short-circuit rig here. Protection thresholds and response times are verified in a laboratory with a real cell, not on this floor.',
+      },
+      {
+        q: 'Do you hold IEC 62133 or UN 38.3?',
+        a: 'No. No cell-level or pack-level safety or transport approval is held or tested here. Those programs belong to the brand and the test laboratory, and a board build does not imply them.',
+      },
+      {
+        q: 'What batch size fits?',
+        a: 'One thousand to ten thousand pieces, with fifty as the minimum. This is the most price-compressed family on the site: above ten thousand a month you are comparing against a dedicated line, and the argument turns into fractions of a cent.',
+      },
+    ],
+  },
+
 };
 
 export const FAMILY_SLUGS = Object.keys(FAMILIES);
@@ -3228,5 +4017,55 @@ export const RELATED = {
     ['robot-vacuum', 'Dense consumer boards where the sensor stack decides which assembler can quote.'],
     ['rugged-radio', 'Small dense boards behind a connector set, judged in the field.'],
     ['pos-terminal', 'The reader board on this page leads to the terminal it is wired into, where the mesh takes over.'],
+  ],
+  'pv-inverter': [
+    ['residential-storage', 'The same high-voltage isolation and high-current path, in a cabinet that stores instead of generates.'],
+    ['dc-charger', 'Another heavy-copper conversion board where the barrier and the cold-plate joint decide the build.'],
+    ['heat-pump', 'The other power-electronics family here whose real gate is an EMC laboratory rather than an assembler.'],
+  ],
+  'heat-pump': [
+    ['induction-drive', 'The appliance drive this one shares its bridge with, under a pan instead of on a compressor.'],
+    ['pv-inverter', 'Different source, same isolation arithmetic between a high-voltage bus and a hand.'],
+    ['off-highway', 'Coated power electronics in a sealed housing, judged a season later than it was built.'],
+  ],
+  'robot-mower': [
+    ['power-tool', 'The same intermittent high-current motor load, held in a hand instead of driven on wheels.'],
+    ['lidar', 'The ranging stack an outdoor robot navigates with, and the noise floor that sets how far it sees.'],
+    ['rugged-radio', 'The other product on this site where the coating and the gasket decide survival rather than the board.'],
+  ],
+  'smart-lock': [
+    ['pos-terminal', 'The other secure-element household, where the mesh and the key injection sit outside a standard build.'],
+    ['wearables', 'Small battery-powered boards where sleep current is a product claim rather than a measurement made here.'],
+    ['ip-camera', 'Reader boards with relays and antenna coils, in a wall instead of in a door.'],
+  ],
+  'poe-switch': [
+    ['telecom', 'Controlled impedance, shield cans and board-edge connectors at a rack instead of on a desk.'],
+    ['edge-gateway', 'The same network front end, in a DIN-rail box with a module sitting on top of the board.'],
+    ['ai-power', 'Heavy copper and a 48 V bus, at the other end of the same cabinet.'],
+  ],
+  'optical-module': [
+    ['telecom', 'Fine pitch and impedance on a bigger board, where the same edge-connector discipline applies.'],
+    ['edge-gateway', 'A module carrier where the connector, not the silicon, is the assembly risk.'],
+    ['instruments', 'Precision analog work measured by somebody else, which is the same division of labor.'],
+  ],
+  lidar: [
+    ['thermal-imaging', 'The other sensing core where the detector, not the processor, sets the process the board needs.'],
+    ['robot-mower', 'A ranging stack that ends up on a machine cutting grass, where the housing decides the rest.'],
+    ['sensors', 'Low-level analog front ends where contamination and drift matter more than placement.'],
+  ],
+  'smart-meter': [
+    ['bess', 'The other family where a high-voltage barrier is a geometry problem repeated per channel.'],
+    ['sensors', 'A measurement front end whose accuracy statement is signed by somebody else.'],
+    ['telecom', 'The communications half of the same meter, with the same conformance gap.'],
+  ],
+  'edge-gateway': [
+    ['hmi', 'The other DIN-rail board: spacing, isolation and connectors rather than density.'],
+    ['poe-switch', 'Where the network front end is the whole board instead of one section of it.'],
+    ['telecom', 'An edge unit with the same impedance and connector demands, and a different approval file.'],
+  ],
+  'power-bank': [
+    ['led-driver', 'The other price-compressed retail board where isolation and potting decide the outcome.'],
+    ['dc-charger', 'The same conversion topology at a hundred times the power, with the same measurement gap.'],
+    ['pos-terminal', 'Small retail boards whose protection features are proven in a laboratory, not at the station.'],
   ],
 };
