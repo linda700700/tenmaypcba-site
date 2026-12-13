@@ -3,7 +3,7 @@ import { COMPANY, SITE_URL, ISO_CERT, SAME_AS } from '../data/company';
 import { FOUNDER } from '../data/people';
 import { USE_CASE_FAQ } from '../data/useCases';
 import { FAMILIES, FAMILY_SLUGS } from '../data/applicationFamilyIndex';
-import { TOPIC_BY_PATH } from '../data/topics';
+import { TOPIC_BY_PATH, topicForArticle } from '../data/topics';
 import { SCENARIO_HUBS, SCENARIO_PATHS } from '../data/scenarioHubs';
 import { FAQS } from '../data/faq';
 import { canonicalFor, ROUTE_HEADS } from '../seo/routes';
@@ -69,6 +69,13 @@ function breadcrumbsFor(path) {
   } else if (path.startsWith('/insights/')) {
     trail.push({ name: 'Insights', path: '/insights' });
     const article = articleBySlug(path.slice('/insights/'.length));
+    /* The hub the note was filed under is a real step in the trail, not a
+     * shortcut. Every note prints "Part of <hub>" in its header and every hub
+     * prints the note back in its own table, so a visitor can walk this level in
+     * both directions; the schema was the only place the step was missing.
+     * Derived from topicForArticle, so a note that is refiled moves with it. */
+    const hub = article ? topicForArticle(article.slug) : null;
+    if (hub) trail.push({ name: hub.navLabel, path: hub.path });
     if (article) trail.push({ name: article.title, path });
   } else if (path === '/insights') {
     trail.push({ name: 'Insights', path });
