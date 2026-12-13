@@ -111,6 +111,35 @@ export default function PricingLogic() {
           </div>
         </div>
 
+        {/* The detail behind the number. The homepage is the only page on the
+            site that carried no link to a single note, so the four notes that
+            unpack a quote line by line were reachable only through /insights.
+            Contextual, not a feed: each one answers the question the block
+            above it raises. */}
+        <div className="mt-8 rounded-xl border border-brand-200/60 bg-white p-6">
+          <div className="text-[11.5px] font-bold uppercase tracking-[0.16em] text-[#126B3F]">
+            The detail behind the number
+          </div>
+          <ul className="mt-3 grid grid-cols-1 gap-x-8 gap-y-2.5 sm:grid-cols-2">
+            {[
+              ['/insights/pcba-cost-breakdown-open-book.html', 'The whole cost breakdown, line by line'],
+              ['/insights/pcba-quote-what-it-should-contain.html', 'What a quote should contain, and what an omission costs later'],
+              ['/insights/fifty-piece-run-cost.html', 'Why fifty boards cost more per unit than five thousand'],
+              ['/insights/why-the-second-run-costs-less.html', 'Where a second run saves money, and where it does not'],
+            ].map(([href, label]) => (
+              <li key={href}>
+                <a
+                  href={href}
+                  className="group inline-flex items-start gap-2 text-[13.5px] font-semibold text-slate-700 transition-colors hover:text-[#126B3F]"
+                >
+                  <ArrowRight className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#126B3F] transition-transform group-hover:translate-x-0.5" />
+                  <span>{label}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
       </div>
     </section>
   );
