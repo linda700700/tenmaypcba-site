@@ -23,6 +23,14 @@ export const ROUTE_HEADS = {
     ogDescription:
       'Eight production lines, 5,000,000 placement points a day, three-day standard lead time. High-mix low-volume PCBA from fifty pieces upward.',
   },
+  '/team': {
+    title: 'Debin Qin, Founder of TENMAY PCBA in Shenzhen | TENMAY',
+    description:
+      'The person behind every note here: his role, the two name forms on the license and the business card, twenty years in PCB assembly, and the notes he signed.',
+    ogTitle: 'Debin Qin — Founder, TENMAY',
+    ogDescription:
+      'One name on every note, defined on one page: the license record, the two spellings of it, and six notes that state a limit rather than a capability.',
+  },
   '/assembly': {
     title: 'PCBA Assembly Services — SMT, THT, Coating | TENMAY',
     description:

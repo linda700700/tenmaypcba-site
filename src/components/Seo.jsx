@@ -97,6 +97,11 @@ function breadcrumbsFor(path) {
     trail.push({ name: 'Request a quote', path });
   } else if (path === '/company') {
     trail.push({ name: 'Company record', path });
+  } else if (path === '/team') {
+    /* The person sits under the company record in the navigation, so the trail
+     * follows the nav rather than the URL depth. */
+    trail.push({ name: 'Company record', path: '/company' });
+    trail.push({ name: FOUNDER.name, path });
   } else {
     return null;
   }

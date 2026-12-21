@@ -19,6 +19,7 @@ import InsightsPage from './pages/InsightsPage';
 import PrivacyPage from './pages/PrivacyPage';
 import RfqPage from './pages/RfqPage';
 import ScenarioHubPage from './pages/ScenarioHubPage';
+import TeamPage from './pages/TeamPage';
 import TermsPage from './pages/TermsPage';
 import TopicPage from './pages/TopicPage';
 
@@ -61,6 +62,7 @@ const PAGES = {
   PrivacyPage,
   RfqPage,
   ScenarioHubPage,
+  TeamPage,
   TermsPage,
   TopicPage,
 };
@@ -99,6 +101,9 @@ const PLANT_SHARE = {
   '/capabilities': { image: '/assets/images/aoi-inspection.webp' },
   '/assembly': { image: '/assets/images/tht-selective-solder.webp' },
   '/company': { image: '/assets/images/hero-line-aisle.webp' },
+  // The person page has no portrait, so the share card shows the floor he works
+  // on rather than a face nobody supplied.
+  '/team': { image: '/assets/images/hero-line-aisle.webp' },
 };
 
 /* A hub is as fresh as its newest member note, so the sitemap lastmod reflects
@@ -180,6 +185,9 @@ export const routes = [
         ? '1.0'
         : path === '/insights'
         ? '0.7'
+        : // The person page is an authority page, not a landing page for a buyer.
+          path === '/team'
+        ? '0.6'
         : ['/privacy', '/terms', '/cookies'].includes(path)
         ? '0.3'
         : // A hub sits just under a service page: it is a landing page for a
