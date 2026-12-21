@@ -28,6 +28,10 @@ export const FOUNDER = {
   description:
     'Twenty years in PCB assembly and electronics manufacturing.',
   worksFor: { '@id': `${SITE_URL}/#organization` },
+  /* The page this node resolves to. A Person with an @id but no URL is a name
+   * an answer engine cannot follow, which is the whole point of the node. The
+   * .html form is the one canonicalFor() prints for every inner page. */
+  url: `${SITE_URL}/team.html`,
   knowsAbout: [
     'PCB assembly',
     'SMT assembly',

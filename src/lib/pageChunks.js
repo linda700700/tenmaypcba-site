@@ -27,6 +27,7 @@ const CHUNKS = {
   PrivacyPage: () => import('../pages/PrivacyPage.jsx'),
   RfqPage: () => import('../pages/RfqPage.jsx'),
   ScenarioHubPage: () => import('../pages/ScenarioHubPage.jsx'),
+  TeamPage: () => import('../pages/TeamPage.jsx'),
   TermsPage: () => import('../pages/TermsPage.jsx'),
   TopicPage: () => import('../pages/TopicPage.jsx'),
 };
