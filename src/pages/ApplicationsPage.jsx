@@ -5,6 +5,7 @@ import {
 } from 'lucide-react';
 import { SECTORS, USE_CASE_FAQ, SECTOR_SPECS } from '../data/useCases';
 import { SCENARIO_HUBS } from '../data/scenarioHubs';
+import { TOPICS } from '../data/topics';
 import { FAMILIES, FAMILY_COUNT } from '../data/applicationFamilyIndex';
 import { familyFacts } from '../data/familyCards';
 import { waLink, DEFAULT_WA_TEXT } from '../data/company';
@@ -506,6 +507,43 @@ export default function ApplicationsPage({ initialHash = '' }) {
                 <div className="mt-3 text-[16px] font-bold text-slate-900">{title}</div>
                 <p className="mt-2 text-[14.5px] leading-[1.65] text-slate-600">{body}</p>
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* The decision hubs. This index enumerates 36 families and, until this
+          block, linked nothing that tells a reader which of them to compare, how
+          the quote is built, or what changes on a first order — five hand-written
+          hubs that answer exactly that were one click away and reachable only
+          through the notes. Rendered from TOPICS so a sixth hub appears here the
+          day it is added. */}
+      <section className="border-b border-brand-200/50 bg-white py-12">
+        <div className="mx-auto max-w-[1100px] px-4 sm:px-6 lg:px-8">
+          <div className="text-[12px] font-bold uppercase tracking-[0.18em] text-brand-700">
+            Before you pick a family
+          </div>
+          <h2 className="mt-2 text-[24px] font-bold tracking-tight text-slate-900 sm:text-[28px]">
+            The five decisions that sit in front of the board
+          </h2>
+          <p className="mt-2 max-w-[760px] text-[14.5px] leading-[1.65] text-slate-600">
+            A family page answers what the build costs in process terms. These hubs answer the questions that come
+            first: whether one assembler should carry the whole product, what the number on a quotation is made of,
+            where this floor stops, which step decides whether the board survives, and what changes on a first order.
+          </p>
+          <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {TOPICS.map((t) => (
+              <a
+                key={t.slug}
+                href={t.href}
+                className="group rounded-xl border border-brand-200/50 p-5 transition-colors hover:border-brand-600"
+              >
+                <div className="text-[16px] font-bold text-slate-900 group-hover:text-brand-700">{t.navLabel}</div>
+                <p className="mt-2 text-[14px] leading-[1.6] text-slate-600">{t.blurb}</p>
+                <span className="mt-3 inline-flex items-center gap-1 text-[13px] font-bold text-brand-700">
+                  Read the hub <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+                </span>
+              </a>
             ))}
           </div>
         </div>
