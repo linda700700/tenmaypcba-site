@@ -1,8 +1,15 @@
 name: RFQ intake probe
 
 # Manual only. Runs from a GitHub-hosted runner, which is a network outside
-# mainland China, so it can reach the intake endpoint that *.workers.dev
-# resolves to from there but not from an office in Shenzhen.
+# mainland China, so it can reach the intake endpoint from there but not from an
+# office in Shenzhen.
+#
+# The endpoint below is the one the page actually posts to. src/components/
+# RfqFunnel.jsx sends to `import.meta.env.VITE_INTAKE_URL || 'https://api.
+# tenmaypcba.com/intake'`, so that is what this probe must exercise. Until this
+# commit it pointed at the retired `tenmay-rfq-intake.tenmaypcba.workers.dev`
+# host, which the page no longer calls: a green run proved an endpoint nothing
+# used. If INTAKE_URL moves again, this line moves with it.
 #
 # Purpose: prove the intake path end to end without a browser. Checks the CORS
 # preflight the page depends on, the three rejection branches, and then one real
@@ -32,7 +39,7 @@ jobs:
     steps:
       - name: Preflight, rejections, and optional real submission
         env:
-          INTAKE: https://tenmay-rfq-intake.tenmaypcba.workers.dev
+          INTAKE: https://api.tenmaypcba.com/intake
           ORIGIN: https://tenmaypcba.com
           WRITE_ROW: ${{ inputs.write_test_row || 'false' }}
         run: |
