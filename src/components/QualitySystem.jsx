@@ -68,7 +68,7 @@ export default function QualitySystem() {
           </div>
 
           <a
-            href="/#rfq"
+            href="#rfq"
             className="inline-flex shrink-0 items-center gap-2 rounded border border-slate-300/80 bg-white px-5 py-3 text-[14.5px] font-semibold text-brand-700 transition-colors hover:border-brand-500"
           >
             Ask for a sample record

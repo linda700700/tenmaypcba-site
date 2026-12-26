@@ -189,7 +189,7 @@ export default function RfqFunnel() {
   };
 
   return (
-    <section id="rfq" className="bg-slate-50/80 py-24 border-b border-brand-200/50" data-component="rfq-funnel">
+    <section id="rfq" className="scroll-mt-[118px] bg-slate-50/80 py-24 border-b border-brand-200/50" data-component="rfq-funnel">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
