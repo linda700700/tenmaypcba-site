@@ -1,6 +1,6 @@
 # TENMAY — Comprehensive PCBA Knowledge Base for AI Agents & Answer Engines
 
-> Complete evidence set: 67 engineering notes across 5 hubs, 46 application family specifications, and official DFM guidelines. Latest revision 2026-12-27.
+> Complete evidence set: 69 engineering notes across 5 hubs, 46 application family specifications, and official DFM guidelines. Latest revision 2026-12-27.
 > Generated from verified shop-floor parameters and Markdown source data, ensuring 100% consistency across all formats.
 > Index and collections: https://tenmaypcba.com/insights.html · Applications: https://tenmaypcba.com/applications.html · DFM: https://tenmaypcba.com/dfm-guidelines.md
 >
@@ -2597,11 +2597,11 @@ Because a lead time is four waits, and only one of them is under the assembler's
 
 ---
 
-### Where PCBA Build Risk Sits: 24 Board Families
+### Where PCBA Build Risk Sits: 28 Board Families
 
 Source: https://tenmaypcba.com/where-build-risk-sits.html
 
-The build risk on a board family sits in one step, and naming that step changes what goes into the drawing and what a supplier is asked to prove. On a 1U rectifier it is the void under a power device, read on an X-ray image against a written limit. On an LED receiver card it is the ribbon header that gets cycled at install. On a rugged handheld it is the conformal coat that carries the IP rating. Twenty-four families, one step each, and the same question to put on the table before the price.
+The build risk on a board family sits in one step, and naming that step changes what goes into the drawing and what a supplier is asked to prove. On a 1U rectifier it is the void under a power device, read on an X-ray image against a written limit. On an LED receiver card it is the ribbon header that gets cycled at install. On a rugged handheld it is the conformal coat that carries the IP rating. Twenty-eight families, one step each, and the same question to put on the table before the price.
 
 Stated on that page, one line each:
 
@@ -2618,6 +2618,7 @@ Four families where the electrical result depends on a joint underneath the part
 - A 1U rectifier board is a thermal part with a circuit attached. Paste coverage under a power device decides the efficiency figure, and X-ray is how that joint gets read. Source: https://tenmaypcba.com/insights/1u-rectifier-thermal-joint.html
 - A car amplifier is a power supply with an audio problem, and the yield number is voiding. A Class-D board is judged on heat before sound, in a box that already runs hot. Source: https://tenmaypcba.com/insights/car-amplifier-voids-not-watts.html
 - High-voltage BMS and BESS PCBA manufacturing: creepage, heavy copper, and voiding. Heavy copper, high-voltage creepage, and voiding under high-current MOSFETs in industrial energy storage. Source: https://tenmaypcba.com/insights/bess-bms-pcba-manufacturing-risks.html
+- An edge AI box is decided by heat and power, before anyone argues about TOPS. The module's TOPS are fixed by its vendor; the void under the package, the underfill and the board warp are decided here. Source: https://tenmaypcba.com/insights/edge-ai-box-heat-before-tops.html
 - On a telecom line card the impedance comes from the stackup and the shielding from the assembly floor. The impedance comes from the stackup and the cans, and assembly is where both can be lost. Source: https://tenmaypcba.com/insights/telecom-impedance-and-shield-cans.html
 
 #### Second: the joint that moves
@@ -2637,6 +2638,7 @@ Four families where a coating, a masking or a seal is the specification already,
 - On a rugged handheld the coating is not a finish, it is the specification. The product survives because of the box and the coat, and the shield can sets the rework path. Source: https://tenmaypcba.com/insights/rugged-radio-coating-is-the-product.html
 - On a pressure transmitter the op-amp is the easy part and the seal is not. The op-amp is the easy part; the seal into the housing is the drift figure. Source: https://tenmaypcba.com/insights/transmitter-board-seal-not-opamp.html
 - A thermal camera core board is a cleaning and masking problem before it is a placement problem. Flux, dust and an unmasked window ruin a low-noise analogue board before it is tested. Source: https://tenmaypcba.com/insights/thermal-core-cleaning-and-masking.html
+- On a robot mower the dock corrodes first, and the mower gets the complaint. A dock board meets dew every night; coating over a pogo pad is an insulator where the current has to cross. Source: https://tenmaypcba.com/insights/robot-mower-dock-corrosion.html
 
 #### Fourth: the measurement that happens elsewhere
 
@@ -2751,6 +2753,89 @@ What is stated plainly: incoming parts are checked against the BOM and the packa
 The useful version of the original question is therefore not "why is your part more expensive than LCSC". It is which phase am I in, and which of the three costs above can I actually carry. For five boards, self-sourcing wins. For five hundred, the invoice you avoid is not the only one you are paying.
 
 LCSC figures quoted here are taken from lcsc.com's public homepage and category pages, accessed 26 December 2026, and reproduced as published. The 35% cost-saving figure is LCSC's own claim. Figures may change; check the source before relying on them.
+
+---
+
+## An edge AI box is decided by heat and power, before anyone argues about TOPS
+
+Source: https://tenmaypcba.com/insights/edge-ai-box-heat-before-tops.html
+Published: 2026-12-26
+Summary: Edge gateways and on-device inference boxes fail on thermal path and power delivery, not on compute. What to specify at the board, and what this floor cannot prove.
+
+Every edge AI box is specified the same way. The buyer picks a compute module, reads the TOPS figure off the datasheet, compares three of them, and picks one. Then the first production unit goes into a sealed aluminium case, runs inference for forty minutes, and settles at a clock speed well below the one on the datasheet.
+
+The compute did not get worse. The thermal path and the power delivery did, and both of those are board decisions that were made months earlier, by whoever laid out the board and whoever assembled it.
+
+This is not an argument against the module. It is an argument about which questions belong at the assembly stage, because that is where they are still cheap to answer.
+
+### The module's number is a ceiling, not a specification
+
+A module vendor quotes TOPS at a stated power and a stated junction temperature, usually in a bench environment with a heatsink attached to a bare evaluation board. None of those three conditions survive contact with a product: the case is smaller, the ambient is warmer, and the board is populated on both sides and screwed to a housing that was designed for appearance.
+
+What follows is a design margin problem that shows up as a build problem. Three mechanisms, in the order they usually appear:
+
+- Thermal throttling. The SoC reaches its limit and reduces clock. Nothing fails, nothing logs, and the customer reports that the box "gets slow after a while". No assembly defect is involved, and no assembly fix exists.
+- Solder joint fatigue under thermal cycling. A large BGA that heats and cools every day is a fatigue part. Void percentage and underfill decide how long it lasts, not how well it worked on day one.
+- Board warp. A thin board under a heavy thermal solution, with a stiffener on one side and a heatsink clamped on the other, bows. BGA joints at the corner of the package take the load.
+
+Only the second and third are ours. Saying so plainly is more useful than claiming all three.
+
+### Where the assembly actually changes the outcome
+
+Voiding under the thermal pad. A ground pad under an exposed-pad package is both an electrical connection and the heat path out of the die. Voids there are not cosmetic: they are missing heat pipe. X-ray reporting here is done per ball or per pad against IPC-7095 and never averaged across the package, because an average hides exactly the failure that matters — one corner with 40% void and the rest clean passes an average and fails in the field.
+
+Underfill at the package edge. A 0.40 mm or 0.35 mm pitch BGA on a board that flexes gets underfill or edge bond, dispensed by jet and verified by X-ray rather than assumed from the dispense program. The decision is not "does underfill help" — it does — but whether the specific board needs it, which depends on package size, board thickness and how the housing clamps it.
+
+Board thickness and stiffening. Thin boards need a carrier through the line and often a stiffener after it. A 0.8 mm board carrying a large package and a clamped heatsink is a warp problem waiting for a warm room; 1.6 mm is the boring answer that usually works.
+
+Via-in-pad fill and planarisation. A power-delivery path under a compute module wants vias in the pad, filled and capped. That is a bare-board process, purchased from a partner fab and inspected on arrival — not something an assembler can add later.
+
+### The power side is less interesting and fails more often
+
+A compute module pulls current in steps, not smoothly. The board's job is to deliver that without letting the rail droop below the module's brown-out threshold, and most of that is layout — plane integrity, decoupling placement, and the distance between the regulator and the load.
+
+Two assembly-level things still matter:
+
+Item: What goes wrong · What to check
+Bulk capacitor placement: Caps placed for layout convenience instead of loop area · Distance from regulator output to load, stated on the drawing
+Solder joints on power inductors: Thermal mass plus a large pad plus a small aperture — the classic cold joint · Aperture ratio above 0.66, reflow profile per product, not per oven
+
+An edge box that reboots under load is usually diagnosed as firmware for two weeks before anyone X-rays an inductor joint.
+
+### What a soak actually proves
+
+There is a burn-in chamber here that runs −40 °C to +85 °C with logging, quoted at 8, 24 or 48 hours. What that buys is evidence that a board survives a temperature excursion and comes back working.
+
+What it does not buy:
+
+- It is not a thermal design validation. The chamber heats the air, not the die. A board that passes a 48-hour soak can still throttle in a sealed case, because the case is the problem and the chamber never modelled it.
+- It is not a reliability prediction. Passing once says the build is not obviously defective. It says nothing about joint fatigue at year three.
+- It does not replace EMC testing. There is no EMC chamber and no pre-compliance scan here. Emissions and immunity are certified elsewhere, and the board that passes a soak has proven nothing about either.
+
+If your program needs thermal modelling of the assembled unit, that work belongs with your mechanical engineer or a thermal lab, before the board is laid out. By the time it reaches an assembler, the housing is usually fixed.
+
+### What to send, and what to say at inquiry
+
+Send the stack-up with the layer count and the impedance callouts, the BOM with the module part number and its heatsink or thermal solution named, the board thickness and any stiffener requirement, the underfill callout with the packages it applies to, and the quantity.
+
+Then state the environment in one line: ambient range, whether the case is sealed, and whether the unit runs continuously or intermittently. That single line changes the void limit, the underfill decision and whether 0.8 mm board is acceptable.
+
+Say the certification path too. If the product needs CE or FCC, the EMC work is not here, and knowing that at inquiry prevents a schedule built on a wrong assumption.
+
+### Where this floor stops
+
+- No EMC or pre-compliance testing. No chamber, no scan.
+- No thermal simulation. We can report voids and we can soak a board; we cannot tell you the junction temperature inside your case.
+- No functional test of the inference pipeline. ICT and functional test run through a qualified partner and are quoted as their own line item. Whether the model runs at the expected frame rate is your firmware team's question, on your bench.
+- No bare-board fabrication. Layer counts up to 32 with HDI are purchased from partner fabs and inspected on arrival.
+
+None of those are gaps to be argued around. A supplier who says they cover all four is describing a different company.
+
+### The short version
+
+Pick the module on TOPS if you like. But the number your customer experiences is set by the thermal path, the power delivery and the joints under the package, and two of those three are decided at the assembly stage by people who never see the datasheet.
+
+For the family page covering gateways, industrial compute and on-device inference boards, see edge gateways and edge AI (/applications/edge-gateway.html). The joint-level companion is what AOI and X-ray still cannot catch (/insights/what-aoi-xray-cannot-catch.html), and the thermal-part argument is made for a different product in a 1U rectifier is a thermal part with a circuit attached (/insights/1u-rectifier-thermal-joint.html).
 
 ---
 
@@ -2909,6 +2994,90 @@ Ask for them before you ship boards anywhere. A supplier who cannot produce them
 ### Where the three boards are described in detail
 
 The assembly side of each board, including the copper weights and the clearances that matter, sits on the portable power station family page (/applications/power-station.html). The pack-level side, where the BMS sits against the cells, is on battery storage (/applications/bess.html). If what you need first is the plain figure set, the capability facts card (/facts.html) puts every limit on one page.
+
+---
+
+## On a robot mower the dock corrodes first, and the mower gets the complaint
+
+Source: https://tenmaypcba.com/insights/robot-mower-dock-corrosion.html
+Published: 2026-12-26
+Summary: The mower is the product and the dock is the accessory, but the dock is where the returns come from. What to specify on the dock board, and the coating mistake that opens a circuit.
+
+A robot mower comes back to its dock hundreds of times a season and sits there for most of its life. The mower itself runs on a battery with a duty cycle; the dock sits outdoors, powered, at ambient temperature, for years. When a customer reports that the mower "stopped charging", the fault is usually in the dock, and the mower takes the complaint.
+
+That asymmetry is worth designing around, because the dock board is the cheapest board in the product and the one that decides whether the product lasts.
+
+### The dock's real environment is dew, not rain
+
+Rain is the obvious hazard and it is the one that gets designed for: gaskets, a hood, a drainage path, an IP rating on the enclosure. Dew is the one that does the damage, and it is not solved by an enclosure.
+
+A sealed enclosure that is warm inside and cold outside condenses on the inside face. Every night. Then it evaporates in the morning and leaves behind whatever was dissolved in it. Over two or three seasons that is a slow accumulation of ionic residue on the board, across the gap between two pads that were never meant to see voltage, and eventually a leakage path that pulls a sense line down or eats a trace.
+
+This is why a dock board that passed a water-spray test can still fail at year three. The test asked about water coming in. The failure was water that never left.
+
+### Coating is the answer, and it is also the mistake
+
+Conformal coating is the standard response and it is available here in acrylic, silicone and urethane to IPC-CC-830, sprayed manually or applied selectively by robot with the connectors and test points masked.
+
+The mistake is nearly always the same one: coating over a contact surface.
+
+On a dock board the surfaces that must stay conductive are the charging contacts, the pogo pads, any test point used in production, and the connector pins that mate with the mower. Coating on a pogo pad is an insulator of predictable thickness sitting exactly where the current has to cross. The unit works on the bench, works for a few weeks with a wiping action that slowly breaks through, then fails intermittently in a way nobody can reproduce indoors.
+
+So the mask list is not paperwork. It is the specification. A dock build without a written mask list is a build where whoever is holding the spray gun that shift decides which contacts get insulated.
+
+Surface: What it needs · What goes wrong if it doesn't get it
+Charging contacts / pogo pads: Masked, or plated and masked · Coating film on the contact, intermittent charging
+Spring-loaded pins: Masked at the tip, sealed at the barrel · Coating bridges the barrel, pin stops travelling
+Connector housings: Masked, mating face taped · Coating wicks into the housing, contact resistance rises
+Test points: Masked if reused, coated if single-use · Probing scrapes through and leaves bare metal to corrode
+Everything else on the board: Fully coated, both sides · Condensation path across the surface
+
+The second half of the mistake is coating the wrong side. Coating goes on the side facing the housing, which is where condensation lands, and it goes on both sides if there is any chance of the enclosure breathing.
+
+### Contacts are a plating decision before they are a coating decision
+
+A contact that survives outdoor cycling is plated for it: gold over nickel on the pogo pins and the mating pads, with enough gold thickness that a few hundred wipe cycles do not wear through to the nickel.
+
+That is a component and bare-board specification, not an assembly one, and it is worth naming at the BOM stage. The failure mode when it is skipped is a contact that works all season one and misbehaves all season two, which looks like a firmware bug because the mower reports a dock fault rather than a contact resistance.
+
+Two things are worth asking of whoever supplies the contacts: the plating stack with thicknesses, and the rated wipe cycles. A supplier who cannot state either is selling a part that will be the return reason in eighteen months.
+
+### Potting helps, and it is not free
+
+Potting with a two-part epoxy or polyurethane, vacuum degassed before cure and inspected for voids after, is the right answer for a dock board that will genuinely get wet — a low-mounted dock, a market where the mower runs through winter, a design with no hood.
+
+It is not free, and the costs are not all money:
+
+- It ends rework. A potted board with a defect is scrap. That makes the pre-pot test the last gate that matters, and it means test coverage has to be settled before potting rather than after.
+- It changes the thermal path. A potted board dissipates differently. For a dock board running a charging converter that is usually fine, and it is worth checking rather than assuming.
+- It makes the coating decision moot. Coating under potting is wasted work on most designs.
+
+The decision rule is simple: pot when the board will see standing water, coat when it will see condensation. Most docks need the second.
+
+### What the mower side still has to get right
+
+The mower's own board is a different problem — a sealed, moving product with a battery, a blade motor and a bump sensor. The test question on that side is the same one a robot vacuum raises, worked through in do you actually need in-circuit test on a robot vacuum mainboard (/insights/robot-vacuum-ict-decision.html), and the coating argument is made for a handheld in on a rugged handheld the coating is not a finish, it is the specification (/insights/rugged-radio-coating-is-the-product.html).
+
+The shared part is the boundary: neither board can be proven to be weather-resistant here. Coating and potting are process steps that can be executed and recorded. Whether the product meets IPX4 or IPX6 is an enclosure and test-lab question.
+
+### Where this floor stops
+
+Say it before the inquiry:
+
+- No IP rating and no ingress testing. No spray rig, no dust chamber. The coating record shows what was applied and what was masked; it does not certify a rating.
+- No salt-spray or humidity chamber. The chamber here runs −40 °C to +85 °C and holds a temperature. It does not cycle humidity, so it cannot reproduce the dew mechanism described above.
+- No functional test of the charging path. ICT and functional test run through a qualified partner as their own line item. The charging handshake between dock and mower is firmware, and it needs a real mower to prove.
+- No EMC testing. The charging converter's emissions are certified elsewhere.
+
+If your program depends on the dock passing an ingress standard, that test lives with your test lab and your enclosure, and the board's contribution is the mask list and the coating record. Saying that at inquiry is more useful than discovering it at the tooling stage.
+
+### What to send for a quote
+
+The BOM with the contact part numbers and their plating, the board drawings with the mask list drawn on them rather than described in a note, the coating type and thickness target, whether potting is required and to what depth, the enclosure drawing if the board is a drop-in, and the quantity.
+
+The mask list is the one item that gets skipped most often and causes the most returns. A dock board quoted without it is a board that will be built twice.
+
+For the family page covering mower controllers, dock boards and blade driver boards, see robot mowers (/applications/robot-mower.html). The coating argument for a different outdoor product is in an off-highway controller is judged in a field six months after it left the line (/insights/off-highway-coating-in-a-casting.html), and the potting-before-test trap is in potting before test turns a defect into scrap (/insights/parking-sensor-potting-before-test.html).
 
 ---
 

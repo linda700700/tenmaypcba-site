@@ -1,6 +1,6 @@
 {
-  "_LegalShell-BMD7FCyL.js": {
-    "file": "assets/LegalShell-BMD7FCyL.js",
+  "_LegalShell-BwAYqXOE.js": {
+    "file": "assets/LegalShell-BwAYqXOE.js",
     "name": "LegalShell",
     "imports": [
       "_react-BFDfz19Z.js",
@@ -24,7 +24,7 @@
     "name": "react"
   },
   "index.html": {
-    "file": "assets/index-PLC8fr6K.js",
+    "file": "assets/index-D1vuqwqJ.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -47,6 +47,7 @@
       "src/content/insights/dfm-review-before-the-stencil.md?raw",
       "src/content/insights/ebike-controller-display-split-sourcing.md?raw",
       "src/content/insights/ecn-cut-in-point-mid-build.md?raw",
+      "src/content/insights/edge-ai-box-heat-before-tops.md?raw",
       "src/content/insights/evse-audit-record-set.md?raw",
       "src/content/insights/fifty-piece-pcba-order.md?raw",
       "src/content/insights/fifty-piece-run-cost.md?raw",
@@ -82,6 +83,7 @@
       "src/content/insights/quick-turn-pcba-three-days.md?raw",
       "src/content/insights/rack-bms-high-voltage-build-risk.md?raw",
       "src/content/insights/robot-joint-many-identical-boards.md?raw",
+      "src/content/insights/robot-mower-dock-corrosion.md?raw",
       "src/content/insights/robot-vacuum-ict-decision.md?raw",
       "src/content/insights/rugged-radio-coating-is-the-product.md?raw",
       "src/content/insights/sample-order-how-many-boards.md?raw",
@@ -250,6 +252,12 @@
     "file": "assets/ecn-cut-in-point-mid-build-Cp09vF4q.js",
     "name": "ecn-cut-in-point-mid-build",
     "src": "src/content/insights/ecn-cut-in-point-mid-build.md?raw",
+    "isDynamicEntry": true
+  },
+  "src/content/insights/edge-ai-box-heat-before-tops.md?raw": {
+    "file": "assets/edge-ai-box-heat-before-tops-DaqQoT29.js",
+    "name": "edge-ai-box-heat-before-tops",
+    "src": "src/content/insights/edge-ai-box-heat-before-tops.md?raw",
     "isDynamicEntry": true
   },
   "src/content/insights/evse-audit-record-set.md?raw": {
@@ -460,6 +468,12 @@
     "file": "assets/robot-joint-many-identical-boards-aZ3Jm_XK.js",
     "name": "robot-joint-many-identical-boards",
     "src": "src/content/insights/robot-joint-many-identical-boards.md?raw",
+    "isDynamicEntry": true
+  },
+  "src/content/insights/robot-mower-dock-corrosion.md?raw": {
+    "file": "assets/robot-mower-dock-corrosion-l6KvsPw4.js",
+    "name": "robot-mower-dock-corrosion",
+    "src": "src/content/insights/robot-mower-dock-corrosion.md?raw",
     "isDynamicEntry": true
   },
   "src/content/insights/robot-vacuum-ict-decision.md?raw": {
@@ -847,7 +861,7 @@
     "isDynamicEntry": true
   },
   "src/pages/ApplicationFamilyPage.jsx": {
-    "file": "assets/ApplicationFamilyPage-DXhknZll.js",
+    "file": "assets/ApplicationFamilyPage-BylIQvsk.js",
     "name": "ApplicationFamilyPage",
     "src": "src/pages/ApplicationFamilyPage.jsx",
     "isDynamicEntry": true,
@@ -858,7 +872,7 @@
     ]
   },
   "src/pages/ApplicationsPage.jsx": {
-    "file": "assets/ApplicationsPage-BXWnT0I7.js",
+    "file": "assets/ApplicationsPage-CgSswNXq.js",
     "name": "ApplicationsPage",
     "src": "src/pages/ApplicationsPage.jsx",
     "isDynamicEntry": true,
@@ -870,7 +884,7 @@
     ]
   },
   "src/pages/ArticlePage.jsx": {
-    "file": "assets/ArticlePage-DzSEIq_4.js",
+    "file": "assets/ArticlePage-D6Fwau9-.js",
     "name": "ArticlePage",
     "src": "src/pages/ArticlePage.jsx",
     "isDynamicEntry": true,
@@ -881,7 +895,7 @@
     ]
   },
   "src/pages/AssemblyPage.jsx": {
-    "file": "assets/AssemblyPage-B9Qg1c-m.js",
+    "file": "assets/AssemblyPage-D4sHSRfe.js",
     "name": "AssemblyPage",
     "src": "src/pages/AssemblyPage.jsx",
     "isDynamicEntry": true,
@@ -892,7 +906,7 @@
     ]
   },
   "src/pages/CapabilitiesPage.jsx": {
-    "file": "assets/CapabilitiesPage-D2WVAzkm.js",
+    "file": "assets/CapabilitiesPage-CUccD8pd.js",
     "name": "CapabilitiesPage",
     "src": "src/pages/CapabilitiesPage.jsx",
     "isDynamicEntry": true,
@@ -903,7 +917,7 @@
     ]
   },
   "src/pages/CompanyPage.jsx": {
-    "file": "assets/CompanyPage-CzD1M3KK.js",
+    "file": "assets/CompanyPage-DJ-qDa9y.js",
     "name": "CompanyPage",
     "src": "src/pages/CompanyPage.jsx",
     "isDynamicEntry": true,
@@ -914,19 +928,19 @@
     ]
   },
   "src/pages/CookiePage.jsx": {
-    "file": "assets/CookiePage-BxaNNPcN.js",
+    "file": "assets/CookiePage-zDDsh0ho.js",
     "name": "CookiePage",
     "src": "src/pages/CookiePage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-BMD7FCyL.js",
+      "_LegalShell-BwAYqXOE.js",
       "_icons-D6-cNMcq.js",
       "index.html"
     ]
   },
   "src/pages/DefenceRoboticsPage.jsx": {
-    "file": "assets/DefenceRoboticsPage-Dx9Fp_9a.js",
+    "file": "assets/DefenceRoboticsPage-CBCDUpPe.js",
     "name": "DefenceRoboticsPage",
     "src": "src/pages/DefenceRoboticsPage.jsx",
     "isDynamicEntry": true,
@@ -948,7 +962,7 @@
     ]
   },
   "src/pages/FactsPage.jsx": {
-    "file": "assets/FactsPage-D3nPCnza.js",
+    "file": "assets/FactsPage-dLpUJLEz.js",
     "name": "FactsPage",
     "src": "src/pages/FactsPage.jsx",
     "isDynamicEntry": true,
@@ -960,7 +974,7 @@
     ]
   },
   "src/pages/InsightsPage.jsx": {
-    "file": "assets/InsightsPage-Bs-u0-6I.js",
+    "file": "assets/InsightsPage-DfKQGleT.js",
     "name": "InsightsPage",
     "src": "src/pages/InsightsPage.jsx",
     "isDynamicEntry": true,
@@ -971,19 +985,19 @@
     ]
   },
   "src/pages/PrivacyPage.jsx": {
-    "file": "assets/PrivacyPage-wVlMRi1q.js",
+    "file": "assets/PrivacyPage-DmELvgWq.js",
     "name": "PrivacyPage",
     "src": "src/pages/PrivacyPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-BMD7FCyL.js",
+      "_LegalShell-BwAYqXOE.js",
       "index.html",
       "_icons-D6-cNMcq.js"
     ]
   },
   "src/pages/RfqPage.jsx": {
-    "file": "assets/RfqPage-CbK4i-JO.js",
+    "file": "assets/RfqPage-DITT_WJK.js",
     "name": "RfqPage",
     "src": "src/pages/RfqPage.jsx",
     "isDynamicEntry": true,
@@ -994,7 +1008,7 @@
     ]
   },
   "src/pages/ScenarioHubPage.jsx": {
-    "file": "assets/ScenarioHubPage-Cg1Ncxql.js",
+    "file": "assets/ScenarioHubPage-CPL7HKPk.js",
     "name": "ScenarioHubPage",
     "src": "src/pages/ScenarioHubPage.jsx",
     "isDynamicEntry": true,
@@ -1006,7 +1020,7 @@
     ]
   },
   "src/pages/TeamPage.jsx": {
-    "file": "assets/TeamPage-DmUfJElC.js",
+    "file": "assets/TeamPage-BxNyFrg7.js",
     "name": "TeamPage",
     "src": "src/pages/TeamPage.jsx",
     "isDynamicEntry": true,
@@ -1017,19 +1031,19 @@
     ]
   },
   "src/pages/TermsPage.jsx": {
-    "file": "assets/TermsPage-CvGjCLRy.js",
+    "file": "assets/TermsPage-CTA_wYib.js",
     "name": "TermsPage",
     "src": "src/pages/TermsPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-BMD7FCyL.js",
+      "_LegalShell-BwAYqXOE.js",
       "index.html",
       "_icons-D6-cNMcq.js"
     ]
   },
   "src/pages/TopicPage.jsx": {
-    "file": "assets/TopicPage-PgU0xsqa.js",
+    "file": "assets/TopicPage-BKUOfhKP.js",
     "name": "TopicPage",
     "src": "src/pages/TopicPage.jsx",
     "isDynamicEntry": true,

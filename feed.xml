@@ -29,11 +29,11 @@
       <description>What SPI, AOI and X-ray each prove and still cannot prove, what limits 01005 yield, which limits are worth paying for, and the four clocks inside a lead time.</description>
     </item>
     <item>
-      <title>Where the Build Risk Sits — 24 Board Families</title>
+      <title>Where the Build Risk Sits — 28 Board Families</title>
       <link>https://tenmaypcba.com/where-build-risk-sits.html</link>
       <guid isPermaLink="true">https://tenmaypcba.com/where-build-risk-sits.html</guid>
       <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Twenty-four board families, the one build step that decides each one's field life, and the question to put to a supplier before the price.</description>
+      <description>Twenty-eight board families, the one build step that decides each one's field life, and the question to put to a supplier before the price.</description>
     </item>
     <item>
       <title>PCBA First Orders — Sample to Second Source</title>
@@ -48,6 +48,13 @@
       <guid isPermaLink="true">https://tenmaypcba.com/insights/lcsc-parts-or-consigned-bom.html</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description>LCSC stocks 760,000 parts with no minimum. What changes when you buy the parts yourself instead of letting the assembler consign, and who owns the risk.</description>
+    </item>
+    <item>
+      <title>An edge AI box is decided by heat and power, before anyone argues about TOPS</title>
+      <link>https://tenmaypcba.com/insights/edge-ai-box-heat-before-tops.html</link>
+      <guid isPermaLink="true">https://tenmaypcba.com/insights/edge-ai-box-heat-before-tops.html</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <description>TOPS is a ceiling set by the module vendor. What ships is a board that throttles, warps or voids under load, and those are assembly decisions.</description>
     </item>
     <item>
       <title>JLCPCB or a contract assembler? The $8 setup fee tells you which one you need</title>
@@ -69,6 +76,13 @@
       <guid isPermaLink="true">https://tenmaypcba.com/insights/power-station-which-board-comes-back.html</guid>
       <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
       <description>A returned unit is three boards in one box and the RMA note says it will not turn on. The symptom decides which board you inspect first.</description>
+    </item>
+    <item>
+      <title>On a robot mower the dock corrodes first, and the mower gets the complaint</title>
+      <link>https://tenmaypcba.com/insights/robot-mower-dock-corrosion.html</link>
+      <guid isPermaLink="true">https://tenmaypcba.com/insights/robot-mower-dock-corrosion.html</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The dock sits outdoors for years, cycling through dew every night. Coating, masking and contact plating decide whether the mower still charges in year three.</description>
     </item>
     <item>
       <title>Adding a second source for a board that already runs: what transfers, and what a reorder really costs</title>
