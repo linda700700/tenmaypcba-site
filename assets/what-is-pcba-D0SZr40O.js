@@ -73,4 +73,15 @@ We are an assembly house, and we say so first. Eight Yamaha YSM20/YSM10 lines, 0
 Bare boards come from qualified partner fabs. In-circuit and functional test are not in the building — they run through a qualified partner and are quoted as their own line. Both facts are on [capabilities.html](/capabilities.html), because a buyer who finds out at tooling stage has been misled by omission.
 
 The step-by-step version of the process is on [assembly.html](/assembly.html). If your next question is what the assembly step costs, [what is inside a PCBA price](/insights/pcba-cost-per-board.html) breaks it into five lines.
+
+## If the end product is already decided
+
+Most buyers reach this page after they know what the board goes into, not before. The end product decides the stencil, the panel and the inspection gates far more than the word "PCBA" does, so the useful next question is which family the board belongs to.
+
+- **Mobility and vehicle** — boards that live with vibration, connector strain and a wide temperature swing: [dash camera](/applications/dashcam.html), [car audio](/applications/car-audio.html), [parking sensor](/applications/parking-sensor.html).
+- **Energy and power** — where copper weight, thermal relief and creepage decide whether the joint survives: [EV charging](/applications/evse.html), [battery storage](/applications/bess.html), [DC charger](/applications/dc-charger.html).
+- **Industrial control** — fine-pitch digital and high-voltage analog on the same board, with a ten-year service life expected: [VFD](/applications/vfd.html), [servo drive](/applications/servo.html), [HMI](/applications/hmi.html).
+- **Consumer and small appliance** — volume work where 0201 passives and panel density carry the cost: [robot vacuum](/applications/robot-vacuum.html), [power tool](/applications/power-tool.html), [treadmill](/applications/treadmill.html).
+
+All thirty-six families, each with the board stack, the process it leans on and the batch size that makes sense, are on [applications.html](/applications.html).
 `;export{e as default};

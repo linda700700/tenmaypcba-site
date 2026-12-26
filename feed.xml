@@ -446,7 +446,7 @@
       <link>https://tenmaypcba.com/insights/01005-vs-0201.html</link>
       <guid isPermaLink="true">https://tenmaypcba.com/insights/01005-vs-0201.html</guid>
       <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
-      <description>01005 is 0.4 x 0.2 mm and 0201 is 0.6 x 0.3 mm. The larger part is cheaper and yields better; here is when the smaller one is actually necessary.</description>
+      <description>01005 is 0.4 x 0.2 mm, 0201 is 0.6 x 0.3 mm. 0201 is cheaper and reflows cleaner. What actually forces the smaller part, plus the 0603 naming trap.</description>
     </item>
     <item>
       <title>What SPI, AOI and X-ray can catch — and what they cannot</title>
