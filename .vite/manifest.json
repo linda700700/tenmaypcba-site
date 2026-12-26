@@ -1,6 +1,6 @@
 {
-  "_LegalShell-GY9mN0C8.js": {
-    "file": "assets/LegalShell-GY9mN0C8.js",
+  "_LegalShell-DH9uQ4Di.js": {
+    "file": "assets/LegalShell-DH9uQ4Di.js",
     "name": "LegalShell",
     "imports": [
       "_react-BFDfz19Z.js",
@@ -24,7 +24,7 @@
     "name": "react"
   },
   "index.html": {
-    "file": "assets/index-Bh5hQ2p5.js",
+    "file": "assets/index-C_5fH5BP.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -59,6 +59,7 @@
       "src/content/insights/induction-tank-never-connected.md?raw",
       "src/content/insights/instrument-front-end-noise-floor.md?raw",
       "src/content/insights/ip-camera-proof-is-an-image.md?raw",
+      "src/content/insights/jlcpcb-or-contract-assembler.md?raw",
       "src/content/insights/jump-starter-safety-liability.md?raw",
       "src/content/insights/led-driver-quote-reality-check.md?raw",
       "src/content/insights/led-receiver-card-ribbon-headers.md?raw",
@@ -319,6 +320,12 @@
     "file": "assets/ip-camera-proof-is-an-image-CVIMDtEr.js",
     "name": "ip-camera-proof-is-an-image",
     "src": "src/content/insights/ip-camera-proof-is-an-image.md?raw",
+    "isDynamicEntry": true
+  },
+  "src/content/insights/jlcpcb-or-contract-assembler.md?raw": {
+    "file": "assets/jlcpcb-or-contract-assembler-QXqVULma.js",
+    "name": "jlcpcb-or-contract-assembler",
+    "src": "src/content/insights/jlcpcb-or-contract-assembler.md?raw",
     "isDynamicEntry": true
   },
   "src/content/insights/jump-starter-safety-liability.md?raw": {
@@ -826,7 +833,7 @@
     "isDynamicEntry": true
   },
   "src/pages/ApplicationFamilyPage.jsx": {
-    "file": "assets/ApplicationFamilyPage-y03Ba-TW.js",
+    "file": "assets/ApplicationFamilyPage-BL5_biD9.js",
     "name": "ApplicationFamilyPage",
     "src": "src/pages/ApplicationFamilyPage.jsx",
     "isDynamicEntry": true,
@@ -837,7 +844,7 @@
     ]
   },
   "src/pages/ApplicationsPage.jsx": {
-    "file": "assets/ApplicationsPage-DP5qPJlE.js",
+    "file": "assets/ApplicationsPage-Chxlhm2d.js",
     "name": "ApplicationsPage",
     "src": "src/pages/ApplicationsPage.jsx",
     "isDynamicEntry": true,
@@ -849,7 +856,7 @@
     ]
   },
   "src/pages/ArticlePage.jsx": {
-    "file": "assets/ArticlePage-CaWeiRc3.js",
+    "file": "assets/ArticlePage-D7EM1b0n.js",
     "name": "ArticlePage",
     "src": "src/pages/ArticlePage.jsx",
     "isDynamicEntry": true,
@@ -860,7 +867,7 @@
     ]
   },
   "src/pages/AssemblyPage.jsx": {
-    "file": "assets/AssemblyPage-DcCTY4dV.js",
+    "file": "assets/AssemblyPage-BFMWBc5c.js",
     "name": "AssemblyPage",
     "src": "src/pages/AssemblyPage.jsx",
     "isDynamicEntry": true,
@@ -871,7 +878,7 @@
     ]
   },
   "src/pages/CapabilitiesPage.jsx": {
-    "file": "assets/CapabilitiesPage-Ddh2_RBE.js",
+    "file": "assets/CapabilitiesPage-5_6mE6ex.js",
     "name": "CapabilitiesPage",
     "src": "src/pages/CapabilitiesPage.jsx",
     "isDynamicEntry": true,
@@ -882,7 +889,7 @@
     ]
   },
   "src/pages/CompanyPage.jsx": {
-    "file": "assets/CompanyPage-Dm6JVYlG.js",
+    "file": "assets/CompanyPage-BqpwcDQW.js",
     "name": "CompanyPage",
     "src": "src/pages/CompanyPage.jsx",
     "isDynamicEntry": true,
@@ -893,19 +900,19 @@
     ]
   },
   "src/pages/CookiePage.jsx": {
-    "file": "assets/CookiePage-vPmQKyDn.js",
+    "file": "assets/CookiePage-CUTO3JX6.js",
     "name": "CookiePage",
     "src": "src/pages/CookiePage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-GY9mN0C8.js",
+      "_LegalShell-DH9uQ4Di.js",
       "_icons-D6-cNMcq.js",
       "index.html"
     ]
   },
   "src/pages/DefenceRoboticsPage.jsx": {
-    "file": "assets/DefenceRoboticsPage-CeF7_hMI.js",
+    "file": "assets/DefenceRoboticsPage-CcsYxHqH.js",
     "name": "DefenceRoboticsPage",
     "src": "src/pages/DefenceRoboticsPage.jsx",
     "isDynamicEntry": true,
@@ -927,7 +934,7 @@
     ]
   },
   "src/pages/FactsPage.jsx": {
-    "file": "assets/FactsPage-D4qX61vE.js",
+    "file": "assets/FactsPage-BnhgVfW9.js",
     "name": "FactsPage",
     "src": "src/pages/FactsPage.jsx",
     "isDynamicEntry": true,
@@ -939,7 +946,7 @@
     ]
   },
   "src/pages/InsightsPage.jsx": {
-    "file": "assets/InsightsPage-QF6a7lS0.js",
+    "file": "assets/InsightsPage-atKUO-KU.js",
     "name": "InsightsPage",
     "src": "src/pages/InsightsPage.jsx",
     "isDynamicEntry": true,
@@ -950,19 +957,19 @@
     ]
   },
   "src/pages/PrivacyPage.jsx": {
-    "file": "assets/PrivacyPage-D0VoQB18.js",
+    "file": "assets/PrivacyPage-DHOGe4v3.js",
     "name": "PrivacyPage",
     "src": "src/pages/PrivacyPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-GY9mN0C8.js",
+      "_LegalShell-DH9uQ4Di.js",
       "index.html",
       "_icons-D6-cNMcq.js"
     ]
   },
   "src/pages/RfqPage.jsx": {
-    "file": "assets/RfqPage-CcZffj17.js",
+    "file": "assets/RfqPage-D8-aiqW7.js",
     "name": "RfqPage",
     "src": "src/pages/RfqPage.jsx",
     "isDynamicEntry": true,
@@ -973,7 +980,7 @@
     ]
   },
   "src/pages/ScenarioHubPage.jsx": {
-    "file": "assets/ScenarioHubPage-KXrnKGst.js",
+    "file": "assets/ScenarioHubPage-Cw49bXw8.js",
     "name": "ScenarioHubPage",
     "src": "src/pages/ScenarioHubPage.jsx",
     "isDynamicEntry": true,
@@ -985,7 +992,7 @@
     ]
   },
   "src/pages/TeamPage.jsx": {
-    "file": "assets/TeamPage-C0M7LBbJ.js",
+    "file": "assets/TeamPage-D_LX4ezV.js",
     "name": "TeamPage",
     "src": "src/pages/TeamPage.jsx",
     "isDynamicEntry": true,
@@ -996,19 +1003,19 @@
     ]
   },
   "src/pages/TermsPage.jsx": {
-    "file": "assets/TermsPage-DrlcAmBE.js",
+    "file": "assets/TermsPage-DSzfOowS.js",
     "name": "TermsPage",
     "src": "src/pages/TermsPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-GY9mN0C8.js",
+      "_LegalShell-DH9uQ4Di.js",
       "index.html",
       "_icons-D6-cNMcq.js"
     ]
   },
   "src/pages/TopicPage.jsx": {
-    "file": "assets/TopicPage-CvBuGABs.js",
+    "file": "assets/TopicPage-BiXqbE7V.js",
     "name": "TopicPage",
     "src": "src/pages/TopicPage.jsx",
     "isDynamicEntry": true,
