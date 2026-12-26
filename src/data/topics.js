@@ -36,7 +36,7 @@ export const TOPICS = [
     blurb: "whether one assembler should build the whole product",
     h1: "How to choose a PCBA supplier, board by board",
     lede:
-      "Nineteen notes on the decision that actually costs money: whether one assembler builds the whole product or the build splits. Eleven of them take one board family and ask that question again, because the answer changes with the board rather than with the price list. The other eight cover the checks that decide whether a quote is worth reading at all — what you are buying, whether the seller is the plant, which certificate your program actually requires, and whether the founding date means what it looks like.",
+      "Twenty notes on the decision that actually costs money: whether one assembler builds the whole product or the build splits. Eleven of them take one board family and ask that question again, because the answer changes with the board rather than with the price list. The other nine cover the checks that decide whether a quote is worth reading at all — what you are buying, whether the seller is the plant, which certificate your program actually requires, and whether the founding date means what it looks like.",
     title: "How to Choose a PCBA Supplier: 11 Board Families",
     description:
       "One assembler or two? Eleven board families, the split that is safe on each, what splitting costs you, and the note that settles the decision on each one.",
@@ -247,6 +247,11 @@ export const TOPICS = [
           {
             slug: "no-iatf-16949",
             why: "Where the certification line actually sits between a vehicle program and a retail accessory.",
+          },
+          {
+            slug: "lcsc-parts-or-consigned-bom",
+            why:
+              "Three costs move when the BOM changes hands: incoming inspection, shortage handling, and who owns a failed part.",
           },
           {
             slug: "pcbway-board-size-limit",
