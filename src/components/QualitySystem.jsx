@@ -169,6 +169,26 @@ export default function QualitySystem() {
             NDA signed before files are opened
           </span>
         </div>
+
+        {/* The two notes that carry the inspection argument further than this
+            section can. A buyer who has just read "SPI, AOI and X-ray in line"
+            is the reader those pages were written for. */}
+        <div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-[13.5px]">
+          <a
+            href="/insights/what-aoi-xray-cannot-catch.html"
+            className="group inline-flex items-center gap-1.5 font-semibold text-slate-700 transition-colors hover:text-brand-700"
+          >
+            <ArrowRight className="h-3.5 w-3.5 text-brand-600 transition-transform group-hover:translate-x-0.5" />
+            What AOI and X-ray cannot catch
+          </a>
+          <a
+            href="/insights/dfm-review-before-the-stencil.html"
+            className="group inline-flex items-center gap-1.5 font-semibold text-slate-700 transition-colors hover:text-brand-700"
+          >
+            <ArrowRight className="h-3.5 w-3.5 text-brand-600 transition-transform group-hover:translate-x-0.5" />
+            The DFM review that happens before the stencil is cut
+          </a>
+        </div>
       </div>
     </section>
   );

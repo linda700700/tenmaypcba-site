@@ -1,7 +1,7 @@
 ---
 title: "What SPI, AOI and X-ray can catch — and what they cannot"
 seoTitle: "What AOI and X-ray Can Catch — and What They Miss"
-description: "In-line inspection catches placement and joint defects. Electrical faults get through it. What each station proves, what passes through it, and what still needs a test."
+description: "In-line inspection catches placement and joint defects. Electrical faults get past it. What each station proves, and what still needs a test."
 date: 2026-11-07
 tags: Inspection, Quality, AOI
 summary: "SPI checks paste, AOI checks what is visible, X-ray checks what is hidden. None of them checks whether the board works — and knowing the gap is what makes an inspection claim meaningful."
