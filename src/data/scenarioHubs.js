@@ -659,3 +659,27 @@ export const SCENARIO_PATHS = Object.keys(SCENARIO_HUBS);
 export function hubFor(path) {
   return SCENARIO_HUBS[path] || null;
 }
+
+/*
+ * The reverse direction of `members`, derived rather than typed.
+ *
+ * A hub already links down to its families. Nothing linked back up, so the hubs
+ * sat behind a footer link and nothing else: every page on the site pointed at
+ * them from the same boilerplate block, which reads as navigation rather than as
+ * a relationship. A family page saying "this board is one of four in the storage
+ * programme" is a different kind of link, and it is the one that tells a crawler
+ * which page owns the programme question.
+ *
+ * Deriving it from `members` means a hub cannot claim a family that does not
+ * point back, and adding a member to the array fixes both directions in one edit.
+ */
+export function hubsForFamily(slug) {
+  return Object.values(SCENARIO_HUBS)
+    .filter((hub) => hub.members.includes(slug))
+    .map((hub) => ({
+      href: `/${hub.slug}.html`,
+      /* the kicker's label half: "Energy storage · four board families" */
+      label: hub.kicker.split('·')[0].trim(),
+      line: hub.footerLine,
+    }));
+}
