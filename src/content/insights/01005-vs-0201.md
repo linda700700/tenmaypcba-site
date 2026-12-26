@@ -41,7 +41,7 @@ None of these are reasons to avoid 01005. They are reasons to pay for them only 
 
 Almost always, unless one of these is true:
 
-1. **The board is area-constrained** — a module, a wearable, an implant, where the enclosure is the requirement.
+1. **The board is area-constrained** — a module, a [wearable or hearable](/applications/wearables.html), an implant, where the enclosure is the requirement.
 2. **Loop inductance matters** — decoupling placed closer to the pin, which is a real electrical reason, not a cosmetic one.
 3. **The assembly is already dense** — if you are at 0.3 mm IC pitch, the passives are no longer the hardest thing on the board.
 
