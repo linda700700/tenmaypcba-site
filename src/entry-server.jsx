@@ -15,6 +15,7 @@ import CapabilitiesPage from './pages/CapabilitiesPage';
 import CompanyPage from './pages/CompanyPage';
 import CookiePage from './pages/CookiePage';
 import DefenceRoboticsPage from './pages/DefenceRoboticsPage';
+import DfmGuidelinesPage from './pages/DfmGuidelinesPage';
 import InsightsPage from './pages/InsightsPage';
 import PrivacyPage from './pages/PrivacyPage';
 import RfqPage from './pages/RfqPage';
@@ -58,6 +59,7 @@ const PAGES = {
   CompanyPage,
   CookiePage,
   DefenceRoboticsPage,
+  DfmGuidelinesPage,
   InsightsPage,
   PrivacyPage,
   RfqPage,
@@ -104,6 +106,10 @@ const PLANT_SHARE = {
   // The person page has no portrait, so the share card shows the floor he works
   // on rather than a face nobody supplied.
   '/team': { image: '/assets/images/hero-line-aisle.webp' },
+  // The design-rules page ends at the joint, which is the one thing a layout
+  // decision cannot be argued with. No stencil photograph exists yet; this is the
+  // closest real frame and it says what the page is about.
+  '/dfm-guidelines': { image: '/assets/images/macro-joints.webp' },
 };
 
 /* A hub is as fresh as its newest member note, so the sitemap lastmod reflects
