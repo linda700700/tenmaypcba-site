@@ -3584,6 +3584,8 @@ When selecting a contract manufacturing partner for BESS electronics, clarify bo
 - Certification scope: Tenmay holds ISO 9001:2015 certification (Certificate No. 38822Q00487R0S, legal entity 深圳腾镁科技有限公司 / Shenzhen Tenmay Technology Co., Ltd.). We do not hold automotive IATF 16949 or medical ISO 13485 certifications. For industrial, grid-scale, and commercial BESS applications where ISO 9001 quality management is required, our processes are fully aligned.
 - Test execution: Functional high-voltage pack cycling or simulated battery stack testing requires dedicated customer fixtures and test protocols, which are coordinated through qualified test engineering partners.
 
+These three controls are the ones that decide the energy storage BMS boards (/applications/bess.html) grouped on the storage family page, and the same board appears again under storage safety and detection (/applications/storage-safety.html) once gas sensing and cell-level monitoring share the enclosure. The rack BMS note (/insights/rack-bms-high-voltage-build-risk.html) follows the same board up to a 1500 V rack, where the contactor driver and the pre-charge path add a second set of through-hole joints that carry the same voiding question.
+
 For a DFM engineering review of your battery management board or energy storage controller, submit your files for quotation (/rfq.html). Our engineering team will review spacing, copper balance, and thermal pad geometry within one working day.
 
 ---
@@ -4051,7 +4053,7 @@ At that cadence, the most valuable thing an assembler provides is continuity: th
 
 Gerber with the stack-up and the RF region marked, the BOM with the front end and module named, the centroid, the can and ground-pad drawing, the coax pigtail and connector list, the coating and mask drawing with the keep-out areas explicit, and the quantity. At 50 to 500 sets a build is three working days from kitted parts.
 
-The family page is GNSS, telemetry and ground station boards (/applications/gnss.html). For the shield-can rework path in a rugged device, where the coating is the product (/insights/rugged-radio-coating-is-the-product.html); for the inspection order of operations, what AOI and X-ray can and cannot catch (/insights/what-aoi-xray-cannot-catch.html).
+The family page is GNSS, telemetry and ground station boards (/applications/gnss.html). For the shield-can rework path in a rugged handheld or radio (/applications/rugged-radio.html), where the coating is the product (/insights/rugged-radio-coating-is-the-product.html); for the inspection order of operations, what AOI and X-ray can and cannot catch (/insights/what-aoi-xray-cannot-catch.html).
 
 ---
 
@@ -5465,7 +5467,7 @@ ICT is not a virtue in itself. It is worth its cost when a fault is expensive to
 
 - Skip it when the board is simple, the batch is small, and a functional check at your own bench catches what matters. A 50-piece run of a keypad board rarely justifies a fixture.
 - Skip it when your product's real pass criteria live in firmware and mechanics. A VFD is the clearest case: the drive's load test belongs with the drive builder, whose firmware defines pass and fail.
-- Never skip it when the board is dense, double-sided, 01005 with 0.3 mm pitch, and the failure mode is an intermittent that only shows up in the field. On a robot vacuum mainboard, ICT is usually the requirement that decides which assemblers can quote at all.
+- Never skip it when the board is dense, double-sided, 01005 with 0.3 mm pitch, and the failure mode is an intermittent that only shows up in the field. On a robot vacuum mainboard (/applications/robot-vacuum.html), ICT is usually the requirement that decides which assemblers can quote at all.
 
 That last point is why our own capability page states plainly that in-circuit and functional test are not run in-house. It costs us inquiries from buyers who need one roof. It saves the ones who would have found out at the tooling stage.
 
@@ -6761,7 +6763,7 @@ None of these are reasons to avoid 01005. They are reasons to pay for them only 
 
 Almost always, unless one of these is true:
 
-- The board is area-constrained — a module, a wearable, an implant, where the enclosure is the requirement.
+- The board is area-constrained — a module, a wearable or hearable (/applications/wearables.html), an implant, where the enclosure is the requirement.
 - Loop inductance matters — decoupling placed closer to the pin, which is a real electrical reason, not a cosmetic one.
 - The assembly is already dense — if you are at 0.3 mm IC pitch, the passives are no longer the hardest thing on the board.
 
