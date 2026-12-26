@@ -228,6 +228,9 @@ load-bank burn-in, as an approved test laboratory, or as issuing an AS9102 repor
 - [Home](https://tenmaypcba.com/): what the floor does, the three order models, quality stations, FAQ and the RFQ form.
 - [Assembly services](https://tenmaypcba.com/assembly.html): the three process routes — surface mount, through-hole and mechanical, inspection and finishing — step by step, with what the buyer supplies and receives.
 - [Capabilities](https://tenmaypcba.com/capabilities.html): placement, inspection, coating and bare-board limits as they run today, including the operations not held in-house.
+- [Capability facts](https://tenmaypcba.com/facts.html): every figure this floor quotes — placement, board
+  limits, stencil, paste, batch, lead time, inspection, sourcing — in one table, each held to the
+  process that enforces it.
 - [DFM guidelines](https://tenmaypcba.com/dfm-guidelines.html): the design rules this floor builds to — tooling rails, fiducials, V-score keep-outs, footprints, stencil foil and area ratio, five inspection gates, and what to send with an RFQ. Plain-text mirror at /dfm-guidelines.md.
 - [Applications](https://tenmaypcba.com/applications.html): forty-six board families across industrial, power, mobility, consumer, the defence / imaging / robotics group, a medical / telecom / test group and a demand group added for solar, heat pumps, outdoor robots, locks, networking, optics, ranging, metering, gateways and battery packs, each with the board stack, the process it leans on, the batch size that makes sense, and a basis line saying whether that judgement rests on shipped jobs or on the process window alone.
 - [Company](https://tenmaypcba.com/company.html): when the company was registered, the plant address, the ISO 9001 certificate as printed, and the three places where third-party profiles of this entity read it backwards.

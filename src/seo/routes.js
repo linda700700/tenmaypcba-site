@@ -501,6 +501,14 @@ export const ROUTE_HEADS = {
     ogDescription:
       'Three families whose certificate number is produced elsewhere: a front end, a lot record and a controlled stackup. What is built and inspected here, and what is metrology.',
   },
+  '/facts': {
+    title: 'PCBA Capability Facts: Every Figure on One Page | TENMAY',
+    description:
+      'Placement, board limits, stencil, inspection, batch and lead time in one table, each figure held to the process that enforces it. Reviewed December 2026.',
+    ogTitle: 'PCBA Capability Facts',
+    ogDescription:
+      'Every figure this floor quotes, on one page, each tied to the process that holds it.',
+  },
   '/capabilities': {
     title: 'PCBA Manufacturing Capabilities & Equipment | TENMAY',
     description:

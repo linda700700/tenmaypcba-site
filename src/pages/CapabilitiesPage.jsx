@@ -3,7 +3,7 @@ import { ArrowRight, ChevronRight, Download, FileText, CheckCircle2, Activity, C
 import { imgAttrs } from '../lib/imageSize';
 import { COMPANY, ISO_CERT } from '../data/company';
 
-const smtTable = [
+export const smtTable = [
   ['Minimum component size', '0201 (0.6 × 0.3 mm)', '01005 (0.4 × 0.2 mm)', 'Passive placement verified by 3D AOI'],
   ['BGA ball pitch', '0.50 mm', '0.40 mm (0.35 mm on request)', 'Every BGA lot radiographed'],
   ['CSP / PoP pitch', '0.50 mm', '0.40 mm, package-on-package', 'Stacked die assembly with spacer check'],
@@ -29,7 +29,7 @@ const smtTable = [
   ['Standard lead time, SMT build', '3 working days', 'Standard build, parts in stock', 'Component lead time excluded and flagged at quote'],
 ];
 
-const thtTable = [
+export const thtTable = [
   ['Through-hole insertion', 'Manual, guided by optical template', 'Automated radial / axial sequencing', 'Mixed-technology boards run in one flow'],
   ['Wave soldering', 'Dual-wave, lead-free', 'Nitrogen-shielded dual-wave', 'Pallet design included in NRE'],
   ['Selective soldering', 'Programmable single nozzle', 'Multi-nozzle with nitrogen', 'Preferred for connectors near SMT parts'],
@@ -46,7 +46,7 @@ const thtTable = [
   ['Standard lead time, with through-hole', '5 – 8 working days', '8 – 15 working days for box build', 'Depends on enclosure supply'],
 ];
 
-const testTable = [
+export const testTable = [
   ['Solder paste inspection', 'Inline 2D SPI', 'Inline 3D SPI (height / area / volume)', 'Out-of-limit prints washed and reprinted'],
   ['Pre-reflow AOI', 'Sampled', '100% on fine-pitch and BGA products', 'Catches placement offset before scrap'],
   ['Post-reflow AOI', '100% 3D AOI', 'Dual-camera 3D, 30 mm component height', 'First and last article images retained'],
@@ -69,7 +69,7 @@ const soakTiers = [
   { hours: '48 h', note: 'Two full cycles, so a reflow-related intermittent has a second chance to show. Quoted when the order asks for it.' },
 ];
 
-const sourcingTable = [
+export const sourcingTable = [
   ['Authorized channels', 'Franchised distributors and factory allocation', 'Second-source proposal in writing', 'No open-market brokers used'],
   ['Certificate of conformance', 'Retained for all active parts', 'Batch traceability to board serial', 'Available for customer audit'],
   ['BOM review', 'Line-by-line MPN and lifecycle check', 'Second-source cross-reference proposal', 'Written report with the quote'],
@@ -81,7 +81,7 @@ const sourcingTable = [
   ['Pricing basis', 'Distributor price passed through', 'Volume tier pricing at 1k / 5k', 'Line-item BOM on every quote'],
 ];
 
-const bareBoardTable = [
+export const bareBoardTable = [
   ['Layer count', '1 – 14 layers', '16 – 32 layers (HDI)', 'Purchased from qualified partner fabs and inspected on arrival'],
   ['Base material', 'FR-4, TG 150', 'High-Tg FR-4, Rogers, Isola, aluminum', 'Controlled per stackup drawing'],
   ['Surface finish', 'HASL, lead-free HASL, ENIG 1–3 µin', 'ENIG 4–8 µin, immersion silver / tin, hard gold', 'Finish matched to assembly process'],
@@ -189,6 +189,10 @@ export default function CapabilitiesPage() {
             our factory holds today — surface-mount, through-hole, inspection and test, component sourcing, and the bare
             boards we supply into that process — so your engineering team can check a design against real limits before
             requesting a quote.
+          </p>
+          <p className="text-sm sm:text-[15px] text-slate-600 mt-3 max-w-3xl leading-relaxed">
+            Every figure below is also on one page, in table form, for quoting from:
+            <a href="/facts.html" className="text-[#126B3F] font-semibold hover:underline"> the capability facts card</a>.
           </p>
           <div className="flex flex-wrap items-center gap-3 mt-6">
             <a href="/rfq.html" className="inline-flex items-center gap-2 bg-[#126B3F] hover:bg-[#0B5A34] text-white px-6 py-3 rounded text-sm font-semibold shadow-sm transition-colors">
