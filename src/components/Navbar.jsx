@@ -288,11 +288,20 @@ const UTILITY = [
 ];
 
 export default function Navbar({ currentPath = '/' }) {
-  /* On the homepage the quote form is already in the document, so the anchor
-   * must not carry a path: `/#rfq` from `/?utm_source=...` is a different URL,
-   * so the browser threw the page away and re-parsed it to reach a section it
-   * was already showing. Every other route still needs `/#rfq` to get home. */
-  const rfqHref = currentPath === '/' ? '#rfq' : '/#rfq';
+  /* A link to a section of the page the visitor is already on must not carry a
+   * path. `/#about` read from `/?utm_source=...` is a different URL, so the
+   * browser discarded and re-parsed the document to reach a section it was
+   * already rendering: measured on the live site as one extra navigation and
+   * one extra page_view per click. From any other route the same path is what
+   * takes the visitor home, so there it stays. */
+  const localHref = (href) => {
+    const resolved = resolveHref(href);
+    if (typeof resolved !== 'string' || resolved.charAt(0) !== '/') return resolved;
+    const cut = resolved.indexOf('#');
+    if (cut < 0) return resolved;
+    const path = resolved.slice(0, cut) || '/';
+    return path === currentPath ? resolved.slice(cut) : resolved;
+  };
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openMenu, setOpenMenu] = useState(null);
   const [scrolled, setScrolled] = useState(false);
@@ -439,14 +448,14 @@ export default function Navbar({ currentPath = '/' }) {
               Catalog (PDF)
             </a>
             <a
-              href={rfqHref}
+              href={localHref('/#rfq')}
               className="hidden lg:inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-slate-700 border border-slate-300/80 hover:border-[#126B3F] hover:text-[#126B3F] px-3 py-2 rounded transition-colors"
             >
               <Upload className="w-3.5 h-3.5" />
               Upload BOM
             </a>
             <a
-              href={rfqHref}
+              href={localHref('/#rfq')}
               className="hidden sm:inline-flex items-center gap-1.5 bg-[#126B3F] hover:bg-[#0B5A34] text-white text-[12.5px] font-semibold px-4 py-2 rounded transition-colors shadow-sm"
             >
               Get a Quote
@@ -484,7 +493,7 @@ export default function Navbar({ currentPath = '/' }) {
                 onMouseEnter={() => setOpenMenu(has ? section.id : null)}
               >
                 <a
-                  href={section.href}
+                  href={localHref(section.href)}
                   aria-expanded={has ? isOpen : undefined}
                   onFocus={() => has && setOpenMenu(section.id)}
                   className={`flex items-center gap-1 px-3.5 text-[14px] font-semibold border-b-2 outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#126B3F] transition-colors ${
@@ -529,7 +538,7 @@ export default function Navbar({ currentPath = '/' }) {
                         {group.items.map((item) => (
                           <li key={item.label}>
                             <a
-                              href={resolveHref(item.href)}
+                              href={localHref(item.href)}
                               className="group flex items-center gap-1.5 py-2 text-[14px] text-slate-700 hover:text-[#126B3F] transition-colors"
                             >
                               <span className="w-0 group-hover:w-1 h-1 rounded-full bg-[#126B3F] transition-all" />
@@ -545,7 +554,7 @@ export default function Navbar({ currentPath = '/' }) {
 
                 {activeSection.promo && (
                   <a
-                    href={activeSection.promo.href}
+                    href={localHref(activeSection.promo.href)}
                     className="col-span-4 group rounded overflow-hidden border border-brand-200/50 hover:border-[#126B3F] transition-colors flex"
                   >
                     <div className="relative w-[132px] shrink-0 bg-slate-100">
@@ -615,7 +624,7 @@ export default function Navbar({ currentPath = '/' }) {
                                 {g.items.map((item) => (
                                   <li key={item.label}>
                                     <a
-                                      href={resolveHref(item.href)}
+                                      href={localHref(item.href)}
                                       onClick={() => setMobileOpen(false)}
                                       className="block py-2 text-[13.5px] text-slate-700"
                                     >
@@ -631,7 +640,7 @@ export default function Navbar({ currentPath = '/' }) {
                     </>
                   ) : (
                     <a
-                      href={section.href}
+                      href={localHref(section.href)}
                       onClick={() => setMobileOpen(false)}
                       className="block px-4 py-3 text-[13.5px] font-semibold text-slate-800"
                     >
@@ -655,7 +664,7 @@ export default function Navbar({ currentPath = '/' }) {
             </a>
             <div className="flex gap-2">
               <a
-                href={rfqHref}
+                href={localHref('/#rfq')}
                 onClick={() => setMobileOpen(false)}
                 className="flex-1 text-center bg-[#126B3F] text-white py-2.5 rounded text-[13px] font-semibold"
               >

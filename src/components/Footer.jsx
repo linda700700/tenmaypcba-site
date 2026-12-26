@@ -4,7 +4,15 @@ import { COMPANY, waLink, DEFAULT_WA_TEXT } from '../data/company';
 import { TOPICS } from '../data/topics';
 import { SCENARIO_HUBS } from '../data/scenarioHubs';
 
-export default function Footer() {
+/* Same rule as the header: a section anchor must not carry a path when the
+ * visitor is already on that page, or the click costs a full reload. */
+export default function Footer({ currentPath = '/' }) {
+  const sectionHref = (href) => {
+    const cut = href.indexOf('#');
+    if (cut < 0) return href;
+    const path = href.slice(0, cut) || '/';
+    return path === currentPath ? href.slice(cut) : href;
+  };
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -85,7 +93,7 @@ export default function Footer() {
               <li><a href="/capabilities.html#industries" className="hover:text-white transition-colors">Industrial Automation & PLCs</a></li>
               <li><a href="/capabilities.html#industries" className="hover:text-white transition-colors">Automotive Electronics & EV</a></li>
               <li><a href="/capabilities.html#industries" className="hover:text-white transition-colors">Telecommunications & 5G Edge</a></li>
-              <li><a href="/#cases" className="hover:text-white transition-colors">Engineering Case Histories</a></li>
+              <li><a href={sectionHref('/#cases')} className="hover:text-white transition-colors">Engineering Case Histories</a></li>
             </ul>
           </div>
 

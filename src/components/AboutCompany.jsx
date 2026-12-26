@@ -120,7 +120,7 @@ export default function AboutCompany() {
                 <ArrowRight className="w-4 h-4" />
               </a>
               <a
-                href="/#facility"
+                href="#facility"
                 className="inline-flex items-center gap-2 text-[14px] font-semibold text-slate-700 hover:text-[#126B3F] transition-colors"
               >
                 See the production floor
