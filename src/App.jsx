@@ -125,7 +125,7 @@ export default function App({ path: pathProp, page = null, family = null }) {
       <main className="flex-1">
         {Page ? <Page {...pageProps} /> : <HomePage />}
       </main>
-      <Footer />
+      <Footer currentPath={path} />
       <MobileQuoteBar path={path} />
       <FloatingWhatsApp />
       <CookieConsent />
