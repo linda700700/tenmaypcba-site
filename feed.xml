@@ -50,6 +50,13 @@
       <description>JLCPCB prices assembly from $8 setup plus $0.0016 per joint. What that model optimises, and the batch size where a contract assembler wins instead.</description>
     </item>
     <item>
+      <title>PCBWay's 250 x 500 mm board limit: what it actually decides</title>
+      <link>https://tenmaypcba.com/insights/pcbway-board-size-limit.html</link>
+      <guid isPermaLink="true">https://tenmaypcba.com/insights/pcbway-board-size-limit.html</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <description>PCBWay assembles boards up to 250 x 500 mm. Above that the order cannot be placed, and the comparison stops being about price. Published figures, dated.</description>
+    </item>
+    <item>
       <title>Which board comes back: reading a portable power station return</title>
       <link>https://tenmaypcba.com/insights/power-station-which-board-comes-back.html</link>
       <guid isPermaLink="true">https://tenmaypcba.com/insights/power-station-which-board-comes-back.html</guid>
