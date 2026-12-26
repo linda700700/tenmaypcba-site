@@ -41,5 +41,5 @@ export const LEGAL = {
   venue: 'the courts of Shenzhen, Guangdong, China',
 
   // The GA4 measurement ID is defined in index.html (one constant, GA_ID).
-  gaMeasurementId: 'G-QSX2B7T8L',
+  gaMeasurementId: 'G-QSXD2B7T8L',
 };
