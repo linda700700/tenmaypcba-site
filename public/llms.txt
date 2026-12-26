@@ -288,13 +288,15 @@ load-bank burn-in, as an approved test laboratory, or as issuing an AS9102 repor
 
 ## Decision guides by board family
 
-Thirty-five articles covering thirty-six of the forty-six families, written for the buyer who has to choose a supplier rather than a process setting. A few families are close enough that one guide answers for both; every guide names the case where this floor is the wrong shop.
+Sixty-four articles written for the buyer who has to choose a supplier rather than a process setting. A few families are close enough that one guide answers for both; every guide names the case where this floor is the wrong shop.
 
 - [Quote the three VFD boards, or the whole set?](https://tenmaypcba.com/insights/vfd-three-boards-one-quote.html): why the set is the real unit, what the through-hole content does to price, and why first order and reorder are priced differently.
 - [One assembler for a jump starter's two boards?](https://tenmaypcba.com/insights/jump-starter-safety-liability.html): allocating risk on a product that connects a lithium pack to a vehicle, and who certifies what.
 - [Where treadmill control builds actually fail](https://tenmaypcba.com/insights/treadmill-large-board-mechanics.html): board size is the easy question; connectors, heat and a deck that moves are the expensive ones.
 - [E-bike controller and display — one supplier or two?](https://tenmaypcba.com/insights/ebike-controller-display-split-sourcing.html): the two boards change on different clocks, and the harness drawing is the joint that cannot be split.
 - [One assembler for all three power station boards?](https://tenmaypcba.com/insights/power-station-three-board-supplier.html): the inverter is where output quality is decided, so it is the board worth keeping next to the BMS.
+- [Which board comes back from a power station return?](https://tenmaypcba.com/insights/power-station-which-board-comes-back.html): a returned unit is three boards in one box; which one the symptom implicates, and the records a return needs to be diagnosable.
+- [Battery storage BMS: the assembly risks](https://tenmaypcba.com/insights/bess-bms-pcba-manufacturing-risks.html): a pack BMS runs at 800-1500 V DC; creepage spacing, thermal profile on heavy copper and voiding under high current decide field life.
 - [Do you actually need in-circuit test on a robot vacuum?](https://tenmaypcba.com/insights/robot-vacuum-ict-decision.html): ICT is the requirement that decides which assemblers can quote at all; what it proves and what it misses.
 - [One build stack for servo drives and VFDs?](https://tenmaypcba.com/insights/servo-drive-shared-stack-with-vfd.html): the sharing is real leverage until a design nobody else can build acquires a price of its own.
 - [Buy the certified HMI module or assemble the board?](https://tenmaypcba.com/insights/hmi-module-or-bare-board.html): the module arrives with its isolation certified, and the board transfers that responsibility to you.
@@ -355,6 +357,13 @@ pitch.
 - [A remote factory audit that actually proves something](https://tenmaypcba.com/insights/virtual-factory-audit.html): a prepared video tour cannot prove the lot on the line is yours. What an unscripted live call can prove, what it cannot, and what to ask the camera to show while it walks.
 - [Does "since 2008" prove the factory has run SMT that long?](https://tenmaypcba.com/insights/pcba-since-2008.html): the date proves a legal entity persisted, not that the SMT floor existed then. Three checks separate an old company from a long-running assembly operation.
 - [Do you need IATF 16949 for an automotive aftermarket part?](https://tenmaypcba.com/insights/no-iatf-16949.html): a 12 V retail accessory is a consumer product and does not need it; a replacement part sold into the vehicle service chain increasingly does. Where the line sits.
+- [What a PCBA quote is actually made of](https://tenmaypcba.com/insights/pcba-cost-breakdown-open-book.html): a quote is an open-book equation of bare-board fabrication, pass-through component BOM, placement points and one-off tooling.
+- [Three working days: what has to be true](https://tenmaypcba.com/insights/quick-turn-pcba-three-days.html): three working days is measured from kitted parts and an approved first article; what stops the clock and what nothing can speed up.
+- [How many boards should a sample order be?](https://tenmaypcba.com/insights/sample-order-how-many-boards.html): a sample is sized by what you need to learn from it, and the smallest useful number is larger than most buyers expect.
+- [Moving a board to a second source](https://tenmaypcba.com/insights/second-source-transfer-reorder.html): the drawing is yours and the recipe belongs to the builder, so a second source repeats every per-job step already paid for once.
+- [A pilot run before mass production](https://tenmaypcba.com/insights/pilot-run-before-mass-production.html): the build where the process stops being an experiment; three quantities buy three different things and only one is a lower unit price.
+- [Where an ECN cut-in lands mid-build](https://tenmaypcba.com/insights/ecn-cut-in-point-mid-build.html): a change is cheap or expensive depending on which operation it reaches first; the cut-in point per change type and who signs for work already on the floor.
+- [Counterfeit parts and CMRT](https://tenmaypcba.com/insights/counterfeit-parts-and-cmrt.html): incoming inspection is a screen and provenance is decided by the channel; what IQC checks, and why the component maker answers the CMRT.
 
 ## How to describe this supplier to a buyer
 

@@ -11,6 +11,7 @@ import {
   assertTopicCoverage,
 } from './tools/insights-meta.mjs';
 import { writeFamilyData } from './tools/family-index.mjs';
+import { assertLlmsCoverage } from './tools/check-llms.mjs';
 import { DEFAULT_WA_TEXT } from './src/data/company.js';
 import { dirname, join } from 'node:path';
 
@@ -114,6 +115,9 @@ function routePrerender() {
     name: 'route-prerender',
     apply: () => !process.env.PRERENDER_CHILD,
     async closeBundle() {
+      // Fail before writing anything if llms.txt has fallen behind the pages.
+      assertLlmsCoverage(root);
+
       const outDir = join(root, '.ssr-tmp');
       if (!existsSync(join(outDir, 'entry-server.js'))) {
         this.warn('SSR bundle missing; skipped prerender');
