@@ -955,7 +955,7 @@ export const TOPICS = [
       {
         heading: "Fifth: the record",
         intro:
-          "Four families where the question a buyer ends up answering years later is documentary: which serial, which lot, which revision, which certificate.",
+          "Four families where the question a buyer ends up answering years later is documentary: which serial, which lot, which revision, which certificate — plus a note on the records a power station return needs before anyone opens the case.",
         items: [
           {
             slug: "medical-board-ordinary-record-is-not",
@@ -972,6 +972,10 @@ export const TOPICS = [
           {
             slug: "home-battery-microamp-standby",
             why: "The number the product is judged on is measured in microamps, and half the approval file is generated elsewhere.",
+          },
+          {
+            slug: "power-station-which-board-comes-back",
+            why: "Which of three boards a return implicates, and the four records that separate a build defect from a design limit.",
           },
         ],
       },
