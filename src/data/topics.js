@@ -669,11 +669,11 @@ export const TOPICS = [
     blurb: "which step of the build decides whether the board survives",
     h1: "Where the build risk sits, board by board",
     lede:
-      "The build risk on a board family sits in one step, and naming that step changes what goes into the drawing and what a supplier is asked to prove. On a 1U rectifier it is the void under a power device, read on an X-ray image against a written limit. On an LED receiver card it is the ribbon header that gets cycled at install. On a rugged handheld it is the conformal coat that carries the IP rating. Twenty-four families, one step each, and the same question to put on the table before the price.",
-    title: "Where PCBA Build Risk Sits: 24 Board Families",
+      "The build risk on a board family sits in one step, and naming that step changes what goes into the drawing and what a supplier is asked to prove. On a 1U rectifier it is the void under a power device, read on an X-ray image against a written limit. On an LED receiver card it is the ribbon header that gets cycled at install. On a rugged handheld it is the conformal coat that carries the IP rating. Twenty-eight families, one step each, and the same question to put on the table before the price.",
+    title: "Where PCBA Build Risk Sits: 28 Board Families",
     description:
-      "Twenty-four board families, the one build step that decides each one's field life, and the question to put to a supplier before the price.",
-    ogTitle: "Where the Build Risk Sits — 24 Board Families",
+      "Twenty-eight board families, the one build step that decides each one's field life, and the question to put to a supplier before the price.",
+    ogTitle: "Where the Build Risk Sits — 28 Board Families",
     ogDescription:
       "A void under a power device, a header cycled at install, a coat that carries the IP rating. One step per family decides field life.",
     quick: [
@@ -691,7 +691,7 @@ export const TOPICS = [
     tables: [
       {
         caption:
-          "Twenty-four families in the order the risk appears. The middle column is this site's own reading of the linked note. Rows are grouped by question.",
+          "Twenty-eight families in the order the risk appears. The middle column is this site's own reading of the linked note. Rows are grouped by question.",
         columns: ["Board family", "Where the risk sits", "The note"],
         linkColumn: 2,
         rows: [
@@ -701,6 +701,13 @@ export const TOPICS = [
               "The void under the power device and the pad to the heatsink: invisible from above, read by X-ray against a limit",
             ],
             slug: "1u-rectifier-thermal-joint",
+          },
+          {
+            cells: [
+              "Edge gateway / on-device AI box",
+              "Voiding under the compute package and the heat path through it: the TOPS figure is a ceiling, and the joints under the die decide the clock the customer sees",
+            ],
+            slug: "edge-ai-box-heat-before-tops",
           },
           {
             cells: [
@@ -757,6 +764,13 @@ export const TOPICS = [
               "Coating sealed inside a casting, judged in a field six months after the machine left",
             ],
             slug: "off-highway-coating-in-a-casting",
+          },
+          {
+            cells: [
+              "Robot mower dock",
+              "Coating creeping onto a charging contact: masked surfaces are the specification, and dew cycling is what the enclosure does not solve",
+            ],
+            slug: "robot-mower-dock-corrosion",
           },
           {
             cells: [
@@ -885,6 +899,10 @@ export const TOPICS = [
             why: "Heavy copper, high-voltage creepage, and voiding under high-current MOSFETs in industrial energy storage.",
           },
           {
+            slug: "edge-ai-box-heat-before-tops",
+            why: "The module's TOPS are fixed by its vendor; the void under the package, the underfill and the board warp are decided here.",
+          },
+          {
             slug: "telecom-impedance-and-shield-cans",
             why: "The impedance comes from the stackup and the cans, and assembly is where both can be lost.",
           },
@@ -933,6 +951,10 @@ export const TOPICS = [
           {
             slug: "thermal-core-cleaning-and-masking",
             why: "Flux, dust and an unmasked window ruin a low-noise analogue board before it is tested.",
+          },
+          {
+            slug: "robot-mower-dock-corrosion",
+            why: "A dock board meets dew every night; coating over a pogo pad is an insulator where the current has to cross.",
           },
         ],
       },
