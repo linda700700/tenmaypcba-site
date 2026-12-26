@@ -67,7 +67,7 @@ export function sectionFor(path) {
     return 'Guides';
   }
   if (path === '/company') return 'Company';
-  if (['/assembly', '/capabilities', '/rfq'].includes(path)) return 'Services';
+  if (['/assembly', '/capabilities', '/facts', '/rfq'].includes(path)) return 'Services';
   return 'Page';
 }
 
