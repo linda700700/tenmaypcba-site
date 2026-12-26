@@ -1,6 +1,6 @@
 {
-  "_LegalShell-DvXWaB_v.js": {
-    "file": "assets/LegalShell-DvXWaB_v.js",
+  "_LegalShell-BZIdPNtc.js": {
+    "file": "assets/LegalShell-BZIdPNtc.js",
     "name": "LegalShell",
     "imports": [
       "_react-BFDfz19Z.js",
@@ -8,8 +8,8 @@
       "_icons-D6-cNMcq.js"
     ]
   },
-  "_familyCards-KBaDJouV.js": {
-    "file": "assets/familyCards-KBaDJouV.js",
+  "_familyCards-B_oZlx0W.js": {
+    "file": "assets/familyCards-B_oZlx0W.js",
     "name": "familyCards"
   },
   "_icons-D6-cNMcq.js": {
@@ -24,7 +24,7 @@
     "name": "react"
   },
   "index.html": {
-    "file": "assets/index-CGDM8yfy.js",
+    "file": "assets/index-C8LQrWyN.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -119,8 +119,10 @@
       "src/data/families/dashcam.json",
       "src/data/families/dc-charger.json",
       "src/data/families/ebike.json",
+      "src/data/families/edge-gateway.json",
       "src/data/families/evse.json",
       "src/data/families/gnss.json",
+      "src/data/families/heat-pump.json",
       "src/data/families/hmi.json",
       "src/data/families/humanoid.json",
       "src/data/families/induction-drive.json",
@@ -129,18 +131,26 @@
       "src/data/families/jump-starter.json",
       "src/data/families/led-display.json",
       "src/data/families/led-driver.json",
+      "src/data/families/lidar.json",
       "src/data/families/medical.json",
       "src/data/families/off-highway.json",
+      "src/data/families/optical-module.json",
       "src/data/families/parking-sensor.json",
+      "src/data/families/poe-switch.json",
       "src/data/families/pos-terminal.json",
+      "src/data/families/power-bank.json",
       "src/data/families/power-station.json",
       "src/data/families/power-tool.json",
+      "src/data/families/pv-inverter.json",
       "src/data/families/residential-storage.json",
+      "src/data/families/robot-mower.json",
       "src/data/families/robot-vacuum.json",
       "src/data/families/rugged-radio.json",
       "src/data/families/sensors.json",
       "src/data/families/servo.json",
       "src/data/families/smart-glasses.json",
+      "src/data/families/smart-lock.json",
+      "src/data/families/smart-meter.json",
       "src/data/families/storage-safety.json",
       "src/data/families/telecom.json",
       "src/data/families/thermal-imaging.json",
@@ -573,6 +583,12 @@
     "src": "src/data/families/ebike.json",
     "isDynamicEntry": true
   },
+  "src/data/families/edge-gateway.json": {
+    "file": "assets/edge-gateway-DqPx5yk2.js",
+    "name": "edge-gateway",
+    "src": "src/data/families/edge-gateway.json",
+    "isDynamicEntry": true
+  },
   "src/data/families/evse.json": {
     "file": "assets/evse-Rzi-mjyy.js",
     "name": "evse",
@@ -583,6 +599,12 @@
     "file": "assets/gnss-B3_dchIj.js",
     "name": "gnss",
     "src": "src/data/families/gnss.json",
+    "isDynamicEntry": true
+  },
+  "src/data/families/heat-pump.json": {
+    "file": "assets/heat-pump-Ds5QuLYT.js",
+    "name": "heat-pump",
+    "src": "src/data/families/heat-pump.json",
     "isDynamicEntry": true
   },
   "src/data/families/hmi.json": {
@@ -633,6 +655,12 @@
     "src": "src/data/families/led-driver.json",
     "isDynamicEntry": true
   },
+  "src/data/families/lidar.json": {
+    "file": "assets/lidar-BeRS6gpl.js",
+    "name": "lidar",
+    "src": "src/data/families/lidar.json",
+    "isDynamicEntry": true
+  },
   "src/data/families/medical.json": {
     "file": "assets/medical-IcSImZK9.js",
     "name": "medical",
@@ -645,16 +673,34 @@
     "src": "src/data/families/off-highway.json",
     "isDynamicEntry": true
   },
+  "src/data/families/optical-module.json": {
+    "file": "assets/optical-module-Cna-4Ki7.js",
+    "name": "optical-module",
+    "src": "src/data/families/optical-module.json",
+    "isDynamicEntry": true
+  },
   "src/data/families/parking-sensor.json": {
     "file": "assets/parking-sensor-C10fmm7g.js",
     "name": "parking-sensor",
     "src": "src/data/families/parking-sensor.json",
     "isDynamicEntry": true
   },
+  "src/data/families/poe-switch.json": {
+    "file": "assets/poe-switch-tV3M8n2H.js",
+    "name": "poe-switch",
+    "src": "src/data/families/poe-switch.json",
+    "isDynamicEntry": true
+  },
   "src/data/families/pos-terminal.json": {
     "file": "assets/pos-terminal-CSqP3RaR.js",
     "name": "pos-terminal",
     "src": "src/data/families/pos-terminal.json",
+    "isDynamicEntry": true
+  },
+  "src/data/families/power-bank.json": {
+    "file": "assets/power-bank-WFvtjztO.js",
+    "name": "power-bank",
+    "src": "src/data/families/power-bank.json",
     "isDynamicEntry": true
   },
   "src/data/families/power-station.json": {
@@ -669,10 +715,22 @@
     "src": "src/data/families/power-tool.json",
     "isDynamicEntry": true
   },
+  "src/data/families/pv-inverter.json": {
+    "file": "assets/pv-inverter-KdQjba_u.js",
+    "name": "pv-inverter",
+    "src": "src/data/families/pv-inverter.json",
+    "isDynamicEntry": true
+  },
   "src/data/families/residential-storage.json": {
     "file": "assets/residential-storage-18BzZVuR.js",
     "name": "residential-storage",
     "src": "src/data/families/residential-storage.json",
+    "isDynamicEntry": true
+  },
+  "src/data/families/robot-mower.json": {
+    "file": "assets/robot-mower-DoVF2ZL4.js",
+    "name": "robot-mower",
+    "src": "src/data/families/robot-mower.json",
     "isDynamicEntry": true
   },
   "src/data/families/robot-vacuum.json": {
@@ -703,6 +761,18 @@
     "file": "assets/smart-glasses-DIvhXsmY.js",
     "name": "smart-glasses",
     "src": "src/data/families/smart-glasses.json",
+    "isDynamicEntry": true
+  },
+  "src/data/families/smart-lock.json": {
+    "file": "assets/smart-lock-CAiOR4Ga.js",
+    "name": "smart-lock",
+    "src": "src/data/families/smart-lock.json",
+    "isDynamicEntry": true
+  },
+  "src/data/families/smart-meter.json": {
+    "file": "assets/smart-meter-xyRWGoi4.js",
+    "name": "smart-meter",
+    "src": "src/data/families/smart-meter.json",
     "isDynamicEntry": true
   },
   "src/data/families/storage-safety.json": {
@@ -748,7 +818,7 @@
     "isDynamicEntry": true
   },
   "src/pages/ApplicationFamilyPage.jsx": {
-    "file": "assets/ApplicationFamilyPage-BPoMzXfU.js",
+    "file": "assets/ApplicationFamilyPage-D3RoLrEH.js",
     "name": "ApplicationFamilyPage",
     "src": "src/pages/ApplicationFamilyPage.jsx",
     "isDynamicEntry": true,
@@ -759,19 +829,19 @@
     ]
   },
   "src/pages/ApplicationsPage.jsx": {
-    "file": "assets/ApplicationsPage-CsG6-iK6.js",
+    "file": "assets/ApplicationsPage-ILdzGCbQ.js",
     "name": "ApplicationsPage",
     "src": "src/pages/ApplicationsPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
       "index.html",
-      "_familyCards-KBaDJouV.js",
+      "_familyCards-B_oZlx0W.js",
       "_icons-D6-cNMcq.js"
     ]
   },
   "src/pages/ArticlePage.jsx": {
-    "file": "assets/ArticlePage-CZAIKKyb.js",
+    "file": "assets/ArticlePage-DnKU4KE-.js",
     "name": "ArticlePage",
     "src": "src/pages/ArticlePage.jsx",
     "isDynamicEntry": true,
@@ -782,7 +852,7 @@
     ]
   },
   "src/pages/AssemblyPage.jsx": {
-    "file": "assets/AssemblyPage-BVfkJmQq.js",
+    "file": "assets/AssemblyPage-DVZoHiOu.js",
     "name": "AssemblyPage",
     "src": "src/pages/AssemblyPage.jsx",
     "isDynamicEntry": true,
@@ -793,7 +863,7 @@
     ]
   },
   "src/pages/CapabilitiesPage.jsx": {
-    "file": "assets/CapabilitiesPage-CNnIz5Vb.js",
+    "file": "assets/CapabilitiesPage-DZQaLlkf.js",
     "name": "CapabilitiesPage",
     "src": "src/pages/CapabilitiesPage.jsx",
     "isDynamicEntry": true,
@@ -804,7 +874,7 @@
     ]
   },
   "src/pages/CompanyPage.jsx": {
-    "file": "assets/CompanyPage-B24L7LmQ.js",
+    "file": "assets/CompanyPage-D0baJc3t.js",
     "name": "CompanyPage",
     "src": "src/pages/CompanyPage.jsx",
     "isDynamicEntry": true,
@@ -815,26 +885,26 @@
     ]
   },
   "src/pages/CookiePage.jsx": {
-    "file": "assets/CookiePage-DLXie9H1.js",
+    "file": "assets/CookiePage-rm1Kq3cz.js",
     "name": "CookiePage",
     "src": "src/pages/CookiePage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-DvXWaB_v.js",
+      "_LegalShell-BZIdPNtc.js",
       "_icons-D6-cNMcq.js",
       "index.html"
     ]
   },
   "src/pages/DefenceRoboticsPage.jsx": {
-    "file": "assets/DefenceRoboticsPage-D3EkyktM.js",
+    "file": "assets/DefenceRoboticsPage-DQR6wBwo.js",
     "name": "DefenceRoboticsPage",
     "src": "src/pages/DefenceRoboticsPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
       "index.html",
-      "_familyCards-KBaDJouV.js",
+      "_familyCards-B_oZlx0W.js",
       "_icons-D6-cNMcq.js"
     ]
   },
@@ -849,7 +919,7 @@
     ]
   },
   "src/pages/InsightsPage.jsx": {
-    "file": "assets/InsightsPage-BhgN1fKr.js",
+    "file": "assets/InsightsPage-DLdfc4j5.js",
     "name": "InsightsPage",
     "src": "src/pages/InsightsPage.jsx",
     "isDynamicEntry": true,
@@ -860,19 +930,19 @@
     ]
   },
   "src/pages/PrivacyPage.jsx": {
-    "file": "assets/PrivacyPage-BSuG77Tc.js",
+    "file": "assets/PrivacyPage-CLBKFxZl.js",
     "name": "PrivacyPage",
     "src": "src/pages/PrivacyPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-DvXWaB_v.js",
+      "_LegalShell-BZIdPNtc.js",
       "index.html",
       "_icons-D6-cNMcq.js"
     ]
   },
   "src/pages/RfqPage.jsx": {
-    "file": "assets/RfqPage-C7C3iVL8.js",
+    "file": "assets/RfqPage-Dp6g0w_V.js",
     "name": "RfqPage",
     "src": "src/pages/RfqPage.jsx",
     "isDynamicEntry": true,
@@ -883,19 +953,19 @@
     ]
   },
   "src/pages/ScenarioHubPage.jsx": {
-    "file": "assets/ScenarioHubPage-DeirA5Qm.js",
+    "file": "assets/ScenarioHubPage-D12MrsL7.js",
     "name": "ScenarioHubPage",
     "src": "src/pages/ScenarioHubPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
       "index.html",
-      "_familyCards-KBaDJouV.js",
+      "_familyCards-B_oZlx0W.js",
       "_icons-D6-cNMcq.js"
     ]
   },
   "src/pages/TeamPage.jsx": {
-    "file": "assets/TeamPage-x-g4CMwP.js",
+    "file": "assets/TeamPage-Bw8qKTqW.js",
     "name": "TeamPage",
     "src": "src/pages/TeamPage.jsx",
     "isDynamicEntry": true,
@@ -906,19 +976,19 @@
     ]
   },
   "src/pages/TermsPage.jsx": {
-    "file": "assets/TermsPage-eS8YtN4I.js",
+    "file": "assets/TermsPage-icwpga0m.js",
     "name": "TermsPage",
     "src": "src/pages/TermsPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-DvXWaB_v.js",
+      "_LegalShell-BZIdPNtc.js",
       "index.html",
       "_icons-D6-cNMcq.js"
     ]
   },
   "src/pages/TopicPage.jsx": {
-    "file": "assets/TopicPage-DHyEBowr.js",
+    "file": "assets/TopicPage-Cm74WkZQ.js",
     "name": "TopicPage",
     "src": "src/pages/TopicPage.jsx",
     "isDynamicEntry": true,
