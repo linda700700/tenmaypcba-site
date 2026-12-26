@@ -15,7 +15,7 @@ const SERVICES = [
     line: 'Board, parts and assembly on one PO.',
     image: '/assets/images/final-check-packing.webp',
     alt: 'Assembled boards and enclosure parts ready for box build',
-    href: '/#rfq',
+    href: '#rfq',
     points: ['Bare board from partner fabs', 'Franchised component sourcing', 'One schedule, one invoice'],
   },
   {

@@ -115,7 +115,7 @@ export default function CaseStudies() {
 
         <div className="mt-9 flex flex-wrap items-center gap-x-5 gap-y-3">
           <a
-            href="/#rfq"
+            href="#rfq"
             className="inline-flex items-center gap-2 bg-[#126B3F] hover:bg-[#0B5A34] text-white text-[14px] font-semibold px-5 py-2.5 rounded transition-colors"
           >
             Send a Gerber and BOM

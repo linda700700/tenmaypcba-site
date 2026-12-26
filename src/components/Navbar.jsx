@@ -288,6 +288,11 @@ const UTILITY = [
 ];
 
 export default function Navbar({ currentPath = '/' }) {
+  /* On the homepage the quote form is already in the document, so the anchor
+   * must not carry a path: `/#rfq` from `/?utm_source=...` is a different URL,
+   * so the browser threw the page away and re-parsed it to reach a section it
+   * was already showing. Every other route still needs `/#rfq` to get home. */
+  const rfqHref = currentPath === '/' ? '#rfq' : '/#rfq';
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openMenu, setOpenMenu] = useState(null);
   const [scrolled, setScrolled] = useState(false);
@@ -434,14 +439,14 @@ export default function Navbar({ currentPath = '/' }) {
               Catalog (PDF)
             </a>
             <a
-              href="/#rfq"
+              href={rfqHref}
               className="hidden lg:inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-slate-700 border border-slate-300/80 hover:border-[#126B3F] hover:text-[#126B3F] px-3 py-2 rounded transition-colors"
             >
               <Upload className="w-3.5 h-3.5" />
               Upload BOM
             </a>
             <a
-              href="/#rfq"
+              href={rfqHref}
               className="hidden sm:inline-flex items-center gap-1.5 bg-[#126B3F] hover:bg-[#0B5A34] text-white text-[12.5px] font-semibold px-4 py-2 rounded transition-colors shadow-sm"
             >
               Get a Quote
@@ -650,7 +655,7 @@ export default function Navbar({ currentPath = '/' }) {
             </a>
             <div className="flex gap-2">
               <a
-                href="/#rfq"
+                href={rfqHref}
                 onClick={() => setMobileOpen(false)}
                 className="flex-1 text-center bg-[#126B3F] text-white py-2.5 rounded text-[13px] font-semibold"
               >
