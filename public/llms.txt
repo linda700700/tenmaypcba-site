@@ -288,8 +288,10 @@ load-bank burn-in, as an approved test laboratory, or as issuing an AS9102 repor
 
 ## Decision guides by board family
 
-Sixty-seven articles written for the buyer who has to choose a supplier rather than a process setting. A few families are close enough that one guide answers for both; every guide names the case where this floor is the wrong shop.
+Sixty-nine articles written for the buyer who has to choose a supplier rather than a process setting. A few families are close enough that one guide answers for both; every guide names the case where this floor is the wrong shop.
 
+- [An edge AI box is decided by heat and power, before anyone argues about TOPS](https://tenmaypcba.com/insights/edge-ai-box-heat-before-tops.html): the module's TOPS are a ceiling, not a specification; voiding, underfill and board warp are the three things assembly decides, and what a soak does not prove.
+- [On a robot mower the dock corrodes first](https://tenmaypcba.com/insights/robot-mower-dock-corrosion.html): the dock sits outdoors at low duty for years and condensation, not rain, is the failure; why coating over a pogo pad opens a circuit, and how the mask list becomes the specification.
 - [Quote the three VFD boards, or the whole set?](https://tenmaypcba.com/insights/vfd-three-boards-one-quote.html): why the set is the real unit, what the through-hole content does to price, and why first order and reorder are priced differently.
 - [One assembler for a jump starter's two boards?](https://tenmaypcba.com/insights/jump-starter-safety-liability.html): allocating risk on a product that connects a lithium pack to a vehicle, and who certifies what.
 - [Where treadmill control builds actually fail](https://tenmaypcba.com/insights/treadmill-large-board-mechanics.html): board size is the easy question; connectors, heat and a deck that moves are the expensive ones.
