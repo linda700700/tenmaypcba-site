@@ -421,6 +421,34 @@ export default function BoardAnalysisPage() {
             These are the technical characteristics of each category, not a list of customers. We do
             not name clients on this page.
           </p>
+          <div className="mt-6 grid gap-4 sm:grid-cols-2">
+            <figure>
+              <img
+                src={`${IMG}/case-robot-mower.webp`}
+                alt="A robot mower control board: paralleled MOSFETs under an aluminium heatsink, a coated section along one edge, and sealed connectors for the docking station."
+                loading="lazy"
+                className="w-full h-52 object-cover rounded-sm border border-brand-200/50"
+              />
+              <figcaption className="mt-2 text-[12.5px] leading-relaxed text-slate-500">
+                <strong className="text-slate-700">Robot mower.</strong> Heatsinked power stage and a
+                coated edge — the two areas that decide whether the dock survives a third winter.
+                Illustrative board of this category, not a customer product.
+              </figcaption>
+            </figure>
+            <figure>
+              <img
+                src={`${IMG}/case-laser-cutter.webp`}
+                alt="A laser cutter control board: a high-voltage section isolated by wide creepage slots and an encapsulated transformer, four socketed stepper driver modules, and optocouplers along the low-voltage side."
+                loading="lazy"
+                className="w-full h-52 object-cover rounded-sm border border-brand-200/50"
+              />
+              <figcaption className="mt-2 text-[12.5px] leading-relaxed text-slate-500">
+                <strong className="text-slate-700">Laser cutter.</strong> Creepage slots and an
+                encapsulated transformer on the high-voltage side, socketed drivers on the other.
+                Illustrative board of this category, not a customer product.
+              </figcaption>
+            </figure>
+          </div>
           <div className="mt-6 overflow-x-auto border border-brand-200/50 rounded-sm bg-white">
             <table className="w-full min-w-[860px] border-collapse">
               <thead>
