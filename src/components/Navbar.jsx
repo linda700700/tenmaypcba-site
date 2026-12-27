@@ -61,6 +61,7 @@ const NAV = [
       {
         title: 'Process window',
         items: [
+          { label: 'Sample board to build', href: '/board-analysis.html', kw: 'reverse documentation sample reproduce netlist bom rebuild' },
           { label: 'SMT limits', href: '/capabilities.html#smt', kw: 'placement accuracy component size board size' },
           { label: 'THT & mixed technology', href: '/capabilities.html#tht', kw: 'wave selective potting pressfit' },
           { label: 'Inspection & test', href: '/capabilities.html#test', kw: 'spi aoi xray ict fct burn-in' },

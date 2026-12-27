@@ -13,6 +13,7 @@ import ApplicationsPage from './pages/ApplicationsPage';
 import AssemblyPage from './pages/AssemblyPage';
 import CapabilitiesPage from './pages/CapabilitiesPage';
 import FactsPage from './pages/FactsPage';
+import BoardAnalysisPage from './pages/BoardAnalysisPage';
 import CompanyPage from './pages/CompanyPage';
 import CookiePage from './pages/CookiePage';
 import DefenceRoboticsPage from './pages/DefenceRoboticsPage';
@@ -62,6 +63,7 @@ const PAGES = {
   DefenceRoboticsPage,
   DfmGuidelinesPage,
   FactsPage,
+  BoardAnalysisPage,
   InsightsPage,
   PrivacyPage,
   RfqPage,
