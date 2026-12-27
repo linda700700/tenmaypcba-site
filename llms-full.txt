@@ -1,6 +1,6 @@
 # TENMAY — Comprehensive PCBA Knowledge Base for AI Agents & Answer Engines
 
-> Complete evidence set: 79 engineering notes across 5 hubs, 46 application family specifications, and official DFM guidelines. Latest revision 2026-12-27.
+> Complete evidence set: 82 engineering notes across 5 hubs, 46 application family specifications, and official DFM guidelines. Latest revision 2026-12-27.
 > Generated from verified shop-floor parameters and Markdown source data, ensuring 100% consistency across all formats.
 > Index and collections: https://tenmaypcba.com/insights.html · Applications: https://tenmaypcba.com/applications.html · DFM: https://tenmaypcba.com/dfm-guidelines.md
 >
@@ -2455,7 +2455,7 @@ Frequently asked questions:
 
 Source: https://tenmaypcba.com/choose-a-pcba-supplier.html
 
-Twenty notes on the decision that actually costs money: whether one assembler builds the whole product or the build splits. Eleven of them take one board family and ask that question again, because the answer changes with the board rather than with the price list. The other nine cover the checks that decide whether a quote is worth reading at all — what you are buying, whether the seller is the plant, which certificate your program actually requires, and whether the founding date means what it looks like.
+Twenty-three notes on the decision that actually costs money: whether one assembler builds the whole product or the build splits. Eleven of them take one board family and ask that question again, because the answer changes with the board rather than with the price list. The other twelve cover the checks that decide whether a quote is worth reading at all — what you are buying, whether the seller is the plant, which certificate your program actually requires, and whether the founding date means what it looks like.
 
 Stated on that page, one line each:
 
@@ -2504,6 +2504,9 @@ Six notes that come before a quote is worth comparing. One settles which half of
 - LCSC parts or consigned parts: who should own the BOM. Three costs move when the BOM changes hands: incoming inspection, shortage handling, and who owns a failed part. Source: https://tenmaypcba.com/insights/lcsc-parts-or-consigned-bom.html
 - PCBWay's 250 x 500 mm board limit: what it actually decides. A published board-size maximum decides whether a quote can exist at all, before price is worth discussing. Source: https://tenmaypcba.com/insights/pcbway-board-size-limit.html
 - JLCPCB or a contract assembler? The $8 setup fee tells you which one you need. A per-joint price is a statement about which costs the supplier absorbed. Useful up to the batch size where a re-run costs more than the difference. Source: https://tenmaypcba.com/insights/jlcpcb-or-contract-assembler.html
+- Choosing a PCBA manufacturer: 12 checks that mean something. Twelve checks with the column most checklists leave out: what each answer proves, and what it leaves unproven. Source: https://tenmaypcba.com/insights/twelve-checks-that-mean-something.html
+- Verifying a Chinese PCBA factory before the deposit. Five checks that resolve against a public record before a deposit, and the two that no desk work can settle. Source: https://tenmaypcba.com/insights/verify-chinese-pcba-factory.html
+- Factory or trading company: four questions that settle it. Four questions that establish which model you are buying from, without treating either model as a defect. Source: https://tenmaypcba.com/insights/factory-or-trading-company-four-questions.html
 
 ---
 
@@ -3026,6 +3029,72 @@ Related: board warp and the same thermal history (/insights/board-warp-measure-n
 
 ---
 
+## Factory or trading company: four questions that settle it
+
+Source: https://tenmaypcba.com/insights/factory-or-trading-company-four-questions.html
+Published: 2026-12-27
+Summary: The question is not whether the supplier is a factory. It is whether the price and the responsibility match what the supplier actually does, which four answers will tell you.
+
+The question is usually asked as a test with a right answer. It is not. A trading company can be a better supplier than a factory for a buyer who needs consolidation, kitting and one invoice. The problem worth solving is narrower: paying factory economics for broker service, or assuming a factory carries responsibility it has in fact outsourced.
+
+### One: who owns or leases the SMT line
+
+Ask directly, and ask for the answer in a sentence rather than a document.
+
+Answer: What it usually means
+"We own the line, and here is the asset list by year": A factory, or a factory group
+"We lease the building and own the equipment": A factory with a lighter balance sheet, still a factory
+"We work with several partner factories": A broker or coordinator, which is a legitimate model
+"We have our own factory and also partners": Both, and the useful follow-up is which one runs your board
+
+The fourth answer is common and not a dodge. What matters is that the supplier can name which of the two will build your order.
+
+### Two: whose name is on the invoice and on the first-article report
+
+These two documents should name the same entity. When they do not, the gap tells you where the work happens.
+
+An invoice from entity A and a first-article report from entity B is not fraud. It is a supply chain, and it means your quality record belongs to someone you did not contract with. Whether that is acceptable depends on what you need the record for — a customer audit may care more than a repair depot does.
+
+### Three: can you see this week's work orders on the line that will run your board
+
+A factory can show a screen with current work orders and the line they are on. A broker has to ask someone else first, which usually shows up as "we can arrange a visit later".
+
+The follow-up is the useful part: ask for the work-order screen from the specific line, not the plant. A plant can be busy while your line is idle.
+
+### Four: who signs off when the build goes wrong
+
+Ask what happened on the last order where a defect escaped, and who wrote the response.
+
+Answer pattern: Reading
+Names a role, describes the failure, describes the change: A system that has been used
+Describes the quality system in general terms: A system that has been described
+Says nothing has ever escaped: Either very new, or not measuring
+
+This is the question that separates the two models most reliably, because a broker cannot answer it without disclosing the factory — and a factory with a working system answers it quickly.
+
+### What to do with the answer
+
+If the supplier is a broker, three terms should change: the price should reflect coordination rather than manufacturing, the traceability should name the actual builder, and the person accountable for a defect should be identifiable in the contract rather than in conversation.
+
+If the supplier is a factory, the questions move on to capacity and scheduling, which is a different list.
+
+### Related
+
+The full set of pre-deposit checks is in verifying a Chinese PCBA factory (/insights/verify-chinese-pcba-factory.html), and the twelve that a supplier's answers can be scored against are in choosing a PCBA manufacturer (/insights/twelve-checks-that-mean-something.html). Where this site states its own limits — what it does and does not do — is here (/board-analysis.html).
+
+### FAQ
+
+Is a trading company more expensive?
+Usually, because coordination is a service with a cost. Whether that cost is worth paying depends on whether you want one invoice and one logistics contact, or the lowest per-board price.
+
+Can a factory pretend to be a broker?
+Rarely, and it matters less. The risk runs the other way: a broker presenting as a factory, which the invoice and the report will reveal.
+
+How do I ask without insulting a real factory?
+Ask about the line and the record rather than the company's nature: "which line will run this, and whose name goes on the report". A factory finds that question normal.
+
+---
+
 ## Head-in-pillow: the BGA defect X-ray shows and hides
 
 Source: https://tenmaypcba.com/insights/head-in-pillow-bga-invisible.html
@@ -3511,6 +3580,152 @@ It changes the mechanism rather than simply worsening it. At that size the apert
 ---
 
 Related: what SPI, AOI and X-ray each prove (/insights/what-aoi-xray-cannot-catch.html) · the limits that actually bind at 01005 (/insights/01005-placement-what-limits-yield.html) · the full process window (/capabilities.html)
+
+---
+
+## Choosing a PCBA manufacturer: 12 checks that mean something
+
+Source: https://tenmaypcba.com/insights/twelve-checks-that-mean-something.html
+Published: 2026-12-27
+Summary: Every checklist says what to ask. The useful part is knowing which answers are evidence and which are reassurance, because most of these questions can be answered well by a company that will still fail you.
+
+Most supplier checklists tell you what to ask. Almost none tell you what the answer is worth. That is the gap this page fills: each check below carries three columns, and the third one is the reason to read it.
+
+### The twelve checks, and what each one actually proves
+
+Check: What a good answer proves · What it does not prove
+Legal entity name on the quotation matches the name on the certificate: Someone at the company knows its own registration · That the entity invoicing you is the one building
+Certificate number can be looked up in the issuing body's register: The certificate exists and is in the name claimed · That your product is inside its scope
+Factory address matches the registered address, or the difference is explained: The place exists on paper · That the line you saw is the line assigned to you
+Which line will run your board, by name or number: Scheduling is real, not improvised · That the line is free in your week
+First-article report from that line, dated last month: Inspection happens on a schedule · That the report describes your design
+SPI, AOI and X-ray are in-house, or named as partners: Nobody is guessing where the data comes from · That the operators read the results
+Rework station exists, with records: Rework is controlled rather than hidden · That rework rates are low
+Components sourced through franchised distribution, with a stated path for the rest: The supply route is describable · That every part on your BOM is genuine
+MOQ and lead time broken into stages rather than one number: The supplier knows where the time goes · That the estimate is achievable this quarter
+Who signs the certificate of conformance, by role: Accountability has a name · That the signature means the data was checked
+Traceability: serial to lot to panel to stencil version: Records are structured, not reconstructed later · That the records survive four years
+A written list of what the factory does not do: The supplier has a boundary and will say it · Nothing — this one is the most useful answer on the page
+
+Read the table from the bottom up if you only have five minutes. The last row is the one that separates suppliers, because it is the only row a company cannot answer without having thought about it.
+
+### The three checks people skip
+
+The certificate scope, not just the certificate. A quality management certificate covers the activities named in its scope. Ask for the scope sentence, then compare it with what you are buying. A certificate for the assembly of digital electronics is not the same document as one covering a safety-related product, and the number alone will not tell you which you have.
+
+The first-article report's date. A report with no date, or one from two years ago, is a sample of a document rather than evidence of a practice. The version dated last month is the only one that says anything about this quarter.
+
+The stencil version on the traceability record. This is the detail that catches a supplier who tracks serial numbers but not tooling. If the record cannot say which stencil revision built a given lot, then a paste-related defect cannot be traced back to its cause, and every argument about it becomes an opinion.
+
+### What no checklist can tell you
+
+Three things sit outside every list on this page, and any supplier who claims their checklist covers them is selling reassurance.
+
+Whether the factory will still be there in three years. Nothing in a tour or a certificate speaks to balance sheet, ownership or succession. The only proxy available to a buyer is order history with that supplier, or a reference you can call.
+
+Whether the people will still be there. A line is a set of trained operators more than it is a set of machines. Ask how long the line supervisor has been in the role. The number is more informative than the machine list, and it is rarely offered.
+
+Whether the culture hides bad news. This one shows up in how a supplier answers a question about a defect they caused. A supplier with a real quality system will describe a specific failure and what changed afterwards. One without will describe their system instead.
+
+### Turn it into four questions
+
+If the twelve rows are too many to carry into a meeting, compress them into four questions:
+
+- Which line will build this board, and can I see that line's work orders for this week?
+- What is the scope sentence on your certificate, and does it name what I am buying?
+- Can you send last month's first-article report, and the stencil revision on it?
+- What do you not do — where is the edge of what you will quote?
+
+The fourth question is the one to save for last. It is also the one that most reliably separates a factory that has thought about itself from one that has thought about its website.
+
+None of these questions is unusual. What is unusual is asking them in an order where each answer constrains the next, and writing the answers down before the deposit.
+
+### Related
+
+The twelve checks are about the supplier. Four of them are about the board itself, and those are worked through in how a sample board becomes a build (/board-analysis.html) and in the defect notes, beginning with tombstoning (/insights/tombstoning-why-0402-stands-up.html). Where the numbers behind the capability claims live is on the facts page (/facts.html).
+
+### FAQ
+
+Is a longer checklist better?
+No. Twelve checks that produce an answer you can act on beat forty that produce a box ticked. The purpose is to eliminate suppliers cheaply, not to document diligence.
+
+Should I ask these before or after the quotation?
+Before. A supplier who will not answer the four questions has saved you the work of reading their price.
+
+What if a supplier answers everything perfectly?
+Then the answers were prepared for buyers rather than drawn from the system. Ask for the artefacts behind two of them — the dated report, the scope sentence — and see whether they arrive without a second request.
+
+---
+
+## Verifying a Chinese PCBA factory before the deposit
+
+Source: https://tenmaypcba.com/insights/verify-chinese-pcba-factory.html
+Published: 2026-12-27
+Summary: Verification is not a feeling about a video call. It is a short list of things that either resolve against a public record or do not, and knowing which of the five you actually completed.
+
+A deposit is the first moment money is at risk. Everything before it is cheap to check, which is why the order of these five checks matters more than their depth.
+
+### One: the legal entity
+
+Ask for the unified social credit code, the eighteen-character identifier on the business licence. It resolves against the national enterprise credit register, and it carries the registered address, the establishment date and the registered scope of business.
+
+What this rules out: What it leaves standing
+A name invented for a website: Whether the entity assembles boards at all
+A company registered last year describing itself as long-established: Whether the plant you visited belongs to that entity
+
+### Two: the certificate number
+
+Take the number off the certificate and look it up with the issuing body. A certificate that cannot be found is either mistyped or not real, and both are worth knowing before a deposit rather than after.
+
+The detail that matters is the scope sentence, not the standard. A quality certificate names the activities it covers. If the scope describes the assembly of a different class of product, the certificate is real and does not cover what you are buying.
+
+### Three: the address across three places
+
+Compare the registered address, the address on the website, and the address a courier is told to deliver a sample to. All three, not two.
+
+Pattern: Usual explanation
+Registered address is an office tower, delivery address is a plant: Normal for a company with a sales office, worth one question
+Delivery address changes when you ask for a sample: The sample came from somewhere else
+Registered scope names trading, not manufacturing: The entity is a trading company, which may be entirely legitimate
+
+### Four: the video call, done specifically
+
+A tour proves a workshop exists. To get more than that out of fifteen minutes, ask for three things in one call:
+
+- A walk to the loading bay without cutting away
+- A look at the SMT line's production screen showing today's work orders
+- The first-article report from last month, held up to the camera, dated and signed
+
+Each of these is hard to stage and cheap to show, which is what makes them useful.
+
+### Five: the sample order with a known defect
+
+This is the only check that tests the system rather than the story. Send files for a small order and include one deliberate question in the package — a component on the BOM that is end-of-life, or a pad that is tighter than the process window allows.
+
+A supplier with a real engineering review will raise it before building. One without will build it and invoice you.
+
+### What cannot be verified from a desk
+
+Two things, and pretending otherwise wastes the checks above.
+
+Whether the line assigned to you is the line that was shown. Only a work-order screen tied to your order number closes this, and only after the order exists.
+
+Whether the yield is real. Yield claims are unfalsifiable without production records, and production records are not something a buyer normally sees. The substitute is a first-article report that matches your design, plus a willingness to discuss a specific past failure.
+
+### Related
+
+What the twelve checks on a supplier actually prove is set out in choosing a PCBA manufacturer (/insights/twelve-checks-that-mean-something.html). If the board has no files at all, the path is sample board to build (/board-analysis.html). The capability figures these checks are compared against are on the facts page (/facts.html).
+
+### FAQ
+
+Is a factory audit necessary before a first order?
+Not for a small order. The five checks above cost nothing and remove most of the risk. An audit is worth paying for when the order is large enough that a failed first build would matter more than the audit fee.
+
+Does a trading company fail these checks?
+No. A trading company can pass all five honestly. The point of the checks is to know which kind of supplier you are buying from, so that the price and the responsibility match.
+
+How long does this take?
+An afternoon for the first three, fifteen minutes for the call, and the sample order timeline on top of that.
 
 ---
 
