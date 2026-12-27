@@ -669,11 +669,11 @@ export const TOPICS = [
     blurb: "which step of the build decides whether the board survives",
     h1: "Where the build risk sits, board by board",
     lede:
-      "The build risk on a board family sits in one step, and naming that step changes what goes into the drawing and what a supplier is asked to prove. On a 1U rectifier it is the void under a power device, read on an X-ray image against a written limit. On an LED receiver card it is the ribbon header that gets cycled at install. On a rugged handheld it is the conformal coat that carries the IP rating. Twenty-eight families, one step each, and the same question to put on the table before the price.",
-    title: "Where PCBA Build Risk Sits: 28 Board Families",
+      "The build risk on a board family sits in one step, and naming that step changes what goes into the drawing and what a supplier is asked to prove. On a 1U rectifier it is the void under a power device, read on an X-ray image against a written limit. On an LED receiver card it is the ribbon header that gets cycled at install. On a rugged handheld it is the conformal coat that carries the IP rating. Twenty-six families, one step each, and the same question to put on the table before the price.",
+    title: "Where PCBA Build Risk Sits: 26 Board Families",
     description:
-      "Twenty-eight board families, the one build step that decides each one's field life, and the question to put to a supplier before the price.",
-    ogTitle: "Where the Build Risk Sits — 28 Board Families",
+      "Twenty-six board families, the one build step that decides each one's field life, and the question to put to a supplier before the price.",
+    ogTitle: "Where the Build Risk Sits — 26 Board Families",
     ogDescription:
       "A void under a power device, a header cycled at install, a coat that carries the IP rating. One step per family decides field life.",
     quick: [
@@ -688,10 +688,15 @@ export const TOPICS = [
       why:
         "Because it is the family where a silent failure has an audit answer, and the note puts the audit before the price — the order most buyers get wrong, and the order that decides whether the rest of this hub is useful to you.",
     },
+    indexLink: {
+      href: '/where-build-risk-index.html',
+      label: 'Filter all 26 families by risk site',
+      note: 'the same rows as the table below, one click per risk site — solder, surface, program or record.',
+    },
     tables: [
       {
         caption:
-          "Twenty-eight families in the order the risk appears. The middle column is this site's own reading of the linked note. Rows are grouped by question.",
+          "Twenty-six families in the order the risk appears. The middle column is this site's own reading of the linked note. Rows are grouped by question.",
         columns: ["Board family", "Where the risk sits", "The note"],
         linkColumn: 2,
         rows: [

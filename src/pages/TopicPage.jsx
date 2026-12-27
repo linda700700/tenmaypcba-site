@@ -198,6 +198,17 @@ export default function TopicPage({ topic }) {
                   </h2>
                 </div>
                 <DataTable table={table} />
+                {i === 0 && topic.indexLink ? (
+                  <p className="mt-4 max-w-[860px] text-[14px] leading-relaxed text-slate-600">
+                    <a
+                      href={topic.indexLink.href}
+                      className="font-semibold text-[#126B3F] underline decoration-[#a9d3b0] underline-offset-2 hover:decoration-[#126B3F]"
+                    >
+                      {topic.indexLink.label}
+                    </a>
+                    <span className="text-slate-500"> — {topic.indexLink.note}</span>
+                  </p>
+                ) : null}
               </div>
             ))}
           </div>
