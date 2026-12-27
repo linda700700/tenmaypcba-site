@@ -421,7 +421,7 @@ export default function BoardAnalysisPage() {
             These are the technical characteristics of each category, not a list of customers. We do
             not name clients on this page.
           </p>
-          <div className="mt-6 grid gap-4 sm:grid-cols-2">
+          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             <figure>
               <img
                 src={`${IMG}/case-robot-mower.webp`}
@@ -445,6 +445,19 @@ export default function BoardAnalysisPage() {
               <figcaption className="mt-2 text-[12.5px] leading-relaxed text-slate-500">
                 <strong className="text-slate-700">Laser cutter.</strong> Creepage slots and an
                 encapsulated transformer on the high-voltage side, socketed drivers on the other.
+                Illustrative board of this category, not a customer product.
+              </figcaption>
+            </figure>
+            <figure>
+              <img
+                src={`${IMG}/case-solar-inverter.webp`}
+                alt="A solar inverter power board: a bank of DC-bus electrolytic capacitors, an IGBT module under a black heatsink, heavy tin-plated busbars, and an isolated gate-driver section separated by creepage slots."
+                loading="lazy"
+                className="w-full h-52 object-cover rounded-sm border border-brand-200/50"
+              />
+              <figcaption className="mt-2 text-[12.5px] leading-relaxed text-slate-500">
+                <strong className="text-slate-700">Solar / storage inverter.</strong> DC bus, heatsinked
+                IGBT and an isolated gate driver — the three parts a substitute almost never fits.
                 Illustrative board of this category, not a customer product.
               </figcaption>
             </figure>
