@@ -288,11 +288,19 @@ function routePrerender() {
   </url>`;
         })
         .join('\n');
+
+      // Pages that ship from public/ have no React route to be generated from,
+      // so they are added here in the same shape as the rest. A page missing
+      // from this file is one a crawler has to find on its own.
+      const publicPages = [`${SITE_URL}/where-build-risk-index.html`]
+        .map((url) => `  <url>\n    <loc>${url}</loc>\n  </url>`)
+        .join('\n');
       writeFileSync(
         join(root, 'dist/sitemap.xml'),
         `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls}
+${publicPages}
 </urlset>
 `
       );

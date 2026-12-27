@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Build-Risk Index: 26 Board Families, Sorted by Where the Build Fails</title>
+<meta name="description" content="One row per board family: the single build site that decides its field life — solder joint, surface, program or record — with the question to put to a supplier before the price." />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://tenmaypcba.com/where-build-risk-index.html" />
+<meta name="theme-color" content="#126B3F" />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/barlow-semi-condensed-latin-700-normal.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" crossorigin />
+<style>
+@font-face{font-family:"Barlow Semi Condensed";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/barlow-semi-condensed-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Semi Condensed";font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/barlow-semi-condensed-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:300;font-display:swap;src:url(/fonts/ibm-plex-sans-latin-300-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2")}
+:root{
+  --green:#126B3F; --dark:#06291A; --mid:#5bac5d; --pale:#a9d3b0;
+  --mint:#f2f8f4; --mint2:#f6fbf7; --line:#e2e8f0; --ink:#0f172a; --muted:#5b6b63;
+  --sans:"IBM Plex Sans",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --cond:"Barlow Semi Condensed",var(--sans);
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--green)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.topbar{border-bottom:1px solid var(--line);background:var(--mint2)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;flex-wrap:wrap}
+.brand{font:700 19px/1 var(--cond);letter-spacing:.14em;color:var(--dark);text-decoration:none;text-transform:uppercase}
+.topbar nav{display:flex;gap:16px;flex-wrap:wrap}
+.topbar nav a{font-size:14px;color:#2c3d33;text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px}
+.topbar nav a:hover{border-color:var(--mid);color:var(--green)}
+header.hero{background:linear-gradient(180deg,var(--mint) 0%,#fff 100%);border-bottom:1px solid var(--line);padding:38px 0 26px}
+.crumb{font-size:13px;color:var(--muted);margin:0 0 10px}
+.crumb a{text-decoration:none;border-bottom:1px solid var(--pale)}
+h1{font:700 clamp(26px,3.6vw,40px)/1.18 var(--cond);letter-spacing:-.2px;margin:0 0 10px;max-width:22ch}
+.lead{font-size:17px;font-weight:300;color:#31423a;max-width:68ch;margin:0}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:24px 0 0}
+.stat{background:#fff;border:1px solid var(--line);border-left:3px solid var(--green);border-radius:8px;padding:12px 14px}
+.stat b{display:block;font:700 26px/1.1 var(--cond);color:var(--dark)}
+.stat span{font-size:12.5px;color:var(--muted)}
+section.body{padding:26px 0 40px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 6px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 13px;font:400 13.5px/1 var(--sans);color:#25372e;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+.chip:hover{border-color:var(--mid);color:var(--green)}
+.chip[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.chip[aria-pressed="true"] .n{background:rgba(255,255,255,.22);color:#fff}
+.chip .n{background:var(--mint);color:var(--green);border-radius:999px;padding:2px 7px;font:400 12px/1.4 var(--mono)}
+.chip.is-empty{opacity:.5;cursor:not-allowed;background:var(--mint2)}
+.chip.is-empty .n{background:#eef2ef;color:#8a978f}
+.search{margin-left:auto;display:flex;align-items:center;gap:8px}
+.search input{font:400 14px/1.4 var(--sans);padding:8px 12px;border:1px solid var(--line);border-radius:8px;min-width:240px;color:var(--ink)}
+.search input:focus{outline:2px solid var(--pale);outline-offset:1px;border-color:var(--mid)}
+.reset{border:0;background:none;color:var(--muted);font-size:13px;cursor:pointer;text-decoration:underline;padding:4px}
+.count{font-size:13px;color:var(--muted);margin:10px 0 14px;font-family:var(--mono)}
+.tablewrap{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid #eef2ef;vertical-align:top}
+th{background:var(--mint);font:600 12px/1.4 var(--cond);letter-spacing:.09em;text-transform:uppercase;color:#2b4237;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#fbfdfb}
+td.no{font-family:var(--mono);color:#96a49c;font-size:12.5px;width:44px}
+td.fam{font-weight:400;color:var(--ink);min-width:190px}
+td.fam b{font-weight:600}
+.tag{display:inline-block;font-size:11.5px;letter-spacing:.02em;border-radius:5px;padding:2px 7px;background:var(--mint);color:var(--green);border:1px solid #d9ece1;white-space:nowrap}
+td.risk{color:#3a4a42;max-width:52ch}
+td.links{white-space:nowrap;font-size:13px}
+td.links a{display:block}
+td.links a:first-child{margin-bottom:3px}
+.empty{padding:30px 16px;text-align:center;color:var(--muted);font-size:14.5px}
+.note{margin:16px 0 0;font-size:13.5px;color:var(--muted);border-left:3px solid var(--pale);padding-left:12px}
+.legend{margin:22px 0 0;padding:16px 18px;background:var(--mint2);border:1px solid var(--line);border-radius:10px}
+.legend h2{font:700 15px/1.3 var(--cond);letter-spacing:.07em;text-transform:uppercase;color:var(--dark);margin:0 0 10px}
+.legend ul{margin:0;padding-left:18px;font-size:14px;color:#3a4a42}
+.legend li{margin:5px 0}
+.legend em{color:#8a978f;font-style:normal}
+.cta{margin:28px 0 0;padding:22px;background:var(--dark);border-radius:12px;color:#eaf4ee}
+.cta h2{font:700 21px/1.25 var(--cond);color:#fff;margin:0 0 8px}
+.cta p{margin:0 0 14px;font-size:14.5px;color:#c8ded2;max-width:62ch}
+.cta a.btn{display:inline-block;background:var(--mid);color:#fff;text-decoration:none;font-weight:600;font-size:14.5px;padding:11px 18px;border-radius:8px}
+.cta a.btn:hover{background:#4c9a4f}
+footer{border-top:1px solid var(--line);padding:22px 0 44px;color:var(--muted);font-size:13px}
+@media(max-width:860px){
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .search{margin-left:0;width:100%}
+  .search input{min-width:0;width:100%}
+}
+@media(max-width:720px){
+  thead{display:none}
+  table,tbody,tr,td{display:block;width:100%}
+  tbody tr{border-bottom:1px solid #eef2ef;padding:6px 0}
+  td{border:0;padding:5px 14px}
+  td.no{padding-top:12px;color:#adbab2}
+  td.risk{max-width:none}
+  td.links{white-space:normal;padding-bottom:14px}
+  td.links a{display:inline-block;margin-right:14px}
+}
+@media(prefers-reduced-motion:no-preference){
+  tbody tr{transition:background .12s ease}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <a class="brand" href="/">Tenmay</a>
+  <nav aria-label="Site">
+    <a href="/capabilities.html">Capabilities</a>
+    <a href="/where-build-risk-sits.html">Build risk, the long version</a>
+    <a href="/pcba-cost-and-quotes.html">Cost &amp; quotes</a>
+    <a href="/rfq.html">RFQ</a>
+  </nav>
+</div></div>
+
+<header class="hero"><div class="wrap">
+  <p class="crumb"><a href="/where-build-risk-sits.html">Where the build risk sits</a> → index</p>
+  <h1>The whole board list on one screen, sorted by where the build fails</h1>
+  <p class="lead">Each board family fails in one place far more often than anywhere else. This index puts that place next to the part number, so the question you take to a supplier is specific before the price is discussed. Nothing here is a prediction — it is the same list the long-form page carries, in a form you can filter.</p>
+  <div class="stats">
+  <div class="stat"><b>26</b><span>board families listed</span></div>
+  <div class="stat"><b>4</b><span>risk sites in use</span></div>
+  <div class="stat"><b>1</b><span>recorded risk per family</span></div>
+  <div class="stat"><b>0</b><span>figures added by this page</span></div>
+</div>
+</div></header>
+
+<section class="body"><div class="wrap">
+
+  <div class="toolbar" role="group" aria-label="Filter by risk site">
+    <button type="button" class="chip" data-cat="solder" aria-pressed="false">Solder joint<span class="n">9</span></button>
+    <button type="button" class="chip" data-cat="surface" aria-pressed="false">Surface / finish<span class="n">5</span></button>
+    <button type="button" class="chip" data-cat="program" aria-pressed="false">Program / test<span class="n">8</span></button>
+    <button type="button" class="chip" data-cat="record" aria-pressed="false">Record / drawing<span class="n">4</span></button>
+    <button type="button" class="chip is-empty" data-cat="incoming" aria-pressed="false" disabled>Incoming material<span class="n">0</span></button>
+    <button type="button" class="chip is-empty" data-cat="packing" aria-pressed="false" disabled>Packing / transit<span class="n">0</span></button>
+    <div class="search">
+      <label for="q" class="visually-hidden" style="position:absolute;left:-9999px">Search board families</label>
+      <input id="q" type="search" placeholder="Filter: BESS, UAV, voiding, coating…" autocomplete="off" />
+      <button type="button" class="reset" id="reset">Reset</button>
+    </div>
+  </div>
+
+  <p class="count" id="count" aria-live="polite"></p>
+
+  <div class="tablewrap">
+    <table id="t">
+      <thead>
+        <tr>
+          <th scope="col">#</th>
+          <th scope="col">Board family</th>
+          <th scope="col">Risk site</th>
+          <th scope="col">What actually decides it</th>
+          <th scope="col">Read</th>
+        </tr>
+      </thead>
+      <tbody id="tb"></tbody>
+    </table>
+    <div class="empty" id="empty" hidden>No family matches that filter. Clear it and start again — the list is only 26 rows.</div>
+  </div>
+
+  <p class="note">One recorded risk per family, not six. Where the source page files a family under more than one place, the first is listed here. Two categories carry no family at all — see the legend.</p>
+
+  <div class="legend">
+    <h2>The four sites that carry a family, and the two that do not</h2>
+    <ul>
+<li><b>Solder joint</b> — The joint the field fails on: voiding, wetting, thermal cycling.</li>
+<li><b>Surface / finish</b> — The surface or coating that carries the function: shielding, potting, coat.</li>
+<li><b>Program / test</b> — The program, firmware or test coverage that has to be right before ship.</li>
+<li><b>Record / drawing</b> — The drawing, revision or inspection record the build depends on.</li>
+<li><b>Incoming material</b> — Component or bare-board acceptance. Not recorded on the source page. <em>(no family on the source page is filed here)</em></li>
+<li><b>Packing / transit</b> — Packing and transit protection. Not recorded on the source page. <em>(no family on the source page is filed here)</em></li>
+    </ul>
+  </div>
+
+  <div class="cta">
+    <h2>Put the question before the price</h2>
+    <p>Send the board, the volume and the failure you are worried about. The reply is a build route and the inspection that proves it — not a brochure.</p>
+    <a class="btn" href="/rfq.html">Send the board and the question</a>
+  </div>
+
+</div></section>
+
+<footer><div class="wrap">
+  <p>Index compiled from <a href="/where-build-risk-sits.html">Where the build risk sits</a>. Every row links to the family page and the note it came from. No figures, tolerances or acceptance limits are added on this page.</p>
+</div></footer>
+
+<script>
+(function () {
+  var DATA = [{"no":1,"en":"1U rectifier / server power shelf","cat":"solder","catLabel":"Solder joint","risk":"The void under the power device and the pad to the heatsink: invisible from above, read by X-ray against a limit","board":"https://tenmaypcba.com/applications/ai-power.html","note":"https://tenmaypcba.com/insights/1u-rectifier-thermal-joint.html","hay":"1u rectifier / server power shelf 1u 整流器 / 服务器电源笼 the void under the power device and the pad to the heatsink: invisible from above, read by x-ray against a limit solder joint"},{"no":2,"en":"Edge gateway / on-device AI box","cat":"solder","catLabel":"Solder joint","risk":"Voiding under the compute package and the heat path through it: the TOPS figure is a ceiling, and the joints under the die decide the clock the customer sees","board":"https://tenmaypcba.com/applications/edge-gateway.html","note":"https://tenmaypcba.com/insights/edge-ai-box-heat-before-tops.html","hay":"edge gateway / on-device ai box 边缘网关 / 端侧 ai 盒子 voiding under the compute package and the heat path through it: the tops figure is a ceiling, and the joints under the die decide the clock the customer sees solder joint"},{"no":3,"en":"Car audio / Class-D amplifier","cat":"solder","catLabel":"Solder joint","risk":"Voiding under the power devices first, then a board-to-case path that is half mechanical, measured at your end of line","board":"https://tenmaypcba.com/applications/car-audio.html","note":"https://tenmaypcba.com/insights/car-amplifier-voids-not-watts.html","hay":"car audio / class-d amplifier 车载音频 / d 类功放 voiding under the power devices first, then a board-to-case path that is half mechanical, measured at your end of line solder joint"},{"no":4,"en":"BESS & high-voltage BMS","cat":"solder","catLabel":"Solder joint","risk":"Heavy copper heat-sinking, creepage clearances under conformal coating, and X-ray voiding under power switches","board":"https://tenmaypcba.com/applications/bess.html","note":"https://tenmaypcba.com/insights/bess-bms-pcba-manufacturing-risks.html","hay":"bess & high-voltage bms 储能（bess）与高压 bms heavy copper heat-sinking, creepage clearances under conformal coating, and x-ray voiding under power switches solder joint"},{"no":5,"en":"Telecom line card","cat":"solder","catLabel":"Solder joint","risk":"Controlled impedance from the stackup, plus shield cans and edge-launched coax: two places the build can undo the design","board":"https://tenmaypcba.com/applications/telecom.html","note":"https://tenmaypcba.com/insights/telecom-impedance-and-shield-cans.html","hay":"telecom line card 通信线卡 controlled impedance from the stackup, plus shield cans and edge-launched coax: two places the build can undo the design solder joint"},{"no":6,"en":"AMR / AGV","cat":"solder","catLabel":"Solder joint","risk":"The connector: mating cycles, strain relief, and a technician unplugging it at eleven at night","board":"https://tenmaypcba.com/applications/amr-agv.html","note":"https://tenmaypcba.com/insights/amr-connector-is-the-failure-point.html","hay":"amr / agv amr / agv 机器人板 the connector: mating cycles, strain relief, and a technician unplugging it at eleven at night solder joint"},{"no":7,"en":"LED display receiver card","cat":"solder","catLabel":"Solder joint","risk":"Long cheap boards covered in ribbon headers that get cycled during install: the connector and the through-hole fill","board":"https://tenmaypcba.com/applications/led-display.html","note":"https://tenmaypcba.com/insights/led-receiver-card-ribbon-headers.html","hay":"led display receiver card led 显示屏接收卡 long cheap boards covered in ribbon headers that get cycled during install: the connector and the through-hole fill solder joint"},{"no":8,"en":"Power tool controller","cat":"solder","catLabel":"Solder joint","risk":"Motor tabs carrying twenty amps inside a sealed handle: through-hole fill and coating decide field life","board":"https://tenmaypcba.com/applications/power-tool.html","note":"https://tenmaypcba.com/insights/power-tool-motor-tabs-soldered.html","hay":"power tool controller 电动工具控制器 motor tabs carrying twenty amps inside a sealed handle: through-hole fill and coating decide field life solder joint"},{"no":9,"en":"AI / smart glasses","cat":"solder","catLabel":"Solder joint","risk":"The flex through the hinge, folded daily for two years: a design decision that arrives as a yield number","board":"https://tenmaypcba.com/applications/smart-glasses.html","note":"https://tenmaypcba.com/insights/smart-glasses-hinge-yield.html","hay":"ai / smart glasses ai / 智能眼镜 the flex through the hinge, folded daily for two years: a design decision that arrives as a yield number solder joint"},{"no":10,"en":"Off-highway controller","cat":"surface","catLabel":"Surface / finish","risk":"Coating sealed inside a casting, judged in a field six months after the machine left","board":"https://tenmaypcba.com/applications/off-highway.html","note":"https://tenmaypcba.com/insights/off-highway-coating-in-a-casting.html","hay":"off-highway controller 非道路机械控制器 coating sealed inside a casting, judged in a field six months after the machine left surface / finish"},{"no":11,"en":"Robot mower dock","cat":"surface","catLabel":"Surface / finish","risk":"Coating creeping onto a charging contact: masked surfaces are the specification, and dew cycling is what the enclosure does not solve","board":"https://tenmaypcba.com/applications/robot-mower.html","note":"https://tenmaypcba.com/insights/robot-mower-dock-corrosion.html","hay":"robot mower dock 割草机器人充电座 coating creeping onto a charging contact: masked surfaces are the specification, and dew cycling is what the enclosure does not solve surface / finish"},{"no":12,"en":"Rugged radio / handheld","cat":"surface","catLabel":"Surface / finish","risk":"The box and the conformal coat are the specification, and the shield can dictates the rework path","board":"https://tenmaypcba.com/applications/rugged-radio.html","note":"https://tenmaypcba.com/insights/rugged-radio-coating-is-the-product.html","hay":"rugged radio / handheld 加固电台 / 手持终端 the box and the conformal coat are the specification, and the shield can dictates the rework path surface / finish"},{"no":13,"en":"Pressure transmitter","cat":"surface","catLabel":"Surface / finish","risk":"The seal into the housing, and where potting and calibration sit relative to the build","board":"https://tenmaypcba.com/applications/sensors.html","note":"https://tenmaypcba.com/insights/transmitter-board-seal-not-opamp.html","hay":"pressure transmitter 压力变送器 the seal into the housing, and where potting and calibration sit relative to the build surface / finish"},{"no":14,"en":"Thermal camera core","cat":"surface","catLabel":"Surface / finish","risk":"Flux, dust and a window that should have been masked before the board was assembled","board":"https://tenmaypcba.com/applications/thermal-imaging.html","note":"https://tenmaypcba.com/insights/thermal-core-cleaning-and-masking.html","hay":"thermal camera core 热成像机芯 flux, dust and a window that should have been masked before the board was assembled surface / finish"},{"no":15,"en":"Flight controller / UAV","cat":"program","catLabel":"Program / test","risk":"Sensor alignment, which sits with the aircraft maker, on a board whose hardest requirement is done elsewhere","board":"https://tenmaypcba.com/applications/uav.html","note":"https://tenmaypcba.com/insights/flight-controller-imu-calibration-boundary.html","hay":"flight controller / uav 飞控 / 无人机 sensor alignment, which sits with the aircraft maker, on a board whose hardest requirement is done elsewhere program / test"},{"no":16,"en":"GNSS receiver","cat":"program","catLabel":"Program / test","risk":"An RF front end measured in another building, plus a coating callout that can detune it","board":"https://tenmaypcba.com/applications/gnss.html","note":"https://tenmaypcba.com/insights/gnss-rf-section-keep-out.html","hay":"gnss receiver gnss 接收机 an rf front end measured in another building, plus a coating callout that can detune it program / test"},{"no":17,"en":"Bench instruments","cat":"program","catLabel":"Program / test","risk":"The noise floor at the front end, and a calibration that happens in another building","board":"https://tenmaypcba.com/applications/instruments.html","note":"https://tenmaypcba.com/insights/instrument-front-end-noise-floor.html","hay":"bench instruments 台式测试仪器 the noise floor at the front end, and a calibration that happens in another building program / test"},{"no":18,"en":"IP camera","cat":"program","catLabel":"Program / test","risk":"An acceptance criterion that is an image, so the proof is a measurement taken at your end of line","board":"https://tenmaypcba.com/applications/ip-camera.html","note":"https://tenmaypcba.com/insights/ip-camera-proof-is-an-image.html","hay":"ip camera 网络摄像机 an acceptance criterion that is an image, so the proof is a measurement taken at your end of line program / test"},{"no":19,"en":"DC fast charger","cat":"program","catLabel":"Program / test","risk":"The control board carrying the integration, and the high-current lugs: fill, torque, plating","board":"https://tenmaypcba.com/applications/dc-charger.html","note":"https://tenmaypcba.com/insights/dc-charger-built-vs-bought.html","hay":"dc fast charger 直流快充功率模块 the control board carrying the integration, and the high-current lugs: fill, torque, plating program / test"},{"no":20,"en":"Induction drive","cat":"program","catLabel":"Program / test","risk":"The resonant tank: it decides both the money and the failure, and it lives outside this building","board":"https://tenmaypcba.com/applications/induction-drive.html","note":"https://tenmaypcba.com/insights/induction-tank-never-connected.html","hay":"induction drive 电磁炉 / 家电感应驱动 the resonant tank: it decides both the money and the failure, and it lives outside this building program / test"},{"no":21,"en":"Medical device","cat":"record","catLabel":"Record / drawing","risk":"Documents and revision control: an ordinary board with an extraordinary record","board":"https://tenmaypcba.com/applications/medical.html","note":"https://tenmaypcba.com/insights/medical-board-ordinary-record-is-not.html","hay":"medical device 医疗器械 documents and revision control: an ordinary board with an extraordinary record record / drawing"},{"no":22,"en":"Rack BMS / BESS","cat":"record","catLabel":"Record / drawing","risk":"High voltage for years, judged years later by a test the cabinet owner runs","board":"https://tenmaypcba.com/applications/bess.html","note":"https://tenmaypcba.com/insights/rack-bms-high-voltage-build-risk.html","hay":"rack bms / bess 机架式 bms / bess high voltage for years, judged years later by a test the cabinet owner runs record / drawing"},{"no":23,"en":"Payment terminal","cat":"record","catLabel":"Record / drawing","risk":"One trace wrapped in a tamper mesh whose failure is silent, so the audit comes before the price","board":"https://tenmaypcba.com/applications/pos-terminal.html","note":"https://tenmaypcba.com/insights/payment-terminal-tamper-mesh.html","hay":"payment terminal pos / 支付终端 one trace wrapped in a tamper mesh whose failure is silent, so the audit comes before the price record / drawing"},{"no":24,"en":"Home battery","cat":"record","catLabel":"Record / drawing","risk":"Standby current measured in microamps, where the build matters and the approval file is generated elsewhere","board":"https://tenmaypcba.com/applications/residential-storage.html","note":"https://tenmaypcba.com/insights/home-battery-microamp-standby.html","hay":"home battery 户用电池 standby current measured in microamps, where the build matters and the approval file is generated elsewhere record / drawing"},{"no":25,"en":"Humanoid robot joint","cat":"program","catLabel":"Program / test","risk":"Sameness across dozens of units: panelization, test coverage and heat","board":"https://tenmaypcba.com/applications/humanoid.html","note":"https://tenmaypcba.com/insights/robot-joint-many-identical-boards.html","hay":"humanoid robot joint 人形机器人关节 sameness across dozens of units: panelization, test coverage and heat program / test"},{"no":26,"en":"Wearable","cat":"program","catLabel":"Program / test","risk":"One attempt per board: tiny parts, near-impossible rework, so everything gets decided before the build","board":"https://tenmaypcba.com/applications/wearables.html","note":"https://tenmaypcba.com/insights/wearable-no-room-for-a-second-attempt.html","hay":"wearable 可穿戴设备 one attempt per board: tiny parts, near-impossible rework, so everything gets decided before the build program / test"}];
+  var tb = document.getElementById('tb'), q = document.getElementById('q'),
+      countEl = document.getElementById('count'), emptyEl = document.getElementById('empty'),
+      chips = Array.prototype.slice.call(document.querySelectorAll('.chip')),
+      resetBtn = document.getElementById('reset');
+  var cat = null;
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  function render() {
+    var term = (q.value || '').trim().toLowerCase();
+    var rows = DATA.filter(function (r) {
+      if (cat && r.cat !== cat) return false;
+      if (term && r.hay.indexOf(term) === -1) return false;
+      return true;
+    });
+    tb.innerHTML = rows.map(function (r) {
+      return '<tr>' +
+        '<td class="no">' + r.no + '</td>' +
+        '<td class="fam"><b>' + esc(r.en) + '</b></td>' +
+        '<td><span class="tag">' + esc(r.catLabel) + '</span></td>' +
+        '<td class="risk">' + esc(r.risk) + '</td>' +
+        '<td class="links"><a href="' + esc(r.board) + '">Board family</a>' +
+        '<a href="' + esc(r.note) + '">Risk note</a></td>' +
+      '</tr>';
+    }).join('');
+    emptyEl.hidden = rows.length > 0;
+    var bits = [rows.length + ' of ' + DATA.length + ' families'];
+    if (cat) bits.push('risk site: ' + cat);
+    if (term) bits.push('matching “' + term + '”');
+    countEl.textContent = bits.join(' · ');
+  }
+
+  chips.forEach(function (b) {
+    if (b.disabled) return;
+    b.addEventListener('click', function () {
+      var next = b.getAttribute('data-cat');
+      cat = (cat === next) ? null : next;
+      chips.forEach(function (o) { o.setAttribute('aria-pressed', String(o === b && cat !== null)); });
+      render();
+    });
+  });
+
+  q.addEventListener('input', render);
+  resetBtn.addEventListener('click', function () {
+    cat = null; q.value = '';
+    chips.forEach(function (o) { o.setAttribute('aria-pressed', 'false'); });
+    render(); q.focus();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
