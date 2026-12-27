@@ -6,7 +6,7 @@ date: 2026-12-27
 tags: Sourcing, Defects, Process
 summary: "One end of a 0402 lifts during reflow when the two terminations stop melting at the same moment, or stop pulling with the same force. Both are decided before the board reaches the placer."
 cover: "/assets/images/tombstone-cross-section.webp"
-coverAlt: "Cross-section illustration of a 0402 capacitor standing on one termination after reflow, the other termination lifted clear of its pad."
+coverAlt: "Cross-section illustration of a tombstoned 0402: a full fillet on the end still down, and a solidified solder blob left on the pad under the raised end."
 ---
 
 A tombstoned component is not a placement failure. The machine put it down flat. It stood up afterwards, during reflow, because one end wet to its pad before the other and the surface tension of the molten solder pulled the body upright.
@@ -29,13 +29,13 @@ Three things make them different:
 
 | What you see | What it points to | What to change first |
 |---|---|---|
-| Lifted end has a full, shiny fillet; the other end has almost none | Paste volume heavily unbalanced | Stencil aperture on the low-paste side |
+| The end still on the board carries a full fillet; the raised end has a solder blob sitting on its pad, with the part clear of it | Paste volume heavily unbalanced | Stencil aperture on the low-paste side |
 | Both ends show paste, one is dull and grainy | The dull end never fully reflowed | Soak time, or a local heat sink |
 | Tilt rather than a clean stand-up | Placement offset combined with paste imbalance | Placer offset and aperture together |
 | Only parts near a connector or a large via field | Thermal asymmetry | Profile, or a thermal relief in the copper |
 | Only parts over a via-in-pad | Outgassing pushing the part | Via fill and cure before assembly |
 
-The first row is the one worth remembering: **a tombstone leaves evidence of which end won.** The lifted end shows a proper fillet because that end wetted fully; the loser shows almost nothing. Reading the two ends tells you whether you are arguing with the stencil or with the oven.
+The first row is the one worth remembering: **a tombstone leaves evidence of which end won.** The end still on the board carries the full fillet, because it wetted first and pulled the part down onto itself. The raised end left its solder behind as a rounded blob on the pad, with nothing joining it to the termination. Reading the two ends tells you whether you are arguing with the stencil or with the oven.
 
 ## The stencil side, in numbers we can state
 

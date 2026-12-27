@@ -6,7 +6,7 @@ date: 2026-12-27
 tags: Sourcing, Defects, Inspection
 summary: "The ball contacted the paste and the paste never coalesced, so the joint conducts under pressure and opens under heat. Nothing about that is visible from above, which is why it reaches the field."
 cover: "/assets/images/head-in-pillow-cross-section.webp"
-coverAlt: "Cross-section illustration of a BGA joint with a visible seam where the solder ball met a paste layer that never fully reflowed."
+coverAlt: "Cross-section illustration of a head-in-pillow joint: the ball wetted properly to the package above but rests on a granular layer of paste on the board pad that never melted."
 ---
 
 Head-in-pillow is the defect that makes inspection claims awkward. The ball is where it should be, the footprint is where it should be, and the joint is round when viewed from above. Inside, the ball is sitting on a layer of paste that softened but never merged into it.
