@@ -2597,11 +2597,11 @@ Because a lead time is four waits, and only one of them is under the assembler's
 
 ---
 
-### Where PCBA Build Risk Sits: 28 Board Families
+### Where PCBA Build Risk Sits: 26 Board Families
 
 Source: https://tenmaypcba.com/where-build-risk-sits.html
 
-The build risk on a board family sits in one step, and naming that step changes what goes into the drawing and what a supplier is asked to prove. On a 1U rectifier it is the void under a power device, read on an X-ray image against a written limit. On an LED receiver card it is the ribbon header that gets cycled at install. On a rugged handheld it is the conformal coat that carries the IP rating. Twenty-eight families, one step each, and the same question to put on the table before the price.
+The build risk on a board family sits in one step, and naming that step changes what goes into the drawing and what a supplier is asked to prove. On a 1U rectifier it is the void under a power device, read on an X-ray image against a written limit. On an LED receiver card it is the ribbon header that gets cycled at install. On a rugged handheld it is the conformal coat that carries the IP rating. Twenty-six families, one step each, and the same question to put on the table before the price.
 
 Stated on that page, one line each:
 
