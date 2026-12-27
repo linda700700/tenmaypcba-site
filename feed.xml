@@ -64,6 +64,13 @@
       <description>Both look dull and grainy, and both get called cold. One is a heat problem, the other a movement problem, and the fix for each makes the other worse.</description>
     </item>
     <item>
+      <title>Delamination and measling: white spots that predict failure</title>
+      <link>https://tenmaypcba.com/insights/delamination-measling-white-spots.html</link>
+      <guid isPermaLink="true">https://tenmaypcba.com/insights/delamination-measling-white-spots.html</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Measling is cosmetic until it is not. How moisture, heat and lamination quality produce the spots, and when a cross-section is the only answer.</description>
+    </item>
+    <item>
       <title>Head-in-pillow: the BGA defect X-ray shows and hides</title>
       <link>https://tenmaypcba.com/insights/head-in-pillow-bga-invisible.html</link>
       <guid isPermaLink="true">https://tenmaypcba.com/insights/head-in-pillow-bga-invisible.html</guid>
@@ -71,11 +78,25 @@
       <description>A head-in-pillow joint is round in plan view and unbonded inside. Why it survives X-ray, why it passes a bench test, and which four checks find it.</description>
     </item>
     <item>
+      <title>Ionic contamination: the failure that arrives in month six</title>
+      <link>https://tenmaypcba.com/insights/ionic-contamination-month-six.html</link>
+      <guid isPermaLink="true">https://tenmaypcba.com/insights/ionic-contamination-month-six.html</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Residue that conducts only when wet is invisible at final test and fatal in the field. What leaves ions behind, and the three measurements that find them.</description>
+    </item>
+    <item>
       <title>LCSC parts or consigned parts: who should own the BOM</title>
       <link>https://tenmaypcba.com/insights/lcsc-parts-or-consigned-bom.html</link>
       <guid isPermaLink="true">https://tenmaypcba.com/insights/lcsc-parts-or-consigned-bom.html</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description>LCSC stocks 760,000 parts with no minimum. What changes when you buy the parts yourself instead of letting the assembler consign, and who owns the risk.</description>
+    </item>
+    <item>
+      <title>Press-fit holes and solder: the joint that must not exist</title>
+      <link>https://tenmaypcba.com/insights/press-fit-hole-solder-wicking.html</link>
+      <guid isPermaLink="true">https://tenmaypcba.com/insights/press-fit-hole-solder-wicking.html</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Press-fit is a spring by design; solder makes it rigid. How wicking happens, why pin-in-paste logic does not apply, and how to prevent it.</description>
     </item>
     <item>
       <title>QFN side wetting: what a fillet proves, and what it hides</title>

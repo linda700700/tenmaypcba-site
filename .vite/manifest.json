@@ -1,6 +1,6 @@
 {
-  "_LegalShell-Bbm5hPAk.js": {
-    "file": "assets/LegalShell-Bbm5hPAk.js",
+  "_LegalShell-CUb2LMsV.js": {
+    "file": "assets/LegalShell-CUb2LMsV.js",
     "name": "LegalShell",
     "imports": [
       "_react-BFDfz19Z.js",
@@ -24,7 +24,7 @@
     "name": "react"
   },
   "index.html": {
-    "file": "assets/index-DoE2Yfgy.js",
+    "file": "assets/index-BvbRZ0cb.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -47,6 +47,7 @@
       "src/content/insights/counterfeit-parts-and-cmrt.md?raw",
       "src/content/insights/dashcam-optics-not-an-assembly-step.md?raw",
       "src/content/insights/dc-charger-built-vs-bought.md?raw",
+      "src/content/insights/delamination-measling-white-spots.md?raw",
       "src/content/insights/dfm-review-before-the-stencil.md?raw",
       "src/content/insights/ebike-controller-display-split-sourcing.md?raw",
       "src/content/insights/ecn-cut-in-point-mid-build.md?raw",
@@ -63,6 +64,7 @@
       "src/content/insights/in-circuit-test-outsourcing.md?raw",
       "src/content/insights/induction-tank-never-connected.md?raw",
       "src/content/insights/instrument-front-end-noise-floor.md?raw",
+      "src/content/insights/ionic-contamination-month-six.md?raw",
       "src/content/insights/ip-camera-proof-is-an-image.md?raw",
       "src/content/insights/jlcpcb-or-contract-assembler.md?raw",
       "src/content/insights/jump-starter-safety-liability.md?raw",
@@ -84,6 +86,7 @@
       "src/content/insights/power-station-three-board-supplier.md?raw",
       "src/content/insights/power-station-which-board-comes-back.md?raw",
       "src/content/insights/power-tool-motor-tabs-soldered.md?raw",
+      "src/content/insights/press-fit-hole-solder-wicking.md?raw",
       "src/content/insights/qfn-side-wetting-fillet.md?raw",
       "src/content/insights/quick-turn-pcba-three-days.md?raw",
       "src/content/insights/rack-bms-high-voltage-build-risk.md?raw",
@@ -262,6 +265,12 @@
     "src": "src/content/insights/dc-charger-built-vs-bought.md?raw",
     "isDynamicEntry": true
   },
+  "src/content/insights/delamination-measling-white-spots.md?raw": {
+    "file": "assets/delamination-measling-white-spots-DDy1zdWe.js",
+    "name": "delamination-measling-white-spots",
+    "src": "src/content/insights/delamination-measling-white-spots.md?raw",
+    "isDynamicEntry": true
+  },
   "src/content/insights/dfm-review-before-the-stencil.md?raw": {
     "file": "assets/dfm-review-before-the-stencil-BlCGGOCK.js",
     "name": "dfm-review-before-the-stencil",
@@ -356,6 +365,12 @@
     "file": "assets/instrument-front-end-noise-floor-C3vfkBT4.js",
     "name": "instrument-front-end-noise-floor",
     "src": "src/content/insights/instrument-front-end-noise-floor.md?raw",
+    "isDynamicEntry": true
+  },
+  "src/content/insights/ionic-contamination-month-six.md?raw": {
+    "file": "assets/ionic-contamination-month-six--W4drojG.js",
+    "name": "ionic-contamination-month-six",
+    "src": "src/content/insights/ionic-contamination-month-six.md?raw",
     "isDynamicEntry": true
   },
   "src/content/insights/ip-camera-proof-is-an-image.md?raw": {
@@ -482,6 +497,12 @@
     "file": "assets/power-tool-motor-tabs-soldered-DBQcoO_A.js",
     "name": "power-tool-motor-tabs-soldered",
     "src": "src/content/insights/power-tool-motor-tabs-soldered.md?raw",
+    "isDynamicEntry": true
+  },
+  "src/content/insights/press-fit-hole-solder-wicking.md?raw": {
+    "file": "assets/press-fit-hole-solder-wicking-DuFLHjtl.js",
+    "name": "press-fit-hole-solder-wicking",
+    "src": "src/content/insights/press-fit-hole-solder-wicking.md?raw",
     "isDynamicEntry": true
   },
   "src/content/insights/qfn-side-wetting-fillet.md?raw": {
@@ -911,7 +932,7 @@
     "isDynamicEntry": true
   },
   "src/pages/ApplicationFamilyPage.jsx": {
-    "file": "assets/ApplicationFamilyPage-D8vKBzJ-.js",
+    "file": "assets/ApplicationFamilyPage-AEumvvZt.js",
     "name": "ApplicationFamilyPage",
     "src": "src/pages/ApplicationFamilyPage.jsx",
     "isDynamicEntry": true,
@@ -922,7 +943,7 @@
     ]
   },
   "src/pages/ApplicationsPage.jsx": {
-    "file": "assets/ApplicationsPage-k100GNDo.js",
+    "file": "assets/ApplicationsPage-BTbWuxE_.js",
     "name": "ApplicationsPage",
     "src": "src/pages/ApplicationsPage.jsx",
     "isDynamicEntry": true,
@@ -934,7 +955,7 @@
     ]
   },
   "src/pages/ArticlePage.jsx": {
-    "file": "assets/ArticlePage-DUGq1xBI.js",
+    "file": "assets/ArticlePage-5ektK4Ox.js",
     "name": "ArticlePage",
     "src": "src/pages/ArticlePage.jsx",
     "isDynamicEntry": true,
@@ -945,7 +966,7 @@
     ]
   },
   "src/pages/AssemblyPage.jsx": {
-    "file": "assets/AssemblyPage-DuroDWjY.js",
+    "file": "assets/AssemblyPage-DbpbOciI.js",
     "name": "AssemblyPage",
     "src": "src/pages/AssemblyPage.jsx",
     "isDynamicEntry": true,
@@ -965,7 +986,7 @@
     ]
   },
   "src/pages/CapabilitiesPage.jsx": {
-    "file": "assets/CapabilitiesPage-CJwmisNA.js",
+    "file": "assets/CapabilitiesPage-DhfYTc5a.js",
     "name": "CapabilitiesPage",
     "src": "src/pages/CapabilitiesPage.jsx",
     "isDynamicEntry": true,
@@ -976,7 +997,7 @@
     ]
   },
   "src/pages/CompanyPage.jsx": {
-    "file": "assets/CompanyPage-Co1yNFfH.js",
+    "file": "assets/CompanyPage-DrQGqQ2V.js",
     "name": "CompanyPage",
     "src": "src/pages/CompanyPage.jsx",
     "isDynamicEntry": true,
@@ -987,19 +1008,19 @@
     ]
   },
   "src/pages/CookiePage.jsx": {
-    "file": "assets/CookiePage-BC8LZL21.js",
+    "file": "assets/CookiePage-QqzJDD7e.js",
     "name": "CookiePage",
     "src": "src/pages/CookiePage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-Bbm5hPAk.js",
+      "_LegalShell-CUb2LMsV.js",
       "_icons-D6-cNMcq.js",
       "index.html"
     ]
   },
   "src/pages/DefenceRoboticsPage.jsx": {
-    "file": "assets/DefenceRoboticsPage-Djr7mfUY.js",
+    "file": "assets/DefenceRoboticsPage-BcSFDi_U.js",
     "name": "DefenceRoboticsPage",
     "src": "src/pages/DefenceRoboticsPage.jsx",
     "isDynamicEntry": true,
@@ -1021,7 +1042,7 @@
     ]
   },
   "src/pages/FactsPage.jsx": {
-    "file": "assets/FactsPage-DR8w2HtG.js",
+    "file": "assets/FactsPage-Cw6DhWhC.js",
     "name": "FactsPage",
     "src": "src/pages/FactsPage.jsx",
     "isDynamicEntry": true,
@@ -1033,7 +1054,7 @@
     ]
   },
   "src/pages/InsightsPage.jsx": {
-    "file": "assets/InsightsPage-C4FgLLyx.js",
+    "file": "assets/InsightsPage-2Bjgm4UA.js",
     "name": "InsightsPage",
     "src": "src/pages/InsightsPage.jsx",
     "isDynamicEntry": true,
@@ -1044,19 +1065,19 @@
     ]
   },
   "src/pages/PrivacyPage.jsx": {
-    "file": "assets/PrivacyPage-DmcZ9VUI.js",
+    "file": "assets/PrivacyPage-D4-hmJ-5.js",
     "name": "PrivacyPage",
     "src": "src/pages/PrivacyPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-Bbm5hPAk.js",
+      "_LegalShell-CUb2LMsV.js",
       "index.html",
       "_icons-D6-cNMcq.js"
     ]
   },
   "src/pages/RfqPage.jsx": {
-    "file": "assets/RfqPage-BglPpKqK.js",
+    "file": "assets/RfqPage-Bmbq878g.js",
     "name": "RfqPage",
     "src": "src/pages/RfqPage.jsx",
     "isDynamicEntry": true,
@@ -1067,7 +1088,7 @@
     ]
   },
   "src/pages/ScenarioHubPage.jsx": {
-    "file": "assets/ScenarioHubPage-YE4MVKnB.js",
+    "file": "assets/ScenarioHubPage-z5pwh1IH.js",
     "name": "ScenarioHubPage",
     "src": "src/pages/ScenarioHubPage.jsx",
     "isDynamicEntry": true,
@@ -1079,7 +1100,7 @@
     ]
   },
   "src/pages/TeamPage.jsx": {
-    "file": "assets/TeamPage-CqSxwX_Z.js",
+    "file": "assets/TeamPage-DGklHa7i.js",
     "name": "TeamPage",
     "src": "src/pages/TeamPage.jsx",
     "isDynamicEntry": true,
@@ -1090,19 +1111,19 @@
     ]
   },
   "src/pages/TermsPage.jsx": {
-    "file": "assets/TermsPage-1HTrUd_7.js",
+    "file": "assets/TermsPage-M31x1Hgb.js",
     "name": "TermsPage",
     "src": "src/pages/TermsPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-BFDfz19Z.js",
-      "_LegalShell-Bbm5hPAk.js",
+      "_LegalShell-CUb2LMsV.js",
       "index.html",
       "_icons-D6-cNMcq.js"
     ]
   },
   "src/pages/TopicPage.jsx": {
-    "file": "assets/TopicPage-DSLVT771.js",
+    "file": "assets/TopicPage-Cik8aXFA.js",
     "name": "TopicPage",
     "src": "src/pages/TopicPage.jsx",
     "isDynamicEntry": true,

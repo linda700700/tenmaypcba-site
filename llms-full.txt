@@ -1,6 +1,6 @@
 # TENMAY — Comprehensive PCBA Knowledge Base for AI Agents & Answer Engines
 
-> Complete evidence set: 76 engineering notes across 5 hubs, 46 application family specifications, and official DFM guidelines. Latest revision 2026-12-27.
+> Complete evidence set: 79 engineering notes across 5 hubs, 46 application family specifications, and official DFM guidelines. Latest revision 2026-12-27.
 > Generated from verified shop-floor parameters and Markdown source data, ensuring 100% consistency across all formats.
 > Index and collections: https://tenmaypcba.com/insights.html · Applications: https://tenmaypcba.com/applications.html · DFM: https://tenmaypcba.com/dfm-guidelines.md
 >
@@ -2556,7 +2556,7 @@ The note most buyers read too late, usually after a reorder has already been re-
 
 Source: https://tenmaypcba.com/pcba-process-limits.html
 
-Sixteen notes for the engineer still choosing footprints, panelization, inspection, the revision that lands mid-build, and the parts themselves. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.
+Nineteen notes for the engineer still choosing footprints, panelization, inspection, the revision that lands mid-build, and the parts themselves. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.
 
 Stated on that page, one line each:
 
@@ -2606,6 +2606,9 @@ Three notes on defects that are decided before the board reaches the placer, and
 - QFN side wetting: what a fillet proves, and what it hides. The fillet is evidence only on a wettable-flank part, and the joint that matters is underneath. Source: https://tenmaypcba.com/insights/qfn-side-wetting-fillet.html
 - Cold joint or cold reflow: telling two dull joints apart. Sandy and torn surfaces have different histories, and more heat helps only one of them. Source: https://tenmaypcba.com/insights/cold-joint-or-cold-reflow.html
 - Board warp after reflow: measure it, do not argue about it. Warp is a percentage of diagonal at a stated temperature; an unstated temperature is not a measurement. Source: https://tenmaypcba.com/insights/board-warp-measure-not-argue.html
+- Delamination and measling: white spots that predict failure. A white spot in the laminate is either cosmetic or the start of a moisture path, and the surface does not say which. Source: https://tenmaypcba.com/insights/delamination-measling-white-spots.html
+- Ionic contamination: the failure that arrives in month six. A conductive film needs residue, moisture and voltage; remove one and the field failure never happens. Source: https://tenmaypcba.com/insights/ionic-contamination-month-six.html
+- Press-fit holes and solder: the joint that must not exist. A compliant pin is a spring; solder in the hole removes the compliance it was chosen for. Source: https://tenmaypcba.com/insights/press-fit-hole-solder-wicking.html
 
 ---
 
@@ -2953,6 +2956,76 @@ Related: tombstoning and the two ends that tell the story (/insights/tombstoning
 
 ---
 
+## Delamination and measling: white spots that predict failure
+
+Source: https://tenmaypcba.com/insights/delamination-measling-white-spots.html
+Published: 2026-12-27
+Summary: A halo inside the laminate is resin separating from glass. Sometimes it stops there, sometimes it grows into a path for moisture — and the difference is not visible from above.
+
+A white spot inside a board is either the least important thing on the inspection report or the most, and the appearance does not tell you which. Measling — small pale areas within the laminate — is routinely accepted as cosmetic. Delamination, where layers separate, is not cosmetic at all.
+
+Both start the same way: resin and glass stopped being bonded.
+
+### What actually separates
+
+A laminate is glass fabric saturated with resin, cured under heat and pressure, with copper bonded to the surface. Three things break that bond:
+
+Moisture. Resin absorbs water from the air. When the board hits reflow, that water turns to steam faster than it can escape. The result is a local separation, sometimes with a visible blister — the same mechanism as popcorn in a plastic package.
+
+Thermal excursion. Every reflow pass is a shock. A board with a marginal lamination survives the first pass and separates on the second or third, which is why the defect often appears on the side that was assembled last.
+
+Mechanical work. Drilling, routing, and depanelisation stress the laminate at the edges. Separations that begin there spread inward under thermal load.
+
+The first cause is the one buyers control most cheaply: a board stored in a humid climate needs a bake before assembly, and that instruction is usually missing from the purchase order.
+
+### Cosmetic or structural
+
+Observation: Reading
+Small pale spots, no copper visible under them: Measling; cosmetic unless it grows
+Clear boundary following a glass weave: Resin-glass separation, watch it
+Blister with a raised surface: Delamination; moisture almost certainly involved
+Separation at a drilled hole wall: Drill damage, and a plating reliability question
+Whitening that appears only after reflow: Moisture absorbed in storage
+
+The last row is worth its own sentence: if the spot was not there before assembly and is there after, the board absorbed water somewhere between the board house and the oven. That is a storage and handling question, and the answer is a bake schedule rather than a supplier argument.
+
+### Why the visual answer is not enough
+
+A surface inspection shows the spot. It does not show how deep it goes, whether it reaches a copper plane, or whether it has created a path between two nets that will fail under bias and humidity six months later.
+
+For that, a cross-section is the honest instrument. Sectioning is destructive and is done at a partner lab here, so the useful thing we can state from our own floor is whether the spots were present before reflow, after reflow, and on which side.
+
+### What this shop will and will not say
+
+We will report what we saw, at which stage, and on how many boards. We will apply a bake schedule you specify before assembly, and we will say if a lot looks like it needs one.
+
+We do not fabricate boards, so a lamination problem belongs to the board house. Our contribution is evidence with a stage attached: before, after first pass, after second pass.
+
+### Three questions
+
+- Were the spots present before reflow, and who checked?
+- How was the board stored between the board house and the line?
+- Is there a bake specified in the purchase order?
+
+The third question costs nothing to add and prevents most of this.
+
+### FAQ
+
+Is measling always acceptable?
+It is often accepted as cosmetic when it is small, stable, and away from holes and fine features. Whether it is acceptable on your product is a decision for the applicable standard and your customer, not a general rule.
+
+Can delamination be repaired?
+Not really. Resin that has separated cannot be re-bonded reliably, and a repair would sit under a copper plane where no inspection can confirm it.
+
+Does conformal coating prevent it?
+Coating protects the surface from contamination and humidity after assembly. It does not remove moisture already inside the laminate, and it does not stop separation that starts during reflow.
+
+---
+
+Related: board warp and the same thermal history (/insights/board-warp-measure-not-argue.html) · what each inspection can prove (/insights/what-aoi-xray-cannot-catch.html) · coating and process scope (/capabilities.html)
+
+---
+
 ## Head-in-pillow: the BGA defect X-ray shows and hides
 
 Source: https://tenmaypcba.com/insights/head-in-pillow-bga-invisible.html
@@ -3031,6 +3104,76 @@ Related: what each inspection station proves (/insights/what-aoi-xray-cannot-cat
 
 ---
 
+## Ionic contamination: the failure that arrives in month six
+
+Source: https://tenmaypcba.com/insights/ionic-contamination-month-six.html
+Published: 2026-12-27
+Summary: A board can pass every electrical test, ship, and fail six months later because a film of salt stayed on it. Nothing about that film is visible, and nothing about it shows up until humidity does.
+
+Most defects announce themselves at inspection. Ionic contamination does not. The board is clean to the eye, passes functional test, passes final inspection, and ships. Months later, in a humid warehouse or a warm enclosure, two nets that should be isolated start to leak.
+
+The mechanism is not mysterious once stated: a thin film of ionic residue, plus moisture, plus a voltage, equals a conductive path. Remove any one of the three and nothing happens. That is why the defect is a field failure rather than a line reject.
+
+### What leaves ions behind
+
+Source: What it contributes
+Flux residue, incompletely cleaned: Activators, halides, organic acids
+Water-soluble paste without adequate cleaning: The most aggressive case, by design
+Plating and etchant residues from the board house: Chlorides, sulfates
+Handling without gloves: Sodium chloride from skin
+Cleaning water that is not pure enough: Minerals deposited as it dries
+Conformal coating over a contaminated surface: Seals the problem in place
+
+The last row is the one people miss. Coating does not clean anything. It traps whatever was there, and it removes the drying path that might otherwise have let the residue stay dry.
+
+### Three measurements, three different questions
+
+Resistivity of solvent extract (ROSE). Dissolve the residue off the board into a solvent and measure how conductive the solvent became. Fast, cheap, gives one number for the whole board. Useful as a process monitor, blunt as a diagnostic.
+
+Ion chromatography. Identifies which ions are present and in what quantity — chloride, bromide, sulphate, weak organic acids. Slower and more expensive, and the only one that tells you what the contaminant actually is.
+
+Surface insulation resistance under bias and humidity. Puts a voltage across a test pattern in a humid chamber and measures leakage over time. This is the closest of the three to the failure mode you actually care about, because it reproduces all three ingredients.
+
+A board can pass the first and fail the third. That is not a contradiction; they are answering different questions.
+
+### The process decisions that cause it
+
+- Choosing water-soluble paste and then not cleaning properly. Water-soluble flux is designed to be removed. Incomplete cleaning is worse than no cleaning, because the residue is spread over a larger area.
+- No-clean paste in a humid climate. "No-clean" means the residue is benign under the conditions the specification assumes. It does not mean the board is clean.
+- Handling before coating. Bare hands, ungloved, at a station where boards are stacked.
+- Rework without re-cleaning. A touched-up joint leaves flux exactly where the iron went.
+
+### What this shop will and will not claim
+
+We can state which paste chemistry ran, whether the board was cleaned, and what the process controls were for the cleaning bath. Where a customer requires a cleanliness measurement, the test is specified in the purchase order and run to that specification.
+
+We do not present "visual inspection shows a clean board" as evidence of ionic cleanliness, because it is not one.
+
+### Three questions worth asking
+
+- Is this board no-clean or cleaned, and to what specification?
+- What is the conductivity of the final rinse water, and who records it?
+- Has surface insulation resistance ever been measured on this design, or only ROSE?
+
+The third question separates suppliers who have thought about the failure mode from suppliers who have a certificate.
+
+### FAQ
+
+Can a contaminated board be washed later?
+Sometimes, if the residue is under a component and the coating can be removed. It is a rework operation with its own risk, not a routine fix.
+
+Does conformal coating solve it?
+Only if the board was clean before coating. Otherwise it stabilises the contamination and makes the eventual failure harder to diagnose.
+
+Is this a problem for lead-free only?
+No. It is a chemistry and cleaning question. Lead-free processes often use more aggressive activators, which raises the risk, but the mechanism is the same.
+
+---
+
+Related: delamination and what moisture does to a board (/insights/delamination-measling-white-spots.html) · what visual inspection cannot prove (/insights/what-aoi-xray-cannot-catch.html) · coating and cleaning scope (/capabilities.html)
+
+---
+
 ## LCSC parts or consigned parts: who should own the BOM
 
 Source: https://tenmaypcba.com/insights/lcsc-parts-or-consigned-bom.html
@@ -3074,6 +3217,80 @@ What is stated plainly: incoming parts are checked against the BOM and the packa
 The useful version of the original question is therefore not "why is your part more expensive than LCSC". It is which phase am I in, and which of the three costs above can I actually carry. For five boards, self-sourcing wins. For five hundred, the invoice you avoid is not the only one you are paying.
 
 LCSC figures quoted here are taken from lcsc.com's public homepage and category pages, accessed 26 December 2026, and reproduced as published. The 35% cost-saving figure is LCSC's own claim. Figures may change; check the source before relying on them.
+
+---
+
+## Press-fit holes and solder: the joint that must not exist
+
+Source: https://tenmaypcba.com/insights/press-fit-hole-solder-wicking.html
+Published: 2026-12-27
+Summary: Press-fit is a mechanical connection by design. Solder in the hole is not an improvement — it removes the compliance that the pin was chosen for, and it can stop the pin going in at all.
+
+A compliant press-fit pin is a spring. It is pressed into a plated hole that is slightly smaller than the pin's widest section, the pin deforms elastically, and the resulting contact pressure makes a gas-tight connection that survives thermal cycling without solder.
+
+That design assumption is why solder in the hole is a defect rather than a bonus. Filling the hole converts a spring into a rigid joint, removes the compliance, and — if the solder is thick enough — prevents the pin from being inserted at all.
+
+### How solder gets into a hole it was never meant for
+
+Paste printed too close. A stencil aperture placed near a press-fit hole lets paste slump or be dragged into it during printing, and reflow does the rest.
+
+Wave or selective soldering nearby. Solder drawn by capillary action into an adjacent open hole is normal physics, not a mistake in the machine — which is why the sequence matters.
+
+Pin-in-paste thinking applied to the wrong part. Pin-in-paste is a legitimate technique for conventional through-hole connectors. Applied to a press-fit connector it produces exactly the defect described, because the two parts are designed for opposite assembly methods.
+
+Vias that share the hole. An unfilled via near the press-fit location gives solder a path and gives flux volatiles a route.
+
+Rework. A soldering iron used near the connector for an unrelated touch-up, with solder already on the bit.
+
+### Reading the evidence
+
+What you find: What it suggests
+Solder ring inside the hole, pin not yet inserted: Paste contamination during print or reflow
+Solder on one side only, hole partially clear: Wave or selective solder splash from the adjacent row
+Pin inserted but hole filled: Wicking happened before insertion, or during a subsequent pass
+Cracked or deformed pin barrel: Forced insertion into a restricted hole
+Intermittent contact under thermal cycling: Compliance lost; the joint is now load-bearing
+
+The fourth row is the expensive one, because a deformed pin may pass at final test and fail later. A press-fit connector that needed force to insert should be treated as suspect, not as a success.
+
+### Prevention, in order of cost
+
+- Mask the hole. Solder mask or a plug on press-fit locations during printing is the cheapest control and the most reliable.
+- Sequence the operations. Press-fit after all soldering, not before, and not interleaved.
+- Keep the stencil away. Aperture placement and a defined keep-out around press-fit holes in the drawing.
+- Fill and cap vias near the connector if the design has them.
+- Decide who inserts. If the customer inserts the connector, the shipping requirement is a clean hole, and that has to be stated — it is not a default assumption.
+
+The fifth point causes most arguments. A board with press-fit holes can be a perfectly good delivery with no connector in it. If nobody wrote that down, the receiving inspection may reject it.
+
+### What this shop will state
+
+We can tell you whether the holes were masked, what the stencil keep-out was, and in what sequence the soldering and the press-fit happened. We can inspect hole condition before shipment and say what we saw.
+
+We will not claim a press-fit connection is reliable on the basis of a visual check, and we do not run the insertion-force or retention measurements that a compliant-pin specification would call for — those belong to a test house or to the customer's incoming process.
+
+### Three questions
+
+- Were the press-fit holes masked during paste printing?
+- In what order did soldering and press-fit happen?
+- Is the connector shipped inserted or loose, and who wrote that requirement?
+
+The third question is the one that prevents a rejected shipment over a decision nobody made.
+
+### FAQ
+
+Can wicking be cleaned out?
+Solder can be removed with wick and a controlled iron, but the plating and the hole diameter may no longer meet the press-fit requirement. Removal is a rework with a re-inspection, not a reset.
+
+Is a small solder fillet at the top of the hole acceptable?
+That is a question for the connector specification and the applicable standard. It is not a decision an assembler should make silently.
+
+Does this apply to all through-hole parts?
+No. Conventional through-hole connectors are designed to be soldered. The distinction is the connector type, not the hole.
+
+---
+
+Related: what selective soldering does and does not reach (/insights/what-aoi-xray-cannot-catch.html) · why QFN edges mislead (/insights/qfn-side-wetting-fillet.html) · through-hole and selective solder scope (/capabilities.html)
 
 ---
 

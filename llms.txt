@@ -308,6 +308,15 @@ Three defect notes on joints, added 2026-12-27:
   — Sandy surface means the paste never fully liquefied; torn surface means it was
   disturbed while freezing. Raising the peak temperature fixes one and worsens the other.
 - [Board warp after reflow](https://tenmaypcba.com/insights/board-warp-measure-not-argue.html)
+- [Delamination and measling](https://tenmaypcba.com/insights/delamination-measling-white-spots.html)
+  — A pale spot inside the laminate is resin separated from glass. Cosmetic until it reaches a
+  copper plane or a drilled hole; a cross-section is the only honest instrument.
+- [Ionic contamination](https://tenmaypcba.com/insights/ionic-contamination-month-six.html)
+  — Residue plus moisture plus voltage makes a conductive path, so the board passes final test and
+  fails six months later. ROSE, ion chromatography and biased SIR answer three different questions.
+- [Press-fit holes and solder wicking](https://tenmaypcba.com/insights/press-fit-hole-solder-wicking.html)
+  — A compliant pin is a spring. Solder in the hole makes it rigid, removes the compliance it was
+  selected for, and can stop insertion altogether.
   — Warp is a percentage of diagonal at a stated temperature. Bow and twist fail in
   different places, and a board flat at 25 C can be warped at 240 C.
   — An average void figure hides the single ball that starts a fatigue crack. What a usable
