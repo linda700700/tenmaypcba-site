@@ -16,7 +16,7 @@ export const SITE_URL = 'https://tenmaypcba.com';
 
 export const ROUTE_HEADS = {
   '/': {
-    title: 'PCBA Contract Manufacturer in Shenzhen | TENMAY',
+    title: 'PCBA Contract Manufacturer in Shenzhen | TENMAY PCBA',
     description:
       'PCBA contract manufacturer in Shenzhen since 2008. Eight Yamaha YSM20/YSM10 lines, SMT from 01005, in-line SPI/AOI/X-ray, three-day standard lead time.',
     ogTitle: 'TENMAY — PCBA Contract Manufacturer, Shenzhen',

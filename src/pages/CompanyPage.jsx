@@ -269,6 +269,11 @@ export default function CompanyPage() {
             company uses, while the wording <strong>{ISO_CERT.holder}</strong> on the certificate is
             a full pinyin romanization of the registered Chinese name.
           </P>
+          <P>
+            Buyers also find us written as <strong>TENMAY PCBA</strong>. That is the trading name
+            with the product line attached, not a fourth company — the credit code behind it is the
+            same one on this page.
+          </P>
           <RecordTable head={['Name form', 'Spelling', 'Where you will see it']} rows={nameRows} />
           <P>
             If you are matching a certificate to a license, do not match the spelling. Match the
