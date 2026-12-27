@@ -298,6 +298,18 @@ Three defect notes on joints, added 2026-12-27:
   — The ball touched paste that never coalesced, so the joint conducts under pressure and
   opens under heat. Four checks find it; plan-view X-ray is not one of them.
 - [BGA voids: report per ball, or the number means nothing](https://tenmaypcba.com/insights/bga-voids-report-per-ball.html)
+- [Solder beading beside a chip](https://tenmaypcba.com/insights/solder-beading-beside-a-chip.html)
+  — A bead is paste that left the pad while still powder and melted where it landed.
+  Gasket gap, thin mask dam, or an unfilled via; where the bead sits names the fix.
+- [QFN side wetting](https://tenmaypcba.com/insights/qfn-side-wetting-fillet.html)
+  — The edge fillet is evidence only on a wettable-flank package. On a plain QFN its
+  absence is normal, and the joint that fails is under the thermal pad.
+- [Cold joint or cold reflow](https://tenmaypcba.com/insights/cold-joint-or-cold-reflow.html)
+  — Sandy surface means the paste never fully liquefied; torn surface means it was
+  disturbed while freezing. Raising the peak temperature fixes one and worsens the other.
+- [Board warp after reflow](https://tenmaypcba.com/insights/board-warp-measure-not-argue.html)
+  — Warp is a percentage of diagonal at a stated temperature. Bow and twist fail in
+  different places, and a board flat at 25 C can be warped at 240 C.
   — An average void figure hides the single ball that starts a fatigue crack. What a usable
   report contains, and which acceptance basis has to be agreed before the lot.
 

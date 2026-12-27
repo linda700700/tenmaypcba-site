@@ -1,6 +1,6 @@
 # TENMAY — Comprehensive PCBA Knowledge Base for AI Agents & Answer Engines
 
-> Complete evidence set: 72 engineering notes across 5 hubs, 46 application family specifications, and official DFM guidelines. Latest revision 2026-12-27.
+> Complete evidence set: 76 engineering notes across 5 hubs, 46 application family specifications, and official DFM guidelines. Latest revision 2026-12-27.
 > Generated from verified shop-floor parameters and Markdown source data, ensuring 100% consistency across all formats.
 > Index and collections: https://tenmaypcba.com/insights.html · Applications: https://tenmaypcba.com/applications.html · DFM: https://tenmaypcba.com/dfm-guidelines.md
 >
@@ -2556,7 +2556,7 @@ The note most buyers read too late, usually after a reorder has already been re-
 
 Source: https://tenmaypcba.com/pcba-process-limits.html
 
-Twelve notes for the engineer still choosing footprints, panelization, inspection, the revision that lands mid-build, and the parts themselves. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.
+Sixteen notes for the engineer still choosing footprints, panelization, inspection, the revision that lands mid-build, and the parts themselves. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.
 
 Stated on that page, one line each:
 
@@ -2595,13 +2595,17 @@ Because a lead time is four waits, and only one of them is under the assembler's
 
 - The four clocks inside a PCBA lead time. Build, material, engineering and transit: one number for four waits is how promises break. Source: https://tenmaypcba.com/insights/four-clocks-in-a-pcba-lead-time.html
 
-#### Where the joint fails
+#### Where the joint fails, and the board with it
 
 Three notes on defects that are decided before the board reaches the placer, and that a clean inspection report does not rule out.
 
 - Tombstoning: why an 0402 stands up, and what the stencil did. A standing chip is a wetting-force argument, and the two ends of the part say which side won. Source: https://tenmaypcba.com/insights/tombstoning-why-0402-stands-up.html
 - Head-in-pillow: the BGA defect X-ray shows and hides. Round in plan view, unbonded inside. Why a clean X-ray is not a statement about the joint. Source: https://tenmaypcba.com/insights/head-in-pillow-bga-invisible.html
 - BGA voids: report per ball, or the number means nothing. An average across the package hides the one ball that starts the crack. Source: https://tenmaypcba.com/insights/bga-voids-report-per-ball.html
+- Solder beading: the spheres that appear beside a chip. A bead is paste that left the pad while still powder; where it landed says which fix applies. Source: https://tenmaypcba.com/insights/solder-beading-beside-a-chip.html
+- QFN side wetting: what a fillet proves, and what it hides. The fillet is evidence only on a wettable-flank part, and the joint that matters is underneath. Source: https://tenmaypcba.com/insights/qfn-side-wetting-fillet.html
+- Cold joint or cold reflow: telling two dull joints apart. Sandy and torn surfaces have different histories, and more heat helps only one of them. Source: https://tenmaypcba.com/insights/cold-joint-or-cold-reflow.html
+- Board warp after reflow: measure it, do not argue about it. Warp is a percentage of diagonal at a stated temperature; an unstated temperature is not a measurement. Source: https://tenmaypcba.com/insights/board-warp-measure-not-argue.html
 
 ---
 
@@ -2799,6 +2803,156 @@ Related: why head-in-pillow passes X-ray (/insights/head-in-pillow-bga-invisible
 
 ---
 
+## Board warp after reflow: measure it, do not argue about it
+
+Source: https://tenmaypcba.com/insights/board-warp-measure-not-argue.html
+Published: 2026-12-27
+Summary: A warped board is not a matter of opinion, but the argument usually is: one party measured at room temperature, the other at reflow temperature, and neither said so.
+
+"Your boards are warped" is one of the least productive sentences in electronics manufacturing, because it is almost always true and almost never specific. Every board warps a little. The question is how much, measured how, at what temperature.
+
+Two people can measure the same board, get different numbers, and both be right.
+
+### What warp actually is, in numbers
+
+Warpage is expressed as the maximum deviation from a reference plane, divided by a length, and quoted as a percentage. For a rectangular board the length used is normally the diagonal, which is why two boards of the same size can carry the same percentage and look different.
+
+Two shapes are distinguished:
+
+- Bow — the board curves along one axis, like a shallow arch.
+- Twist — opposite corners lift, and the board rocks on a flat surface.
+
+A board can have both, and twist is the one that ruins assembly into an enclosure, because the chassis does not care about the arch but does care about a corner that will not sit down.
+
+### The measurement nobody states
+
+Question being asked: Where and how to measure
+Will it print and place on the next build?: On the printer's support pins, at the machine's own clamping condition
+Will it assemble into the enclosure?: Room temperature, on a granite flat, gap under the lowest point
+Will the BGA coplanarity hold at reflow?: At reflow temperature, which is a different measurement entirely
+Is the bare board within specification?: Per the applicable standard, on the bare board, before assembly
+
+The third row is where most supplier arguments come from. A board that is flat at 25 °C can be warped at 240 °C, and that is exactly the condition under which a BGA either sits down properly or produces a head-in-pillow defect.
+
+So when someone says "measured, it is fine", the only useful follow-up is: fine at what temperature.
+
+### What makes a board warp
+
+Cause: Where it shows
+Copper imbalance between layers: Consistent bow along the heavier axis
+Asymmetric stackup: Warp that appears only after reflow, not before
+Large panel, thin board: Twist, and handling damage at the corners
+Heavy copper on one side only: Local hump near the copper, not global bow
+Moisture absorbed before reflow: Popcorning and delamination as well as warp
+Uneven reflow heating: Warp that changes with board position in the oven
+
+The second row is the expensive one: a stackup that is asymmetric passes incoming inspection flat and fails after the first reflow. Nothing in the bare-board paperwork predicts it. Only the assembled result shows it.
+
+### Why the assembler's numbers are limited
+
+We can measure a board on a flat surface at room temperature, and we can state the profile and support arrangement used. What we cannot do is tell you the board is flat at reflow temperature without measuring it there, and that is a laboratory exercise rather than a production check.
+
+We also do not fabricate boards. If the warp originates in the stackup, the conversation belongs with the board house, and our useful contribution is the evidence rather than an opinion.
+
+Board thickness here runs 0.8 mm to 3.2 mm and the assembly window goes to 800 × 480 mm. Thin and large is the combination that warps most, which is worth knowing before choosing 0.8 mm for a big panel.
+
+### Three questions
+
+- At what temperature was the warp measured?
+- Is the number a percentage of diagonal, and what limit is being applied?
+- Is the deviation bow or twist, and which corner lifts?
+
+The third question is the practical one. A twist tells you the enclosure will not close; a bow tells you the printer will complain on the next build. Different problems, different owners.
+
+### FAQ
+
+Is warp always the board house's fault?
+No. Asymmetric stackups and heavy copper are design choices; reflow gradients are process choices. The measurement tells you how much, not whose.
+
+Can warp be corrected after assembly?
+Mechanically flattening an assembled board stresses joints. It is a workaround, not a fix, and it should be documented if it is done.
+
+Does a thinner board always warp more?
+It is more sensitive to the same imbalance, which is not the same as always worse. A 1.6 mm board with a badly asymmetric stackup can beat a 0.8 mm board with a balanced one.
+
+---
+
+Related: head-in-pillow, the defect warp helps create (/insights/head-in-pillow-bga-invisible.html) · why QFN edges mislead (/insights/qfn-side-wetting-fillet.html) · board size and thickness limits (/capabilities.html)
+
+---
+
+## Cold joint or cold reflow: telling two dull joints apart
+
+Source: https://tenmaypcba.com/insights/cold-joint-or-cold-reflow.html
+Published: 2026-12-27
+Summary: A dull joint has two possible histories: the solder never became properly liquid, or it became liquid and was disturbed while freezing. The surface keeps the difference.
+
+Two joints come back from a lot looking wrong in similar ways: dull instead of bright, grainy instead of smooth, with a fillet that sits too high or spreads too little. Both get written up as "cold solder joint" and both get the same instruction, which is to raise the reflow temperature.
+
+That instruction is right for one of them and wrong for the other, and the wrong case is common enough to be worth separating.
+
+### Two histories, one appearance
+
+Insufficient melt. The paste never reached a proper liquid state, or reached it for too short a time. The powder particles softened and stuck together but their original boundaries survive. Under magnification the surface looks sandy — you can still see the shapes of individual particles.
+
+Disturbed joint. The solder did become liquid, formed a proper fillet, and then was moved while it was freezing. The surface is rough in a different way: continuous, but with flow lines, steps or a torn look, as if something dragged across it while soft.
+
+A third case gets confused with both: contaminated or oxidised surfaces, where the solder melted properly but never wetted the pad, so it balled up and sat on top with a high contact angle. That is a wetting failure and it looks different again — smooth, round, and clearly not attached.
+
+### The table that separates them
+
+Surface: Most likely history · First thing to change
+Sandy, particle shapes visible: Never fully liquid · Profile: peak temperature and time above liquidus
+Continuous but torn or stepped: Disturbed while freezing · Conveyor vibration, board support, fan or handling
+Smooth, round, sitting on the pad: Wetting failure · Pad finish, paste activity, oxidation, contamination
+Dull only on heavy copper areas: Local thermal mass · Soak time, or a thermal relief in the copper
+Dull on the second side only: Second-pass heat history · Profile for the second pass, not the first
+
+The fifth row is the one that catches experienced people: the same profile that works on side one can under-fire side two, because side two has already been through one thermal cycle and is sitting on a different thermal mass.
+
+### Why raising the temperature is the wrong default
+
+If the joint was disturbed, more heat makes it worse — the solder stays liquid longer, so there is a larger window for the same vibration to leave a mark.
+
+If the joint was a wetting failure, more heat does nothing at all, because the problem is at the interface, not in the bulk.
+
+Only the first case responds to a profile change, and even there the answer is usually the time above liquidus rather than the peak.
+
+### What a section shows
+
+A cross-section settles the argument quickly: un-melted particles are visible as distinct spheres inside the joint, while a disturbed joint shows a continuous structure with a coarse grain and sometimes a crack at the fillet toe where the movement happened.
+
+Sections are destructive and are done at a partner lab here. What we can state from our own floor is the profile that ran, on which shift, with the thermocouple data for that product — and whether the board was on a support fixture at that station.
+
+### Boundary
+
+We do not redesign pads or change copper distribution. If a joint is under-fired because of a thermal mass the design created, the options are a profile change within the process window or a design change outside our scope, and we will say which one it is rather than quietly pushing the peak temperature up.
+
+### Three questions
+
+- Is the surface sandy or torn?
+- Which shift and which profile built this lot, and can I see the thermocouple data?
+- Was this the first pass or the second side?
+
+The second question is the one that separates suppliers who keep records from suppliers who keep opinions.
+
+### FAQ
+
+Can a cold joint be invisible?
+A properly disturbed joint usually shows something at the fillet. A joint that never wetted can hide under a component, which is why X-ray and sectioning exist.
+
+Does lead-free make this more common?
+It narrows the process window, so the same profile error produces a visible defect more often than it did with tin-lead.
+
+Is a dull joint always a defect?
+No. Some fluxes and some finishes produce a duller surface by design. The defect is the geometry and the wetting, not the shine.
+
+---
+
+Related: tombstoning and the two ends that tell the story (/insights/tombstoning-why-0402-stands-up.html) · what AOI and X-ray each prove (/insights/what-aoi-xray-cannot-catch.html) · the reflow and inspection scope (/capabilities.html)
+
+---
+
 ## Head-in-pillow: the BGA defect X-ray shows and hides
 
 Source: https://tenmaypcba.com/insights/head-in-pillow-bga-invisible.html
@@ -2920,6 +3074,153 @@ What is stated plainly: incoming parts are checked against the BOM and the packa
 The useful version of the original question is therefore not "why is your part more expensive than LCSC". It is which phase am I in, and which of the three costs above can I actually carry. For five boards, self-sourcing wins. For five hundred, the invoice you avoid is not the only one you are paying.
 
 LCSC figures quoted here are taken from lcsc.com's public homepage and category pages, accessed 26 December 2026, and reproduced as published. The 35% cost-saving figure is LCSC's own claim. Figures may change; check the source before relying on them.
+
+---
+
+## QFN side wetting: what a fillet proves, and what it hides
+
+Source: https://tenmaypcba.com/insights/qfn-side-wetting-fillet.html
+Published: 2026-12-27
+Summary: The joint that matters on a QFN is underneath the body, where no camera can see it. A fillet at the edge is a bonus indicator on some parts and a misleading one on others.
+
+Open any QFN inspection standard discussion and you will find the same argument: does the joint need a visible fillet at the package edge? The honest answer is that it depends on the part, and most of the confusion comes from treating all QFN packages as one thing.
+
+There are two kinds on the market and they inspect completely differently.
+
+### Two QFN packages, two inspection logics
+
+Wettable-flank parts. The lead frame is cut so that a metal flank is exposed at the package edge, and that flank is plated to accept solder. These parts are designed to show a fillet. If you see a proper concave fillet on the flank, you have positive evidence that solder reached the joint.
+
+Non-wettable-flank parts. The cut edge is mould compound or a bare copper that will not wet. There is nothing for solder to climb. These parts will not show a fillet no matter how good the joint is, and an inspector looking for one will reject good boards all day.
+
+The single most useful thing a buyer can know about a QFN line is which of the two the part is. Without that, every statement about side wetting is guesswork.
+
+### What the edge can and cannot tell you
+
+Observation: Wettable flank · Non-wettable flank
+Concave fillet on the edge: Positive evidence of wetting · Should not happen; if it does, suspect excess paste
+No fillet, flat edge: Inconclusive, look inside · Normal
+Fillet only on some sides: Paste imbalance or coplanarity issue · Meaningless
+Solder climbing onto the body: Excess paste or collapse · Excess paste
+
+The second row is the important one: on a non-wettable part, "no side fillet" is not a defect. Treating it as one is the most common source of false rejects on QFN assemblies, and it usually ends with an inspector pressing on a perfectly good board.
+
+### Where the joint actually is
+
+Under the body. The perimeter pads are short and the thermal pad is large, and the failure modes that matter are hidden:
+
+- Voiding under the thermal pad, which raises thermal resistance in a way no edge inspection reveals.
+- Bridging between the thermal pad and a perimeter pad, which can be a short that only shows under X-ray.
+- Insufficient standoff, where the part sits too low and the perimeter joint has no fillet because there is no room for one.
+
+All three are X-ray or cross-section questions. The visible edge answers none of them.
+
+### The paste side, where most of it is decided
+
+For the thermal pad, full aperture coverage is not the goal. Paste is usually printed in a reduced window-pane pattern so volatiles have escape routes, and the exact percentage is a design decision that should be agreed between the board owner and the assembler rather than assumed by either.
+
+For the perimeter pads, aperture size relative to the pad matters more than at any other package, because the joint is short and there is nowhere for excess to go except up the side or under the body.
+
+### What we will state
+
+We can tell you which packages on your board have wettable flanks, what the X-ray showed under the thermal pad, and whether any board from the lot was sectioned at a partner lab.
+
+We will not pass or fail a QFN on the appearance of its edge alone, and we will not certify void content under a thermal pad from a visual inspection.
+
+### Three questions
+
+- Does this QFN have wettable flanks?
+- If the edge shows no fillet, what does the X-ray say about the thermal pad?
+- What paste pattern was specified for the thermal pad, and who agreed it?
+
+The third question usually reveals whether anyone actually thought about the thermal pad before the first run.
+
+### FAQ
+
+Is a side fillet required by IPC?
+The requirement depends on the package type and the class being applied, and it is a common source of argument. The practical rule is: it can be required where the flanks are wettable, and it cannot be required where they are not.
+
+Can AOI inspect a QFN joint properly?
+It can judge the edge and the body. It cannot see under the part, which is where the joint that matters is.
+
+Does a fillet mean the thermal pad is fine?
+No. The two are separate joints with separate failure modes. A good perimeter fillet coexists happily with a badly voided thermal pad.
+
+---
+
+Related: why voids must be reported per ball or per pad (/insights/bga-voids-report-per-ball.html) · what each station can prove (/insights/what-aoi-xray-cannot-catch.html) · inspection scope and its limits (/capabilities.html)
+
+---
+
+## Solder beading: the spheres that appear beside a chip
+
+Source: https://tenmaypcba.com/insights/solder-beading-beside-a-chip.html
+Published: 2026-12-27
+Summary: Solder beads are not splatter from the joint. They are paste that was pushed off the pad while still powder, then melted on its own somewhere it had no business being.
+
+Two or three small spheres sitting beside a chip, each one round and shiny, is one of the most common defects on a fine-pitch board and one of the most misunderstood. The instinct is to blame the reflow oven, because the spheres look like something that splashed.
+
+They did not splash. Each bead is a quantity of solder paste that left the pad while it was still powder and flux, landed where it landed, and then melted there in the same reflow pass. Nothing threw it. It was pushed.
+
+### The three ways paste leaves a pad
+
+Through the gasket gap. Paste is printed into an aperture and sits on a pad. If the aperture is larger than the pad, or offset, part of that paste has no pad under it and no solder mask to hold it. During preheat it slumps sideways, and once it is off the pad it will never wet back.
+
+Through the mask dam. Solder mask between two pads acts as a wall only if it is thick enough and properly cured. A thin dam, or a dam that was over-cured and shrank, lets paste bridge or creep. This is why beading often appears between two pads rather than outside them.
+
+Through the via. A via in or near the pad gives volatiles somewhere to expand into. Paste is lifted, displaced and deposited beside the component. The bead then sits near the via, not near the part, which is a useful clue.
+
+### Reading the bead
+
+Where the bead sits: What it suggests
+Between two pads of the same part: Mask dam too thin, or paste printed oversized
+Outside the part, near a via: Outgassing from an unfilled via
+Ring of tiny beads around a connector: Paste slump plus a slow, wet preheat
+One large bead at a corner: Aperture offset on the stencil
+Beads only on the ground-pad side: Paste volume too high on a large aperture
+
+The first and the last rows are stencil conversations. The middle row is a board design conversation, and it is the one buyers least expect: if the drawing has vias in the thermal pads and does not require them filled and capped, the beads are designed in.
+
+### What actually fixes it
+
+Stencil work first, because it is cheap and reversible:
+
+- Reduce the aperture, or split a large aperture into a window pane pattern, so paste has less room to slump.
+- Move the aperture inward so no paste overhangs the pad edge.
+- Specify a mask-defined pad where the dam is doing structural work.
+
+Then the profile: a preheat that is too fast boils the flux before the paste has a chance to settle, and a soak that is too short leaves volatiles to escape in the reflow zone where everything is liquid.
+
+Then the board: vias in pads need fill and cap if beading matters on that product. That is a drawing change, and it is the buyer's decision, not the assembler's.
+
+### What this shop will say and will not say
+
+We will tell you where the beads sat, how many boards in the lot, and what the stencil drawing specified for that aperture. We can change the stencil and the profile.
+
+We will not redesign the pad geometry or the via treatment, because we do not do design work. If the fix requires that, we will say so before you commit to a run rather than after.
+
+### Three questions worth asking
+
+- Where exactly were the beads — between pads, or outside the part?
+- What does the stencil drawing say for that aperture, and is it pad-defined or mask-defined?
+- Are there vias in the thermal pads, and are they filled and capped?
+
+The third question decides whether the fix is a stencil revision or a board revision, which is the difference between a week and a quarter.
+
+### FAQ
+
+Are beads a reliability problem?
+A loose sphere on a coated board can move later and bridge two joints. On a conformally coated board the risk is lower but not zero; on an uncoated board with a fine pitch, it is a real escape path.
+
+Can AOI catch them?
+Usually yes on a bare board, because a sphere has a distinct silhouette. After coating, they are much harder to see.
+
+Does lead-free make beading worse?
+The higher liquidus and tighter soak window make slump less forgiving, but the dominant cause is still paste volume and where the paste was allowed to sit.
+
+---
+
+Related: why an 0402 stands up (/insights/tombstoning-why-0402-stands-up.html) · what inspection can and cannot see (/insights/what-aoi-xray-cannot-catch.html) · the stencil and paste specification (/capabilities.html)
 
 ---
 

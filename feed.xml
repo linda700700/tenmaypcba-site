@@ -50,6 +50,20 @@
       <description>An average void figure across a package hides the one ball that matters. Where voids sit, why location changes the risk, and what to ask for in the report.</description>
     </item>
     <item>
+      <title>Board warp after reflow: measure it, do not argue about it</title>
+      <link>https://tenmaypcba.com/insights/board-warp-measure-not-argue.html</link>
+      <guid isPermaLink="true">https://tenmaypcba.com/insights/board-warp-measure-not-argue.html</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Warp is a percentage of diagonal measured on a flat surface, hot or cold. Most arguments about it turn on which of the two was measured.</description>
+    </item>
+    <item>
+      <title>Cold joint or cold reflow: telling two dull joints apart</title>
+      <link>https://tenmaypcba.com/insights/cold-joint-or-cold-reflow.html</link>
+      <guid isPermaLink="true">https://tenmaypcba.com/insights/cold-joint-or-cold-reflow.html</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Both look dull and grainy, and both get called cold. One is a heat problem, the other a movement problem, and the fix for each makes the other worse.</description>
+    </item>
+    <item>
       <title>Head-in-pillow: the BGA defect X-ray shows and hides</title>
       <link>https://tenmaypcba.com/insights/head-in-pillow-bga-invisible.html</link>
       <guid isPermaLink="true">https://tenmaypcba.com/insights/head-in-pillow-bga-invisible.html</guid>
@@ -62,6 +76,20 @@
       <guid isPermaLink="true">https://tenmaypcba.com/insights/lcsc-parts-or-consigned-bom.html</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description>LCSC stocks 760,000 parts with no minimum. What changes when you buy the parts yourself instead of letting the assembler consign, and who owns the risk.</description>
+    </item>
+    <item>
+      <title>QFN side wetting: what a fillet proves, and what it hides</title>
+      <link>https://tenmaypcba.com/insights/qfn-side-wetting-fillet.html</link>
+      <guid isPermaLink="true">https://tenmaypcba.com/insights/qfn-side-wetting-fillet.html</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On a QFN the visible fillet is evidence only when the flanks are wettable. Judging the joint by the package edge produces both false rejects and false passes.</description>
+    </item>
+    <item>
+      <title>Solder beading: the spheres that appear beside a chip</title>
+      <link>https://tenmaypcba.com/insights/solder-beading-beside-a-chip.html</link>
+      <guid isPermaLink="true">https://tenmaypcba.com/insights/solder-beading-beside-a-chip.html</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A bead is paste that left the pad before it melted. Gasketing, slump and ramp rate decide whether you get spheres beside the part or a fillet on it.</description>
     </item>
     <item>
       <title>Tombstoning: why an 0402 stands up, and what the stencil did</title>
