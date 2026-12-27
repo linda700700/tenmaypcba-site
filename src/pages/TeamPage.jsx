@@ -168,6 +168,24 @@ export default function TeamPage() {
           </a>
         </section>
 
+        {/* Who answers */}
+        <section className="mt-10">
+          <h2 className="text-[19px] font-bold leading-snug text-slate-900">
+            Who answers when you write
+          </h2>
+          <p className="mt-3 text-[15px] leading-relaxed text-slate-600">
+            Two people read the enquiries. Debin Qin signs the technical notes on this site, because
+            the twenty years in them are his. Linda Qin handles overseas correspondence and the
+            writing done for trade publications: second generation in the business, and usually the
+            person who answers a first email.
+          </p>
+          <p className="mt-3 text-[15px] leading-relaxed text-slate-600">
+            If a note here is signed by one of them and the reply arrives from the other, that is the
+            division of labour rather than a discrepancy. The engineering judgement is his. The
+            conversation is hers.
+          </p>
+        </section>
+
         {/* Where the record stops */}
         <section className="mt-10">
           <h2 className="text-[19px] font-bold leading-snug text-slate-900">
