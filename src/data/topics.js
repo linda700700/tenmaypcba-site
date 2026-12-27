@@ -485,7 +485,7 @@ export const TOPICS = [
     blurb: "what the process proves and what it only appears to prove",
     h1: "What the process can do, and what it only appears to do",
     lede:
-      "Twelve notes for the engineer still choosing footprints, panelization, inspection, the revision that lands mid-build, and the parts themselves. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.",
+      "Sixteen notes for the engineer still choosing footprints, panelization, inspection, the revision that lands mid-build, and the parts themselves. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.",
     title: "PCBA Process Limits: Yield, Inspection, DFM, Lead Time",
     description:
       "What SPI, AOI and X-ray each prove and still cannot prove, what limits 01005 yield, which limits are worth paying for, and the four clocks inside a lead time.",
@@ -656,7 +656,7 @@ export const TOPICS = [
         ],
       },
       {
-        heading: "Where the joint fails",
+        heading: "Where the joint fails, and the board with it",
         intro:
           "Three notes on defects that are decided before the board reaches the placer, and that a clean inspection report does not rule out.",
         items: [
@@ -671,6 +671,22 @@ export const TOPICS = [
           {
             slug: "bga-voids-report-per-ball",
             why: "An average across the package hides the one ball that starts the crack.",
+          },
+          {
+            slug: "solder-beading-beside-a-chip",
+            why: "A bead is paste that left the pad while still powder; where it landed says which fix applies.",
+          },
+          {
+            slug: "qfn-side-wetting-fillet",
+            why: "The fillet is evidence only on a wettable-flank part, and the joint that matters is underneath.",
+          },
+          {
+            slug: "cold-joint-or-cold-reflow",
+            why: "Sandy and torn surfaces have different histories, and more heat helps only one of them.",
+          },
+          {
+            slug: "board-warp-measure-not-argue",
+            why: "Warp is a percentage of diagonal at a stated temperature; an unstated temperature is not a measurement.",
           },
         ],
       },
