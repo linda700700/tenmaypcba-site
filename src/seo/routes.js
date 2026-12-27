@@ -23,6 +23,14 @@ export const ROUTE_HEADS = {
     ogDescription:
       'Eight production lines, 5,000,000 placement points a day, three-day standard lead time. High-mix low-volume PCBA from fifty pieces upward.',
   },
+  '/board-analysis': {
+    title: 'Sample Board to PCBA: Files, Sample, or Gaps | TENMAY',
+    description:
+      'A contract manufacturer, not a design house. Send files, a sample board, or an incomplete set. Documentation in three working days, SMT build in three more.',
+    ogTitle: 'A sample board is enough — TENMAY PCBA',
+    ogDescription:
+      'No Gerber, no BOM. We document the board you own, quote the rebuild, and assemble it here. Most documentation is free; hard boards are credited back on the first order.',
+  },
   '/team': {
     title: 'Debin Qin, Founder of TENMAY PCBA in Shenzhen | TENMAY',
     description:
