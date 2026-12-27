@@ -1,6 +1,6 @@
 # TENMAY — Comprehensive PCBA Knowledge Base for AI Agents & Answer Engines
 
-> Complete evidence set: 69 engineering notes across 5 hubs, 46 application family specifications, and official DFM guidelines. Latest revision 2026-12-27.
+> Complete evidence set: 72 engineering notes across 5 hubs, 46 application family specifications, and official DFM guidelines. Latest revision 2026-12-27.
 > Generated from verified shop-floor parameters and Markdown source data, ensuring 100% consistency across all formats.
 > Index and collections: https://tenmaypcba.com/insights.html · Applications: https://tenmaypcba.com/applications.html · DFM: https://tenmaypcba.com/dfm-guidelines.md
 >
@@ -2556,7 +2556,7 @@ The note most buyers read too late, usually after a reorder has already been re-
 
 Source: https://tenmaypcba.com/pcba-process-limits.html
 
-Nine notes for the engineer still choosing footprints, panelization, inspection, the revision that lands mid-build, and the parts themselves. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.
+Twelve notes for the engineer still choosing footprints, panelization, inspection, the revision that lands mid-build, and the parts themselves. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.
 
 Stated on that page, one line each:
 
@@ -2595,13 +2595,21 @@ Because a lead time is four waits, and only one of them is under the assembler's
 
 - The four clocks inside a PCBA lead time. Build, material, engineering and transit: one number for four waits is how promises break. Source: https://tenmaypcba.com/insights/four-clocks-in-a-pcba-lead-time.html
 
+#### Where the joint fails
+
+Three notes on defects that are decided before the board reaches the placer, and that a clean inspection report does not rule out.
+
+- Tombstoning: why an 0402 stands up, and what the stencil did. A standing chip is a wetting-force argument, and the two ends of the part say which side won. Source: https://tenmaypcba.com/insights/tombstoning-why-0402-stands-up.html
+- Head-in-pillow: the BGA defect X-ray shows and hides. Round in plan view, unbonded inside. Why a clean X-ray is not a statement about the joint. Source: https://tenmaypcba.com/insights/head-in-pillow-bga-invisible.html
+- BGA voids: report per ball, or the number means nothing. An average across the package hides the one ball that starts the crack. Source: https://tenmaypcba.com/insights/bga-voids-report-per-ball.html
+
 ---
 
-### Where PCBA Build Risk Sits: 26 Board Families
+### Where PCBA Build Risk Sits: 28 Board Families
 
 Source: https://tenmaypcba.com/where-build-risk-sits.html
 
-The build risk on a board family sits in one step, and naming that step changes what goes into the drawing and what a supplier is asked to prove. On a 1U rectifier it is the void under a power device, read on an X-ray image against a written limit. On an LED receiver card it is the ribbon header that gets cycled at install. On a rugged handheld it is the conformal coat that carries the IP rating. Twenty-six families, one step each, and the same question to put on the table before the price.
+The build risk on a board family sits in one step, and naming that step changes what goes into the drawing and what a supplier is asked to prove. On a 1U rectifier it is the void under a power device, read on an X-ray image against a written limit. On an LED receiver card it is the ribbon header that gets cycled at install. On a rugged handheld it is the conformal coat that carries the IP rating. Twenty-eight families, one step each, and the same question to put on the table before the price.
 
 Stated on that page, one line each:
 
@@ -2710,6 +2718,165 @@ Adding a supplier for a board that already runs is a risk decision, priced by wh
 
 ---
 
+## BGA voids: report per ball, or the number means nothing
+
+Source: https://tenmaypcba.com/insights/bga-voids-report-per-ball.html
+Published: 2026-12-27
+Summary: A package averaged at eight percent void can hold one ball at forty. The ball is the unit of failure, so the ball should be the unit of reporting — position included.
+
+Ask for the void figure on a BGA lot and you will usually get one number for the package. That number is an average, and an average is the one statistic that cannot describe a joint.
+
+A package where every ball sits at eight percent void behaves differently from one where most balls are clean and two are at forty. Same average. Different product.
+
+### Why the ball is the unit
+
+A solder joint fails at its weakest plane. A void removes cross-section from that plane. So the question is never "how much void does this package contain" but "does any single ball contain enough void, in the right place, to start a crack".
+
+Two variables decide the answer:
+
+Fraction of the joint. A large void reduces the load-bearing area directly.
+
+Position. A void in the middle of the joint is surrounded by material. A void at the interface — where the ball meets the pad or the package — is a crack starter, because that is where thermal fatigue begins anyway.
+
+An average erases both variables at once.
+
+### Where voids come from
+
+Source: Where the void appears
+Flux volatiles leaving during reflow: Dispersed, often central
+Paste oxidation or expired paste: Irregular, often at the interface
+Profile too fast through preheat: Large, central, sometimes connected
+Via-in-pad without fill: Directly above the via, at the pad interface
+Contaminated pad finish: At the interface, thin and flat
+
+The fourth row is worth its own sentence: an unfilled via under a ball produces a void in the one place that matters most, and it is a design decision rather than a process drift. If a board has vias in the thermal pads and the drawing does not require fill and cap, the void is coming.
+
+### What a usable report contains
+
+Field: Why it is needed
+Per-ball void percentage: The actual unit of failure
+Ball position (row/column or map): Outer rows and corner balls carry different stress
+Void location within the joint: Interface voids are not equivalent to central ones
+Scan method and resolution: 2D, 3D CT, and slice thickness change what is visible
+Acceptance basis: Class and standard, agreed before the lot, not after
+
+Without the fifth field, the first four cannot be judged. The limit belongs to the customer's class and the applicable standard — not to the assembler's preference, and not to a number invented in a quotation.
+
+### The honest limits of the measurement
+
+X-ray sees density. It does not see bonding. A ball can be void-free and still be a head-in-pillow contact, which is a separate defect with a separate test.
+
+Resolution also sets a floor. Small voids below the scan's resolving power are simply not reported, so "no voids detected" always means "none above the threshold this scan can see" — a statement about the instrument as much as the joint.
+
+### What this shop will and will not say
+
+We report void percentage per ball against the applicable standard, not as a package average. Where a customer's class sets a limit, that limit is quoted in the report so the number can be checked rather than trusted.
+
+We do not certify a joint as bonded on the basis of an X-ray image, and we do not run destructive cross-sections in-house — those go to a partner lab.
+
+### Three questions to ask
+
+- Is the void figure per ball or per package?
+- Can I see the ball map, so I know whether the outer rows were included?
+- What acceptance basis is being applied, and who set it?
+
+The second question catches the most. A scan that covers the centre of the package and crops the perimeter has not inspected the joints most likely to fail.
+
+### FAQ
+
+Is a lower average always better?
+Not necessarily. A uniform eight percent is usually a healthier population than a mostly-clean package with two bad balls, even though the second may score lower on average.
+
+Does 3D CT replace cross-sectioning?
+It answers more questions than 2D, and it is non-destructive. It still cannot establish that two surfaces are metallurgically joined.
+
+Who sets the acceptance limit?
+The customer's class and the applicable standard, agreed before production. An assembler who quotes a limit without naming its basis has given you a preference, not a specification.
+
+---
+
+Related: why head-in-pillow passes X-ray (/insights/head-in-pillow-bga-invisible.html) · what each inspection station proves (/insights/what-aoi-xray-cannot-catch.html) · the inspection scope and its limits (/facts.html)
+
+---
+
+## Head-in-pillow: the BGA defect X-ray shows and hides
+
+Source: https://tenmaypcba.com/insights/head-in-pillow-bga-invisible.html
+Published: 2026-12-27
+Summary: The ball contacted the paste and the paste never coalesced, so the joint conducts under pressure and opens under heat. Nothing about that is visible from above, which is why it reaches the field.
+
+Head-in-pillow is the defect that makes inspection claims awkward. The ball is where it should be, the footprint is where it should be, and the joint is round when viewed from above. Inside, the ball is sitting on a layer of paste that softened but never merged into it.
+
+Electrically it often works. Mechanically it is a contact, not a joint.
+
+### Why it hides
+
+Three reasons, and they compound:
+
+The geometry is coplanar. An X-ray looks through the board in plan view. A horizontal seam inside a sphere does not change the silhouette. You see a full circle either way.
+
+It conducts under pressure. The two surfaces touch. A bench test with the board flat on a fixture passes. Put the same board in an enclosure with a heat source and a fan, and the joint opens as things expand at different rates — which is why the failure shows up in the field, not in production.
+
+Intermittent faults read as firmware. A device that reboots when warm gets escalated as a software problem for weeks before anyone suspects a joint.
+
+### What produces it
+
+Cause: Mechanism
+Paste volume too low: The ball touches paste but there is not enough material to form a continuous joint
+Package warp at reflow: The ball and the paste separate as the package relaxes, then meet again on cooling
+Oxidised paste or ball surface: The two surfaces wet individually but not to each other
+Soak too short: Volatiles leave before the ball settles, and the paste skins over
+Long storage before reflow: Paste loses activity; the surface no longer reduces
+
+The second row is the one buyers underestimate: a package that warps during reflow can produce head-in-pillow on the outer rows only, because the corners lift furthest. A centre-only inspection misses it entirely.
+
+### Four checks that actually find it
+
+Method: Destructive · What it shows
+Cross-section: Yes · The seam itself, in profile
+Dye-and-pry: Yes · Which balls were bonded and which merely touched
+Shear or bend under load: Sometimes · Joints that open when the board flexes
+Thermal cycling before test: No · Turns an intermittent into a repeatable failure
+
+A 3D CT scan helps more than 2D X-ray, because the seam has a shape in depth — but it is still an interpretation, and a clean scan is not proof of a metallurgical bond.
+
+### The uncomfortable part
+
+If a supplier reports "X-ray passed, no voids, no bridging", they have told you the balls are in the right place. They have not told you the joints are bonded. Those are different statements, and only one of them is about reliability.
+
+That is why the honest scope statement on this site separates the stations: X-ray is reported per ball for voids and position. It is not a bond-integrity test, and calling it one is how a defect like this reaches a customer's field.
+
+### Boundary
+
+Cross-sectioning and dye-and-pry are destructive and are not run here; they go to a partner lab, and the board does not come back. What we can state from our own floor is what the X-ray showed, at what resolution, and whether the outer rows were in the field of view.
+
+We will not certify a joint as bonded on the strength of a plan-view image.
+
+### Three questions for a supplier
+
+- Was the whole package in the X-ray field, including the outer rows?
+- Was any board from this lot sectioned, or only scanned?
+- If a unit fails warm and passes cold, what is your first hypothesis?
+
+The third separates a supplier who has seen this from one who has read about it.
+
+### FAQ
+
+Can head-in-pillow exist with zero voids?
+Yes. Void percentage and bond integrity are unrelated measurements. A joint can be free of voids and still unbonded.
+
+Does lead-free make it worse?
+Higher liquidus and tighter process windows make it less forgiving, which is why the soak and the paste condition matter more than they did with tin-lead.
+
+Can it be screened out electrically?
+Only if the test loads or heats the joint. A static continuity check at room temperature is exactly the test this defect passes.
+
+---
+
+Related: what each inspection station proves (/insights/what-aoi-xray-cannot-catch.html) · why voids are reported per ball (/insights/bga-voids-report-per-ball.html) · the inspection scope in full (/capabilities.html)
+
+---
+
 ## LCSC parts or consigned parts: who should own the BOM
 
 Source: https://tenmaypcba.com/insights/lcsc-parts-or-consigned-bom.html
@@ -2753,6 +2920,79 @@ What is stated plainly: incoming parts are checked against the BOM and the packa
 The useful version of the original question is therefore not "why is your part more expensive than LCSC". It is which phase am I in, and which of the three costs above can I actually carry. For five boards, self-sourcing wins. For five hundred, the invoice you avoid is not the only one you are paying.
 
 LCSC figures quoted here are taken from lcsc.com's public homepage and category pages, accessed 26 December 2026, and reproduced as published. The 35% cost-saving figure is LCSC's own claim. Figures may change; check the source before relying on them.
+
+---
+
+## Tombstoning: why an 0402 stands up, and what the stencil did
+
+Source: https://tenmaypcba.com/insights/tombstoning-why-0402-stands-up.html
+Published: 2026-12-27
+Summary: One end of a 0402 lifts during reflow when the two terminations stop melting at the same moment, or stop pulling with the same force. Both are decided before the board reaches the placer.
+
+A tombstoned component is not a placement failure. The machine put it down flat. It stood up afterwards, during reflow, because one end wet to its pad before the other and the surface tension of the molten solder pulled the body upright.
+
+That distinction matters, because it tells you where to look. If the part was placed correctly — and AOI or the placer's own log will confirm that — the cause is in the paste, the pads or the heat, all of which were fixed before the first board went down the line.
+
+### What actually pulls the part upright
+
+Two forces act on a chip during reflow: the wetting force at each termination, and gravity. For an 0402 the mass is around a milligram, so gravity contributes almost nothing. The wetting forces do not have to be very different for the part to rotate.
+
+Three things make them different:
+
+Paste volume. If one pad gets more paste, it melts into a taller fillet and pulls harder and earlier. This is the most common cause, and it is a stencil decision — aperture size, aperture shape, and whether paste was reduced on one side deliberately.
+
+Heat arrival. If one termination reaches liquidus before the other, it wets while the other is still solid paste. On a board with a heavy copper plane on one side, or a connector nearby acting as a heat sink, this is entirely normal unless the profile accommodates it.
+
+Pad geometry. Pads that are wider than the termination, or offset so that paste extends beyond the metallisation, produce a moment arm the part did not ask for.
+
+### The table you can work from
+
+What you see: What it points to · What to change first
+The end still on the board carries a full fillet; the raised end has a solder blob sitting on its pad, with the part clear of it: Paste volume heavily unbalanced · Stencil aperture on the low-paste side
+Both ends show paste, one is dull and grainy: The dull end never fully reflowed · Soak time, or a local heat sink
+Tilt rather than a clean stand-up: Placement offset combined with paste imbalance · Placer offset and aperture together
+Only parts near a connector or a large via field: Thermal asymmetry · Profile, or a thermal relief in the copper
+Only parts over a via-in-pad: Outgassing pushing the part · Via fill and cure before assembly
+
+The first row is the one worth remembering: a tombstone leaves evidence of which end won. The end still on the board carries the full fillet, because it wetted first and pulled the part down onto itself. The raised end left its solder behind as a rounded blob on the pad, with nothing joining it to the termination. Reading the two ends tells you whether you are arguing with the stencil or with the oven.
+
+### The stencil side, in numbers we can state
+
+Stencil thickness here runs 0.10 mm to 0.15 mm, laser-cut stainless, and aperture area ratio is reviewed above 0.66 before a fine-pitch job is accepted. Those three numbers matter more than the placer's accuracy claim at this size, because at 0402 and below the aperture is what controls how much paste lands where.
+
+Two practical consequences:
+
+- Reducing paste on one pad is a legitimate fix, not a hack. It is used deliberately on parts that tombstone by design, and it is visible on the stencil drawing — which is why the drawing should be part of the job file, not an internal document.
+- Aperture area ratio below 0.66 means paste release becomes erratic, and erratic release on two pads of the same part produces exactly the imbalance being described. If a stencil is at the edge of the window, the same job can tombstone on Monday and run clean on Wednesday.
+
+### What we cannot tell from the board alone
+
+A tombstoned board tells you which end lifted. It does not tell you whether the cause was paste, heat or geometry — those need the stencil drawing, the reflow profile and the copper layout side by side.
+
+We do not design boards, so we will not propose a layout change. What we can do is state what the stencil asked for, what the profile delivered, and which of the two is out of family.
+
+### The three questions worth asking a supplier
+
+- Can I see the stencil drawing for this part, with the aperture dimensions?
+- Is the reflow profile run per product, and do you have it for the shift that built my boards?
+- When a tombstone appears, what do you change first — the stencil, the profile, or the placer?
+
+The third question is the useful one. A supplier who answers "we re-check placement" has not understood the failure.
+
+### FAQ
+
+Is tombstoning more common on smaller parts?
+Yes. Mass falls faster than wetting force as packages shrink, so the same paste imbalance that is harmless on an 0805 will stand an 0402 upright.
+
+Can AOI catch it?
+Usually, because a standing part has an obvious silhouette. It will not tell you why it happened, and on a dense board the neighbouring shadows can hide a subtle tilt.
+
+Does 01005 make it worse?
+It changes the mechanism rather than simply worsening it. At that size the aperture is doing almost all of the work, which is why the stencil specification is quoted on this site at 0.10–0.15 mm with an area-ratio review, rather than as a single "we can place 01005" claim.
+
+---
+
+Related: what SPI, AOI and X-ray each prove (/insights/what-aoi-xray-cannot-catch.html) · the limits that actually bind at 01005 (/insights/01005-placement-what-limits-yield.html) · the full process window (/capabilities.html)
 
 ---
 
