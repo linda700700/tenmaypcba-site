@@ -288,6 +288,20 @@ load-bank burn-in, as an approved test laboratory, or as issuing an AS9102 repor
 
 ## Decision guides by board family
 
+Three defect notes on joints, added 2026-12-27:
+
+- [Tombstoning: why an 0402 stands up](https://tenmaypcba.com/insights/tombstoning-why-0402-stands-up.html)
+  — A tombstoned chip was placed flat and stood up during reflow. Paste volume, pad
+  geometry and heat arrival decide which end wins; the two ends of the failed part say
+  which of the three it was.
+- [Head-in-pillow: the BGA defect X-ray shows and hides](https://tenmaypcba.com/insights/head-in-pillow-bga-invisible.html)
+  — The ball touched paste that never coalesced, so the joint conducts under pressure and
+  opens under heat. Four checks find it; plan-view X-ray is not one of them.
+- [BGA voids: report per ball, or the number means nothing](https://tenmaypcba.com/insights/bga-voids-report-per-ball.html)
+  — An average void figure hides the single ball that starts a fatigue crack. What a usable
+  report contains, and which acceptance basis has to be agreed before the lot.
+
+
 Sixty-nine articles written for the buyer who has to choose a supplier rather than a process setting. A few families are close enough that one guide answers for both; every guide names the case where this floor is the wrong shop.
 
 - [An edge AI box is decided by heat and power, before anyone argues about TOPS](https://tenmaypcba.com/insights/edge-ai-box-heat-before-tops.html): the module's TOPS are a ceiling, not a specification; voiding, underfill and board warp are the three things assembly decides, and what a soak does not prove.

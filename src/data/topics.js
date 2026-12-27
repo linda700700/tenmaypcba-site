@@ -485,7 +485,7 @@ export const TOPICS = [
     blurb: "what the process proves and what it only appears to prove",
     h1: "What the process can do, and what it only appears to do",
     lede:
-      "Nine notes for the engineer still choosing footprints, panelization, inspection, the revision that lands mid-build, and the parts themselves. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.",
+      "Twelve notes for the engineer still choosing footprints, panelization, inspection, the revision that lands mid-build, and the parts themselves. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.",
     title: "PCBA Process Limits: Yield, Inspection, DFM, Lead Time",
     description:
       "What SPI, AOI and X-ray each prove and still cannot prove, what limits 01005 yield, which limits are worth paying for, and the four clocks inside a lead time.",
@@ -655,6 +655,25 @@ export const TOPICS = [
           },
         ],
       },
+      {
+        heading: "Where the joint fails",
+        intro:
+          "Three notes on defects that are decided before the board reaches the placer, and that a clean inspection report does not rule out.",
+        items: [
+          {
+            slug: "tombstoning-why-0402-stands-up",
+            why: "A standing chip is a wetting-force argument, and the two ends of the part say which side won.",
+          },
+          {
+            slug: "head-in-pillow-bga-invisible",
+            why: "Round in plan view, unbonded inside. Why a clean X-ray is not a statement about the joint.",
+          },
+          {
+            slug: "bga-voids-report-per-ball",
+            why: "An average across the package hides the one ball that starts the crack.",
+          },
+        ],
+      },
     ],
     up: [
       { label: "Assembly routes, step by step", href: "/assembly.html" },
@@ -669,11 +688,11 @@ export const TOPICS = [
     blurb: "which step of the build decides whether the board survives",
     h1: "Where the build risk sits, board by board",
     lede:
-      "The build risk on a board family sits in one step, and naming that step changes what goes into the drawing and what a supplier is asked to prove. On a 1U rectifier it is the void under a power device, read on an X-ray image against a written limit. On an LED receiver card it is the ribbon header that gets cycled at install. On a rugged handheld it is the conformal coat that carries the IP rating. Twenty-six families, one step each, and the same question to put on the table before the price.",
-    title: "Where PCBA Build Risk Sits: 26 Board Families",
+      "The build risk on a board family sits in one step, and naming that step changes what goes into the drawing and what a supplier is asked to prove. On a 1U rectifier it is the void under a power device, read on an X-ray image against a written limit. On an LED receiver card it is the ribbon header that gets cycled at install. On a rugged handheld it is the conformal coat that carries the IP rating. Twenty-eight families, one step each, and the same question to put on the table before the price.",
+    title: "Where PCBA Build Risk Sits: 28 Board Families",
     description:
-      "Twenty-six board families, the one build step that decides each one's field life, and the question to put to a supplier before the price.",
-    ogTitle: "Where the Build Risk Sits — 26 Board Families",
+      "Twenty-eight board families, the one build step that decides each one's field life, and the question to put to a supplier before the price.",
+    ogTitle: "Where the Build Risk Sits — 28 Board Families",
     ogDescription:
       "A void under a power device, a header cycled at install, a coat that carries the IP rating. One step per family decides field life.",
     quick: [
@@ -688,15 +707,10 @@ export const TOPICS = [
       why:
         "Because it is the family where a silent failure has an audit answer, and the note puts the audit before the price — the order most buyers get wrong, and the order that decides whether the rest of this hub is useful to you.",
     },
-    indexLink: {
-      href: '/where-build-risk-index.html',
-      label: 'Filter all 26 families by risk site',
-      note: 'the same rows as the table below, one click per risk site — solder, surface, program or record.',
-    },
     tables: [
       {
         caption:
-          "Twenty-six families in the order the risk appears. The middle column is this site's own reading of the linked note. Rows are grouped by question.",
+          "Twenty-eight families in the order the risk appears. The middle column is this site's own reading of the linked note. Rows are grouped by question.",
         columns: ["Board family", "Where the risk sits", "The note"],
         linkColumn: 2,
         rows: [
