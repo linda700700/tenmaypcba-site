@@ -70,4 +70,4 @@ No. It is a chemistry and cleaning question. Lead-free processes often use more 
 
 ---
 
-Related: [delamination and what moisture does to a board](/insights/delamination-measling-white-spots.html) · [what visual inspection cannot prove](/insights/what-aoi-xray-cannot-catch.html) · [coating and cleaning scope](/capabilities.html)
+Related: [delamination and what moisture does to a board](/insights/delamination-measling-white-spots.html) · [what visual inspection cannot prove](/insights/what-aoi-xray-cannot-catch.html) · [coating and cleaning scope](/capabilities.html) · [medical boards](/applications/medical.html) · [evse boards](/applications/evse.html)

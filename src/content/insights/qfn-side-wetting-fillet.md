@@ -75,4 +75,4 @@ No. The two are separate joints with separate failure modes. A good perimeter fi
 
 ---
 
-Related: [why voids must be reported per ball or per pad](/insights/bga-voids-report-per-ball.html) · [what each station can prove](/insights/what-aoi-xray-cannot-catch.html) · [inspection scope and its limits](/capabilities.html)
+Related: [why voids must be reported per ball or per pad](/insights/bga-voids-report-per-ball.html) · [what each station can prove](/insights/what-aoi-xray-cannot-catch.html) · [inspection scope and its limits](/capabilities.html) · [led-driver boards](/applications/led-driver.html) · [dashcam boards](/applications/dashcam.html)
