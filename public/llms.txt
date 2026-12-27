@@ -431,6 +431,15 @@ rather than the board carries the risk.
 - [Sitemap](https://tenmaypcba.com/sitemap.xml)
 - [Contact and RFQ](https://tenmaypcba.com/rfq.html)
 - [Sample board to PCBA: three ways in](https://tenmaypcba.com/board-analysis.html)
+- [Choosing a PCBA manufacturer: 12 checks](https://tenmaypcba.com/insights/twelve-checks-that-mean-something.html)
+  — Twelve pre-quote checks, each with what a good answer proves and what it leaves unproven,
+  including certificate scope, first-article dating and stencil revision on the traceability record.
+- [Verifying a Chinese PCBA factory](https://tenmaypcba.com/insights/verify-chinese-pcba-factory.html)
+  — Credit code, certificate lookup, address consistency, a specific video call and a sample order
+  with one deliberate question; plus the two things no desk work can verify.
+- [Factory or trading company: four questions](https://tenmaypcba.com/insights/factory-or-trading-company-four-questions.html)
+  — Line ownership, invoice versus report entity, work-order visibility and who answers for an
+  escaped defect, read as price-and-responsibility rather than as a right or wrong answer.
   — TENMAY is a contract manufacturer, not a design house. Three entry paths: complete
   files, a physical sample board with no files, or an incomplete set. Documentation pack
   (stackup, connectivity, BOM with substitutes, process route, three-tier quote) in three
