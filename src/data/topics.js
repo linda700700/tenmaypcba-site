@@ -485,7 +485,7 @@ export const TOPICS = [
     blurb: "what the process proves and what it only appears to prove",
     h1: "What the process can do, and what it only appears to do",
     lede:
-      "Sixteen notes for the engineer still choosing footprints, panelization, inspection, the revision that lands mid-build, and the parts themselves. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.",
+      "Nineteen notes for the engineer still choosing footprints, panelization, inspection, the revision that lands mid-build, and the parts themselves. The subject is boundaries: what each inspection station actually proves, which limits are real, and the four different clocks hiding inside one lead time.",
     title: "PCBA Process Limits: Yield, Inspection, DFM, Lead Time",
     description:
       "What SPI, AOI and X-ray each prove and still cannot prove, what limits 01005 yield, which limits are worth paying for, and the four clocks inside a lead time.",
@@ -687,6 +687,18 @@ export const TOPICS = [
           {
             slug: "board-warp-measure-not-argue",
             why: "Warp is a percentage of diagonal at a stated temperature; an unstated temperature is not a measurement.",
+          },
+          {
+            slug: "delamination-measling-white-spots",
+            why: "A white spot in the laminate is either cosmetic or the start of a moisture path, and the surface does not say which.",
+          },
+          {
+            slug: "ionic-contamination-month-six",
+            why: "A conductive film needs residue, moisture and voltage; remove one and the field failure never happens.",
+          },
+          {
+            slug: "press-fit-hole-solder-wicking",
+            why: "A compliant pin is a spring; solder in the hole removes the compliance it was chosen for.",
           },
         ],
       },
