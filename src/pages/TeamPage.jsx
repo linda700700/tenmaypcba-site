@@ -193,10 +193,11 @@ export default function TeamPage() {
           </h2>
           <div className="mt-3 space-y-3 text-[15px] leading-relaxed text-slate-600">
             <p>
-              One person is named on this site because one person can stand behind the process
-              limits, the quotation structure and the failure modes. A second name appears here when
-              there is a second engineer whose work can be checked the same way. Until then this
-              page carries one entry, and the byline on every note points at it.
+              One engineer is named on this site because one person can stand behind the process
+              limits, the quotation structure and the failure modes. A second byline appears here
+              when there is a second engineer whose work can be checked the same way. Until then the
+              byline on every note points at the same person, and the section above says who answers
+              the email when it is not him.
             </p>
           </div>
           <figure className="mt-6">

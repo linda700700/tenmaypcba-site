@@ -122,6 +122,21 @@ export function writeMeta() {
   return list;
 }
 
+/* Drop the trailing "Related: ..." footer line.
+ *
+ * The footer is a reading list, not a description of subject matter. Family
+ * membership is derived from body links, so leaving the footer in lets a
+ * next-read link register as "this note is about that family" — and because the
+ * family block keeps the three newest, the effect is not additive: it evicts the
+ * notes that actually discuss the product.
+ */
+function stripRelatedFooter(body) {
+  return String(body)
+    .split('\n')
+    .filter((line) => !/^\s*Related:/.test(line))
+    .join('\n');
+}
+
 /* Reverse index: which notes point at which board family.
  *
  * Why generated rather than hand-kept: the family pages used to dead-end. A
@@ -134,6 +149,12 @@ export function writeMeta() {
  * A note counts for a family only if it links to that family page in its own
  * body. That keeps the block honest: no note is promoted onto a page it does not
  * actually discuss. Families with no note simply render no block.
+ *
+ * The trailing "Related:" footer line is excluded before matching. It is a list
+ * of what to read next, not a statement about what the note is about, and a
+ * footer link was otherwise enough to put a note on a family page — where the
+ * three-item cap then displaced the notes that actually discuss that product.
+ * Cross-family reading links belong in the footer; membership does not.
  */
 export function buildFamilyLinks() {
   const notes = buildMeta();
@@ -144,7 +165,7 @@ export function buildFamilyLinks() {
     if (!note) continue;
     const { body } = parseFrontmatter(readFileSync(join(CONTENT, file), 'utf8'));
     const fams = new Set();
-    for (const m of String(body).matchAll(/\(\/applications\/([a-z0-9-]+)\.html\)/g)) {
+    for (const m of String(stripRelatedFooter(body)).matchAll(/\(\/applications\/([a-z0-9-]+)\.html\)/g)) {
       fams.add(m[1]);
     }
     for (const fam of fams) {
