@@ -1,7 +1,7 @@
 ---
-title: "Ordering 50 pieces of PCBA — what is normal, what is not, and how to keep it cheap"
-seoTitle: "Ordering 50 Pieces of PCBA: Minimums and Cost"
-description: "Fifty pieces is a normal order, not a favor. The same minimum applies to turnkey, partial turnkey and consigned kit. What makes 50 expensive is setup."
+title: "Ordering 50 pieces of PCBA — the minimum, the three order models, and what is charged once"
+seoTitle: "50-Piece PCBA Orders: Minimums and the Three Order Models"
+description: "Fifty is a normal order here, not a favor, and the same minimum applies to turnkey, partial turnkey and consigned kit. Which model fits which buyer."
 date: 2026-11-17
 tags: Buying, HMLV, Costing
 summary: "Below 50 the setup work dominates; above a few thousand a volume plant wins on rate. Inside that band a small-batch specialist makes sense — and the three order models all carry the same minimum."
@@ -10,7 +10,9 @@ coverThumb: "/assets/images/conformal-coating-thumb.webp"
 coverAlt: "Conformal coating booth with a board being masked before spraying"
 ---
 
-Fifty pieces is a normal order here, not a favor: the same 50-piece minimum applies to full turnkey, partial turnkey and consigned kit, and there is no tooling charge when the Gerber and BOM revision are unchanged. What makes 50 expensive is not the assembly — it is the stencil, the first article and the reel minimums behind the parts.
+Fifty pieces is a normal order here, not a favor: the same 50-piece minimum applies to full turnkey, partial turnkey and consigned kit, and there is no tooling charge when the Gerber and BOM revision are unchanged.
+
+This note covers the order itself — what the minimum is, which of the three models fits which buyer, and which charges appear exactly once. The arithmetic of why the unit price sits where it does is a separate question, answered in [why a fifty-piece run costs more per board than five thousand](/insights/fifty-piece-run-cost.html); what changes on a repeat order is in [why the second run costs less](/insights/why-the-second-run-costs-less.html).
 
 ## Why 50 is the number
 

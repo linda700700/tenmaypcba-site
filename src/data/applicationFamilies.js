@@ -2750,7 +2750,7 @@ export const FAMILIES = {
       caption:
         'In the finished product: that dome is a sensor board, a main SoC board and a PoE board, and the sealed gland on the cable is what decides whether the whole unit survives a winter — a sealing step done here to the board alone.',
     },
-    h1: 'An IP camera board is easy to assemble and hard to prove, because the proof is an image',
+    h1: 'IP camera, NVR and access control boards, where the proof of assembly is an image',
     lede:
       'A camera main board is a system-on-chip, a PoE front end, a sensor connector and a card slot on a dense square PCB. Nothing about placing it is unusual. What is unusual is how completely the product is judged by something this floor never looks at — a picture, in a room, at night, after two years on a wall.',
     facts: [
@@ -2926,7 +2926,7 @@ export const FAMILIES = {
       caption:
         'In the finished product: the board sits under that black glass. A resonant inverter board and a control / display board, with the coil and the pan on the other side of the glass — the two things this floor never connects.',
     },
-    h1: 'An induction board is judged at the pan, and the pan is the one thing this floor never connects',
+    h1: 'Induction cooker and appliance drive boards, judged at the pan nobody here connects',
     lede:
       'A resonant half-bridge into a coil is a simple circuit that behaves very differently depending on what is standing on it. Empty pan, full pan, pan slid half off the ring — the current through the same IGBTs differs by a multiple. Assembling the board is ordinary work. Deciding whether it survives those three states is not, and it does not happen here.',
     facts: [
