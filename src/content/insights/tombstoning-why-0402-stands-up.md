@@ -73,4 +73,4 @@ It changes the mechanism rather than simply worsening it. At that size the apert
 
 ---
 
-Related: [what SPI, AOI and X-ray each prove](/insights/what-aoi-xray-cannot-catch.html) · [the limits that actually bind at 01005](/insights/01005-placement-what-limits-yield.html) · [the full process window](/capabilities.html)
+Related: [what SPI, AOI and X-ray each prove](/insights/what-aoi-xray-cannot-catch.html) · [the limits that actually bind at 01005](/insights/01005-placement-what-limits-yield.html) · [the full process window](/capabilities.html) · [smart-glasses boards](/applications/smart-glasses.html) · [hmi boards](/applications/hmi.html)

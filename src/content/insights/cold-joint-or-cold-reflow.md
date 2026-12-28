@@ -72,4 +72,4 @@ No. Some fluxes and some finishes produce a duller surface by design. The defect
 
 ---
 
-Related: [tombstoning and the two ends that tell the story](/insights/tombstoning-why-0402-stands-up.html) · [what AOI and X-ray each prove](/insights/what-aoi-xray-cannot-catch.html) · [the reflow and inspection scope](/capabilities.html)
+Related: [tombstoning and the two ends that tell the story](/insights/tombstoning-why-0402-stands-up.html) · [what AOI and X-ray each prove](/insights/what-aoi-xray-cannot-catch.html) · [the reflow and inspection scope](/capabilities.html) · [power-tool boards](/applications/power-tool.html) · [jump-starter boards](/applications/jump-starter.html)

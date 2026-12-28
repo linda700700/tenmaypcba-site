@@ -74,4 +74,4 @@ No. Conventional through-hole connectors are designed to be soldered. The distin
 
 ---
 
-Related: [what selective soldering does and does not reach](/insights/what-aoi-xray-cannot-catch.html) · [why QFN edges mislead](/insights/qfn-side-wetting-fillet.html) · [through-hole and selective solder scope](/capabilities.html)
+Related: [what selective soldering does and does not reach](/insights/what-aoi-xray-cannot-catch.html) · [why QFN edges mislead](/insights/qfn-side-wetting-fillet.html) · [through-hole and selective solder scope](/capabilities.html) · [evse boards](/applications/evse.html) · [bess boards](/applications/bess.html)

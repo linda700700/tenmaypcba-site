@@ -72,4 +72,4 @@ The higher liquidus and tighter soak window make slump less forgiving, but the d
 
 ---
 
-Related: [why an 0402 stands up](/insights/tombstoning-why-0402-stands-up.html) · [what inspection can and cannot see](/insights/what-aoi-xray-cannot-catch.html) · [the stencil and paste specification](/capabilities.html)
+Related: [why an 0402 stands up](/insights/tombstoning-why-0402-stands-up.html) · [what inspection can and cannot see](/insights/what-aoi-xray-cannot-catch.html) · [the stencil and paste specification](/capabilities.html) · [evse boards](/applications/evse.html) · [power-tool boards](/applications/power-tool.html)

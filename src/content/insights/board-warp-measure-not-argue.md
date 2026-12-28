@@ -79,4 +79,4 @@ It is more sensitive to the same imbalance, which is not the same as always wors
 
 ---
 
-Related: [head-in-pillow, the defect warp helps create](/insights/head-in-pillow-bga-invisible.html) · [why QFN edges mislead](/insights/qfn-side-wetting-fillet.html) · [board size and thickness limits](/capabilities.html)
+Related: [head-in-pillow, the defect warp helps create](/insights/head-in-pillow-bga-invisible.html) · [why QFN edges mislead](/insights/qfn-side-wetting-fillet.html) · [board size and thickness limits](/capabilities.html) · [bess boards](/applications/bess.html) · [evse boards](/applications/evse.html)
