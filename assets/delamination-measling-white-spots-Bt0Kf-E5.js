@@ -70,5 +70,5 @@ Coating protects the surface from contamination and humidity after assembly. It 
 
 ---
 
-Related: [board warp and the same thermal history](/insights/board-warp-measure-not-argue.html) · [what each inspection can prove](/insights/what-aoi-xray-cannot-catch.html) · [coating and process scope](/capabilities.html)
+Related: [board warp and the same thermal history](/insights/board-warp-measure-not-argue.html) · [what each inspection can prove](/insights/what-aoi-xray-cannot-catch.html) · [coating and process scope](/capabilities.html) · [rugged-radio boards](/applications/rugged-radio.html) · [medical boards](/applications/medical.html)
 `;export{e as default};

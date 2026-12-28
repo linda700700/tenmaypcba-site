@@ -79,5 +79,5 @@ Only if the test loads or heats the joint. A static continuity check at room tem
 
 ---
 
-Related: [what each inspection station proves](/insights/what-aoi-xray-cannot-catch.html) · [why voids are reported per ball](/insights/bga-voids-report-per-ball.html) · [the inspection scope in full](/capabilities.html)
+Related: [what each inspection station proves](/insights/what-aoi-xray-cannot-catch.html) · [why voids are reported per ball](/insights/bga-voids-report-per-ball.html) · [the inspection scope in full](/capabilities.html) · [ai-power boards](/applications/ai-power.html) · [thermal-imaging boards](/applications/thermal-imaging.html)
 `;export{e as default};

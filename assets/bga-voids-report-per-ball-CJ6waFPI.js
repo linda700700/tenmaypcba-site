@@ -82,5 +82,5 @@ The customer's class and the applicable standard, agreed before production. An a
 
 ---
 
-Related: [why head-in-pillow passes X-ray](/insights/head-in-pillow-bga-invisible.html) · [what each inspection station proves](/insights/what-aoi-xray-cannot-catch.html) · [the inspection scope and its limits](/facts.html)
+Related: [why head-in-pillow passes X-ray](/insights/head-in-pillow-bga-invisible.html) · [what each inspection station proves](/insights/what-aoi-xray-cannot-catch.html) · [the inspection scope and its limits](/facts.html) · [ai-power boards](/applications/ai-power.html) · [uav boards](/applications/uav.html)
 `;export{e as default};

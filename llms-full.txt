@@ -2805,7 +2805,7 @@ The customer's class and the applicable standard, agreed before production. An a
 
 ---
 
-Related: why head-in-pillow passes X-ray (/insights/head-in-pillow-bga-invisible.html) · what each inspection station proves (/insights/what-aoi-xray-cannot-catch.html) · the inspection scope and its limits (/facts.html)
+Related: why head-in-pillow passes X-ray (/insights/head-in-pillow-bga-invisible.html) · what each inspection station proves (/insights/what-aoi-xray-cannot-catch.html) · the inspection scope and its limits (/facts.html) · ai-power boards (/applications/ai-power.html) · uav boards (/applications/uav.html)
 
 ---
 
@@ -2883,7 +2883,7 @@ It is more sensitive to the same imbalance, which is not the same as always wors
 
 ---
 
-Related: head-in-pillow, the defect warp helps create (/insights/head-in-pillow-bga-invisible.html) · why QFN edges mislead (/insights/qfn-side-wetting-fillet.html) · board size and thickness limits (/capabilities.html)
+Related: head-in-pillow, the defect warp helps create (/insights/head-in-pillow-bga-invisible.html) · why QFN edges mislead (/insights/qfn-side-wetting-fillet.html) · board size and thickness limits (/capabilities.html) · bess boards (/applications/bess.html) · evse boards (/applications/evse.html)
 
 ---
 
@@ -2955,7 +2955,7 @@ No. Some fluxes and some finishes produce a duller surface by design. The defect
 
 ---
 
-Related: tombstoning and the two ends that tell the story (/insights/tombstoning-why-0402-stands-up.html) · what AOI and X-ray each prove (/insights/what-aoi-xray-cannot-catch.html) · the reflow and inspection scope (/capabilities.html)
+Related: tombstoning and the two ends that tell the story (/insights/tombstoning-why-0402-stands-up.html) · what AOI and X-ray each prove (/insights/what-aoi-xray-cannot-catch.html) · the reflow and inspection scope (/capabilities.html) · power-tool boards (/applications/power-tool.html) · jump-starter boards (/applications/jump-starter.html)
 
 ---
 
@@ -3025,7 +3025,7 @@ Coating protects the surface from contamination and humidity after assembly. It 
 
 ---
 
-Related: board warp and the same thermal history (/insights/board-warp-measure-not-argue.html) · what each inspection can prove (/insights/what-aoi-xray-cannot-catch.html) · coating and process scope (/capabilities.html)
+Related: board warp and the same thermal history (/insights/board-warp-measure-not-argue.html) · what each inspection can prove (/insights/what-aoi-xray-cannot-catch.html) · coating and process scope (/capabilities.html) · rugged-radio boards (/applications/rugged-radio.html) · medical boards (/applications/medical.html)
 
 ---
 
@@ -3169,7 +3169,7 @@ Only if the test loads or heats the joint. A static continuity check at room tem
 
 ---
 
-Related: what each inspection station proves (/insights/what-aoi-xray-cannot-catch.html) · why voids are reported per ball (/insights/bga-voids-report-per-ball.html) · the inspection scope in full (/capabilities.html)
+Related: what each inspection station proves (/insights/what-aoi-xray-cannot-catch.html) · why voids are reported per ball (/insights/bga-voids-report-per-ball.html) · the inspection scope in full (/capabilities.html) · ai-power boards (/applications/ai-power.html) · thermal-imaging boards (/applications/thermal-imaging.html)
 
 ---
 
@@ -3239,7 +3239,7 @@ No. It is a chemistry and cleaning question. Lead-free processes often use more 
 
 ---
 
-Related: delamination and what moisture does to a board (/insights/delamination-measling-white-spots.html) · what visual inspection cannot prove (/insights/what-aoi-xray-cannot-catch.html) · coating and cleaning scope (/capabilities.html)
+Related: delamination and what moisture does to a board (/insights/delamination-measling-white-spots.html) · what visual inspection cannot prove (/insights/what-aoi-xray-cannot-catch.html) · coating and cleaning scope (/capabilities.html) · medical boards (/applications/medical.html) · evse boards (/applications/evse.html)
 
 ---
 
@@ -3359,7 +3359,7 @@ No. Conventional through-hole connectors are designed to be soldered. The distin
 
 ---
 
-Related: what selective soldering does and does not reach (/insights/what-aoi-xray-cannot-catch.html) · why QFN edges mislead (/insights/qfn-side-wetting-fillet.html) · through-hole and selective solder scope (/capabilities.html)
+Related: what selective soldering does and does not reach (/insights/what-aoi-xray-cannot-catch.html) · why QFN edges mislead (/insights/qfn-side-wetting-fillet.html) · through-hole and selective solder scope (/capabilities.html) · evse boards (/applications/evse.html) · bess boards (/applications/bess.html)
 
 ---
 
@@ -3434,7 +3434,7 @@ No. The two are separate joints with separate failure modes. A good perimeter fi
 
 ---
 
-Related: why voids must be reported per ball or per pad (/insights/bga-voids-report-per-ball.html) · what each station can prove (/insights/what-aoi-xray-cannot-catch.html) · inspection scope and its limits (/capabilities.html)
+Related: why voids must be reported per ball or per pad (/insights/bga-voids-report-per-ball.html) · what each station can prove (/insights/what-aoi-xray-cannot-catch.html) · inspection scope and its limits (/capabilities.html) · led-driver boards (/applications/led-driver.html) · dashcam boards (/applications/dashcam.html)
 
 ---
 
@@ -3506,7 +3506,7 @@ The higher liquidus and tighter soak window make slump less forgiving, but the d
 
 ---
 
-Related: why an 0402 stands up (/insights/tombstoning-why-0402-stands-up.html) · what inspection can and cannot see (/insights/what-aoi-xray-cannot-catch.html) · the stencil and paste specification (/capabilities.html)
+Related: why an 0402 stands up (/insights/tombstoning-why-0402-stands-up.html) · what inspection can and cannot see (/insights/what-aoi-xray-cannot-catch.html) · the stencil and paste specification (/capabilities.html) · evse boards (/applications/evse.html) · power-tool boards (/applications/power-tool.html)
 
 ---
 
@@ -3579,7 +3579,7 @@ It changes the mechanism rather than simply worsening it. At that size the apert
 
 ---
 
-Related: what SPI, AOI and X-ray each prove (/insights/what-aoi-xray-cannot-catch.html) · the limits that actually bind at 01005 (/insights/01005-placement-what-limits-yield.html) · the full process window (/capabilities.html)
+Related: what SPI, AOI and X-ray each prove (/insights/what-aoi-xray-cannot-catch.html) · the limits that actually bind at 01005 (/insights/01005-placement-what-limits-yield.html) · the full process window (/capabilities.html) · smart-glasses boards (/applications/smart-glasses.html) · hmi boards (/applications/hmi.html)
 
 ---
 
