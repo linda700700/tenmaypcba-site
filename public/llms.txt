@@ -309,7 +309,11 @@ Three defect notes on joints, added 2026-12-27:
 - [Cold joint or cold reflow](https://tenmaypcba.com/insights/cold-joint-or-cold-reflow.html)
   — Sandy surface means the paste never fully liquefied; torn surface means it was
   disturbed while freezing. Raising the peak temperature fixes one and worsens the other.
-- [Solder paste inspection: what it catches before reflow](https://tenmaypcba.com/insights/solder-paste-inspection-what-it-sees.html)
+  - [IPC-A-610: what the class buys, and four misuses](https://tenmaypcba.com/insights/ipc-a-610-what-a-class-buys.html)
+    - IPC-A-610 is an acceptance standard, not a process one, and it certifies
+      individuals rather than factories. The class is a property of the product;
+      an order that names no class is not a specification.
+  - [Solder paste inspection: what it catches before reflow](https://tenmaypcba.com/insights/solder-paste-inspection-what-it-sees.html)
   — SPI reads printed paste, not the finished joint. A per-aperture trend against an
   agreed window prevents defects; a pass rate quoted in a presentation prevents none.
 - [Board warp after reflow](https://tenmaypcba.com/insights/board-warp-measure-not-argue.html)
