@@ -1,7 +1,7 @@
 ---
-title: "Quick-turn PCBA: what three working days covers, and what breaks it"
-seoTitle: "Quick-Turn PCBA: What Three Working Days Actually Covers"
-description: "The clock starts when the kit is complete. What the three days contain, the five things that break them, and what no turnaround can compress."
+title: "Quick turn PCB assembly: what three working days covers, and what breaks it"
+seoTitle: "Quick Turn PCB Assembly: What Three Days Covers"
+description: "A quick turn PCB assembly quote counts three working days from a complete kit. What those days contain, what stops the clock, and what nothing can compress."
 date: 2026-12-08
 tags: Lead time, Sourcing, DFM
 summary: "Three working days is a real number on this floor, measured from kitted parts and an approved first article. Here is what it covers, what stops the clock, and what nothing can speed up."
@@ -10,7 +10,7 @@ coverThumb: "/assets/images/hero-line-aisle-thumb.webp"
 coverAlt: "The SMT aisle at Tenmay, with placement lines running behind floor marking"
 ---
 
-Three working days is a real number here, and it is worth being precise about what it measures. The clock starts when the kit is complete and the first article has been approved, and it covers a production run on an unchanged revision. Everything before that point is a different clock, and most of the disappointment in a quick-turn conversation comes from mixing the two.
+Three working days is a real number for quick turn PCB assembly here, and it is worth being precise about what it measures. The clock starts when the kit is complete and the first article has been approved, and it covers a production run on an unchanged revision. Everything before that point is a different clock, and most of the disappointment in a quick-turn conversation comes from mixing the two.
 
 So this note separates them. What the three days physically contain, what stops them, and what no turnaround promise on any quotation can compress.
 
