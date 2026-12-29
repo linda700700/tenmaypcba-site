@@ -700,6 +700,10 @@ export const TOPICS = [
             why: "Sandy and torn surfaces have different histories, and more heat helps only one of them.",
           },
           {
+            slug: "solder-paste-inspection-what-it-sees",
+            why: "The print explains most joint defects, and the report is read backwards by most buyers.",
+          },
+          {
             slug: "board-warp-measure-not-argue",
             why: "Warp is a percentage of diagonal at a stated temperature; an unstated temperature is not a measurement.",
           },
