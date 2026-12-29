@@ -1,7 +1,7 @@
 const e=`---
-title: "Cold joint or cold reflow: telling two dull joints apart"
-seoTitle: "Cold Joint vs Insufficient Reflow: How to Tell Them Apart"
-description: "Both look dull and grainy, and both get called cold. One is a heat problem, the other a movement problem, and the fix for each makes the other worse."
+title: "Cold solder joint or cold reflow: telling two dull joints apart"
+seoTitle: "Cold Solder Joint vs Cold Reflow: How to Tell Them Apart"
+description: "A cold solder joint and an under-reflowed joint look identical but have different causes. One is heat, one is movement, and each fix makes the other worse."
 date: 2026-12-27
 tags: Sourcing, Defects, Process
 summary: "A dull joint has two possible histories: the solder never became properly liquid, or it became liquid and was disturbed while freezing. The surface keeps the difference."
@@ -9,7 +9,7 @@ cover: "/assets/images/aoi-inspection.webp"
 coverAlt: "Automated optical inspection of assembled boards under a camera head; a representative inspection station, not the specific joint described."
 ---
 
-Two joints come back from a lot looking wrong in similar ways: dull instead of bright, grainy instead of smooth, with a fillet that sits too high or spreads too little. Both get written up as "cold solder joint" and both get the same instruction, which is to raise the reflow temperature.
+Two joints come back from a lot looking wrong in similar ways: dull instead of bright, grainy instead of smooth, with a fillet that sits too high or spreads too little. Both get written up as a "cold solder joint" and both get the same instruction, which is to raise the reflow temperature. The phrase covers two different failures, and a lot rejected as a cold solder joint usually contains only one of them.
 
 That instruction is right for one of them and wrong for the other, and the wrong case is common enough to be worth separating.
 

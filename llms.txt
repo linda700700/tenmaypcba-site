@@ -309,6 +309,9 @@ Three defect notes on joints, added 2026-12-27:
 - [Cold joint or cold reflow](https://tenmaypcba.com/insights/cold-joint-or-cold-reflow.html)
   — Sandy surface means the paste never fully liquefied; torn surface means it was
   disturbed while freezing. Raising the peak temperature fixes one and worsens the other.
+- [Solder paste inspection: what it catches before reflow](https://tenmaypcba.com/insights/solder-paste-inspection-what-it-sees.html)
+  — SPI reads printed paste, not the finished joint. A per-aperture trend against an
+  agreed window prevents defects; a pass rate quoted in a presentation prevents none.
 - [Board warp after reflow](https://tenmaypcba.com/insights/board-warp-measure-not-argue.html)
 - [Delamination and measling](https://tenmaypcba.com/insights/delamination-measling-white-spots.html)
   — A pale spot inside the laminate is resin separated from glass. Cosmetic until it reaches a
