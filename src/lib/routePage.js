@@ -55,6 +55,7 @@ export function resolvePage(rawPath, hash = '') {
   if (path === '/company') return { name: 'CompanyPage', props: {} };
   if (path === '/team') return { name: 'TeamPage', props: {} };
   if (path === '/board-analysis') return { name: 'BoardAnalysisPage', props: {} };
+  if (path === '/ems') return { name: 'EmsPage', props: {} };
 
   /* /applications/<family> — the in-depth family pages. The index stays at
    * /applications, so the prefix match must not swallow it. */

@@ -14,6 +14,7 @@ import AssemblyPage from './pages/AssemblyPage';
 import CapabilitiesPage from './pages/CapabilitiesPage';
 import FactsPage from './pages/FactsPage';
 import BoardAnalysisPage from './pages/BoardAnalysisPage';
+import EmsPage from './pages/EmsPage';
 import CompanyPage from './pages/CompanyPage';
 import CookiePage from './pages/CookiePage';
 import DefenceRoboticsPage from './pages/DefenceRoboticsPage';
@@ -64,6 +65,7 @@ const PAGES = {
   DfmGuidelinesPage,
   FactsPage,
   BoardAnalysisPage,
+  EmsPage,
   InsightsPage,
   PrivacyPage,
   RfqPage,

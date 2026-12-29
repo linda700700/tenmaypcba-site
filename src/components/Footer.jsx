@@ -75,8 +75,9 @@ export default function Footer({ currentPath = '/' }) {
                   #services only resolves on the homepage. ICT and functional test are not
                   in-house, so the test line names only what the floor actually runs. */}
               <li><a href="/assembly.html" className="hover:text-white transition-colors">Full Turnkey PCBA Production</a></li>
+              <li><a href="/ems.html" className="hover:text-white transition-colors">Board-Level EMS Services</a></li>
               <li><a href="/capabilities.html#smt" className="hover:text-white transition-colors">Surface Mount (SMT) Assembly</a></li>
-              <li><a href="/capabilities.html#tht" className="hover:text-white transition-colors">Box Build & Enclosure Fitting</a></li>
+              <li><a href="/capabilities.html#tht" className="hover:text-white transition-colors">THT, Coating &amp; Board Packing</a></li>
               <li><a href="/assembly.html" className="hover:text-white transition-colors">NPI Rapid Prototyping (48h)</a></li>
               <li><a href="/capabilities.html#test" className="hover:text-white transition-colors">SPI, AOI, X-Ray & Soak Burn-In</a></li>
               <li><a href="/dfm-guidelines.html" className="text-emerald-400 hover:text-white transition-colors font-medium">DFM Guidelines &amp; Tolerances</a></li>

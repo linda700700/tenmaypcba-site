@@ -35,15 +35,13 @@ export const thtTable = [
   ['Selective soldering', 'Programmable single nozzle', 'Multi-nozzle with nitrogen', 'Preferred for connectors near SMT parts'],
   ['Press-fit connectors', 'Pneumatic press, load monitored', 'Servo press with force-distance curve', 'Curve stored per connector type'],
   ['Hand soldering', 'Workmanship to IPC-A-610', 'Class 3 build on request', 'Iron tips temperature-checked daily'],
-  ['Wire & harness assembly', 'Cut, strip, crimp, tin', 'Custom overmolding and harness test', 'Pull-force sampled per lot'],
   ['Conformal coating', 'Manual spray or dip', 'Robotic selective coating', 'IPC-CC-830 acrylic, silicone, urethane'],
   ['Potting & encapsulation', 'Two-part epoxy or polyurethane', 'Vacuum degassing before cure', 'Bubble inspection after cure'],
   ['Underfill / edge bond', 'Manual dispense', 'Jet dispense with X-ray verification', 'Used on drop-sensitive BGA'],
-  ['Enclosure integration', 'Board into customer-supplied housing', 'Full box build with incoming enclosure inspection', 'Torque and screw records retained'],
   ['Labels & serialization', 'Printed label, manual application', 'Automated print-and-apply with serial binding', 'Serial linked to test log'],
-  ['Retail packaging', 'Bulk ESD bag and carton', 'Custom insert, accessory kit, retail-ready pack', 'Drop test on request'],
-  ['Sub-assembly test', 'Continuity check', 'Full functional test after box build', 'Firmware version recorded per unit'],
-  ['Standard lead time, with through-hole', '5 – 8 working days', '8 – 15 working days for box build', 'Depends on enclosure supply'],
+  ['Board packing', 'Bulk ESD bag and carton', 'Custom insert and tray, ESD-safe, drop-tested carton', 'No retail or accessory packing'],
+  ['Board-level functional test', 'Continuity and power-on check here', 'Full functional test through a managed test partner', 'Firmware version recorded per board'],
+  ['Standard lead time, with through-hole', '5 – 8 working days', '8 – 15 working days for dense double-sided builds', 'Depends on component lead time'],
 ];
 
 export const testTable = [
@@ -110,7 +108,7 @@ const processSteps = [
   ['13', 'Flux cleaning & bake-out', 'Boards are cleaned where the flux chemistry requires it and baked where moisture uptake matters, with time and temperature recorded for the lot.', null],
   ['14', 'In-circuit test', 'In-circuit and functional test are not run inside this plant. Flying-probe and bed-of-nails fixtures are built and run by a qualified test partner we manage, and quoted as their own line item. SPI, AOI and X-ray in our own building cover the solder joints; electrical proof of function is a separate scope.', null],
   ['15', 'Programming & functional test', 'Devices are programmed on site and the checksum is bound to the lot and serial range, so a mixed-revision lot cannot ship silently. Functional test, where the order requires it, runs through the same qualified test partner as step 14 and is reported against the coverage agreed before production.', null],
-  ['16', 'Coating, potting & box build', 'Conformal coating, encapsulation, harness assembly and enclosure integration happen on the same site, so the unit leaves as a finished assembly instead of a bare board.', '/assets/images/final-check-packing.webp'],
+  ['16', 'Coating & potting', 'Conformal coating is done on site, with masking drawn from your callout. The board leaves as a finished board: enclosure fitting, harness assembly and final integration are not services of this plant.', '/assets/images/final-check-packing.webp'],
   ['17', 'Final QA & outgoing inspection', 'Workmanship, labelling, quantity and packaging are checked against the drawing. Any deviation found at this gate triggers a written 8D before shipment.', '/assets/images/xray-inspection.webp'],
   ['18', 'ESD packing & traceability', 'Boards ship in ESD packaging with desiccant and humidity indicator where required. The certificate of conformance and test log are linked to the production lot and serial range.', null],
 ];
@@ -318,7 +316,7 @@ export default function CapabilitiesPage() {
 
             {/* Table 2 */}
             <div className="space-y-4">
-              <SectionTitle id="tht" kicker="Table 02">THT, mixed technology &amp; box build</SectionTitle>
+              <SectionTitle id="tht" kicker="Table 02">THT, mixed technology, coating &amp; packing</SectionTitle>
               <CapTable rows={thtTable} />
             </div>
 

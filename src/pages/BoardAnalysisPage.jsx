@@ -59,7 +59,7 @@ function PathSplit() {
       <rect x="366" y="86" width="188" height="88" rx="3" fill="#0F172A" />
       <text x="382" y="118" fontSize="13" fontWeight="700" fill="#FFFFFF">Assembly</text>
       <text x="382" y="140" fontSize="12" fill="#CBD5E1">SMT · THT · coating</text>
-      <text x="382" y="158" fontSize="12" fill="#CBD5E1">test · box build</text>
+      <text x="382" y="158" fontSize="12" fill="#CBD5E1">test · packing</text>
 
       <path d="M554 130 H640" stroke="#0F172A" strokeWidth="1.6" fill="none" />
       <path d="M632 126 L642 130 L632 134" fill="#0F172A" />
@@ -183,7 +183,7 @@ const terms = [
   ['Minimum order', '50 pieces'],
   ['SMT lead time', '3 working days'],
   ['With through-hole', '5–8 working days'],
-  ['Box build', '8–15 working days'],
+  ['Dense double-sided build', '8–15 working days'],
   ['Board size, assembly', '50 × 50 mm to 800 × 480 mm'],
   ['Board thickness', '0.8–3.2 mm'],
   ['Stencil', 'Laser-cut stainless, 0.10–0.15 mm, area ratio above 0.66'],
@@ -255,7 +255,7 @@ export default function BoardAnalysisPage() {
               {[
                 'SMT and through-hole assembly on eight Yamaha lines',
                 '01005 parts, 0.30 mm IC pitch, 0.35 mm BGA',
-                'Conformal coating, potting, press-fit, box build',
+                'Conformal coating, potting, press-fit, board packing',
                 'Programming, boundary scan, burn-in, X-ray and AOI',
                 'Documenting a board you own so it can be built again',
                 'Sourcing every part, or building from your consigned BOM',
@@ -421,47 +421,83 @@ export default function BoardAnalysisPage() {
             These are the technical characteristics of each category, not a list of customers. We do
             not name clients on this page.
           </p>
-          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 grid gap-3 grid-cols-2 lg:grid-cols-4">
             <figure>
               <img
-                src={`${IMG}/case-robot-mower.webp`}
-                alt="A robot mower control board: paralleled MOSFETs under an aluminium heatsink, a coated section along one edge, and sealed connectors for the docking station."
+                src={`${IMG}/case-board-power-station.webp`}
+                alt="A portable power station BMS board: paralleled MOSFETs under an aluminium bar, cell tabs entering along one edge, and a potted section."
                 loading="lazy"
-                className="w-full h-52 object-cover rounded-sm border border-brand-200/50"
+                className="w-full h-32 sm:h-40 object-cover rounded-sm border border-brand-200/50"
               />
-              <figcaption className="mt-2 text-[12.5px] leading-relaxed text-slate-500">
-                <strong className="text-slate-700">Robot mower.</strong> Heatsinked power stage and a
-                coated edge — the two areas that decide whether the dock survives a third winter.
-                Illustrative board of this category, not a customer product.
-              </figcaption>
+              <figcaption className="mt-1.5 text-[12px] font-semibold text-slate-700">Portable power station</figcaption>
+            </figure>
+            <figure>
+              <img
+                src={`${IMG}/case-board-drone.webp`}
+                alt="A drone flight controller: a dense fine-pitch layout, an IMU under a metal can, ESC signal headers and motor-phase pads."
+                loading="lazy"
+                className="w-full h-32 sm:h-40 object-cover rounded-sm border border-brand-200/50"
+              />
+              <figcaption className="mt-1.5 text-[12px] font-semibold text-slate-700">Drone / UAV</figcaption>
             </figure>
             <figure>
               <img
                 src={`${IMG}/case-laser-cutter.webp`}
-                alt="A laser cutter control board: a high-voltage section isolated by wide creepage slots and an encapsulated transformer, four socketed stepper driver modules, and optocouplers along the low-voltage side."
+                alt="A laser cutter control board: creepage slots and an encapsulated transformer on the high-voltage side, socketed stepper drivers opposite."
                 loading="lazy"
-                className="w-full h-52 object-cover rounded-sm border border-brand-200/50"
+                className="w-full h-32 sm:h-40 object-cover rounded-sm border border-brand-200/50"
               />
-              <figcaption className="mt-2 text-[12.5px] leading-relaxed text-slate-500">
-                <strong className="text-slate-700">Laser cutter.</strong> Creepage slots and an
-                encapsulated transformer on the high-voltage side, socketed drivers on the other.
-                Illustrative board of this category, not a customer product.
-              </figcaption>
+              <figcaption className="mt-1.5 text-[12px] font-semibold text-slate-700">Laser cutter / engraver</figcaption>
+            </figure>
+            <figure>
+              <img
+                src={`${IMG}/case-robot-mower.webp`}
+                alt="A robot mower control board: heatsinked power stage, a conformal-coated edge and sealed docking connectors."
+                loading="lazy"
+                className="w-full h-32 sm:h-40 object-cover rounded-sm border border-brand-200/50"
+              />
+              <figcaption className="mt-1.5 text-[12px] font-semibold text-slate-700">Robot mower</figcaption>
+            </figure>
+            <figure>
+              <img
+                src={`${IMG}/case-board-ebike.webp`}
+                alt="An e-bike controller board: six power MOSFETs clamped to a spreader bar, a shunt, hall-sensor leads and a potted section."
+                loading="lazy"
+                className="w-full h-32 sm:h-40 object-cover rounded-sm border border-brand-200/50"
+              />
+              <figcaption className="mt-1.5 text-[12px] font-semibold text-slate-700">E-bike / scooter controller</figcaption>
             </figure>
             <figure>
               <img
                 src={`${IMG}/case-solar-inverter.webp`}
-                alt="A solar inverter power board: a bank of DC-bus electrolytic capacitors, an IGBT module under a black heatsink, heavy tin-plated busbars, and an isolated gate-driver section separated by creepage slots."
+                alt="A solar inverter power board: DC-bus capacitor bank, heatsinked IGBT module, tin-plated busbars and an isolated gate-driver section."
                 loading="lazy"
-                className="w-full h-52 object-cover rounded-sm border border-brand-200/50"
+                className="w-full h-32 sm:h-40 object-cover rounded-sm border border-brand-200/50"
               />
-              <figcaption className="mt-2 text-[12.5px] leading-relaxed text-slate-500">
-                <strong className="text-slate-700">Solar / storage inverter.</strong> DC bus, heatsinked
-                IGBT and an isolated gate driver — the three parts a substitute almost never fits.
-                Illustrative board of this category, not a customer product.
-              </figcaption>
+              <figcaption className="mt-1.5 text-[12px] font-semibold text-slate-700">Solar / storage inverter</figcaption>
+            </figure>
+            <figure>
+              <img
+                src={`${IMG}/case-board-hmi.webp`}
+                alt="An industrial HMI controller board: a fine-pitch FPC connector, touch controller, LVDS display connector and sealed field connectors."
+                loading="lazy"
+                className="w-full h-32 sm:h-40 object-cover rounded-sm border border-brand-200/50"
+              />
+              <figcaption className="mt-1.5 text-[12px] font-semibold text-slate-700">Industrial HMI / touch panel</figcaption>
+            </figure>
+            <figure>
+              <img
+                src={`${IMG}/case-board-pos.webp`}
+                alt="A payment terminal main board: a shielded secure element at the centre, SAM sockets, and a tamper-detection mesh around the security zone."
+                loading="lazy"
+                className="w-full h-32 sm:h-40 object-cover rounded-sm border border-brand-200/50"
+              />
+              <figcaption className="mt-1.5 text-[12px] font-semibold text-slate-700">Payment terminal / POS</figcaption>
             </figure>
           </div>
+          <p className="mt-2 text-[12px] leading-relaxed text-slate-500">
+            Illustrative boards of each category, not customer products.
+          </p>
           <div className="mt-6 overflow-x-auto border border-brand-200/50 rounded-sm bg-white">
             <table className="w-full min-w-[860px] border-collapse">
               <thead>
@@ -530,7 +566,7 @@ export default function BoardAnalysisPage() {
           </div>
           <p className="mt-4 text-[13.5px] leading-relaxed text-slate-600">
             <strong>What turnkey covers:</strong> board fabrication, component sourcing, SMT and
-            through-hole, programming, coating, test and box build — quoted as one number per board,
+            through-hole, programming, coating, test and board packing — quoted as one number per board,
             not a labour rate plus a parts bill you have to chase. Three things sit outside that
             number and are named in the quote, never discovered later: stencils, parts on allocation
             that a distributor will not release without a forecast, and anything that must be bought

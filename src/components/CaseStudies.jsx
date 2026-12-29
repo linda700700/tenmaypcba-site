@@ -29,12 +29,12 @@ export default function CaseStudies() {
       title: 'Jump starter with air compressor',
       scope: 'High-current power path, MCU control, compressor relay and a display board.',
       challenge:
-        'Heavy copper on the power path, thick terminals that must be hand or selectively soldered, and a plastic housing that has to come back assembled rather than as loose boards.',
+        'Heavy copper on the power path, thick terminals that must be hand or selectively soldered, and a build that has to leave in one lot with the coating already cured.',
       action:
-        'Power and control sections are panelled for the same reflow pass; terminals are selectively soldered with a nitrogen nozzle so the SMT side is not re-heated. Box build and accessory kitting happen in the same building.',
+        'Power and control sections are panelled for the same reflow pass; terminals are selectively soldered with a nitrogen nozzle so the SMT side is not re-heated. Coating is masked and cured before the boards are packed, so the customer\u2019s own assembly step starts from a finished board.',
       outcome:
-        'Boards arrive as a tested sub-assembly, so the customer runs no second assembly step.',
-      specs: 'Heavy copper / selective solder / box build and kitting',
+        'Boards arrive coated, tested and packed to one serial range, so the customer\u2019s assembly step does not start with rework.',
+      specs: 'Heavy copper / selective solder / coating / board packing',
     },
     {
       id: 'BUILD 03',

@@ -45,7 +45,7 @@ A full-scope assembly house covers all of these in one building. Many cover only
 5. **Hand and post soldering** for connectors, shields and heavy terminals
 6. **Conformal coating**, potting and underfill
 7. **Depanelling** and **device programming** with checksum binding
-8. **Box build**, harness, kitting and retail packing
+8. **Board packing**, kitting and ESD shipping preparation
 
 Ask which of the eight happen on site. "We do turnkey" is not an answer to that question.
 
@@ -68,7 +68,7 @@ Three questions, in this order:
 
 ## Where we sit in this split
 
-We are an assembly house, and we say so first. Eight Yamaha YSM20/YSM10 lines, 01005 to 0.30 mm pitch, boards to 800 × 480 mm double-sided, in-line 3D SPI, AOI and X-ray on every shift, with through-hole, selective solder, conformal coating, programming and box build in the same building. Minimum order 50 pieces, three working days from kitted parts.
+We are an assembly house, and we say so first. Eight Yamaha YSM20/YSM10 lines, 01005 to 0.30 mm pitch, boards to 800 × 480 mm double-sided, in-line 3D SPI, AOI and X-ray on every shift, with through-hole, selective solder, conformal coating, programming and board packing in the same building. Enclosure fitting, harness assembly and final integration are not done here. Minimum order 50 pieces, three working days from kitted parts.
 
 Bare boards come from qualified partner fabs. In-circuit and functional test are not in the building — they run through a qualified partner and are quoted as their own line. Both facts are on [capabilities.html](/capabilities.html), because a buyer who finds out at tooling stage has been misled by omission.
 

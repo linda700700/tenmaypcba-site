@@ -39,13 +39,21 @@ export const ROUTE_HEADS = {
     ogDescription:
       'One name on every note, defined on one page: the license record, the two spellings of it, and six notes that state a limit rather than a capability.',
   },
+  '/ems': {
+    title: 'Board-Level EMS: Electronic Manufacturing Services | TENMAY',
+    description:
+      'Electronic manufacturing services at board level: SMT, through-hole, inspection, coating, programming, packing. What is in scope, what is refused, and why.',
+    ogTitle: 'Board-level EMS — TENMAY PCBA',
+    ogDescription:
+      'SMT, through-hole, inspection, coating and packing from fifty pieces. No enclosure fitting, no cable harnesses, no final integration — stated before the quote.',
+  },
   '/assembly': {
     title: 'PCBA Assembly Services — SMT, THT, Coating | TENMAY',
     description:
-      'SMT from 01005, 0.3 mm IC pitch, boards to 800 x 480 mm, through-hole and selective solder, conformal coating, programming and box build.',
+      'SMT from 01005, 0.3 mm IC pitch, boards to 800 x 480 mm, through-hole and selective solder, conformal coating, programming and board packing.',
     ogTitle: 'PCBA Assembly — SMT, Through-Hole, Coating',
     ogDescription:
-      'Turnkey and consignment PCBA: paste print, placement, reflow, in-line SPI/AOI/X-ray, through-hole, coating, programming and box build.',
+      'Turnkey and consignment PCBA: paste print, placement, reflow, in-line SPI/AOI/X-ray, through-hole, coating, programming and board packing.',
   },
   '/applications': {
     title: `PCBA by Application — ${FAMILY_COUNT} Board Families | TENMAY`,
