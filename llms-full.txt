@@ -1724,7 +1724,7 @@ The through-hole content gets selective or wave soldering where the design allow
 
 #### The thermal path is half mechanical, and half of it is not measured here
 Between the devices and the aluminum there is either a gap pad or thermal compound, and the difference in outcome is decided by flatness, torque and how the board is supported — not by the solder joint. Board bow after reflow, heatsink flatness and the order in which the screws are tightened all change the contact pressure across the row.
-Mounting the heatsink can be done here as part of box build, with your interface material and your torque sequence, and the screws are then checked on the first article. What cannot be done here is proving the result: there is no thermal chamber, no thermocouple instrumentation and no way to measure case temperature under load on this floor.
+Mounting a heatsink onto the board can be done here as part of assembly, with your interface material and your torque sequence, and the screws are then checked on the first article. What cannot be done here is proving the result: there is no thermal chamber, no thermocouple instrumentation and no way to measure case temperature under load on this floor.
 That gap is worth stating plainly at the inquiry rather than discovering at the first field return. A design that needs its thermal margin verified needs a test house with an environmental chamber and a load, and that is a separate supplier.
 
 #### What is not measured: watts, distortion, noise, efficiency
@@ -1748,7 +1748,7 @@ Frequently asked questions:
 - Q: Can you measure the output power or distortion?
   A: No. There is no audio analyzer and no dummy load here, so watts, THD, noise and efficiency come from your own test setup or a test house. What we verify is the assembly: X-ray on the power joints, AOI on the control section, fill on the through-hole parts.
 - Q: Will you mount the heatsink?
-  A: Yes, as part of box build, with your interface material and your torque sequence, checked on the first article. Proving the thermal result stays with the customer, for the reason the section above gives.
+  A: Yes, as part of board assembly, with your interface material and your torque sequence, checked on the first article. Proving the thermal result stays with the customer, for the reason the section above gives.
 - Q: Do you need IATF 16949 for a car amplifier?
   A: Not for a 12 V retail accessory, which is a consumer product rather than a regulated vehicle component. IATF 16949 is not held here in any case, so work as a Tier supplier into a vehicle manufacturer is outside current scope.
 - Q: What batch size fits?
@@ -1812,7 +1812,7 @@ Frequently asked questions:
 
 Source: https://tenmaypcba.com/applications/ip-camera.html
 Primary keyword: IP camera board PCBA assembly
-H1: An IP camera board is easy to assemble and hard to prove, because the proof is an image
+H1: IP camera, NVR and access control boards, where the proof of assembly is an image
 Lede: A camera main board is a system-on-chip, a PoE front end, a sensor connector and a card slot on a dense square PCB. Nothing about placing it is unusual. What is unusual is how completely the product is judged by something this floor never looks at — a picture, in a room, at night, after two years on a wall.
 
 Core facts:
@@ -1919,7 +1919,7 @@ Frequently asked questions:
 
 Source: https://tenmaypcba.com/applications/induction-drive.html
 Primary keyword: induction cooker board PCBA assembly
-H1: An induction board is judged at the pan, and the pan is the one thing this floor never connects
+H1: Induction cooker and appliance drive boards, judged at the pan nobody here connects
 Lede: A resonant half-bridge into a coil is a simple circuit that behaves very differently depending on what is standing on it. Empty pan, full pan, pan slid half off the ring — the current through the same IGBTs differs by a multiple. Assembling the board is ordinary work. Deciding whether it survives those three states is not, and it does not happen here.
 
 Core facts:
@@ -3856,7 +3856,7 @@ Three differences that are real, and one that is not.
 
 Real: each order gets a DFM report written against your stackup and your batch size, by an engineer, before tooling.
 
-Real: SMT, through-hole, coating, potting and box build sit on one chain, so four processes do not become four suppliers, four shipments and four first-article cycles.
+Real: SMT, through-hole, selective solder and conformal coating sit on one chain, so four processes do not become four suppliers, four shipments and four first-article cycles. Enclosure fitting and harness assembly are not on that chain — they are the customer's own step, or a third supplier's.
 
 Real: what this building does not run is published, not discovered later. The capability page (/capabilities.html) lists the processes held elsewhere.
 
@@ -6653,7 +6653,7 @@ Say it plainly, because it saves both sides a month:
 - Your device needs ISO 13485 validation → same answer.
 - Your board needs in-circuit and functional test at the assembler, with same-day feedback → we coordinate test through a partner; if you need it under one roof, choose a plant that runs it in-house.
 
-What we do have is an assembly floor sized for 50 to 5,000 pieces: eight Yamaha YSM20/YSM10 lines, 01005 to 0.30 mm pitch, 800 × 480 mm boards, in-line SPI, AOI and X-ray, conformal coating, through-hole and box build in one building, three working days from kitted parts.
+What we do have is an assembly floor sized for 50 to 5,000 pieces: eight Yamaha YSM20/YSM10 lines, 01005 to 0.30 mm pitch, 800 × 480 mm boards, in-line SPI, AOI and X-ray, conformal coating, through-hole and board packing in one building, three working days from kitted parts. Enclosure fitting and harness assembly are not part of the scope.
 
 The same boundary list, written as a table you can check, is on company.html (/company.html). The process limits behind those numbers are on capabilities.html (/capabilities.html).
 
@@ -7433,7 +7433,7 @@ A full-scope assembly house covers all of these in one building. Many cover only
 - Hand and post soldering for connectors, shields and heavy terminals
 - Conformal coating, potting and underfill
 - Depanelling and device programming with checksum binding
-- Box build, harness, kitting and retail packing
+- Board packing, kitting and ESD shipping preparation
 
 Ask which of the eight happen on site. "We do turnkey" is not an answer to that question.
 
@@ -7456,7 +7456,7 @@ Three questions, in this order:
 
 ### Where we sit in this split
 
-We are an assembly house, and we say so first. Eight Yamaha YSM20/YSM10 lines, 01005 to 0.30 mm pitch, boards to 800 × 480 mm double-sided, in-line 3D SPI, AOI and X-ray on every shift, with through-hole, selective solder, conformal coating, programming and box build in the same building. Minimum order 50 pieces, three working days from kitted parts.
+We are an assembly house, and we say so first. Eight Yamaha YSM20/YSM10 lines, 01005 to 0.30 mm pitch, boards to 800 × 480 mm double-sided, in-line 3D SPI, AOI and X-ray on every shift, with through-hole, selective solder, conformal coating, programming and board packing in the same building. Enclosure fitting, harness assembly and final integration are not done here. Minimum order 50 pieces, three working days from kitted parts.
 
 Bare boards come from qualified partner fabs. In-circuit and functional test are not in the building — they run through a qualified partner and are quoted as their own line. Both facts are on capabilities.html (/capabilities.html), because a buyer who finds out at tooling stage has been misled by omission.
 

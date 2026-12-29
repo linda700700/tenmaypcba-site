@@ -48,7 +48,7 @@ Three differences that are real, and one that is not.
 
 **Real:** each order gets a DFM report written against your stackup and your batch size, by an engineer, before tooling.
 
-**Real:** SMT, through-hole, coating, potting and box build sit on one chain, so four processes do not become four suppliers, four shipments and four first-article cycles.
+**Real:** SMT, through-hole, selective solder and conformal coating sit on one chain, so four processes do not become four suppliers, four shipments and four first-article cycles. Enclosure fitting and harness assembly are not on that chain — they are the customer's own step, or a third supplier's.
 
 **Real:** what this building does not run is published, not discovered later. [The capability page](/capabilities.html) lists the processes held elsewhere.
 
