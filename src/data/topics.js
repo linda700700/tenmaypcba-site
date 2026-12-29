@@ -249,6 +249,10 @@ export const TOPICS = [
             why: "Where the certification line actually sits between a vehicle program and a retail accessory.",
           },
           {
+            slug: "ipc-a-610-what-a-class-buys",
+            why: "The class is chosen by the buyer, and the standard certifies people rather than factories.",
+          },
+          {
             slug: "lcsc-parts-or-consigned-bom",
             why:
               "Three costs move when the BOM changes hands: incoming inspection, shortage handling, and who owns a failed part.",
