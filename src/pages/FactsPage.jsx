@@ -45,13 +45,13 @@ const groups = [
   },
   {
     id: 'through-hole',
-    title: 'Through-hole, coating and box build',
+    title: 'Through-hole, coating and packing',
     rows: PICK(thtTable, [
       'Wave soldering',
       'Selective soldering',
       'Conformal coating',
       'Potting & encapsulation',
-      'Enclosure integration',
+      'Board packing',
       'Standard lead time, with through-hole',
     ]),
   },

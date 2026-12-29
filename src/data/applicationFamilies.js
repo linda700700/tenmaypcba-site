@@ -2597,7 +2597,7 @@ export const FAMILIES = {
         heading: 'The thermal path is half mechanical, and half of it is not measured here',
         paras: [
           'Between the devices and the aluminum there is either a gap pad or thermal compound, and the difference in outcome is decided by flatness, torque and how the board is supported — not by the solder joint. Board bow after reflow, heatsink flatness and the order in which the screws are tightened all change the contact pressure across the row.',
-          'Mounting the heatsink can be done here as part of box build, with your interface material and your torque sequence, and the screws are then checked on the first article. What cannot be done here is proving the result: there is no thermal chamber, no thermocouple instrumentation and no way to measure case temperature under load on this floor.',
+          'Mounting a heatsink onto the board can be done here as part of assembly, with your interface material and your torque sequence, and the screws are then checked on the first article. What cannot be done here is proving the result: there is no thermal chamber, no thermocouple instrumentation and no way to measure case temperature under load on this floor.',
           'That gap is worth stating plainly at the inquiry rather than discovering at the first field return. A design that needs its thermal margin verified needs a test house with an environmental chamber and a load, and that is a separate supplier.',
         ],
       },
@@ -2635,7 +2635,7 @@ export const FAMILIES = {
       },
       {
         q: 'Will you mount the heatsink?',
-        a: 'Yes, as part of box build, with your interface material and your torque sequence, checked on the first article. Proving the thermal result stays with the customer, for the reason the section above gives.',
+        a: 'Yes, as part of board assembly, with your interface material and your torque sequence, checked on the first article. Proving the thermal result stays with the customer, for the reason the section above gives.',
       },
       {
         q: 'Do you need IATF 16949 for a car amplifier?',
@@ -2750,7 +2750,7 @@ export const FAMILIES = {
       caption:
         'In the finished product: that dome is a sensor board, a main SoC board and a PoE board, and the sealed gland on the cable is what decides whether the whole unit survives a winter — a sealing step done here to the board alone.',
     },
-    h1: 'An IP camera board is easy to assemble and hard to prove, because the proof is an image',
+    h1: 'IP camera, NVR and access control boards, where the proof of assembly is an image',
     lede:
       'A camera main board is a system-on-chip, a PoE front end, a sensor connector and a card slot on a dense square PCB. Nothing about placing it is unusual. What is unusual is how completely the product is judged by something this floor never looks at — a picture, in a room, at night, after two years on a wall.',
     facts: [
@@ -2926,7 +2926,7 @@ export const FAMILIES = {
       caption:
         'In the finished product: the board sits under that black glass. A resonant inverter board and a control / display board, with the coil and the pan on the other side of the glass — the two things this floor never connects.',
     },
-    h1: 'An induction board is judged at the pan, and the pan is the one thing this floor never connects',
+    h1: 'Induction cooker and appliance drive boards, judged at the pan nobody here connects',
     lede:
       'A resonant half-bridge into a coil is a simple circuit that behaves very differently depending on what is standing on it. Empty pan, full pan, pan slid half off the ring — the current through the same IGBTs differs by a multiple. Assembling the board is ordinary work. Deciding whether it survives those three states is not, and it does not happen here.',
     facts: [

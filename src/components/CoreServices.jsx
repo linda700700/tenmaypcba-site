@@ -14,7 +14,7 @@ const SERVICES = [
     title: 'Turnkey PCBA',
     line: 'Board, parts and assembly on one PO.',
     image: '/assets/images/final-check-packing.webp',
-    alt: 'Assembled boards and enclosure parts ready for box build',
+    alt: 'Assembled boards ready for coating and packing',
     href: '#rfq',
     points: ['Bare board from partner fabs', 'Franchised component sourcing', 'One schedule, one invoice'],
   },
@@ -38,12 +38,12 @@ const SERVICES = [
   },
   {
     icon: Layers,
-    title: 'Coating & box build',
-    line: 'Board in, tested unit out.',
+    title: 'Coating & packing',
+    line: 'Board in, coated and tested board out.',
     image: '/assets/images/conformal-coating.webp',
     alt: 'Assembly floor with coating and post-solder stations',
     href: '/capabilities.html#tht',
-    points: ['Conformal coating in-house', 'Depanelling and programming', 'Harness, kitting, packaging'],
+    points: ['Conformal coating in-house', 'Depanelling and programming', 'ESD packing and kitting'],
   },
 ];
 

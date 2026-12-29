@@ -74,14 +74,16 @@
       "selective solder",
       "depanelling",
       "device programming",
-      "box build",
       "kitting"
     ],
     "notInHouse": [
       "potting and encapsulation",
       "ICT / FCT fixtures",
       "PCB fabrication",
-      "burn-in under load"
+      "burn-in under load",
+      "enclosure fitting / box build",
+      "cable harness assembly",
+      "final unit integration"
     ],
     "workmanshipReference": "IPC-A-610, acceptance class agreed per order. Certified IPC Class 3 training is NOT held.",
     "source": "https://tenmaypcba.com/capabilities.html",

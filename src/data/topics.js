@@ -383,7 +383,7 @@ export const TOPICS = [
           },
           {
             cells: [
-              "Packaging and box build",
+              "Packaging and board packing",
               "Yes — per unit",
               "Yes — new label, insert or enclosure",
               "Yes — new labor rate",

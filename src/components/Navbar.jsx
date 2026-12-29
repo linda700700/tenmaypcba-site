@@ -229,7 +229,7 @@ const NAV = [
         items: [
           { label: 'Capability tables', href: '/capabilities.html', kw: 'process window limits table' },
           { label: 'Assembly process', href: '/assembly.html', kw: 'process flow steps assembly' },
-          { label: 'Coating & box build', href: '/assembly.html#coating', kw: 'coating potting box build' },
+          { label: 'Coating & packing', href: '/assembly.html#coating', kw: 'coating potting packing' },
           { label: 'FAQ', href: '/#faq', kw: 'faq questions answers' },
         ],
       },

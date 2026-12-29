@@ -75,6 +75,6 @@ Say it plainly, because it saves both sides a month:
 - Your device needs ISO 13485 validation → same answer.
 - Your board needs in-circuit and functional test at the assembler, with same-day feedback → we coordinate test through a partner; if you need it under one roof, choose a plant that runs it in-house.
 
-What we do have is an assembly floor sized for 50 to 5,000 pieces: eight Yamaha YSM20/YSM10 lines, 01005 to 0.30 mm pitch, 800 × 480 mm boards, in-line SPI, AOI and X-ray, conformal coating, through-hole and box build in one building, three working days from kitted parts.
+What we do have is an assembly floor sized for 50 to 5,000 pieces: eight Yamaha YSM20/YSM10 lines, 01005 to 0.30 mm pitch, 800 × 480 mm boards, in-line SPI, AOI and X-ray, conformal coating, through-hole and board packing in one building, three working days from kitted parts. Enclosure fitting and harness assembly are not part of the scope.
 
 The same boundary list, written as a table you can check, is on [company.html](/company.html). The process limits behind those numbers are on [capabilities.html](/capabilities.html).

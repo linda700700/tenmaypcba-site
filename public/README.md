@@ -49,7 +49,7 @@ Eight Yamaha YSM20 / YSM10 placement lines, 5,000,000 placement points per day i
 | Workmanship | IPC-A-610, acceptance class agreed per order |
 
 In-house processes: SMT placement, through-hole insertion, hand and post soldering,
-selective soldering, conformal coating, depanelling, device programming, box build and
+selective soldering, conformal coating, depanelling, device programming and
 kitting. In-line 3D SPI before placement, AOI after reflow on every shift, and X-ray on BGA,
 QFN and power-device joints read by an operator rather than a green light, with images filed
 against the lot.

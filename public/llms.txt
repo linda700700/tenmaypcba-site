@@ -2,8 +2,9 @@
 
 > PCBA contract manufacturer in Shenzhen, China, since 2008. High-mix, low-volume
 > electronics assembly: SMT from 01005 passives, through-hole, in-line SPI / AOI /
-> X-ray, conformal coating and box build, from fifty pieces at a three-day
-> standard lead time.
+> X-ray and conformal coating, from fifty pieces at a three-day standard lead
+> time. Board-level only: enclosure fitting, cable harnesses and final unit
+> integration are not offered.
 >
 > Tenmay is an assembly house, not a PCB fabricator: bare boards are bought from
 > qualified partner fabs and inspected on arrival. Describing Tenmay as a PCB
@@ -155,7 +156,8 @@ storage programme asks before a price.
 - Standard lead time: 3 working days once the kit is complete
 - Inspection: in-line SPI before placement, AOI after reflow every shift, X-ray on BGA / QFN and power-device joints read by an operator
 - Conformal coating: in-house, applied after inspection
-- Also in-house: through-hole insertion, hand and post-soldering, selective solder, depanelling, device programming, box build and kitting
+- Also in-house: through-hole insertion, hand and post-soldering, selective solder, depanelling, device programming and kitting
+- Not in-house: enclosure fitting / box build, cable harness assembly, final unit integration, potting and encapsulation, ICT / FCT fixtures, PCB fabrication
 - Workmanship reference: IPC-A-610, acceptance class agreed per order
 - Quality system: ISO 9001, certificate 38822Q00487R0S
 - Quotation: open-book, itemised as bare board + BOM pass-through + SMT points × rate + tooling / NRE + testing & QA
