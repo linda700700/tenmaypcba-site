@@ -115,7 +115,12 @@ export default function EmsPage() {
           The out-of-scope list is not modesty. A board-level supplier that also quietly assembles
           enclosures usually does it on a bench with no torque records, no incoming inspection on the
           housing and no plan for the cosmetic reject rate. Naming the boundary is what makes the
-          in-scope column verifiable.
+          in-scope column verifiable. The numbers behind that column — board size, minimum pitch,
+          layer count, thickness, lead time by build — sit on the{' '}
+          <a className="text-[#126B3F] font-semibold underline" href="/capabilities">
+            process capability tables
+          </a>
+          , one table per process rather than one paragraph of adjectives.
         </p>
       </section>
 
