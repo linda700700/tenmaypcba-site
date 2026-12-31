@@ -135,7 +135,18 @@
 
         window.tmTrack = function (name, params) {
           if (!configured) return;
-          window.gtag('event', name, params || {});
+          var path = window.location.pathname || '/';
+          var seg = path.replace(/\/+$/, '').split('/').filter(Boolean);
+          var last = seg.length ? seg[seg.length - 1].replace(/\.html$/, '') : '';
+          var group = 'page';
+          if (path.indexOf('/applications/') === 0) group = 'application';
+          else if (path.indexOf('/insights/') === 0) group = 'insight';
+          else if (path.indexOf('/products/') === 0) group = 'product';
+          var p = params || {};
+          p.page_path = path;
+          p.page_group = group;
+          p.page_slug = last || 'home';
+          window.gtag('event', name, p);
         };
 
         document.addEventListener('click', function (e) {
@@ -194,12 +205,12 @@
          visitor id, no request, and no extra field in the quote form. -->
     <script src="/tm-data.js" defer></script>
     <!-- deploy-stamp: 2026-10-28T14:30Z seo-head -->
-    <script type="module" crossorigin src="/assets/index-9ciWvK2j.js"></script>
+    <script type="module" crossorigin src="/assets/index-DtrGxSNB.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-BFDfz19Z.js">
     <link rel="modulepreload" crossorigin href="/assets/icons-D6-cNMcq.js">
     <link rel="stylesheet" crossorigin href="/assets/index-DSbNhwt-.css">
   
-    <link rel="modulepreload" crossorigin href="/assets/ApplicationFamilyPage-CLGv1qdj.js" />
+    <link rel="modulepreload" crossorigin href="/assets/ApplicationFamilyPage-CFH8HY3n.js" />
     <link rel="modulepreload" crossorigin href="/assets/thermal-imaging-CBftvcFM.js" />
   </head>
   <body>
