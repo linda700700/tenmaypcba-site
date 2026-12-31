@@ -180,7 +180,7 @@ export default function RfqFunnel() {
         track('form_submit_failed', { form: 'rfq', reason: 'server' });
       }
     } catch {
-      setError('Your network could not reach our form server. Send the same details on WhatsApp below.');
+      setError('This did not reach us — our form server did not answer. Send the same details on WhatsApp below; that channel is read every working day.');
       track('form_submit_failed', { form: 'rfq', reason: 'network' });
     } finally {
       clearTimeout(timer);
